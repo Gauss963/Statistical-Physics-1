@@ -1,0 +1,57 @@
+<div data-bbox="163 71 206 89" data-label="Page-Header">§ 72</div>
+<div data-bbox="306 71 696 89" data-label="Page-Header">Phonon Creation and Ammihilation Operators</div>
+<div data-bbox="799 71 839 87" data-label="Page-Header">219</div>
+<div data-bbox="167 100 839 136" data-label="Text">
+<p>The vibrational energy of the lattice is expressed in terms of the displacements and velocities of the atoms by</p>
+</div>
+<div data-bbox="283 140 839 179" data-label="Equation-Block">
+<math display="block">E = \frac{1}{2} \sum_{\mathbf{n}, \mathbf{s}} m_s \ddot{\mathbf{u}}_s^2(\mathbf{n}) + \frac{1}{2} \sum_{\mathbf{n}, \mathbf{u}'} A_{\mathbf{k}'\mathbf{k}}^*(\mathbf{n} - \mathbf{n}') u_{sl}(\mathbf{n}) u_{s'k}(\mathbf{n}'). \quad (72.6)</math>
+</div>
+<div data-bbox="167 194 839 250" data-label="Text">
+<p>Here we substitute the expansion (72.1). All terms in the resulting sums that contain factors <math>\exp[\pm i(\mathbf{k} \pm \mathbf{k}') \cdot \mathbf{r}_{\mathbf{n}}]</math> with <math>\mathbf{k} \pm \mathbf{k}' \neq 0</math> vanish on summation over <math>\mathbf{n}</math>, since</p>
+</div>
+<div data-bbox="376 250 626 294" data-label="Equation-Block">
+<math display="block">\begin{aligned} \sum_{\mathbf{n}} e^{i\mathbf{q} \cdot \mathbf{r}_{\mathbf{n}}} &amp;= N \quad \text{for } \mathbf{q} = 0, \\ &amp;= 0 \quad \text{for } \mathbf{q} \neq 0, \end{aligned}</math>
+</div>
+<div data-bbox="167 306 839 343" data-label="Text">
+<p>where <math>\mathbf{q}</math> takes all non-equivalent values (see § 133). Using also the conditions (72.2) and (72.3), we can transform the kinetic energy into</p>
+</div>
+<div data-bbox="333 346 674 376" data-label="Equation-Block">
+<math display="block">\sum_{\mathbf{a}, \mathbf{k}} m\omega_{\mathbf{a}}^2 \{ a_{\mathbf{k}\mathbf{a}} a_{\mathbf{k}\mathbf{a}}^* + \frac{1}{2} (a_{\mathbf{k}\mathbf{a}} a_{-\mathbf{k}\mathbf{a}} + a_{\mathbf{k}\mathbf{a}}^* a_{-\mathbf{k}\mathbf{a}}^*) \}.</math>
+</div>
+<div data-bbox="167 384 841 421" data-label="Text">
+<p>The potential energy in (72.6) can be rewritten by means of the equations of motion (69.4), as</p>
+</div>
+<div data-bbox="414 419 591 446" data-label="Equation-Block">
+<math display="block">-\frac{1}{2} \sum_{\mathbf{n}, \mathbf{s}} m_s \ddot{\mathbf{u}}_s(\mathbf{n}) \cdot \mathbf{u}_s(\mathbf{n})</math>
+</div>
+<div data-bbox="167 459 841 514" data-label="Text">
+<p>and then transformed similarly; it then takes a form that differs from the kinetic energy only in the sign of the second term in the braces. Addition of the two parts of the energy gives</p>
+</div>
+<div data-bbox="398 518 839 547" data-label="Equation-Block">
+<math display="block">E = \sum_{\mathbf{a}, \mathbf{k}} 2m\omega_{\mathbf{a}}^2(\mathbf{k}) |a_{\mathbf{k}\mathbf{a}}|^2. \quad (72.7)</math>
+</div>
+<div data-bbox="167 559 839 596" data-label="Text">
+<p>Thus the total energy of the lattice vibrations is expressed as the sum of the energies associated with each wave separately.</p>
+</div>
+<div data-bbox="167 596 841 653" data-label="Text">
+<p>Let us now carry out a transformation of the equations of motion of the lattice into the canonical equations of mechanics. To do so, we use real “canonical variables” <math>Q_{\mathbf{k}\mathbf{a}}</math> and <math>P_{\mathbf{k}\mathbf{a}}</math> defined by</p>
+</div>
+<div data-bbox="327 657 841 700" data-label="Equation-Block">
+<math display="block">\begin{aligned} Q_{\mathbf{k}\mathbf{a}} &amp;= \sqrt{m}(a_{\mathbf{k}\mathbf{a}} + a_{\mathbf{k}\mathbf{a}}^*), \\ P_{\mathbf{k}\mathbf{a}} &amp;= -i\omega_{\mathbf{a}}(\mathbf{k}) \sqrt{m}(a_{\mathbf{k}\mathbf{a}} - a_{\mathbf{k}\mathbf{a}}^*) = \dot{Q}_{\mathbf{k}\mathbf{a}}. \end{aligned} \quad (72.8)</math>
+</div>
+<div data-bbox="167 710 839 746" data-label="Text">
+<p>Expressing <math>a_{\mathbf{k}\mathbf{a}}</math> and <math>a_{\mathbf{k}\mathbf{a}}^*</math> in terms of these and substituting in (72.7), we obtain the Hamiltonian of the lattice:</p>
+</div>
+<div data-bbox="435 751 839 779" data-label="Equation-Block">
+<math display="block">H = \frac{1}{2} \sum_{\mathbf{a}, \mathbf{k}} [P_{\mathbf{k}\mathbf{a}}^2 + \omega_{\mathbf{a}}^2(\mathbf{k}) Q_{\mathbf{k}\mathbf{a}}^2]. \quad (72.9)</math>
+</div>
+<div data-bbox="167 790 841 829" data-label="Text">
+<p>The Hamilton’s equations <math>\partial H / \partial P_{\mathbf{k}\mathbf{a}} = \dot{Q}_{\mathbf{k}\mathbf{a}}</math> are the same as <math>P_{\mathbf{k}\mathbf{a}} = \dot{Q}_{\mathbf{k}\mathbf{a}}</math>, and from <math>\partial H / \partial Q_{\mathbf{k}\mathbf{a}} = -\dot{P}_{\mathbf{k}\mathbf{a}}</math> we obtain</p>
+</div>
+<div data-bbox="412 831 595 852" data-label="Equation-Block">
+<math display="block">\dot{Q}_{\mathbf{k}\mathbf{a}} + \omega_{\mathbf{a}}^2(\mathbf{k}) Q_{\mathbf{k}\mathbf{a}} = 0,</math>
+</div>
+<div data-bbox="167 861 601 880" data-label="Text">
+<p>which are the equations of motion of the lattice.</p>
+</div>

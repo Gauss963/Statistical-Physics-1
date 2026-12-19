@@ -1,0 +1,44 @@
+<div data-bbox="165 72 201 88" data-label="Page-Header">238</div>
+<div data-bbox="425 72 568 87" data-label="Page-Header">Non-ideal Gases</div>
+<div data-bbox="165 100 832 136" data-label="Text">
+<p>may be replaced by an integration. To do so, we multiply the summand (for a given <math>l</math>) by</p>
+</div>
+<div data-bbox="392 142 600 179" data-label="Equation-Block">
+<math display="block">ds = \frac{1}{\pi} \left( \frac{R}{\hbar} + \frac{d\delta_l}{dp} \right) dp</math>
+</div>
+<div data-bbox="165 193 833 247" data-label="Text">
+<p>and integrate over <math>p</math>; the result must then be multiplied by <math>2l+1</math> (the degree of degeneracy with respect to orientations of the orbital angular momentum) and summed over <math>l</math>:</p>
+</div>
+<div data-bbox="276 256 718 309" data-label="Equation-Block">
+<math display="block">\sum_p e^{-p^2/mT} = \frac{1}{\pi} \sum_l (2l+1) \int_0^\infty \left( \frac{R}{\hbar} + \frac{d\delta_l}{dp} \right) e^{-p^2/mT} dp.</math>
+</div>
+<div data-bbox="165 323 833 378" data-label="Text">
+<p>For particles obeying Bose statistics and having no spin, the coordinate wave functions must be symmetric; this means that only even values of <math>l</math> are possible, and so the summation over <math>l</math> is over all even integers.</p>
+</div>
+<div data-bbox="165 379 833 453" data-label="Text">
+<p>In free motion, all the phase shifts <math>\delta_l = 0</math>. The expression remaining when <math>\delta_l = 0</math> is therefore the part of the sum which is unrelated to the interaction of the atoms and is to be omitted. Thus we obtain the following expression for <math>Z_{\text{int}}</math>:</p>
+</div>
+<div data-bbox="289 458 833 511" data-label="Equation-Block">
+<math display="block">Z_{\text{int}} = \sum_n e^{i\epsilon_n/T} + \frac{1}{\pi} \sum_l \int_0^\infty (2l+1) \frac{d\delta_l}{dp} e^{-p^2/mT} dp, \quad (77.4)</math>
+</div>
+<div data-bbox="165 525 543 543" data-label="Text">
+<p>and the virial coefficient <math>B = B_{\text{exch}} + B_{\text{int}}</math> is</p>
+</div>
+<div data-bbox="342 553 833 572" data-label="Equation-Block">
+<math display="block">B(T) = -\frac{1}{2}(\pi\hbar^2/mT)^{3/2} (1 + 16Z_{\text{int}}). \quad (77.5)</math>
+</div>
+<div data-bbox="165 584 835 620" data-label="Text">
+<p>The phase shifts <math>\delta_l</math> determine the scattering amplitude for particles moving in the field <math>U_{12}(r)</math> by means of the formula<sup>†</sup></p>
+</div>
+<div data-bbox="318 632 674 667" data-label="Equation-Block">
+<math display="block">f(\theta) = \frac{\hbar}{2ip} \sum_l (2l+1) (e^{2i\theta_l} - 1) P_l(\cos \theta),</math>
+</div>
+<div data-bbox="165 683 835 774" data-label="Text">
+<p>where the <math>P_l</math> are Legendre polynomials, and <math>\theta</math> the angle between the directions of incidence and scattering; in the present case the summation is over all even values of <math>l</math>. It is therefore possible to express the integral in (77.4) in terms of the scattering amplitude. By direct substitution of the expression for <math>f(\theta)</math> the following relation may easily be verified:</p>
+</div>
+<div data-bbox="177 785 824 824" data-label="Equation-Block">
+<math display="block">\sum_l (2l+1) \frac{d\delta_l}{dp} = \frac{1}{2\hbar} \frac{d}{dp} \{ p[f(0) + f^*(0)] \} + \frac{i}{4\pi\hbar^2} \int p^2 \left( f \frac{\partial f^*}{\partial p} - f^* \frac{\partial f}{\partial p} \right) do.</math>
+</div>
+<div data-bbox="165 847 835 879" data-label="Footnote">
+<p><sup>†</sup> See <i>Quantum Mechanics</i>, § 123. The cross-section for scattering into the solid-angle element <math>do</math> is <math>|f(\theta)|^2 do</math>.</p>
+</div>

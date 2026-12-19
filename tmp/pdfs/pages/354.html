@@ -1,0 +1,51 @@
+<div data-bbox="163 72 836 91" data-label="Page-Header">
+<p>§ 111 <i>The Gaussian Distribution for More than One Variable</i> 335</p>
+</div>
+<div data-bbox="167 101 836 155" data-label="Text">
+<p>Such a distribution is called a <i>Gaussian distribution</i>. It has a maximum when <math>x = 0</math> and decreases rapidly and symmetrically as <math>|x|</math> increases on either side of the maximum.</p>
+</div>
+<div data-bbox="187 157 466 175" data-label="Text">
+<p>The mean square fluctuation is</p>
+</div>
+<div data-bbox="376 190 836 243" data-label="Equation-Block">
+<math display="block">\langle x^2 \rangle = \int_{-\infty}^{\infty} x^2 w(x) dx = \frac{1}{\beta}. \quad (110.5)</math>
+</div>
+<div data-bbox="167 258 670 275" data-label="Text">
+<p>Thus we can write the Gaussian distribution in the form</p>
+</div>
+<div data-bbox="313 287 836 325" data-label="Equation-Block">
+<math display="block">w(x) dx = \frac{1}{\sqrt{(2\pi\langle x^2 \rangle)}} \exp\left(-\frac{x^2}{2\langle x^2 \rangle}\right) dx. \quad (110.6)</math>
+</div>
+<div data-bbox="167 338 836 357" data-label="Text">
+<p>As we should expect, the smaller <math>\langle x^2 \rangle</math>, the sharper is the maximum of <math>w(x)</math>.</p>
+</div>
+<div data-bbox="167 357 836 394" data-label="Text">
+<p>Knowing the mean square <math>\langle x^2 \rangle</math>, we can find the corresponding quantity for any function <math>\phi(x)</math>. Since <math>x</math> is small, we have<sup>†</sup></p>
+</div>
+<div data-bbox="369 405 836 424" data-label="Equation-Block">
+<math display="block">\langle (\Delta\phi)^2 \rangle = [(d\phi/dx)^2]_{x=0} \langle x^2 \rangle. \quad (110.7)</math>
+</div>
+<div data-bbox="167 458 686 475" data-label="Section-Header">
+<p>§ 111. The Gaussian distribution for more than one variable</p>
+</div>
+<div data-bbox="167 486 836 578" data-label="Text">
+<p>In § 110 we have discussed the probability of a deviation of any one thermodynamic quantity from its mean value, disregarding the values of other quantities.<sup>‡</sup> In a similar manner we can determine the probability of a simultaneous deviation of several thermodynamic quantities from their mean values. Let these deviations be denoted by <math>x_1, x_2, \dots, x_n</math>.</p>
+</div>
+<div data-bbox="167 578 836 669" data-label="Text">
+<p>We define the entropy <math>S(x_1, \dots, x_n)</math> as a function of the quantities <math>x_1, x_2, \dots, x_n</math> and write the probability distribution in the form <math>w dx_1 \dots dx_n</math>, with <math>w</math> given by (110.1). Let <math>S</math> be expanded in powers of the <math>x_i</math>; as far as the second-order terms, the difference <math>S - S_0</math> is a negative-definite quadratic form:</p>
+</div>
+<div data-bbox="387 672 613 706" data-label="Equation-Block">
+<math display="block">S - S_0 = -\frac{1}{2} \sum_{i,k=1}^n \beta_{ik} x_i x_k</math>
+</div>
+<div data-bbox="167 721 836 774" data-label="Text">
+<p>(clearly <math>\beta_{ik} = \beta_{ki}</math>). In the rest of this section we shall omit the summation sign, and summation from 1 to <math>n</math> over all repeated suffixes will be implied. Thus we write</p>
+</div>
+<div data-bbox="409 773 836 793" data-label="Equation-Block">
+<math display="block">S - S_0 = -\frac{1}{2} \beta_{ik} x_i x_k. \quad (111.1)</math>
+</div>
+<div data-bbox="167 814 836 847" data-label="Footnote">
+<p><sup>†</sup> It is, of course, implied that the function <math>\phi(x)</math> does not vary greatly for values of <math>x \sim \langle x^2 \rangle^{1/2}</math>, and that the derivative <math>d\phi/dx</math> is not zero at <math>x = 0</math>.</p>
+</div>
+<div data-bbox="167 848 836 881" data-label="Footnote">
+<p><sup>‡</sup> This means that the function <math>S(x)</math> used in § 110 was the greatest possible value of the entropy for the given non-equilibrium value of <math>x</math>.</p>
+</div>

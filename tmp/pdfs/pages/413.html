@@ -1,0 +1,38 @@
+<div data-bbox="165 72 201 88" data-label="Page-Header">394</div>
+<div data-bbox="442 72 552 88" data-label="Page-Header">Fluctuations</div>
+<div data-bbox="165 100 833 211" data-label="Text">
+<p>In this form, the equation in principle allows the function <math>\alpha''(\omega)</math> to be calculated from the microscopic properties of the system. Its disadvantage is that it gives directly only the imaginary part of <math>\alpha(\omega)</math>, not the whole function. A similar formula can be obtained that does not suffer from this disadvantage. To derive it, we make a direct quantum-mechanical calculation of the mean value <math>\bar{x}</math> in the perturbed system, with the perturbation operator (124.5).<sup>†</sup></p>
+</div>
+<div data-bbox="165 211 833 267" data-label="Text">
+<p>Let <math>\Psi_n^{(0)}</math> be the wave functions of the unperturbed system. Following the general method (see <i>Quantum Mechanics</i>, § 40), we seek the wave functions of the perturbed system in the first approximation as</p>
+</div>
+<div data-bbox="392 276 833 305" data-label="Equation-Block">
+<math display="block">\Psi_n = \Psi_n^{(0)} + \sum_m a_{mn} \Psi_m^{(0)}, \quad (126.2)</math>
+</div>
+<div data-bbox="167 318 575 337" data-label="Text">
+<p>where the coefficients <math>a_{mn}</math> satisfy the equations</p>
+</div>
+<div data-bbox="264 348 732 381" data-label="Equation-Block">
+<math display="block">i\hbar \frac{da_{mn}}{dt} = V_{mn} e^{i\omega_{mn}t} = -\frac{1}{2} x_{mn} e^{i\omega_{mn}t} (f_0 e^{-i\omega t} + f_0^* e^{i\omega t}).</math>
+</div>
+<div data-bbox="165 399 833 473" data-label="Text">
+<p>In solving this, we must assume that the perturbation is “adiabatically” applied until the time <math>t</math> from <math>t = -\infty</math> (cf. <i>Quantum Mechanics</i>, § 43); this means that we must put <math>\omega \rightarrow \omega \mp i0</math> in the factors <math>e^{\pm i\omega t}</math> (where <math>i0</math> denotes <math>i\delta</math> with <math>\delta \rightarrow +0</math>). Then</p>
+</div>
+<div data-bbox="272 484 833 522" data-label="Equation-Block">
+<math display="block">a_{mn} = \frac{1}{2\hbar} x_{mn} e^{i\omega_{mn}t} \left[ \frac{f_0 e^{-i\omega t}}{\omega_{mn} - \omega - i0} + \frac{f_0^* e^{i\omega t}}{\omega_{mn} + \omega + i0} \right]. \quad (126.3)</math>
+</div>
+<div data-bbox="167 536 833 591" data-label="Text">
+<p>With the function <math>\Psi_n</math> thus found, we calculate the mean value <math>\bar{x}</math> as the corresponding diagonal matrix element of the operator <math>\hat{x}</math>. In the same approximation,</p>
+</div>
+<div data-bbox="247 603 744 740" data-label="Equation-Block">
+<math display="block">\begin{aligned} \bar{x} &amp;= \int \Psi_n^* \hat{x} \Psi_n dq \\ &amp;= \sum_m (a_{mn} x_{nm} e^{i\omega_{mn}t} + a_{mn}^* x_{mn} e^{-i\omega_{mn}t}) \\ &amp;= \frac{1}{2\hbar} \sum_m x_{mn} x_{nm} \left[ \frac{1}{\omega_{mn} - \omega - i0} + \frac{1}{\omega_{mn} + \omega + i0} \right] f_0 e^{-i\omega t} \\ &amp;\quad + \text{complex conjugate.} \end{aligned}</math>
+</div>
+<div data-bbox="167 755 722 772" data-label="Text">
+<p>Comparison of this result with the definition (123.9) shows that</p>
+</div>
+<div data-bbox="271 783 833 821" data-label="Equation-Block">
+<math display="block">\alpha(\omega) = \frac{1}{\hbar} \sum_m |x_{mn}|^2 \left[ \frac{1}{\omega_{mn} - \omega - i0} + \frac{|1|}{\omega_{mn} + \omega + i0} \right]. \quad (126.4)</math>
+</div>
+<div data-bbox="167 845 833 877" data-label="Footnote">
+<p><sup>†</sup> This is more direct than using Kramers and Kronig's relations to find <math>\alpha'(\omega)</math>, and thence <math>\alpha(\omega)</math>, from <math>\alpha''(\omega)</math>.</p>
+</div>

@@ -1,0 +1,37 @@
+<div data-bbox="163 71 217 89" data-label="Page-Header">§ 114</div>
+<div data-bbox="418 71 584 88" data-label="Page-Header">Poisson's Formula</div>
+<div data-bbox="798 71 836 88" data-label="Page-Header">347</div>
+<div data-bbox="165 109 382 126" data-label="Section-Header">§ 114. Poisson's formula</div>
+<div data-bbox="165 137 836 192" data-label="Text">
+<p>Knowing the mean square fluctuation of the number of particles in a given volume of gas (113.1), we can write down the corresponding Gaussian probability distribution for fluctuations in this number of particles:</p>
+</div>
+<div data-bbox="296 204 836 244" data-label="Equation-Block">
+<math display="block">w(N) dN = \frac{1}{\sqrt{(2\pi\bar{N})}} \exp \left\{ -\frac{(N-\bar{N})^2}{2\bar{N}} \right\} dN. \quad (114.1)</math>
+</div>
+<div data-bbox="165 257 836 292" data-label="Text">
+<p>This formula is, however, valid only for small fluctuations: the deviation <math>N-\bar{N}</math> must be small compared with the number <math>\bar{N}</math> itself.</p>
+</div>
+<div data-bbox="165 293 837 404" data-label="Text">
+<p>If the volume selected in the gas is sufficiently small, the number of particles in it is small, and we may also consider large fluctuations, where <math>N-N</math> becomes comparable with <math>\bar{N}</math>. This problem is meaningful only for a Boltzmann gas, since in a Fermi or Bose gas the probability of such fluctuations can become appreciable only in volumes so small that quantum fluctuations become important.</p>
+</div>
+<div data-bbox="165 405 838 572" data-label="Text">
+<p>The solution of this problem is most simply found as follows. Let <math>V_0</math> and <math>N_0</math> be the total volume of the gas and the number of particles in it, and <math>V</math> a part of the volume, small compared with <math>V_0</math>. Since the gas is uniform, the probability that any given particle is in the volume <math>V</math> is obviously just the ratio <math>V/V_0</math>, and the probability that <math>N</math> given particles are simultaneously present in it is <math>(V/V_0)^N</math>. Similarly, the probability that a particle is not in the volume <math>V</math> is <math>(V_0-V)/V_0</math>, and the same probability for <math>N_0-N</math> given particles simultaneously is <math>[(V_0-V)/V_0]^{N_0-N}</math>. The probability <math>w_N</math> that the volume <math>V</math> contains <math>N</math> molecules in all is therefore given by</p>
+</div>
+<div data-bbox="308 583 838 621" data-label="Equation-Block">
+<math display="block">w_N = \frac{N_0!}{N!(N_0-N)!} \left( \frac{V}{V_0} \right)^N \left( 1 - \frac{V}{V_0} \right)^{N_0-N}, \quad (114.2)</math>
+</div>
+<div data-bbox="165 635 840 672" data-label="Text">
+<p>where a factor has been included which gives the number of possible ways of choosing <math>N</math> out of <math>N_0</math> particles.</p>
+</div>
+<div data-bbox="165 672 839 747" data-label="Text">
+<p>In the case under consideration, <math>V \ll V_0</math>, and the number <math>N</math>, though it may differ considerably from its mean value <math>\bar{N}</math>, is of course assumed small compared with the total number <math>N_0</math> of particles in the gas. Then we may put <math>N_0! \cong (N_0-N)! N_0^N</math> and neglect <math>N</math> in the exponent <math>N_0-N</math>, obtaining</p>
+</div>
+<div data-bbox="358 756 648 794" data-label="Equation-Block">
+<math display="block">w_N = \frac{1}{N!} \left( \frac{N_0 V}{V_0} \right)^N \left( 1 - \frac{V}{V_0} \right)^{N_0}.</math>
+</div>
+<div data-bbox="165 810 839 829" data-label="Text">
+<p>But <math>N_0 V/V_0</math> is just the mean number <math>\bar{N}</math> of particles in the volume <math>V</math>. Hence</p>
+</div>
+<div data-bbox="393 838 607 876" data-label="Equation-Block">
+<math display="block">w_N = \frac{\bar{N}^N}{N!} \left( 1 - \frac{\bar{N}}{N_0} \right)^{N_0}.</math>
+</div>

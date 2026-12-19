@@ -1,0 +1,39 @@
+<div data-bbox="163 71 206 89" data-label="Page-Header">§ 79</div>
+<div data-bbox="334 71 663 90" data-label="Page-Header">The Method of Correlation Functions</div>
+<div data-bbox="799 71 839 89" data-label="Page-Header">243</div>
+<div data-bbox="163 109 526 126" data-label="Section-Header">
+<h3>§ 79. The method of correlation functions</h3>
+</div>
+<div data-bbox="163 141 839 271" data-label="Text">
+<p>The advantage of the Debye–Hückel method described in § 78 lies in its simplicity and physical clarity. Its basic drawback, however, is that it cannot be generalised to calculate further approximations with respect to the concentration. We shall therefore also give a brief description of another method (proposed by N. N. Bogolyubov, 1946), which, though more complicated, allows in principle the calculation of further terms in the expansion of the thermodynamic quantities.</p>
+</div>
+<div data-bbox="163 271 839 438" data-label="Text">
+<p>This method is based on a consideration of what are called <i>correlation functions</i> between the simultaneous positions of several particles at given points in space. The simplest and most important of these is the binary correlation function <math>w_{ab}</math>, which is proportional to the probability of finding two particles (ions) simultaneously at given points <math>\mathbf{r}_a</math> and <math>\mathbf{r}_b</math>; the ions <math>a</math> and <math>b</math> may be of either the same or different kinds. Because the gas is isotropic and homogeneous, this function of course depends only on <math>r = |\mathbf{r}_a - \mathbf{r}_b|</math>. We choose the normalisation coefficient in the function <math>w_{ab}</math> such that this function tends to unity as <math>r \rightarrow \infty</math>.</p>
+</div>
+<div data-bbox="163 438 837 477" data-label="Text">
+<p>If the function <math>w_{ab}</math> is known, the required energy <math>E_{\text{corr}}</math> can be obtained by integration, using the obvious formula<sup>†</sup></p>
+</div>
+<div data-bbox="318 487 837 526" data-label="Equation-Block">
+<math display="block">E_{\text{corr}} = \frac{1}{2V^2} \sum_{a,b} N_a N_b \iint u_{ab} w_{ab} dV_a dV_b, \quad (79.1)</math>
+</div>
+<div data-bbox="163 545 837 582" data-label="Text">
+<p>where the summation is over all the kinds of ions, and <math>u_{ab}</math> is the Coulomb interaction energy of a pair of ions at distance <math>r</math>.</p>
+</div>
+<div data-bbox="185 582 837 601" data-label="Text">
+<p>According to the Gibbs distribution formula, the function <math>w_{ab}</math> is given by</p>
+</div>
+<div data-bbox="258 617 837 657" data-label="Equation-Block">
+<math display="block">w_{ab} = \frac{1}{V^{N-2}} \int \exp \left\{ \frac{F - F_{id} - U}{T} \right\} dV_1 dV_2 \dots dV_{N-2}, \quad (79.2)</math>
+</div>
+<div data-bbox="163 675 837 731" data-label="Text">
+<p>where <math>U</math> is the Coulomb interaction energy of all the ions, and the integration is over the coordinates of all the ions except the two considered. For an approximate calculation of this integral we proceed as follows.</p>
+</div>
+<div data-bbox="185 730 837 749" data-label="Text">
+<p>We differentiate equation (79.2) with respect to the coordinates of ion <math>b</math>:</p>
+</div>
+<div data-bbox="285 766 837 805" data-label="Equation-Block">
+<math display="block">\frac{\partial w_{ab}}{\partial \mathbf{r}_b} = - \frac{w_{ab}}{T} \frac{\partial u_{ab}}{\partial \mathbf{r}_b} - \frac{1}{TV} \sum_c N_c \int \frac{\partial u_{bc}}{\partial \mathbf{r}_b} w_{abc} dV_c, \quad (79.3)</math>
+</div>
+<div data-bbox="163 846 837 879" data-label="Footnote">
+<p><sup>†</sup> This formula itself is, of course, independent of the Coulomb nature of the interaction between the particles, and assumes only a binary interaction.</p>
+</div>

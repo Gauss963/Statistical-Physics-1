@@ -1,0 +1,56 @@
+<div data-bbox="163 74 199 90" data-label="Page-Header">356</div>
+<div data-bbox="441 74 550 89" data-label="Page-Header">Fluctuations</div>
+<div data-bbox="163 102 434 118" data-label="Text">
+<p>mean value is thus found to be</p>
+</div>
+<div data-bbox="284 122 830 157" data-label="Equation-Block">
+<math display="block">\langle \Delta n_1 \Delta n_2 \rangle = \frac{1}{\sqrt{2}} \sum'_{\sigma, \mathbf{p}, \mathbf{p}'} (1 \mp \overline{n_{\mathbf{p}'\sigma}}) \overline{n_{\mathbf{p}\sigma}} e^{i(\mathbf{p}-\mathbf{p}') \cdot (r_2 - r_1)/\hbar}. \quad (117.4)</math>
+</div>
+<div data-bbox="163 163 830 220" data-label="Text">
+<p>We now change in the usual way from summation over <math>\mathbf{p}</math> and <math>\mathbf{p}'</math> to integration over <math>V d^3p V d^3p'/(2\pi\hbar)^6</math>; the restriction <math>\mathbf{p} \neq \mathbf{p}'</math> then becomes unimportant. The integral separates into two parts, of which the first is</p>
+</div>
+<div data-bbox="355 224 637 263" data-label="Equation-Block">
+<math display="block">\sum_{\sigma} \int \overline{n_{\mathbf{p}\sigma}} e^{i(\mathbf{p}-\mathbf{p}') \cdot (r_2 - r_1)/\hbar} \frac{d^3p d^3p'}{(2\pi\hbar)^6}.</math>
+</div>
+<div data-bbox="163 268 830 306" data-label="Text">
+<p>The integration over <math>d^3p'/(2\pi\hbar)^3</math> gives the delta function <math>\delta(\mathbf{r}_2 - \mathbf{r}_1)</math>, which enables us to put <math>\mathbf{r}_2 - \mathbf{r}_1 = 0</math> in the remaining integrand; this leaves</p>
+</div>
+<div data-bbox="326 310 663 349" data-label="Equation-Block">
+<math display="block">\delta(\mathbf{r}_2 - \mathbf{r}_1) \sum_{\sigma} \int \overline{n_{\mathbf{p}\sigma}} \frac{d^3p}{(2\pi\hbar)^3} = \bar{n} \delta(\mathbf{r}_2 - \mathbf{r}_1).</math>
+</div>
+<div data-bbox="163 355 830 392" data-label="Text">
+<p>This is just the first term in (116.3). The correlation function (the second term in (116.3)) is therefore</p>
+</div>
+<div data-bbox="336 392 829 430" data-label="Equation-Block">
+<math display="block">\nu(r) = \mp \frac{1}{n} \sum_{\sigma} \left| \int e^{i\mathbf{p} \cdot r/\hbar} \overline{n_{\mathbf{p}\sigma}} \frac{d^3p}{(2\pi\hbar)^3} \right|^2. \quad (117.5)</math>
+</div>
+<div data-bbox="163 436 830 472" data-label="Text">
+<p>In a gas in equilibrium, the distribution of particles among quantum states is given by the Fermi or Bose distribution formula:</p>
+</div>
+<div data-bbox="374 477 829 495" data-label="Equation-Block">
+<math display="block">\overline{n_{\mathbf{p}\sigma}} \equiv \overline{n_{\mathbf{p}}} = [e^{(\epsilon-\mu)/T} \pm 1]^{-1}. \quad (117.6)</math>
+</div>
+<div data-bbox="163 501 830 556" data-label="Text">
+<p>These numbers are independent of <math>\sigma</math>; the summation over <math>\sigma</math> in (117.5) therefore gives simply a factor <math>g = 2s+1</math> (where <math>s</math> is the spin of the particle). Thus we have finally the following formula for the correlation function:<sup>†</sup></p>
+</div>
+<div data-bbox="317 561 829 600" data-label="Equation-Block">
+<math display="block">\nu(r) = \mp \frac{g}{\bar{n}} \left| \int \frac{e^{i\mathbf{p} \cdot r/\hbar}}{e^{(\epsilon-\mu)/T} \pm 1} \frac{d^3p}{(2\pi\hbar)^3} \right|^2, \quad (117.7)</math>
+</div>
+<div data-bbox="163 606 550 624" data-label="Text">
+<p>or, after integration over the directions of <math>\mathbf{p}</math>,</p>
+</div>
+<div data-bbox="315 627 829 683" data-label="Equation-Block">
+<math display="block">\nu(r) = \mp \frac{g}{4\pi^4 \bar{n} r^2 \hbar^4} \left| \int_0^{\infty} \frac{\sin(pr/\hbar) p dp}{e^{(\epsilon-\mu)/T} \pm 1} \right|^2. \quad (117.8)</math>
+</div>
+<div data-bbox="163 689 830 761" data-label="Text">
+<p>We may also state a formula for the mean squares of the Fourier components of the density fluctuations, which is easily obtained by substituting <math>\nu(r)</math> from (117.7) in the general formula (116.13) and integrating over the coordinates:<sup>‡</sup></p>
+</div>
+<div data-bbox="324 762 829 800" data-label="Equation-Block">
+<math display="block">\langle |\Delta n_{\mathbf{k}}|^2 \rangle = \frac{g}{V} \int \overline{n_{\mathbf{p}}} (1 \mp \overline{n_{\mathbf{p}+\mathbf{k}\mathbf{k}}}) \frac{d^3p}{(2\pi\hbar)^3}. \quad (117.9)</math>
+</div>
+<div data-bbox="163 810 827 843" data-label="Footnote">
+<p><sup>†</sup> For a Bose gas, this formula applies only to temperatures above the Bose-Einstein condensation point (see Problem 4).</p>
+</div>
+<div data-bbox="163 843 828 878" data-label="Footnote">
+<p><sup>‡</sup> The Fourier components <math>\Delta n_{\mathbf{k}}</math> of the gas density fluctuations should not be confused with the particle quantum state occupation numbers <math>\bar{n}_{\mathbf{p}}</math>.</p>
+</div>

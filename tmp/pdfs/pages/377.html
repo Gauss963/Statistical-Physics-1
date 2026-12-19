@@ -1,0 +1,50 @@
+<div data-bbox="164 71 200 87" data-label="Page-Header">358</div>
+<div data-bbox="445 71 554 86" data-label="Page-Header">Fluctuations</div>
+<div data-bbox="164 97 832 129" data-label="Text">
+<p><b>SOLUTION.</b> In the integral in (117.8) we put <math>\mu \cong \varepsilon_F = p_F^2/2m</math> and transform it as follows:</p>
+</div>
+<div data-bbox="298 131 704 185" data-label="Equation-Block">
+<math display="block">I = \int_0^{\infty} \frac{p \sin(pr/\hbar) dp}{e^{(\varepsilon-\varepsilon_F)/T+1}} = -\hbar \frac{\partial}{\partial r} \int_0^{\infty} \frac{\cos(pr/\hbar) dp}{e^{(\varepsilon-\varepsilon_F)/T+1}}.</math>
+</div>
+<div data-bbox="164 195 833 242" data-label="Text">
+<p>Integration by parts is followed by a change to the variable <math>x = p_F(p-p_F)/mT</math>. Since <math>T</math> is small, the integrand decreases rapidly with increasing <math>|x|</math>, and the integral over <math>x</math> can therefore be extended from <math>-\infty</math> to <math>\infty</math>:</p>
+</div>
+<div data-bbox="284 250 717 367" data-label="Equation-Block">
+<math display="block">\begin{aligned} I &amp;= -\hbar^2 \frac{\partial}{\partial r} \frac{1}{r} \int_{-\infty}^{\infty} \sin\left(\frac{p_F r}{\hbar} + \lambda x r\right) \frac{dx}{(e^x + 1)(e^{-x} + 1)} \\ &amp;= -\hbar^2 \frac{\partial}{\partial r} \left\{ \frac{\sin p_F r / \hbar}{r} \int_{-\infty}^{\infty} e^{i\lambda r x} \frac{dx}{(e^x + 1)(e^{-x} + 1)} \right\}, \end{aligned}</math>
+</div>
+<div data-bbox="166 375 833 408" data-label="Text">
+<p>where <math>\lambda = mT/\hbar p_F</math>. The resulting integral is transformed by the substitution <math>1/(e^x + 1) = u</math> into Euler's beta integral, giving</p>
+</div>
+<div data-bbox="375 412 629 451" data-label="Equation-Block">
+<math display="block">I = \hbar^2 \frac{\partial}{\partial r} \left\{ \frac{\pi \lambda}{\sinh \pi \lambda r} \sin \frac{p_F r}{\hbar} \right\}.</math>
+</div>
+<div data-bbox="166 463 833 494" data-label="Text">
+<p>For distances <math>r \gg \hbar/p_F</math>, averaging the rapidly varying squared cosine, we have finally</p>
+</div>
+<div data-bbox="347 493 651 530" data-label="Equation-Block">
+<math display="block">\nu(r) = -\frac{3(mT)^2}{4\hbar p_F^2 r^2} \sinh^{-2}\left(\frac{\pi m T r}{\hbar p_F}\right)^2.</math>
+</div>
+<div data-bbox="166 541 833 574" data-label="Text">
+<p>As <math>T \rightarrow 0</math>, this becomes (117.11). In the asymptotic region, where <math>p_F r / \hbar</math> is large compared with <math>\varepsilon_F/T</math> as well as with unity, we find</p>
+</div>
+<div data-bbox="347 578 637 614" data-label="Equation-Block">
+<math display="block">\nu(r) = -\frac{3(mT)^2}{\hbar p_F^2 r^2} \exp\left(-\frac{2\pi m T r}{\hbar p_F}\right).</math>
+</div>
+<div data-bbox="166 628 833 676" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the correlation function for a Bose gas at large distances (<math>r \gg \hbar/\sqrt{(mT)}</math>) for temperatures above the point <math>T_0</math> at which Bose-Einstein condensation begins, but close to this point.</p>
+</div>
+<div data-bbox="166 684 833 747" data-label="Text">
+<p><b>SOLUTION.</b> Near the point <math>T_0</math>, the chemical potential <math>|\mu|</math> is small (see § 62, Problem). The integral in (117.7), which we denote by <math>I</math>, is then determined by small values of <math>p</math>: <math>\varepsilon/T \sim p^2/mT \sim |\mu|/T \ll 1</math>. Hence, expanding the integrand in powers of <math>\varepsilon</math> and <math>\mu</math>, we find<sup>†</sup></p>
+</div>
+<div data-bbox="243 751 760 790" data-label="Equation-Block">
+<math display="block">I \cong T \int \frac{e^{ip \cdot r/\hbar}}{p^2/2m + |\mu|} \frac{d^3p}{(2\pi\hbar)^3} = \frac{mT}{2\pi\hbar^2 r} \exp\left\{-r \frac{(2m|\mu|)^{1/2}}{\hbar}\right\}.</math>
+</div>
+<div data-bbox="186 800 550 817" data-label="Text">
+<p><sup>†</sup> A Fourier transformation formula is used:</p>
+</div>
+<div data-bbox="269 821 733 860" data-label="Equation-Block">
+<math display="block">\int \frac{e^{-\kappa r}}{r} e^{-ik \cdot r} dV = \frac{4\pi}{x^2 + k^2}, \quad \int \frac{e^{ik \cdot r}}{x^2 + k^2} \frac{d^3k}{(2\pi)^3} = \frac{e^{-\kappa r}}{4\pi r}.</math>
+</div>
+<div data-bbox="164 865 833 883" data-label="Text">
+<p>This is most simply derived by noticing that the function <math>\phi = e^{-\kappa r}/r</math> satisfies</p>
+</div>

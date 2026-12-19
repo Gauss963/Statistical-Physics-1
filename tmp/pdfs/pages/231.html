@@ -1,0 +1,44 @@
+<div data-bbox="164 75 201 91" data-label="Page-Header">212</div>
+<div data-bbox="464 75 523 90" data-label="Page-Header">Solids</div>
+<div data-bbox="164 102 832 138" data-label="Text">
+<p>of the spectrum, but to simplify the notation we shall omit in this section the appropriate suffix <math>\alpha</math> to the functions <math>\omega(\mathbf{k})</math> and <math>g(\omega)</math>.</p>
+</div>
+<div data-bbox="164 139 832 323" data-label="Text">
+<p>The number <math>g(\omega) d\omega</math> is the volume (divided by <math>8\pi^3</math>) in <math>\mathbf{k}</math>-space that lies between two infinitesimally close surfaces of constant frequency <math>\omega(\mathbf{k}) = \text{constant}</math>. At each point in <math>\mathbf{k}</math>-space, the gradient of the function <math>\omega(\mathbf{k})</math> is along the normal to the constant-frequency surface through the point. It is therefore clear from the expression <math>d\omega = d\mathbf{k} \cdot \nabla_{\mathbf{k}} \omega(\mathbf{k})</math> that the distance between two such infinitesimally close surfaces (measured along the segment of the normal between them) is <math>d\omega/|\nabla_{\mathbf{k}} \omega|</math>. Multiplying this by the area <math>df_{\mathbf{k}}</math> of the constant-frequency surface element and integrating over the whole surface within one cell of the reciprocal lattice, we find the required part of the volume of <math>\mathbf{k}</math>-space, and division by <math>(2\pi)^3</math> gives the frequency distribution density:</p>
+</div>
+<div data-bbox="372 328 832 368" data-label="Equation-Block">
+<math display="block">g(\omega) = \frac{1}{(2\pi)^3} \int \frac{df_{\mathbf{k}}}{|\nabla_{\mathbf{k}} \omega(\mathbf{k})|}. \quad (70.1)</math>
+</div>
+<div data-bbox="164 374 832 483" data-label="Text">
+<p>In each zone (range of values traversed by some branch <math>\omega(\mathbf{k})</math> in one cell of the reciprocal lattice of <math>\mathbf{k}</math>) the function <math>\omega(\mathbf{k})</math> must have at least one minimum and one maximum. Hence it follows that this function must also have saddle-points.<sup>†</sup> The existence of these various stationary points leads to certain properties of the frequency distribution function <math>g(\omega)</math> (L. Van Hove, 1953).</p>
+</div>
+<div data-bbox="164 485 827 521" data-label="Text">
+<p>Near an extremum at some <math>\mathbf{k} = \mathbf{k}_0</math>, the difference <math>\omega(\mathbf{k}) - \omega_0</math>, where <math>\omega_0 = \omega(\mathbf{k}_0)</math>, has the form</p>
+</div>
+<div data-bbox="349 525 637 546" data-label="Equation-Block">
+<math display="block">\omega - \omega_0 = \frac{1}{2} \gamma_{ik}(k_i - k_{0i})(k_k - k_{0k}).</math>
+</div>
+<div data-bbox="164 554 832 588" data-label="Text">
+<p>Taking the axes in <math>\mathbf{k}</math>-space along the principal axes of this quadratic form, we can write it as</p>
+</div>
+<div data-bbox="258 594 832 614" data-label="Equation-Block">
+<math display="block">\omega - \omega_0 = \frac{1}{2} [\gamma_1(k_x - k_{0x})^2 + \gamma_2(k_y - k_{0y})^2 + \gamma_3(k_z - k_{0z})^2], \quad (70.2)</math>
+</div>
+<div data-bbox="164 624 792 644" data-label="Text">
+<p>where <math>\gamma_1, \gamma_2, \gamma_3</math> are the principal values of the symmetrical tensor <math>\gamma_{ik}</math>.</p>
+</div>
+<div data-bbox="164 643 832 698" data-label="Text">
+<p>Let us first consider a minimum or maximum of <math>\omega(\mathbf{k})</math>. Then <math>\gamma_1, \gamma_2, \gamma_3</math> have the same sign. Using instead of <math>k_x, k_y, k_z</math> the new variables <math>\kappa_x, \kappa_y, \kappa_z</math> according to <math>\kappa_x = \sqrt{|\gamma_1|}(k_x - k_{0x})</math>, etc., we have</p>
+</div>
+<div data-bbox="340 701 832 722" data-label="Equation-Block">
+<math display="block">\omega - \omega_0 = \pm \frac{1}{2}(\kappa_x^2 + \kappa_y^2 + \kappa_z^2) = \pm \frac{1}{2}\kappa^2. \quad (70.3)</math>
+</div>
+<div data-bbox="164 732 832 768" data-label="Text">
+<p>In this case the constant-frequency surfaces in <math>\kappa</math>-space are spheres. Changing to integration in <math>\kappa</math>-space in (70.1), we have</p>
+</div>
+<div data-bbox="283 773 832 811" data-label="Equation-Block">
+<math display="block">g(\omega) = \frac{1}{(2\pi)^3 \sqrt{\gamma}} \int \frac{df_{\mathbf{k}}}{|\nabla_{\mathbf{k}} \omega(\kappa)|}, \quad \gamma = |\gamma_1 \gamma_2 \gamma_3|. \quad (70.4)</math>
+</div>
+<div data-bbox="162 828 832 875" data-label="Footnote">
+<p><sup>†</sup> It can be shown (but we shall not pause to do so) that there must exist at least six saddle-points, three of each of two types, corresponding to the two signs in (70.8).</p>
+</div>

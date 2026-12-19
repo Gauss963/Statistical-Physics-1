@@ -1,0 +1,40 @@
+<div data-bbox="164 71 214 89" data-label="Page-Header">§ 151</div>
+<div data-bbox="383 71 617 88" data-label="Page-Header">A Two-dimensional Lattice</div>
+<div data-bbox="796 71 834 87" data-label="Page-Header">503</div>
+<div data-bbox="186 99 789 118" data-label="Text">
+<p>From the definition of <math>W_r(k, l, v)</math> we have the recurrence relations</p>
+</div>
+<div data-bbox="222 121 836 302" data-label="Equation-Block">
+<math display="block">
+ \left. \begin{aligned} W_{r+1}(k, l, 1) &amp;= W_r(k-1, l, 1) + e^{-kln} W_r(k, l-1, 2) \\ &amp;\quad + 0 + e^{kln} W_r(k, l+1, 4), \\ W_{r+1}(k, l, 2) &amp;= e^{kln} W_r(k-1, l, 1) + W_r(k, l-1, 2) \\ &amp;\quad + e^{-kln} W_r(k+1, l, 3) + 0, \\ W_{r+1}(k, l, 3) &amp;= 0 + e^{kln} W_r(k, l-1, 2) \\ &amp;\quad + W_r(k+1, l, 3) + e^{-kln} W_r(k, l+1, 4), \\ W_{r+1}(k, l, 4) &amp;= e^{-kln} W_r(k-1, l, 1) + 0 \\ &amp;\quad + e^{kln} W_r(k+1, l, 3) + W_r(k, l+1, 4). \end{aligned} \right\} \quad (151.8)
+ </math>
+</div>
+<div data-bbox="167 307 836 379" data-label="Text">
+<p>The method of constructing these relations is evident: for example, the point <math>k, l, 1</math> can be reached by taking the last <math>(r+1)</math>th step from the left, from below or from above, but not from the right; the coefficients of <math>W_r</math> arise from the factors <math>e^{kl\theta}</math>.</p>
+</div>
+<div data-bbox="167 381 836 417" data-label="Text">
+<p>Let <math>\Lambda</math> denote the matrix of the coefficients in equations (151.8) (with all <math>k, l</math>), written in the form</p>
+</div>
+<div data-bbox="284 421 714 450" data-label="Equation-Block">
+<math display="block">W_{r+1}(k, l, v) = \sum_{k', l', v'} \Lambda(klv | k'l'v') W_r(k', l', v').</math>
+</div>
+<div data-bbox="167 455 837 642" data-label="Text">
+<p>The method of constructing these equations enables us to associate with this matrix an intuitive picture of a point moving step by step through the lattice with a “transition probability” per step from one point to another which is equal to the corresponding element of the matrix <math>\Lambda</math>; its elements are in fact zero except when either <math>k</math> or <math>l</math> changes by <math>\pm 1</math> and the other remains constant, i.e. the point traverses only one bond per step. It is evident that the “probability” of traversing a length <math>r</math> will be given by the matrix <math>\Lambda^r</math>. In particular the diagonal elements of this matrix give the “probability” that the point will return to its original position after traversing a loop of length <math>r</math>, i.e. they are equal to <math>W_r(k_0, l_0, v_0)</math>. Hence</p>
+</div>
+<div data-bbox="373 644 629 674" data-label="Equation-Block">
+<math display="block">\text{tr } \Lambda^r = \sum_{k_0, l_0, r_0} W_r(k_0, l_0, v_0).</math>
+</div>
+<div data-bbox="169 679 493 697" data-label="Text">
+<p>Comparison with (151.7) shows that</p>
+</div>
+<div data-bbox="386 699 616 733" data-label="Equation-Block">
+<math display="block">f_r = \frac{1}{2r} \text{tr } \Lambda^r = \frac{1}{2r} \sum_i \lambda_i^r,</math>
+</div>
+<div data-bbox="169 740 837 777" data-label="Text">
+<p>where the <math>\lambda_i</math> are the eigenvalues of the matrix <math>\Lambda</math>. Substituting this expression in (151.6) and interchanging the order of summation over <math>i</math> and <math>r</math>, we obtain</p>
+</div>
+<div data-bbox="370 779 839 878" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned} S &amp;= \exp \left\{ -\frac{1}{2} \sum_i \sum_{r=1}^{\infty} \frac{1}{r} x^r \lambda_i^r \right\} \\ &amp;= \exp \left\{ \frac{1}{2} \sum_i \log(1 - x \lambda_i) \right\} \\ &amp;= \prod \sqrt{1 - x \lambda_i}. \end{aligned} \quad (151.9)
+ </math>
+</div>

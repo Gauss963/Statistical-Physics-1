@@ -1,0 +1,54 @@
+<div data-bbox="163 70 217 87" data-label="Page-Header">§ 127</div>
+<div data-bbox="282 70 707 88" data-label="Page-Header">Fluctuations in the Curvature of Long Molecules</div>
+<div data-bbox="796 70 835 87" data-label="Page-Header">399</div>
+<div data-bbox="166 98 663 116" data-label="Text">
+<p>The mean square of the angle <math>\theta(l)</math> under consideration is</p>
+</div>
+<div data-bbox="406 123 835 159" data-label="Equation-Block">
+<math display="block">\langle \theta^2 \rangle = lT \left( \frac{1}{a_1} + \frac{1}{a_2} \right). \quad (127.5)</math>
+</div>
+<div data-bbox="166 173 837 209" data-label="Text">
+<p>In this approximation it is, as we should expect, proportional to the length of the section of the molecule between the two points.</p>
+</div>
+<div data-bbox="166 210 835 265" data-label="Text">
+<p>Curvature with large values of the angles <math>\theta(l)</math> may now be treated as follows. The angles between the tangents <math>\mathbf{t}_a</math>, <math>\mathbf{t}_b</math>, <math>\mathbf{t}_c</math> at three points <math>a</math>, <math>b</math>, <math>c</math> on the thread are related by the trigonometrical formula</p>
+</div>
+<div data-bbox="289 270 707 288" data-label="Equation-Block">
+<math display="block">\cos \theta_{ac} = \cos \theta_{ab} \cos \theta_{bc} - \sin \theta_{ab} \sin \theta_{bc} \cos \phi,</math>
+</div>
+<div data-bbox="166 300 836 391" data-label="Text">
+<p>where <math>\phi</math> is the angle between the planes <math>(\mathbf{t}_a, \mathbf{t}_b)</math> and <math>(\mathbf{t}_b, \mathbf{t}_c)</math>. Averaging this formula and bearing in mind that, in the approximation considered, the fluctuations of curvature of the sections <math>ab</math> and <math>bc</math> of the molecule (for a given direction of the tangent <math>\mathbf{t}_b</math> at the middle point) are statistically independent, we obtain</p>
+</div>
+<div data-bbox="368 391 641 431" data-label="Equation-Block">
+<math display="block">\begin{aligned} \langle \cos \theta_{ac} \rangle &amp;= \langle \cos \theta_{ab} \cos \theta_{bc} \rangle \\ &amp;= \langle \cos \theta_{ab} \rangle \langle \cos \theta_{bc} \rangle; \end{aligned}</math>
+</div>
+<div data-bbox="166 442 613 461" data-label="Text">
+<p>the term containing <math>\cos \phi</math> gives zero on averaging.</p>
+</div>
+<div data-bbox="166 461 836 516" data-label="Text">
+<p>This relation shows that the mean value <math>\langle \cos \theta(l) \rangle</math> must be a multiplicative function of the length <math>l</math> of the section of the molecule between two given points. But for small <math>\theta(l)</math> we must have, according to (127.5),</p>
+</div>
+<div data-bbox="351 519 649 540" data-label="Equation-Block">
+<math display="block">\langle \cos \theta(l) \rangle \cong 1 - \frac{1}{2} \langle \theta^2 \rangle = 1 - lT/a,</math>
+</div>
+<div data-bbox="166 550 836 586" data-label="Text">
+<p>with the notation <math>2/a = 1/a_1 + 1/a_2</math>. The function which satisfies both these conditions is</p>
+</div>
+<div data-bbox="421 586 837 604" data-label="Equation-Block">
+<math display="block">\langle \cos \theta \rangle = e^{-lT/a}, \quad (127.6)</math>
+</div>
+<div data-bbox="166 615 837 671" data-label="Text">
+<p>and this is the required formula. For large distances <math>l</math>, the mean value <math>\langle \cos \theta \rangle \cong 0</math>, in accordance with the statistical independence of the directions of sufficiently distant parts of the molecule.</p>
+</div>
+<div data-bbox="166 671 837 744" data-label="Text">
+<p>By means of formula (127.6) it is easy to determine the mean square of the distance <math>R</math> (measured in a straight line) between the two ends of the molecule. If <math>\mathbf{t}(l)</math> is a unit vector along the tangent at an arbitrary point in the molecule, the radius vector between its ends is</p>
+</div>
+<div data-bbox="438 750 565 789" data-label="Equation-Block">
+<math display="block">\mathbf{R} = \int_0^L \mathbf{t}(l) dl,</math>
+</div>
+<div data-bbox="166 797 839 834" data-label="Text">
+<p>where <math>L</math> is the total length of the molecule. Writing the square of this integral as a double integral and averaging, we obtain</p>
+</div>
+<div data-bbox="264 837 737 879" data-label="Equation-Block">
+<math display="block">\langle R^2 \rangle = \int_0^L \int_0^L \mathbf{t}(l_1) \cdot \mathbf{t}(l_2) dl_1 dl_2 = \int_0^L \int_0^L e^{-T|l_1 - l_2|/a} dl_1 dl_2.</math>
+</div>

@@ -1,0 +1,60 @@
+<div data-bbox="161 71 214 89" data-label="Page-Header">§ 118</div>
+<div data-bbox="338 71 657 89" data-label="Page-Header">Correlations of Fluctuations in Time</div>
+<div data-bbox="796 71 836 87" data-label="Page-Header">359</div>
+<div data-bbox="164 99 227 114" data-label="Text">
+<p>Finally</p>
+</div>
+<div data-bbox="337 112 666 152" data-label="Equation-Block">
+<math display="block">v(r) = \frac{gm^2 T^2}{4\pi^2 \bar{n} \hbar^4 r^2} \exp \left\{ -r \frac{2(2m|\mu|)^{1/2}}{\hbar} \right\}.</math>
+</div>
+<div data-bbox="184 164 803 181" data-label="Text">
+<p><b>PROBLEM 4.</b> Determine the correlation function for a Bose gas with <math>T &lt; T_0</math>.</p>
+</div>
+<div data-bbox="164 189 835 282" data-label="Text">
+<p><b>SOLUTION.</b> For <math>T &lt; T_0</math>, a finite fraction of the number of particles (<math>N_{\bullet=0}</math>) is in states with <math>\mathbf{p} = 0</math> (the condensate). Returning to the expression (117.4), we must first (before changing from summation to integration) separate the terms with <math>\mathbf{p}</math> or <math>\mathbf{p}' = 0</math>, noting that the number of particles in each quantum state with <math>\mathbf{p} = 0</math> is <math>n_{\bullet=0} = N_{\bullet=0}/g</math>. The sum is then transformed as in the text, and instead of (117.7) we find</p>
+</div>
+<div data-bbox="311 281 692 320" data-label="Equation-Block">
+<math display="block">v(r) = \frac{2n_0}{\hbar} I + \frac{g}{\hbar} I^2, \quad I = \int e^{i\mathbf{p} \cdot \mathbf{r}/\hbar} \bar{n}_{\mathbf{p}} \frac{d^3p}{(2\pi\hbar)^3},</math>
+</div>
+<div data-bbox="164 331 799 350" data-label="Text">
+<p>where <math>n_0 = N_{\bullet=0}/g</math>; <math>\bar{n}</math> is given by the Bose distribution formula with <math>\mu = 0</math>:</p>
+</div>
+<div data-bbox="420 359 572 376" data-label="Equation-Block">
+<math display="block">\bar{n} = [e^{\epsilon/T} - 1]^{-1}.</math>
+</div>
+<div data-bbox="162 388 835 420" data-label="Text">
+<p>At distances <math>r \gg \hbar/\sqrt{(mT)}</math>, the integral <math>I = mT/2\pi\hbar^2 r</math> (from Problem 3 with <math>\mu = 0</math>), so that</p>
+</div>
+<div data-bbox="397 426 607 459" data-label="Equation-Block">
+<math display="block">v(r) = \frac{mTn_0}{\pi\hbar^2 r} + \frac{gm^2 T^2}{4\pi^2 \bar{n} \hbar^4 r^2};</math>
+</div>
+<div data-bbox="164 476 834 508" data-label="Text">
+<p>the second term may be neglected if <math>T</math> is not too close to <math>T_0</math> (and so <math>n_0</math> is not too small). In the opposite case, at distances <math>r \ll \hbar/\sqrt{(mT)}</math>, the integral</p>
+</div>
+<div data-bbox="386 519 612 558" data-label="Equation-Block">
+<math display="block">I \cong \int \bar{n}_{\mathbf{p}} \frac{d^3p}{(2\pi\hbar)^3} = \frac{\bar{n} - n_0}{g},</math>
+</div>
+<div data-bbox="164 564 226 578" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="388 581 605 599" data-label="Equation-Block">
+<math display="block">v(r) \cong v(0) = (\bar{n}^2 - n_0^2)/g\bar{n}.</math>
+</div>
+<div data-bbox="164 608 836 660" data-label="Text">
+<p>Note that the integral <math>\int v dV</math> for a Bose gas diverges if <math>T &lt; T_0</math>, and the calculation from (116.5) would therefore lead to an infinite value of the fluctuation of the number of particles, in accordance with the comment in § 113.</p>
+</div>
+<div data-bbox="164 699 528 716" data-label="Section-Header">
+<h3>§ 118. Correlations of fluctuations in time</h3>
+</div>
+<div data-bbox="164 727 836 781" data-label="Text">
+<p>Let us consider a physical quantity which describes a closed system in thermodynamic equilibrium, or part of such a system. (In the former case, the quantity must not be one that by definition remains constant for a closed</p>
+</div>
+<div data-bbox="164 806 364 822" data-label="Text">
+<p>the differential equation</p>
+</div>
+<div data-bbox="409 821 597 838" data-label="Equation-Block">
+<math display="block">\Delta\phi - \kappa^2 \phi = -4\pi \delta(\mathbf{r}).</math>
+</div>
+<div data-bbox="164 849 833 881" data-label="Text">
+<p>Multiplying this by <math>e^{-i\mathbf{k} \cdot \mathbf{r}}</math> and integrating over all space (with twofold integration by parts in the first term), we obtain the required result.</p>
+</div>

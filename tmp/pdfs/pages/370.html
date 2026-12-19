@@ -1,0 +1,45 @@
+<div data-bbox="166 72 220 90" data-label="Page-Header">§ 116</div>
+<div data-bbox="311 72 690 90" data-label="Page-Header">Spatial Correlation of Density Fluctuations</div>
+<div data-bbox="798 72 836 89" data-label="Page-Header">351</div>
+<div data-bbox="168 101 838 155" data-label="Text">
+<p>a given instant. To represent the correlation between the positions of particles at two points in space, we use the spatial correlation function of the density fluctuations:</p>
+</div>
+<div data-bbox="399 155 837 173" data-label="Equation-Block">
+<math display="block">\langle \Delta n_1 \Delta n_2 \rangle = \overline{n_1 n_2} - \bar{n}^2, \quad (116.1)</math>
+</div>
+<div data-bbox="167 185 838 294" data-label="Text">
+<p>where <math>\Delta n = n - \bar{n}</math> and the suffixes 1 and 2 denote the values of <math>n(\mathbf{r})</math> at two points <math>\mathbf{r}_1</math> and <math>\mathbf{r}_2</math>. In a homogeneous isotropic medium, the correlation function depends only on the magnitude <math>r = |\mathbf{r}_2 - \mathbf{r}_1|</math> of the distance between these points. When <math>r \rightarrow \infty</math>, the fluctuations at the points <math>\mathbf{r}_1</math> and <math>\mathbf{r}_2</math> become statistically independent, and the correlation function therefore tends to zero.</p>
+</div>
+<div data-bbox="165 297 837 444" data-label="Text">
+<p>It is useful to clarify the significance of this correlation function in the following way. Since the volume <math>dV</math> is infinitesimal, it cannot contain more than one particle at a time; the probability of finding two particles in it at once is an infinitesimal quantity of a higher order. The mean number of particles <math>\bar{n}</math> <math>dV</math> is therefore also the probability that a particle is present in <math>dV</math>. Let <math>\bar{n}w_{12}(r)</math> <math>dV_2</math> denote the probability that there is a particle in the volume element <math>dV_2</math> when there is one in <math>dV_1</math> (<math>w_{12} \rightarrow 1</math> as <math>r \rightarrow \infty</math>). It is evident from the foregoing that the mean value</p>
+</div>
+<div data-bbox="337 453 660 472" data-label="Equation-Block">
+<math display="block">\langle n_1 dV_1 \cdot n_2 dV_2 \rangle = \bar{n} dV_1 \cdot \bar{n}w_{12} dV_2.</math>
+</div>
+<div data-bbox="164 482 837 556" data-label="Text">
+<p>Hence <math>\langle n_1 n_2 \rangle = w_{12} \bar{n}^2</math>. In this equation, valid when <math>\mathbf{r}_1 \neq \mathbf{r}_2</math>, we cannot, however, go to the limit <math>\mathbf{r}_2 \rightarrow \mathbf{r}_1</math>, since the derivation ignores the fact that, if the points 1 and 2 coincide, a particle in <math>dV_1</math> is also in <math>dV_2</math>. A relation which takes account of this is clearly</p>
+</div>
+<div data-bbox="375 564 837 584" data-label="Equation-Block">
+<math display="block">\langle n_1 n_2 \rangle = \bar{n}^2 w_{12} + \bar{n} \delta(\mathbf{r}_2 - \mathbf{r}_1). \quad (116.2)</math>
+</div>
+<div data-bbox="163 595 837 687" data-label="Text">
+<p>For let us take a small volume <math>\Delta V</math>, multiply (116.2) by <math>dV_1 dV_2</math>, and integrate over <math>\Delta V</math>. The term <math>\bar{n}^2 w_{12}</math> then gives a second-order small quantity (proportional to <math>(\Delta V)^2</math>); the term containing the delta function gives a first-order quantity, <math>\bar{n} \Delta V</math>, as it should, since (to the first order) the small volume can only contain either no particle or one particle.</p>
+</div>
+<div data-bbox="163 687 833 725" data-label="Text">
+<p>The delta-function term is conveniently separated also from the correlation function (116.1), by writing the latter as</p>
+</div>
+<div data-bbox="357 731 837 750" data-label="Equation-Block">
+<math display="block">\langle \Delta n_1 \Delta n_2 \rangle = \bar{n} \delta(\mathbf{r}_2 - \mathbf{r}_1) + \bar{n} \nu(r), \quad (116.3)</math>
+</div>
+<div data-bbox="163 751 220 766" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="408 766 834 784" data-label="Equation-Block">
+<math display="block">\nu(r) = \bar{n}[w_{12}(r) - 1]. \quad (116.4)</math>
+</div>
+<div data-bbox="161 795 833 832" data-label="Text">
+<p>The term "correlation function" will be applied to both the original quantity <math>\langle \Delta n_1 \Delta n_2 \rangle</math> and the function <math>\nu(r)</math>.<sup>†</sup></p>
+</div>
+<div data-bbox="161 849 833 883" data-label="Footnote">
+<p><sup>†</sup> The function <math>\nu(r)</math> differs from <math>\omega_{12}(r)</math> in § 79 as regards the normalisation: <math>\bar{n}\omega_{12} = \nu</math>.</p>
+</div>

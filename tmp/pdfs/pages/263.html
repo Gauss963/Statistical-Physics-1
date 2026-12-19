@@ -1,0 +1,53 @@
+<div data-bbox="164 73 200 89" data-label="Page-Header">244</div>
+<div data-bbox="422 72 566 88" data-label="Page-Header">Non-ideal Gases</div>
+<div data-bbox="162 99 829 136" data-label="Text">
+<p>where the summation in the last term is over all the kinds of ions, and <math>w_{abc}</math> is the ternary correlation function, defined by</p>
+</div>
+<div data-bbox="251 147 733 187" data-label="Equation-Block">
+<math display="block">w_{abc} = \frac{1}{V^{N-3}} \int \exp \left\{ \frac{F - F_{id} - U}{T} \right\} dV_1 dV_2 \dots dV_{N-3}</math>
+</div>
+<div data-bbox="164 200 363 217" data-label="Text">
+<p>analogously to (79.2).</p>
+</div>
+<div data-bbox="164 218 830 327" data-label="Text">
+<p>Assuming the gas sufficiently rarefied and considering only the first-order terms, we can express the ternary correlation function in terms of binary correlations: neglecting the possibility that all three ions are close together, we have <math>w_{abc} = w_{ab}w_{bc}w_{ac}</math>. In the same approximation we can suppose that even the pairs of particles are not so close together that the <math>w_{ab}</math> are appreciably different from unity. We define the small quantities</p>
+</div>
+<div data-bbox="432 340 829 357" data-label="Equation-Block">
+<math display="block">\omega_{ab} = w_{ab} - 1 \quad (79.4)</math>
+</div>
+<div data-bbox="164 363 249 379" data-label="Text">
+<p>and write</p>
+</div>
+<div data-bbox="375 384 829 400" data-label="Equation-Block">
+<math display="block">w_{abc} = \omega_{ab} + \omega_{bc} + \omega_{ac} + 1, \quad (79.5)</math>
+</div>
+<div data-bbox="164 412 510 430" data-label="Text">
+<p>neglecting the higher powers of the <math>\omega_{ab}</math>.</p>
+</div>
+<div data-bbox="164 431 830 505" data-label="Text">
+<p>When this expression is substituted in the integral on the right-hand side of (79.3), only the term in <math>\omega_{ac}</math> remains; the others give zero identically, because of the isotropy of the gas. In the first term on the right of (79.3) it is sufficient to put <math>w_{ab} = 1</math>. Thus</p>
+</div>
+<div data-bbox="294 516 694 555" data-label="Equation-Block">
+<math display="block">\frac{\partial \omega_{ab}}{\partial \mathbf{r}_b} = -\frac{1}{T} \frac{\partial u_{ab}}{\partial \mathbf{r}_b} - \frac{1}{TV} \sum_c N_c \int \omega_{ac} \frac{\partial u_{bc}}{\partial \mathbf{r}_b} dV_c.</math>
+</div>
+<div data-bbox="164 566 830 639" data-label="Text">
+<p>We now take the divergence of both sides of this equation, using the facts that <math>u_{ab} = z_a z_b e^2/r</math>, <math>\mathbf{r} = \mathbf{r}_b - \mathbf{r}_a</math>, and the well-known formula <math>\Delta(1/r) = -4\pi \delta(\mathbf{r})</math>. The integration is then trivial because of the presence of the delta function, and we have</p>
+</div>
+<div data-bbox="287 652 830 686" data-label="Equation-Block">
+<math display="block">\Delta \omega_{ab}(\mathbf{r}) = \frac{4\pi z_a z_b e^2}{T} \delta(\mathbf{r}) + \frac{4\pi e^2 z_b}{TV} \sum_c N_c z_c \omega_{ac}(\mathbf{r}). \quad (79.6)</math>
+</div>
+<div data-bbox="164 701 765 720" data-label="Text">
+<p>The solution of this system of equations can be sought in the form</p>
+</div>
+<div data-bbox="413 731 830 750" data-label="Equation-Block">
+<math display="block">\omega_{ab}(\mathbf{r}) = z_a z_b \omega(\mathbf{r}), \quad (79.7)</math>
+</div>
+<div data-bbox="164 761 567 778" data-label="Text">
+<p>whereby they are reduced to a single equation</p>
+</div>
+<div data-bbox="375 790 830 822" data-label="Equation-Block">
+<math display="block">\Delta \omega(\mathbf{r}) - \kappa^2 \omega(\mathbf{r}) = \frac{4\pi e^2}{T} \delta(\mathbf{r}), \quad (79.8)</math>
+</div>
+<div data-bbox="164 840 830 876" data-label="Text">
+<p>This final equation has the same form as equation (78.7) in Debye and Hückel's method; the term containing the delta function in (79.8) corresponds</p>
+</div>

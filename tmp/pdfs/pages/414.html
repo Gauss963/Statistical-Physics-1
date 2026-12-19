@@ -1,0 +1,51 @@
+<div data-bbox="162 72 217 90" data-label="Page-Header">§ 126</div>
+<div data-bbox="269 72 730 90" data-label="Page-Header">The Operator Form of the Generalised Susceptibility</div>
+<div data-bbox="797 72 836 88" data-label="Page-Header">395</div>
+<div data-bbox="166 101 836 136" data-label="Text">
+<p>The real and imaginary parts of this expression can be separated by means of the formula</p>
+</div>
+<div data-bbox="393 138 836 172" data-label="Equation-Block">
+<math display="block">\frac{1}{x \pm i0} = P \frac{1}{x} \mp i\pi \delta(x); \quad (126.5)</math>
+</div>
+<div data-bbox="166 186 836 222" data-label="Text">
+<p>see <i>Quantum Mechanics</i>, (43.10). For <math>\alpha''(\omega)</math> we recover, of course, the previous result (124.8).</p>
+</div>
+<div data-bbox="166 223 836 258" data-label="Text">
+<p>It is easy to see that the expression (126.4) is the Fourier transform of the function</p>
+</div>
+<div data-bbox="295 259 836 299" data-label="Equation-Block">
+<math display="block">\alpha(t) = \begin{cases} (i/\hbar) \langle \hat{x}(t) \hat{x}(0) - \hat{x}(0) \hat{x}(t) \rangle, &amp; t &gt; 0, \\ 0, &amp; t &lt; 0 \end{cases} \quad (126.6)</math>
+</div>
+<div data-bbox="166 306 836 396" data-label="Text">
+<p>(as with the correlation function, this mean value depends, of course, only on the difference between the times at which the two operators <math>\hat{x}(t)</math> are taken). For, calculating the function (126.6) as the diagonal matrix element with respect to the <math>n</math>th stationary state of the (unperturbed) system, we have for <math>t &gt; 0</math></p>
+</div>
+<div data-bbox="315 399 682 478" data-label="Equation-Block">
+<math display="block">\begin{aligned} \alpha(t) &amp;= \frac{i}{\hbar} \sum_m [x_{nm}(t) x_{mn}(0) - x_{nm}(0) x_{mn}(t)] \\ &amp;= \frac{i}{\hbar} \sum_m |x_{nm}|^2 [e^{i\omega_{nm}t} - e^{i\omega_{mn}t}], \end{aligned}</math>
+</div>
+<div data-bbox="166 487 836 521" data-label="Text">
+<p>where the change to time-independent matrix elements is made by the usual rule:</p>
+</div>
+<div data-bbox="412 523 583 541" data-label="Equation-Block">
+<math display="block">x_{nm}(t) = x_{nm} e^{i\omega_{nm}t}.</math>
+</div>
+<div data-bbox="166 550 836 585" data-label="Text">
+<p>Since the function <math>\alpha(t)</math> is zero except when <math>t &gt; 0</math>, its Fourier transform is calculated as<sup>†</sup></p>
+</div>
+<div data-bbox="411 588 836 642" data-label="Equation-Block">
+<math display="block">\int_0^\infty e^{i\omega t} dt = \frac{i}{\omega + i0}, \quad (126.7)</math>
+</div>
+<div data-bbox="166 649 394 667" data-label="Text">
+<p>and is the same as (126.4).</p>
+</div>
+<div data-bbox="186 668 469 685" data-label="Text">
+<p>Thus we have as the final result</p>
+</div>
+<div data-bbox="322 694 836 747" data-label="Equation-Block">
+<math display="block">\alpha(\omega) = \frac{i}{\hbar} \int_0^\infty e^{i\omega t} \langle \hat{x}(t) \hat{x}(0) - \hat{x}(0) \hat{x}(t) \rangle dt \quad (126.8)</math>
+</div>
+<div data-bbox="166 758 836 811" data-label="Text">
+<p>(R. Kubo, 1956). Being valid for averaging over any given stationary state of the system, this formula also remains unchanged after averaging over the Gibbs distribution.</p>
+</div>
+<div data-bbox="166 828 836 878" data-label="Footnote">
+<p><sup>†</sup> The integral is calculated by deflecting the contour of integration (in the complex <math>t</math>-plane) upwards or downwards according to the sign of <math>\omega</math>, i.e. replacing <math>t</math> by <math>i(1+i\delta \text{ sgn } \omega)</math> and then making <math>\delta \rightarrow +0</math>.</p>
+</div>

@@ -1,0 +1,44 @@
+<div data-bbox="165 72 201 88" data-label="Page-Header">348</div>
+<div data-bbox="441 72 550 87" data-label="Page-Header">Fluctuations</div>
+<div data-bbox="165 100 507 117" data-label="Text">
+<p>Finally, using the well-known formula</p>
+</div>
+<div data-bbox="395 130 598 166" data-label="Equation-Block">
+<math display="block">\lim_{n \rightarrow \infty} \left(1 - \frac{x}{n}\right)^n = e^{-x},</math>
+</div>
+<div data-bbox="165 181 830 220" data-label="Text">
+<p>we replace <math>(1 - \bar{N}/N_0)^{N_0}</math> with <math>N_0</math> large by <math>e^{-\bar{N}}</math> and obtain the required probability distribution in the form<sup>†</sup></p>
+</div>
+<div data-bbox="425 227 830 262" data-label="Equation-Block">
+<math display="block">w_N = \frac{\bar{N}^N e^{-\bar{N}}}{N!}. \quad (114.3)</math>
+</div>
+<div data-bbox="165 276 830 311" data-label="Text">
+<p>This is called <i>Poisson's formula</i>. It is easily seen to satisfy the normalisation condition</p>
+</div>
+<div data-bbox="437 314 552 347" data-label="Equation-Block">
+<math display="block">\sum_{N=0}^{\infty} w_N = 1.</math>
+</div>
+<div data-bbox="165 362 830 399" data-label="Text">
+<p>From this distribution we can calculate the mean square fluctuation of the number of particles:</p>
+</div>
+<div data-bbox="244 414 743 494" data-label="Equation-Block">
+<math display="block">\begin{aligned} \langle N^2 \rangle &amp;= \sum_{N=0}^{\infty} N^2 w_N = e^{-\bar{N}} \sum_{N=1}^{\infty} \frac{\bar{N}^N N}{(N-1)!} \\ &amp;= e^{-\bar{N}} \sum_{N=2}^{\infty} \frac{\bar{N}^N}{(N-2)!} + e^{-\bar{N}} \sum_{N=1}^{\infty} \frac{\bar{N}^N}{(N-1)!} = \bar{N}^2 + \bar{N}. \end{aligned}</math>
+</div>
+<div data-bbox="165 506 383 522" data-label="Text">
+<p>Hence we find as before</p>
+</div>
+<div data-bbox="377 534 830 553" data-label="Equation-Block">
+<math display="block">\langle (\Delta N)^2 \rangle = \langle N^2 \rangle - \bar{N}^2 = \bar{N}, \quad (114.4)</math>
+</div>
+<div data-bbox="165 564 830 601" data-label="Text">
+<p>and the mean square fluctuation of the number of particles is equal to <math>\bar{N}</math> for any value of <math>\bar{N}</math>, and not only for large values.</p>
+</div>
+<div data-bbox="165 602 833 749" data-label="Text">
+<p>We may note that formula (114.3) can also be derived directly from the Gibbs distribution. According to the latter, the distribution of <math>N</math> gas particles, considered simultaneously, among various quantum states is given by the expression <math>\exp \{(\Omega + \mu N - \Sigma \epsilon_k)/T\}</math>, where <math>\Sigma \epsilon_k</math> is the sum of the energies of the individual particles. To derive the required probability <math>w_N</math> we must sum this expression over all particle states belonging to a given volume <math>V</math>. If we sum over the states of each particle independently, the result must be divided by <math>N!</math> (cf. § 41), giving</p>
+</div>
+<div data-bbox="305 759 690 796" data-label="Equation-Block">
+<math display="block">w_N = \frac{e^{\Omega/T}}{N!} \left( \sum_k e^{(\mu - \epsilon_k)/T} \right)^N = \frac{e^{\Omega/T}}{N!} \left( \sum_k \bar{n}_k \right)^N.</math>
+</div>
+<div data-bbox="165 811 833 875" data-label="Footnote">
+<p><sup>†</sup> For small fluctuations (<math>|N - \bar{N}| \ll \bar{N}</math> with <math>\bar{N}</math> large), this formula naturally becomes (114.1). This is easily seen by using Stirling's asymptotic expression for the factorial of a large number <math>N</math>, <math>N! = \sqrt{(2\pi N) \cdot N^N e^{-N}}</math>, and expanding <math>\log w_n</math> in powers of <math>N - \bar{N}</math>.</p>
+</div>

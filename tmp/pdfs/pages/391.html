@@ -1,0 +1,44 @@
+<div data-bbox="162 71 199 87" data-label="Page-Header">372</div>
+<div data-bbox="438 71 547 86" data-label="Page-Header">Fluctuations</div>
+<div data-bbox="164 99 826 135" data-label="Text">
+<p>formal derivations below, whose purpose is to calculate the mean squares, which are certainly finite.<sup>†</sup></p>
+</div>
+<div data-bbox="164 136 814 171" data-label="Text">
+<p>Substituting (122.2) in the definition (118.1) of the correlation function, we obtain</p>
+</div>
+<div data-bbox="293 178 829 255" data-label="Equation-Block">
+<math display="block">\begin{aligned}\phi(t' - t) &amp;= \langle x(t') x(t) \rangle \\ &amp;= \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} \langle x_{\omega} x_{\omega'} \rangle e^{-i(\omega t + \omega' t')} \frac{d\omega d\omega'}{(2\pi)^2}.\end{aligned}\quad (122.3)</math>
+</div>
+<div data-bbox="166 269 829 305" data-label="Text">
+<p>If this integral is to be a function of the difference <math>t - t'</math> only, the integrand must contain a delta function of <math>\omega + \omega'</math>, i.e. we must have</p>
+</div>
+<div data-bbox="372 316 830 335" data-label="Equation-Block">
+<math display="block">\langle x_{\omega} x_{\omega'} \rangle = 2\pi(x^2)_{\omega} \delta(\omega + \omega'). \quad (122.4)</math>
+</div>
+<div data-bbox="166 347 830 439" data-label="Text">
+<p>This relation is to be regarded as the definition of the quantity symbolically denoted by <math>(x^2)_{\omega}</math>. Although the quantities <math>x_{\omega}</math> are complex, <math>(x^2)_{\omega}</math> is clearly real. The expression (122.4) is zero except when <math>\omega' = -\omega</math>, and is symmetrical with respect to interchange of <math>\omega</math> and <math>\omega'</math>; hence <math>(x^2)_{\omega} = (x^2)_{-\omega}</math>; and a change in the sign of <math>\omega</math> is equivalent to taking the complex conjugate.</p>
+</div>
+<div data-bbox="166 439 830 476" data-label="Text">
+<p>Substituting (122.4) in (122.3) and eliminating the delta function by integrating with respect to <math>\omega</math>, we find</p>
+</div>
+<div data-bbox="377 490 830 543" data-label="Equation-Block">
+<math display="block">\phi(t) = \int_{-\infty}^{\infty} (x^2)_{\omega} e^{-i\omega t} \frac{d\omega}{2\pi}. \quad (122.5)</math>
+</div>
+<div data-bbox="168 557 745 575" data-label="Text">
+<p>In particular, <math>\phi(0)</math> is the mean square of the fluctuating quantity:</p>
+</div>
+<div data-bbox="329 589 830 643" data-label="Equation-Block">
+<math display="block">\langle x^2 \rangle = \int_{-\infty}^{\infty} (x^2)_{\omega} \frac{d\omega}{2\pi} = \int_0^{\infty} 2(x^2)_{\omega} \frac{d\omega}{2\pi}. \quad (122.6)</math>
+</div>
+<div data-bbox="168 656 833 729" data-label="Text">
+<p>We see that the spectral density of the mean square fluctuation is just the quantity <math>(x^2)_{\omega}</math>, or <math>2(x^2)_{\omega}</math> if the integral is taken only over positive frequencies. The same quantity is also, by (122.5), the Fourier component of the correlation function. Conversely</p>
+</div>
+<div data-bbox="397 737 830 772" data-label="Equation-Block">
+<math display="block">(x^2)_{\omega} = \int_{-\infty}^{\infty} \phi(t) e^{i\omega t} dt. \quad (122.7)</math>
+</div>
+<div data-bbox="168 785 833 821" data-label="Text">
+<p>In the formulae given above, <math>x(t)</math> has been regarded as a classical quantity. For a quantum variable, the expansions (122.1) and (122.2) must relate to</p>
+</div>
+<div data-bbox="166 844 830 875" data-label="Footnote">
+<p><sup>†</sup> We follow S. M. Rytov in the treatment of the spectral resolution of fluctuations.</p>
+</div>

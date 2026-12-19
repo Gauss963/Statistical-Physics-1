@@ -1,0 +1,50 @@
+<div data-bbox="167 74 215 92" data-label="Page-Header">§ 151</div>
+<div data-bbox="383 74 617 91" data-label="Page-Header"><i>A Two-dimensional Lattice</i></div>
+<div data-bbox="794 74 833 90" data-label="Page-Header">499</div>
+<div data-bbox="167 102 834 268" data-label="Text">
+<p>where <math>L</math> is the number of points in a lattice line, the lattice being regarded as a large square, and <math>N = L^2</math>.<sup>†</sup> The parameter <math>J</math> (<math>&gt; 0</math>) determines the energy of interaction of a pair of adjoining dipoles, which is <math>-J</math> and <math>+J</math> for like and unlike orientations of the two dipoles respectively. Then the configuration with the least energy is the “completely polarised” (ordered) configuration, in which all the dipoles are oriented in the same direction. This configuration is reached at absolute zero; as the temperature increases, the degree of ordering decreases, becoming zero at the transition point, when the two orientations of each dipole become equally probable.</p>
+</div>
+<div data-bbox="167 269 833 305" data-label="Text">
+<p>The determination of the thermodynamic quantities requires the calculation of the partition function</p>
+</div>
+<div data-bbox="259 305 833 343" data-label="Equation-Block">
+<math display="block">Z = \sum_{(\sigma)} e^{-E(\sigma)/T} = \sum_{(\sigma)} \exp \left\{ \theta \sum_{k,l} (\sigma_{kl} \sigma_{k,l+1} + \sigma_{kl} \sigma_{k+1,l}) \right\}, \quad (151.2)</math>
+</div>
+<div data-bbox="167 347 800 367" data-label="Text">
+<p>taken over all the <math>2^N</math> possible configurations (<math>\theta = J/T</math>). The equation</p>
+</div>
+<div data-bbox="211 371 789 391" data-label="Equation-Block">
+<math display="block">\exp(\theta \sigma_{kl} \sigma_{k'l'}) = \cosh \theta + \sigma_{kl} \sigma_{k'l'} \sinh \theta = \cosh \theta (1 + \sigma_{kl} \sigma_{k'l'} \tanh \theta)</math>
+</div>
+<div data-bbox="167 395 833 432" data-label="Text">
+<p>is easily verified by expanding both sides in powers of <math>\theta</math> and using the fact that all the <math>\sigma_{kl}^2 = 1</math>. The expression (151.2) can therefore be written</p>
+</div>
+<div data-bbox="417 436 833 454" data-label="Equation-Block">
+<math display="block">Z = (1 - x^2)^{-N} S, \quad (151.3)</math>
+</div>
+<div data-bbox="167 455 223 471" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="300 471 833 507" data-label="Equation-Block">
+<math display="block">S = \sum_{(\sigma)} \prod_{k,l=1}^L (1 + x \sigma_{kl} \sigma_{k,l+1}) (1 + x \sigma_{kl} \sigma_{k+1,l}) \quad (151.4)</math>
+</div>
+<div data-bbox="167 510 313 526" data-label="Text">
+<p>and <math>x = \tanh \theta</math>.</p>
+</div>
+<div data-bbox="167 527 834 675" data-label="Text">
+<p>The summand in (151.4) is a polynomial in the variables <math>x</math> and <math>\sigma_{kl}</math>. Since each point <math>(k, l)</math> has four neighbours, each <math>\sigma_{kl}</math> can appear in the polynomial in powers from zero to four. After summation over all the <math>\sigma_{kl} = \pm 1</math> the terms containing odd powers of <math>\sigma_{kl}</math> vanish, and so a non-zero contribution comes only from terms containing <math>\sigma_{kl}</math> in powers 0, 2 or 4. Since <math>\sigma_{kl}^0 = \sigma_{kl}^2 = \sigma_{kl}^4 = 1</math>, each term of the polynomial which contains all the variables <math>\sigma_{kl}</math> in even powers gives a contribution to the sum which is proportional to the total number of configurations, <math>2^N</math>.</p>
+</div>
+<div data-bbox="167 676 834 731" data-label="Text">
+<p>Each term of the polynomial can be uniquely correlated with a set of lines or “bonds” joining various pairs of adjoining lattice points. For example, the diagrams shown in Fig. 70 correspond to the terms</p>
+</div>
+<div data-bbox="270 735 729 819" data-label="List-Group">
+<ul style="list-style-type: none;">
+<li>(a) <math>x^2 \sigma_{kl} \sigma_{k+1,l}^2 \sigma_{k+1,l-1}</math>,</li>
+<li>(b) <math>x^6 \sigma_{kl}^2 \sigma_{k+1,l}^2 \sigma_{k+1,l-1}^2 \sigma_{k,l-1}^2 \sigma_{k,l-2}^2 \sigma_{k-1,l-1}^2 \sigma_{k-1,l-2}^2</math>,</li>
+<li>(c) <math>x^{10} \sigma_{kl}^2 \sigma_{k+1,l}^2 \sigma_{k+1,l-1}^2 \sigma_{k,l-1}^2 \sigma_{k,l-2}^2 \sigma_{k-2,l-1}^2 \sigma_{k-1,l-1}^2</math><br/>
+<math>\times \sigma_{k-1,l-2}^2 \sigma_{k-1,l-3}^2 \sigma_{k-2,l-3}^2 \sigma_{k-2,l-2}^2</math>.</li>
+</ul>
+</div>
+<div data-bbox="167 830 834 878" data-label="Footnote">
+<p><sup>†</sup> The number <math>L</math> is, of course, assumed macroscopically large, and edge effects (due to the special properties of points near the edges of the lattice) will be neglected throughout the following discussion.</p>
+</div>

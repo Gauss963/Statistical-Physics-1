@@ -1,0 +1,39 @@
+<div data-bbox="168 72 764 90" data-label="Page-Header">
+<p>504 <i>Phase Transitions of the Second Kind and Critical Phenomena</i></p>
+</div>
+<div data-bbox="168 99 836 136" data-label="Text">
+<p>The matrix <math>\Lambda</math> is easily diagonalised with respect to the suffixes <math>k</math> and <math>l</math> by using a Fourier transformation:</p>
+</div>
+<div data-bbox="307 150 836 187" data-label="Equation-Block">
+<math display="block">W_r(p, q, \nu) = \sum_{k,l=0}^L e^{-2\pi i(pk+ql)/L} W_r(k, l, \nu). \quad (151.10)</math>
+</div>
+<div data-bbox="168 208 836 263" data-label="Text">
+<p>Taking Fourier components on both sides of equations (151.8), we find that each equation contains only <math>W_r(p, q, \nu)</math> with the same <math>p, q</math>, so that the matrix <math>\Lambda</math> is diagonal with respect to <math>p</math> and <math>q</math>. For given <math>p, q</math> its elements are</p>
+</div>
+<div data-bbox="262 277 736 359" data-label="Equation-Block">
+<math display="block">\Lambda(pq\nu | pq\nu') = \begin{bmatrix} \varepsilon^{-p} &amp; \alpha^{-1}\varepsilon^{-q} &amp; 0 &amp; \alpha\varepsilon^q \\ \alpha\varepsilon^{-p} &amp; \varepsilon^{-q} &amp; \alpha^{-1}\varepsilon^p &amp; 0 \\ 0 &amp; \alpha\varepsilon^{-q} &amp; \varepsilon^p &amp; \alpha^{-1}\varepsilon^q \\ \alpha^{-1}\varepsilon^{-p} &amp; 0 &amp; \alpha\varepsilon^p &amp; \varepsilon^q \end{bmatrix},</math>
+</div>
+<div data-bbox="168 376 404 395" data-label="Text">
+<p>where <math>\alpha = e^{it_N}</math>, <math>\varepsilon = e^{2\pi i/L}</math>.</p>
+</div>
+<div data-bbox="188 396 583 414" data-label="Text">
+<p>For given <math>p, q</math> a simple calculation shows that</p>
+</div>
+<div data-bbox="245 429 758 509" data-label="Equation-Block">
+<math display="block">\begin{aligned} \prod_{l=1}^4 (1 - x\lambda_l) &amp;= \det(\delta_{\nu\nu'} - x\Lambda_{\nu\nu'}) \\ &amp;= (1 + x^2)^2 - 2x(1 - x^2) \left( \cos \frac{2\pi p}{L} + \cos \frac{2\pi q}{L} \right). \end{aligned}</math>
+</div>
+<div data-bbox="168 529 814 547" data-label="Text">
+<p>Hence, from (151.3) and (151.9), we finally obtain the partition function</p>
+</div>
+<div data-bbox="326 562 834 643" data-label="Equation-Block">
+<math display="block">\begin{aligned} Z &amp;= 2^N (1 - x^2)^{-N} \prod_{p,q=0}^L \left[ (1 + x^2)^2 \right. \\ &amp;\quad \left. - 2x(1 - x^2) \left( \cos \frac{2\pi p}{L} + \cos \frac{2\pi q}{L} \right) \right]^{1/2}. \quad (151.11) \end{aligned}</math>
+</div>
+<div data-bbox="188 661 481 680" data-label="Text">
+<p>The thermodynamic potential is<sup>†</sup></p>
+</div>
+<div data-bbox="209 693 784 775" data-label="Equation-Block">
+<math display="block">\begin{aligned} \Phi &amp;= -T \log Z \\ &amp;= -NT \log 2 + NT \log (1 - x^2) \\ &amp;\quad - \frac{1}{2} T \sum_{p,q=0}^L \log \left[ (1 + x^2)^2 - 2x(1 - x^2) \left( \cos \frac{2\pi p}{L} + \cos \frac{2\pi q}{L} \right) \right] \end{aligned}</math>
+</div>
+<div data-bbox="168 811 836 875" data-label="Footnote">
+<p><sup>†</sup> In the model under discussion the temperature affects only the ordering of dipole orientations, not the distances between dipoles (the “thermal expansion coefficient” of the lattice is zero). It is then immaterial whether we consider the <b>free energy</b> or the thermodynamic potential.</p>
+</div>

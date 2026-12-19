@@ -1,0 +1,56 @@
+<div data-bbox="167 74 203 90" data-label="Page-Header">342</div>
+<div data-bbox="443 74 552 89" data-label="Page-Header">Fluctuations</div>
+<div data-bbox="167 102 586 119" data-label="Text">
+<p><math>N^2</math>, we find the volume fluctuation per particle:</p>
+</div>
+<div data-bbox="364 123 833 159" data-label="Equation-Block">
+<math display="block">\langle (\Delta(V/N))^2 \rangle = -\frac{T}{N^2} \left( \frac{\partial V}{\partial P} \right)_T. \quad (112.12)</math>
+</div>
+<div data-bbox="167 167 833 259" data-label="Text">
+<p>This fluctuation must obviously be independent of whether we consider it for constant volume or for constant number of particles. From (112.12) we can therefore find the fluctuation of the number of particles in a fixed volume in the body. Since <math>V</math> is then constant, we must put <math>\Delta(V/N) = V \Delta(1/N) = -(V/N^2) \Delta N</math>. Substitution in (112.12) gives</p>
+</div>
+<div data-bbox="353 265 833 282" data-label="Equation-Block">
+<math display="block">\langle (\Delta N)^2 \rangle = -(TN^2/V^2)(\partial V/\partial P)_T. \quad (112.13)</math>
+</div>
+<div data-bbox="167 288 833 341" data-label="Text">
+<p>For certain calculations it is convenient to write this formula in a different form. Since the derivative <math>(\partial V/\partial P)_T</math> is regarded as taken with <math>N</math> constant, we write</p>
+</div>
+<div data-bbox="342 343 653 381" data-label="Equation-Block">
+<math display="block">-\frac{N^2}{V^2} \left( \frac{\partial V}{\partial P} \right)_{T,N} = N \left( \frac{\partial}{\partial P} \frac{N}{V} \right)_{T,N}.</math>
+</div>
+<div data-bbox="167 388 833 460" data-label="Text">
+<p>The number of particles <math>N</math>, as a function of <math>P, T</math> and <math>V</math>, must be of the form <math>N = V f(P, T)</math>, as shown by considerations of additivity (cf. § 24); that is, <math>N/V</math> is a function of <math>P</math> and <math>T</math> only, and it therefore does not matter whether <math>N/V</math> is differentiated at constant <math>N</math> or constant <math>V</math>. Hence we can write</p>
+</div>
+<div data-bbox="268 468 722 547" data-label="Equation-Block">
+<math display="block">\begin{aligned} N \left( \frac{\partial}{\partial P} \frac{N}{V} \right)_{T,N} &amp;= \frac{N}{V} \left( \frac{\partial N}{\partial P} \right)_{T,V} \\ &amp;= \left( \frac{\partial N}{\partial P} \right)_{T,V} \left( \frac{\partial P}{\partial \mu} \right)_{T,V} = \left( \frac{\partial N}{\partial \mu} \right)_{T,V}, \end{aligned}</math>
+</div>
+<div data-bbox="167 553 833 607" data-label="Text">
+<p>where we have used the equation <math>N/V = (\partial P/\partial \mu)_{T,V}</math>, which follows from formula (24.14): <math>d\Omega = -V dP = -S dT - N d\mu</math>. Thus we have for the fluctuation of the number of particles the formula<sup>†</sup></p>
+</div>
+<div data-bbox="387 612 833 631" data-label="Equation-Block">
+<math display="block">\langle (\Delta N)^2 \rangle = T(\partial N/\partial \mu)_{T,V}. \quad (112.14)</math>
+</div>
+<div data-bbox="167 641 833 673" data-label="Footnote">
+<p><sup>†</sup> This formula can also be easily derived directly from the Gibbs distribution. According to the definition of the mean value,</p>
+</div>
+<div data-bbox="368 677 625 704" data-label="Equation-Block">
+<math display="block">\bar{N} = e^{\Omega/T} \sum_N N e^{\mu N/T} \sum_\pi e^{-E_{\pi N}/T}.</math>
+</div>
+<div data-bbox="167 710 833 728" data-label="Text">
+<p>Differentiation of this expression with respect to <math>\mu</math> (for constant <math>V</math> and <math>T</math>) gives</p>
+</div>
+<div data-bbox="214 732 788 769" data-label="Equation-Block">
+<math display="block">\frac{\partial \bar{N}}{\partial \mu} = \frac{1}{T} e^{\Omega/T} \sum_N \left( N^2 + N \frac{\partial \Omega}{\partial \mu} \right) e^{\mu N/T} \sum_\pi e^{-E_{\pi N}/T} = \frac{1}{T} \left( \langle N^2 \rangle + \bar{N} \frac{\partial \Omega}{\partial \mu} \right).</math>
+</div>
+<div data-bbox="167 775 379 792" data-label="Text">
+<p>But <math>\partial \Omega / \partial \mu = -\bar{N}</math>, and so</p>
+</div>
+<div data-bbox="347 794 648 828" data-label="Equation-Block">
+<math display="block">\frac{\partial \bar{N}}{\partial \mu} = \frac{1}{T} (\langle N^2 \rangle - \bar{N}^2) = \frac{1}{T} \langle (\Delta N)^2 \rangle,</math>
+</div>
+<div data-bbox="167 831 338 847" data-label="Text">
+<p>which gives (112.14).</p>
+</div>
+<div data-bbox="167 846 832 877" data-label="Text">
+<p>We could also use the Gibbs distribution to derive expressions for the fluctuations of the other thermodynamic quantities.</p>
+</div>

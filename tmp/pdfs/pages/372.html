@@ -1,0 +1,57 @@
+<div data-bbox="161 72 215 89" data-label="Page-Header">§ 116</div>
+<div data-bbox="313 72 691 90" data-label="Page-Header">Spatial Correlation of Density Fluctuations</div>
+<div data-bbox="796 72 835 89" data-label="Page-Header">353</div>
+<div data-bbox="164 101 834 137" data-label="Text">
+<p>We shall show how the correlation function <math>v(r)</math> may be found from the function <math>\phi(r)</math>.<sup>†</sup></p>
+</div>
+<div data-bbox="164 139 834 173" data-label="Text">
+<p>Let us consider a body of large but finite volume <math>V</math>, and expand <math>\Delta n</math> as a Fourier series:</p>
+</div>
+<div data-bbox="292 175 835 214" data-label="Equation-Block">
+<math display="block">\Delta n = \sum_{\mathbf{k}} \Delta n_{\mathbf{k}} e^{i\mathbf{k} \cdot \mathbf{r}}, \quad \Delta n_{\mathbf{k}} = \frac{1}{V} \int \Delta n \cdot e^{-i\mathbf{k} \cdot \mathbf{r}} dV; \quad (116.9)</math>
+</div>
+<div data-bbox="161 225 835 281" data-label="Text">
+<p>since <math>\Delta n</math> is real, <math>\Delta n_{-\mathbf{k}} = \Delta n_{\mathbf{k}}^*</math>. When these expressions are substituted in (116.8) and the integration is carried out, all the terms containing products <math>\Delta n_{\mathbf{k}} \Delta n_{\mathbf{k}'} e^{i(\mathbf{k}+\mathbf{k}') \cdot \mathbf{r}}</math> with <math>\mathbf{k}' \neq -\mathbf{k}</math> give zero, and the result is</p>
+</div>
+<div data-bbox="381 290 837 318" data-label="Equation-Block">
+<math display="block">\Delta F_i = \frac{1}{2} V \sum_{\mathbf{k}} |\Delta n_{\mathbf{k}}|^2 \phi(k), \quad (116.10)</math>
+</div>
+<div data-bbox="162 331 835 367" data-label="Text">
+<p>where the same letter <math>\phi</math> with the new argument <math>k</math> denotes the Fourier component of <math>\phi(r)</math>:</p>
+</div>
+<div data-bbox="395 365 837 387" data-label="Equation-Block">
+<math display="block">\phi(k) = \int \phi(r) e^{-i\mathbf{k} \cdot \mathbf{r}} dV. \quad (116.11)</math>
+</div>
+<div data-bbox="162 396 835 469" data-label="Text">
+<p>Since each term in the sum (116.10) depends on only one of the <math>\Delta n_{\mathbf{k}}</math>, the fluctuations of the different <math>\Delta n_{\mathbf{k}}</math> are statistically independent. Each square <math>|\Delta n_{\mathbf{k}}|^2</math> appears in the sum twice (for <math>\pm \mathbf{k}</math>), so that the probability distribution for its fluctuations is</p>
+</div>
+<div data-bbox="364 471 628 509" data-label="Equation-Block">
+<math display="block">w \propto \exp \left\{ -\frac{V}{T} \phi(k) |\Delta n_{\mathbf{k}}|^2 \right\}.</math>
+</div>
+<div data-bbox="162 520 835 557" data-label="Text">
+<p>Lastly, since <math>|\Delta n_{\mathbf{k}}|^2</math> is the sum of the squares of two independent quantities (<math>\Delta n_{\mathbf{k}}</math> being complex), we find from this for the mean square fluctuation</p>
+</div>
+<div data-bbox="406 567 835 586" data-label="Equation-Block">
+<math display="block">\langle |\Delta n_{\mathbf{k}}|^2 \rangle = T/V \phi(k). \quad (116.12)</math>
+</div>
+<div data-bbox="162 597 835 634" data-label="Text">
+<p>Multiplying both sides of (116.3) by <math>\exp(-i\mathbf{k} \cdot \mathbf{r}) = \exp[-i\mathbf{k} \cdot (\mathbf{r}_2 - \mathbf{r}_1)]</math> and again integrating with respect to <math>V_1</math> and <math>V_2</math>, we have</p>
+</div>
+<div data-bbox="273 644 835 665" data-label="Equation-Block">
+<math display="block">\langle |\Delta n_{\mathbf{k}}|^2 \rangle = \bar{n}[1 + v(k)]/V, \quad v(k) = \int v(r) e^{-i\mathbf{k} \cdot \mathbf{r}} dV. \quad (116.13)</math>
+</div>
+<div data-bbox="162 675 651 693" data-label="Text">
+<p>Substitution of (116.12) finally gives the required result</p>
+</div>
+<div data-bbox="417 705 835 739" data-label="Equation-Block">
+<math display="block">v(k) = \frac{T}{\bar{n}\phi(k)} - 1. \quad (116.14)</math>
+</div>
+<div data-bbox="452 777 546 792" data-label="Section-Header">
+<h4>PROBLEM</h4>
+</div>
+<div data-bbox="160 800 835 832" data-label="Text">
+<p>Find the first term in an expansion of the correlation function for a rarefied gas in powers of <math>N/V</math>.</p>
+</div>
+<div data-bbox="160 845 835 878" data-label="Footnote">
+<p><sup>†</sup> In mathematical parlance, <math>\phi(r)</math> is the second variational derivative of <math>\Delta F^r</math> with respect to <math>n(r)</math>.</p>
+</div>

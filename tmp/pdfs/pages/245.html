@@ -1,0 +1,32 @@
+<div data-bbox="163 71 200 87" data-label="Page-Header">226</div>
+<div data-bbox="411 71 556 87" data-label="Page-Header">Non-ideal Gases</div>
+<div data-bbox="161 99 830 135" data-label="Text">
+<p>Adding and subtracting unity in the integrand, we can rewrite formula (74.2) as</p>
+</div>
+<div data-bbox="231 135 833 175" data-label="Equation-Block">
+<math display="block">F = F_{id} - T \log \left\{ \frac{1}{V^N} \int \dots \int (e^{-U/T} - 1) dV_1 \dots dV_N + 1 \right\}. \quad (74.3)</math>
+</div>
+<div data-bbox="161 187 834 335" data-label="Text">
+<p>For the subsequent calculations we make use of the following formal device. Let us suppose that the gas is not only sufficiently rarefied but also so small in quantity that not more than one pair of atoms may be assumed to be colliding in the gas at any one time. This assumption does not affect the generality of the resulting formulae, since we know from the additivity of the free energy that it must have the form <math>F = Nf(T, V/N)</math> (see § 24), and therefore the formulae deduced for a small quantity of gas are necessarily valid for any quantity.</p>
+</div>
+<div data-bbox="163 336 836 465" data-label="Text">
+<p>The interaction between atoms is very small except when the two atoms concerned are very close together, i.e. are almost colliding. The integrand in (74.3) is therefore appreciably different from zero only when some pair of atoms are very close together. According to the above assumption, not more than one pair of atoms can satisfy this condition at any one time, and this pair can be selected from <math>N</math> atoms in <math>\frac{1}{2}N(N-1)</math> ways. Consequently, the integral in (74.3) may be written</p>
+</div>
+<div data-bbox="305 474 696 497" data-label="Equation-Block">
+<math display="block">\frac{1}{2}N(N-1) \int \dots \int (e^{-U_{id}/T} - 1) dV_1 \dots dV_N,</math>
+</div>
+<div data-bbox="163 507 837 618" data-label="Text">
+<p>where <math>U_{12}</math> is the energy of interaction of the two atoms (it does not matter which two, as they are all identical); <math>U_{12}</math> depends only on the coordinates of two atoms, and we can therefore integrate over the remaining coordinates, obtaining <math>V^{N-2}</math>. We can also, of course, write <math>N^2</math> instead of <math>N(N-1)</math>, since <math>N</math> is very large; substituting the resulting expression (74.3) in place of the integral, and using the fact that <math>\log(1+x) \cong x</math> for <math>x \ll 1</math>, we have<sup>†</sup></p>
+</div>
+<div data-bbox="319 628 673 668" data-label="Equation-Block">
+<math display="block">F = F_{id} - \frac{TN^2}{2V^2} \iint (e^{-U_{id}/T} - 1) dV_1 dV_2,</math>
+</div>
+<div data-bbox="166 680 836 715" data-label="Text">
+<p>where <math>dV_1 dV_2</math> is the product of differentials of the coordinates of the two atoms.</p>
+</div>
+<div data-bbox="166 717 839 790" data-label="Text">
+<p>But <math>U_{12}</math> is a function only of the distance between the two atoms, i.e. of the differences of their coordinates. Thus, if the coordinates of the two atoms are expressed in terms of the coordinates of their centre of mass and their relative coordinates, <math>U_{12}</math> will depend only on the latter (the product of</p>
+</div>
+<div data-bbox="166 813 837 877" data-label="Footnote">
+<p><sup>†</sup> We shall see later that the first term in the argument of the logarithm in (74.3) is proportional to <math>N^2/V</math>. The expansion in question therefore depends on precisely the assumption made above, that not only the density <math>N/V</math> but also the quantity of the gas is small.</p>
+</div>

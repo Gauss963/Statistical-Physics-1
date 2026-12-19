@@ -1,0 +1,56 @@
+<div data-bbox="164 71 201 87" data-label="Page-Header">336</div>
+<div data-bbox="443 71 554 87" data-label="Page-Header">Fluctuations</div>
+<div data-bbox="164 99 834 134" data-label="Text">
+<p>Substituting this expression in (110.1), we obtain for the required probability distribution</p>
+</div>
+<div data-bbox="426 141 834 158" data-label="Equation-Block">
+<math display="block">w = Ae^{-\frac{1}{2}\beta_{ik}x_ix_k}. \quad (111.2)</math>
+</div>
+<div data-bbox="164 171 730 188" data-label="Text">
+<p>The constant <math>A</math> is determined from the normalisation condition</p>
+</div>
+<div data-bbox="406 198 592 221" data-label="Equation-Block">
+<math display="block">\int w \, dx_1 \dots dx_n = 1.</math>
+</div>
+<div data-bbox="164 236 834 291" data-label="Text">
+<p>Here, for the same reason as in § 110, the integration over each <math>x_i</math> can be taken from <math>-\infty</math> to <math>\infty</math>. To calculate this integral we proceed as follows. The linear transformation</p>
+</div>
+<div data-bbox="450 296 834 314" data-label="Equation-Block">
+<math display="block">x_i = a_{ik}x'_k \quad (111.3)</math>
+</div>
+<div data-bbox="162 332 833 370" data-label="Text">
+<p>of <math>x_1, x_2, \dots, x_n</math> converts the quadratic form <math>\beta_{ik}x_ix_k</math> into a sum of squares <math>x'_ix'_i</math>. In order that</p>
+</div>
+<div data-bbox="386 374 607 393" data-label="Equation-Block">
+<math display="block">\beta_{ik}x_ix_k = x'_ix'_i \equiv x'_ix'_k\delta_{ik}</math>
+</div>
+<div data-bbox="162 411 833 429" data-label="Text">
+<p>should be valid, the transformation coefficients must satisfy the relations</p>
+</div>
+<div data-bbox="422 440 833 458" data-label="Equation-Block">
+<math display="block">\beta_{ik}a_{il}a_{km} = \delta_{lm}. \quad (111.4)</math>
+</div>
+<div data-bbox="161 476 833 532" data-label="Text">
+<p>The determinant of the matrix of quantities on the left of this equation is the product of the determinant <math>\beta = |\beta_{ik}|</math> and two determinants <math>a = |a_{ik}|</math>. The determinant <math>|\delta_{ik}| = 1</math>. The above relation therefore shows that</p>
+</div>
+<div data-bbox="461 542 831 560" data-label="Equation-Block">
+<math display="block">\beta a^2 = 1. \quad (111.5)</math>
+</div>
+<div data-bbox="160 577 832 652" data-label="Text">
+<p>The Jacobian of the linear transformation from the variables <math>x_i</math> to the <math>x'_i</math> is a constant, the determinant <math>a</math>. After the transformation, therefore, the normalisation integral separates into a product of <math>n</math> identical integrals and, using (111.5), we find</p>
+</div>
+<div data-bbox="279 666 711 719" data-label="Equation-Block">
+<math display="block">Aa \left[ \int_{-\infty}^{\infty} \exp \left( -\frac{1}{2} x'^2 \right) dx' \right]^n = \frac{A}{\sqrt{\beta}} (2\pi)^{n/2} = 1.</math>
+</div>
+<div data-bbox="159 738 830 773" data-label="Text">
+<p>Thus we obtain finally the Gaussian distribution for more than one variable in the form</p>
+</div>
+<div data-bbox="349 780 830 817" data-label="Equation-Block">
+<math display="block">w = \frac{\sqrt{\beta}}{(2\pi)^{n/2}} \exp \left( -\frac{1}{2} \beta_{ik}x_ix_k \right). \quad (111.6)</math>
+</div>
+<div data-bbox="178 830 423 848" data-label="Text">
+<p>Let us define the quantities</p>
+</div>
+<div data-bbox="386 859 829 878" data-label="Equation-Block">
+<math display="block">X_i = -\partial S / \partial x_i = \beta_{ik}x_k, \quad (111.7)</math>
+</div>

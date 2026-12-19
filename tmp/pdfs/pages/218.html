@@ -1,0 +1,54 @@
+<div data-bbox="165 72 208 89" data-label="Page-Header">§ 66</div>
+<div data-bbox="367 72 637 90" data-label="Page-Header">Debye's Interpolation Formula</div>
+<div data-bbox="799 72 837 88" data-label="Page-Header">199</div>
+<div data-bbox="165 100 838 230" data-label="Text">
+<p>At high temperatures it is important that all the <math>3Nv</math> vibrations are excited. To construct the required interpolation formula, therefore, it is reasonable to start from a model in which the law (64.4) (which in reality is valid only at low frequencies) governs the frequency distribution over the whole vibration spectrum, the spectrum beginning at <math>\omega = 0</math> and terminating at some finite frequency <math>\omega_m</math> determined by the condition that the total number of vibrations is equal to the correct value <math>3Nv</math>:</p>
+</div>
+<div data-bbox="353 245 647 299" data-label="Equation-Block">
+<math display="block">\frac{3V}{2\pi^2\bar{u}^3} \int_0^{\infty} \omega^2 d\omega = \frac{V\omega_m^3}{2\pi^2\bar{u}^3} = 3Nv,</math>
+</div>
+<div data-bbox="165 308 235 323" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="406 323 837 342" data-label="Equation-Block">
+<math display="block">\omega_m = \bar{u}(6\pi^2Nv/V)^{1/3}. \quad (66.1)</math>
+</div>
+<div data-bbox="165 356 785 375" data-label="Text">
+<p>Thus the frequency distribution in this model is given by the formula</p>
+</div>
+<div data-bbox="388 390 837 408" data-label="Equation-Block">
+<math display="block">9Nv\omega^2 d\omega/\omega_m^3 \quad (\omega \ll \omega_m) \quad (66.2)</math>
+</div>
+<div data-bbox="165 427 837 464" data-label="Text">
+<p>for the number of vibrations with frequencies in the interval <math>d\omega</math> (here <math>\bar{u}</math> has been expressed in terms of <math>\omega_m</math>).</p>
+</div>
+<div data-bbox="185 465 737 482" data-label="Text">
+<p>Changing from the sum in (64.1) to an integral, we now have</p>
+</div>
+<div data-bbox="317 497 708 550" data-label="Equation-Block">
+<math display="block">F = N\epsilon_0 + T \cdot \frac{9Nv}{\omega_m^3} \int_0^{\infty} \omega^2 \log(1 - e^{-\hbar\omega/T}) d\omega.</math>
+</div>
+<div data-bbox="165 567 837 604" data-label="Text">
+<p>The <i>Debye temperature</i> or <i>characteristic temperature</i> <math>\Theta</math> of the body is defined by</p>
+</div>
+<div data-bbox="457 605 837 624" data-label="Equation-Block">
+<math display="block">\Theta = \hbar\omega_m \quad (66.3)</math>
+</div>
+<div data-bbox="165 643 734 661" data-label="Text">
+<p>(and is, of course, dependent on the density of the body). Then</p>
+</div>
+<div data-bbox="300 675 837 715" data-label="Equation-Block">
+<math display="block">F = N\epsilon_0 + 9NvT(T/\Theta)^3 \int_0^{\Theta/T} z^2 \log(1 - e^{-z}) dz. \quad (66.4)</math>
+</div>
+<div data-bbox="165 733 603 751" data-label="Text">
+<p>Integrating by parts and using the <i>Debye function</i></p>
+</div>
+<div data-bbox="403 765 837 817" data-label="Equation-Block">
+<math display="block">D(x) = \frac{3}{x^3} \int_0^x \frac{z^3 dz}{e^x - 1}, \quad (66.5)</math>
+</div>
+<div data-bbox="165 835 438 852" data-label="Text">
+<p>we can rewrite this formula as</p>
+</div>
+<div data-bbox="309 863 837 882" data-label="Equation-Block">
+<math display="block">F = N\epsilon_0 + NvT[3 \log(1 - e^{-\Theta/T}) - D(\Theta/T)]. \quad (66.6)</math>
+</div>

@@ -1,0 +1,48 @@
+<div data-bbox="163 72 200 88" data-label="Page-Header">230</div>
+<div data-bbox="427 72 570 88" data-label="Page-Header">Non-ideal Gases</div>
+<div data-bbox="449 107 552 121" data-label="Section-Header">PROBLEMS</div>
+<div data-bbox="163 130 834 163" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine <math>B(T)</math> for a gas whose particles repel one another according to <math>U_{12} = \alpha/r^n</math> (<math>n &gt; 3</math>).</p>
+</div>
+<div data-bbox="163 170 836 217" data-label="Text">
+<p><b>SOLUTION.</b> In (74.5) we put <math>dV = 4\pi r^2 dr</math> and integrate by parts with respect to <math>r</math> from 0 to <math>\infty</math>; the substitution <math>\alpha/Tr^n = x</math> then reduces the integral to a gamma function:</p>
+</div>
+<div data-bbox="371 217 630 253" data-label="Equation-Block">
+<math display="block">B(T) = \frac{2\pi}{3} \left( \frac{\alpha}{T} \right)^{3/n} \Gamma\left(1 - \frac{3}{n}\right).</math>
+</div>
+<div data-bbox="163 260 836 323" data-label="Text">
+<p><b>PROBLEM 2.</b> The <i>fugacity</i> of a gas is the pressure <math>P^*</math> which it would have for given values of the temperature and chemical potential if so rarefied that it could be regarded as an ideal gas. Determine the fugacity of a gas with the thermodynamic potential (74.7).</p>
+</div>
+<div data-bbox="185 328 773 346" data-label="Text">
+<p><b>SOLUTION.</b> The chemical potential of the gas is (with <math>\mu_{id}</math> given by (42.6))</p>
+</div>
+<div data-bbox="351 351 651 367" data-label="Equation-Block">
+<math display="block">\mu = \mu_{id} + BP = T \log P + \chi(T) + BP.</math>
+</div>
+<div data-bbox="163 371 836 404" data-label="Text">
+<p>Equating this to <math>T \log P^* + \chi(T)</math> by the definition of the fugacity, we have to the same accuracy as that of (74.7)</p>
+</div>
+<div data-bbox="344 410 657 446" data-label="Equation-Block">
+<math display="block">P^* = P \left( 1 + \frac{BP}{T} \right) = \frac{NT}{V} \left( 1 + \frac{2NB}{V} \right).</math>
+</div>
+<div data-bbox="163 485 517 503" data-label="Section-Header">
+<h3>§ 75. Expansion in powers of the density</h3>
+</div>
+<div data-bbox="163 513 836 549" data-label="Text">
+<p>The equation of state (74.6) derived in § 74 consists essentially of the first two terms in an expansion of the pressure in powers of <math>1/V</math>:</p>
+</div>
+<div data-bbox="325 556 836 592" data-label="Equation-Block">
+<math display="block">P = \frac{NT}{V} \left( 1 + \frac{NB(T)}{V} + \frac{N^2C(T)}{V^2} + \dots \right). \quad (75.1)</math>
+</div>
+<div data-bbox="163 603 836 677" data-label="Text">
+<p>The first term in the expansion corresponds to an ideal gas. The second term is obtaining by taking into account the interaction between pairs of molecules, and the subsequent terms must involve the interactions between groups of three, four, etc., molecules.<sup>†</sup></p>
+</div>
+<div data-bbox="163 677 836 769" data-label="Text">
+<p>The coefficients <math>B</math>, <math>C</math>, <math>\dots</math> in the expansion (75.1) are called the second, third, etc., <i>virial coefficients</i>. To determine these quantities, it is convenient to begin by calculating the potential <math>\Omega</math>, not the free energy. Let us again consider a monatomic gas, and start from the general formula (35.5), which for a gas consisting of identical particles becomes</p>
+</div>
+<div data-bbox="322 774 836 812" data-label="Equation-Block">
+<math display="block">e^{-\Omega/T} = \sum_{N=0}^{\infty} \frac{1}{N!} e^{\mu N/T} \int e^{-E_N(p, q)/T} d\Gamma_N. \quad (75.2)</math>
+</div>
+<div data-bbox="163 829 837 877" data-label="Footnote">
+<p><sup>†</sup> The dimensionless small parameter with respect to which the expansion is made is actually the ratio <math>Nv_0/V</math> of the "volume" <math>v_0</math> of one molecule to the gas volume per molecule <math>V/N</math>.</p>
+</div>

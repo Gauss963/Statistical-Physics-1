@@ -1,0 +1,39 @@
+<div data-bbox="162 72 206 89" data-label="Page-Header">§ 80</div>
+<div data-bbox="270 72 727 90" data-label="Page-Header">Thermodynamic Quantities for a Degenerate Plasma</div>
+<div data-bbox="794 72 833 89" data-label="Page-Header">247</div>
+<div data-bbox="164 101 237 117" data-label="Text">
+<p>integral</p>
+</div>
+<div data-bbox="261 121 833 160" data-label="Equation-Block">
+<math display="block">\mathcal{U} = \frac{1}{2} \iint \hat{\psi}^+(\mathbf{r}_1) \hat{\psi}^+(\mathbf{r}_2) \frac{e}{|\mathbf{r}_1 - \mathbf{r}_2|} \hat{\psi}(\mathbf{r}_2) \hat{\psi}(\mathbf{r}_1) dV_1 dV_2. \quad (80.6)</math>
+</div>
+<div data-bbox="164 172 835 301" data-label="Text">
+<p>The required averaging of this operator is done in two stages: first an averaging for a specified quantum state of the system and then an averaging over the equilibrium statistical distribution among the various quantum states. In a slightly non-ideal plasma, <math>\mathcal{U}</math> acts as a small perturbation. We shall calculate the mean value of this quantity in the first approximation of perturbation theory, i.e. with respect to the states of a system of non-interacting particles (an ideal gas).</p>
+</div>
+<div data-bbox="164 302 835 376" data-label="Text">
+<p>The quantum averaging amounts to taking the appropriate diagonal matrix element. After substitution of the <math>\psi</math>-operators (80.5), the operator (80.6) is a sum of terms containing various products of four creation and annihilation operators:</p>
+</div>
+<div data-bbox="312 385 836 407" data-label="Equation-Block">
+<math display="block">\mathcal{U} = \frac{1}{2} \Sigma \langle \mathbf{p}_1' \mathbf{p}_2' | U_{12} | \mathbf{p}_1 \mathbf{p}_2 \rangle \hat{a}_{\mathbf{p}_1' \sigma_1}^\dagger \hat{a}_{\mathbf{p}_2' \sigma_2}^\dagger \hat{a}_{\mathbf{p}_1 \sigma_1} \hat{a}_{\mathbf{p}_2 \sigma_2}, \quad (80.7)</math>
+</div>
+<div data-bbox="164 417 837 526" data-label="Text">
+<p>where the summation is taken over all momenta and spin components, and the <math>\langle \mathbf{p}_1' \mathbf{p}_2' | U_{12} | \mathbf{p}_1 \mathbf{p}_2 \rangle</math> are the matrix elements of the interaction energy of two electrons, <math>U_{12} = e^2 / |\mathbf{r}_1 - \mathbf{r}_2|</math>; since the Coulomb interaction is independent of the spins, these matrix elements are taken for transitions without change of the electron spin component, i.e. can be calculated from the purely orbital functions</p>
+</div>
+<div data-bbox="425 527 578 562" data-label="Equation-Block">
+<math display="block">\psi_{\mathbf{p}} = \frac{1}{\sqrt{V}} e^{i\mathbf{p} \cdot \mathbf{r}/\hbar}.</math>
+</div>
+<div data-bbox="164 578 837 671" data-label="Text">
+<p>Of all the terms in the sum (80.7), the only ones that have non-zero diagonal matrix elements are those which contain two pairs of operators <math>\hat{a}_{\mathbf{p}_0}</math>, <math>\hat{a}_{\mathbf{p}_0}^\dagger</math> with the same suffixes, and the product <math>\hat{a}_{\mathbf{p}_0}^\dagger \hat{a}_{\mathbf{p}_0}</math> is replaced simply by the occupation number of the relevant quantum state of the electrons.<sup>†</sup> Putting <math>\mathbf{p}_1 = \mathbf{p}_1'</math>, <math>\mathbf{p}_2 = \mathbf{p}_2'</math>, we have the terms</p>
+</div>
+<div data-bbox="343 681 838 722" data-label="Equation-Block">
+<math display="block">\frac{e^2}{2V^2} \sum_{\mathbf{p}_1 \neq \mathbf{p}_2} \sum_{\sigma_1, \sigma_2} n_{\mathbf{p}_1 \sigma_1} n_{\mathbf{p}_2 \sigma_2} \int \frac{dV_1 dV_2}{|\mathbf{r}_1 - \mathbf{r}_2|}, \quad (80.8)</math>
+</div>
+<div data-bbox="164 732 594 752" data-label="Text">
+<p>and putting <math>\mathbf{p}_1' = \mathbf{p}_2</math>, <math>\mathbf{p}_2' = \mathbf{p}_1</math>, <math>\sigma_1 = \sigma_2</math>, the terms</p>
+</div>
+<div data-bbox="287 762 838 801" data-label="Equation-Block">
+<math display="block">-\frac{e^2}{2V^2} \sum_{\mathbf{p}_1 \neq \mathbf{p}_2} \sum_{\sigma} n_{\mathbf{p}_1 \sigma} n_{\mathbf{p}_2 \sigma} \int e^{i(\mathbf{p}_1 - \mathbf{p}_2) \cdot (\mathbf{r}_1 - \mathbf{r}_2)/\hbar} \frac{dV_1 dV_2}{|\mathbf{r}_1 - \mathbf{r}_2|}; \quad (80.9)</math>
+</div>
+<div data-bbox="164 817 839 880" data-label="Footnote">
+<p><sup>†</sup> The number of terms containing products of four operators with the same suffixes is infinitesimal compared with the number having two pairs of like suffixes, and they may therefore be omitted (the contribution of such terms to <math>\Omega</math> would contain an extra factor <math>1/V</math>).</p>
+</div>

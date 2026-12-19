@@ -1,0 +1,66 @@
+<div data-bbox="162 71 838 90" data-label="Page-Header">
+<p>§ 111 <i>The Gaussian Distribution for More than One Variable</i> <span style="float: right;">337</span></p>
+</div>
+<div data-bbox="165 99 838 138" data-label="Text">
+<p>which we refer to as <i>thermodynamically conjugate</i> to the <math>x_i</math>;<sup>†</sup> and let us determine the mean values of the products <math>x_i X_k</math>:</p>
+</div>
+<div data-bbox="216 148 784 188" data-label="Equation-Block">
+<math display="block">\langle x_i X_k \rangle = \frac{\sqrt{\beta}}{(2\pi)^{n/2}} \int \dots \int x_i \beta_{ki} x_i \exp \left( -\frac{1}{2} \beta_{ik} x_i x_k \right) dx_1 \dots dx_n.</math>
+</div>
+<div data-bbox="165 200 838 256" data-label="Text">
+<p>To calculate the integral, let us assume for the moment that the mean values <math>\bar{x}_i</math> are not zero but <math>x_{i0}</math>, say. Then in (111.6) <math>x_i</math> must be replaced by <math>x_i - x_{i0}</math>, and the definition of the mean gives</p>
+</div>
+<div data-bbox="163 266 837 306" data-label="Equation-Block">
+<math display="block">\bar{x}_i = \frac{\sqrt{\beta}}{(2\pi)^{n/2}} \int \dots \int x_i \exp \left[ -\frac{1}{2} \beta_{ik} (x_i - x_{i0}) (x_k - x_{k0}) \right] dx_1 \dots dx_n = x_{i0}.</math>
+</div>
+<div data-bbox="165 317 838 372" data-label="Text">
+<p>Differentiating this equation with respect to <math>x_{k0}</math> and then again putting all the <math>x_{i0}</math> equal to zero, we have <math>\delta_{ik}</math> on the right and the required integral on the left.</p>
+</div>
+<div data-bbox="186 375 304 390" data-label="Text">
+<p>Thus we find</p>
+</div>
+<div data-bbox="438 392 838 409" data-label="Equation-Block">
+<math display="block">\langle x_i X_k \rangle = \delta_{ik}. \quad (111.8)</math>
+</div>
+<div data-bbox="165 420 598 439" data-label="Text">
+<p>Substituting (111.7) gives <math>\beta_{ki} \langle x_i x_i \rangle = \delta_{ik}</math>, whence</p>
+</div>
+<div data-bbox="436 449 838 468" data-label="Equation-Block">
+<math display="block">\langle x_i x_k \rangle = \beta^{-1}_{ik}, \quad (111.9)</math>
+</div>
+<div data-bbox="165 478 639 500" data-label="Text">
+<p>where <math>\beta^{-1}_{ik}</math> is an element of the matrix inverse to <math>\beta_{ik}</math>.</p>
+</div>
+<div data-bbox="186 499 769 517" data-label="Text">
+<p>Lastly, let us determine <math>\langle X_i X_k \rangle</math>. According to (111.7) and (111.8),</p>
+</div>
+<div data-bbox="375 527 627 545" data-label="Equation-Block">
+<math display="block">\langle X_i X_k \rangle = \beta_{ii} \langle x_i X_k \rangle = \beta_{ii} \delta_{ik},</math>
+</div>
+<div data-bbox="165 546 198 561" data-label="Text">
+<p>i.e.</p>
+</div>
+<div data-bbox="437 561 838 579" data-label="Equation-Block">
+<math display="block">\langle X_i X_k \rangle = \beta_{ik}. \quad (111.10)</math>
+</div>
+<div data-bbox="165 591 838 665" data-label="Text">
+<p>It is easy to determine also the mean square fluctuation of any function <math>\phi(x_1, \dots, x_n)</math>. Since the deviations from the mean values are small, <math>\Delta\phi = (\partial\phi/\partial x_i) \Delta x_i</math>, where the <math>\partial\phi/\partial x_i</math> denote the values of the derivatives for <math>x_1 = \dots = x_n = 0</math>. Hence</p>
+</div>
+<div data-bbox="301 670 838 705" data-label="Equation-Block">
+<math display="block">\langle (\Delta\phi)^2 \rangle = \frac{\partial\phi}{\partial x_i} \frac{\partial\phi}{\partial x_i} \langle x_i x_k \rangle = \frac{\partial\phi}{\partial x_i} \frac{\partial\phi}{\partial x_k} \beta^{-1}_{ik}. \quad (111.11)</math>
+</div>
+<div data-bbox="165 721 838 758" data-label="Text">
+<p>If the fluctuations of any two of the <math>x_i</math> (<math>x_1</math> and <math>x_2</math>, say) are statistically independent, the mean value <math>\langle x_1 x_2 \rangle</math> is equal to the product of the mean</p>
+</div>
+<div data-bbox="165 774 838 808" data-label="Footnote">
+<p><sup>†</sup> Note that, with the linear relation (111.7), the conjugacy is reciprocal: if the same entropy is expressed in terms of the quantities <math>X_i</math>, then</p>
+</div>
+<div data-bbox="436 817 838 835" data-label="Equation-Block">
+<math display="block">x_i = -\partial S / \partial X_i, \quad (111.7a)</math>
+</div>
+<div data-bbox="165 834 328 851" data-label="Text">
+<p>since, from (111.7),</p>
+</div>
+<div data-bbox="271 859 734 878" data-label="Equation-Block">
+<math display="block">dS = -X_k dx_k = -\beta_{ki} x_i dx_k = -x_i d(\beta_{ik} x_k) = -x_i dX_i.</math>
+</div>

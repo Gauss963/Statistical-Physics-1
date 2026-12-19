@@ -1,0 +1,48 @@
+<div data-bbox="165 71 216 89" data-label="Page-Header">§ 451</div>
+<div data-bbox="385 71 620 89" data-label="Page-Header"><i>A Two-dimensional Lattice</i></div>
+<div data-bbox="798 71 837 89" data-label="Page-Header">505</div>
+<div data-bbox="167 100 567 118" data-label="Text">
+<p>or, changing from summation to integration,</p>
+</div>
+<div data-bbox="182 122 837 215" data-label="Equation-Block">
+<math display="block">\Phi = -NT \log 2 + NT \log (1 - x^2) - \frac{NT}{2(2\pi)^2} \int_0^{2\pi} \int_0^{2\pi} \log [(1 + x^2)^2 - 2x(1 - x^2)(\cos \omega_1 + \cos \omega_2)] d\omega_1 d\omega_2 \quad (151.12)</math>
+</div>
+<div data-bbox="167 218 496 237" data-label="Text">
+<p>(remembering that <math>x = \tanh(J/T)</math>).</p>
+</div>
+<div data-bbox="167 236 836 366" data-label="Text">
+<p>Let us now examine this expression. The function <math>\Phi(T)</math> has a singularity at the value of <math>x</math> for which the argument of the logarithm in the integrand can vanish. As a function of <math>\omega_1</math> and <math>\omega_2</math>, this argument is a minimum for <math>\cos \omega_1 = \cos \omega_2 = 1</math>, when it equals <math>(1 + x^2)^2 - 4x(1 - x^2) = (x^2 + 2x - 1)^2</math>. This expression has a minimum value of zero for only one (positive) value of <math>x</math>, <math>x_c = \sqrt{2-1}</math>; the corresponding temperature <math>T_c</math> (<math>\tanh(J/T_c) = x_c</math>) is the phase transition point.</p>
+</div>
+<div data-bbox="167 366 837 477" data-label="Text">
+<p>The expansion of <math>\Phi(t)</math> in powers of <math>t = T - T_c</math> near the transition point includes a singular term as well as the regular part. Here we are interested only in the singular term, the regular part being simply replaced by its value at <math>t = 0</math>. To find the form of the singular term, we expand the argument of the logarithm in (151.12) in powers of <math>\omega_1</math>, <math>\omega_2</math> and <math>t</math> about the minimum; the integral then becomes</p>
+</div>
+<div data-bbox="334 482 665 521" data-label="Equation-Block">
+<math display="block">\int_0^{2\pi} \int_0^{2\pi} \log [c_1 t^2 + c_2(\omega_1^2 + \omega_2^2)] d\omega_1 d\omega_2,</math>
+</div>
+<div data-bbox="167 527 836 564" data-label="Text">
+<p>where <math>c_1</math> and <math>c_2</math> are constants. Carrying out the integration, we find that the thermodynamic potential near the transition point has the form</p>
+</div>
+<div data-bbox="356 567 836 588" data-label="Equation-Block">
+<math display="block">\Phi \cong a + \frac{1}{2}b(T - T_c)^2 \log |T - T_c|, \quad (151.13)</math>
+</div>
+<div data-bbox="167 592 836 647" data-label="Text">
+<p>where <math>a</math> and <math>b</math> are further constants (with <math>b &gt; 0</math>). The potential itself is continuous at the transition point, but the specific heat becomes infinite in accordance with the formula</p>
+</div>
+<div data-bbox="414 652 836 671" data-label="Equation-Block">
+<math display="block">C \cong -bT_c \log |T - T_c|, \quad (151.14)</math>
+</div>
+<div data-bbox="167 677 591 695" data-label="Text">
+<p>which is symmetrical about the transition point.</p>
+</div>
+<div data-bbox="167 695 836 788" data-label="Text">
+<p>In this model, the order parameter is represented by the mean dipole moment at the lattice point (the spontaneous polarisation of the lattice), which is non-zero below the transition point and zero above it. The temperature dependence of this quantity can also be ascertained; near the transition point, the order parameter tends to zero according to</p>
+</div>
+<div data-bbox="386 791 836 811" data-label="Equation-Block">
+<math display="block">\eta = \text{constant} \times (T_c - T)^{1/8} \quad (151.15)</math>
+</div>
+<div data-bbox="167 811 353 831" data-label="Text">
+<p>(L. Onsager, 1947).<sup>†</sup></p>
+</div>
+<div data-bbox="167 845 834 878" data-label="Footnote">
+<p><sup>†</sup> A comparatively simple method of solving this problem is given by N. V. Vdovichenko, <i>Soviet Physics JETP</i> <b>21</b>, 350, 1965.</p>
+</div>

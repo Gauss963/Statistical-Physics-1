@@ -1,0 +1,38 @@
+<div data-bbox="164 71 200 87" data-label="Page-Header">266</div>
+<div data-bbox="454 71 540 87" data-label="Page-Header">Solutions</div>
+<div data-bbox="164 99 832 134" data-label="Text">
+<p>us first take the case of a solution with only one solute; the generalisation to a solution with more than one solute is immediate.</p>
+</div>
+<div data-bbox="164 136 832 191" data-label="Text">
+<p>Let <math>N</math> be the number of solvent molecules in the solution, and <math>n</math> the number of solute molecules. The ratio <math>c = n/N</math> is the <i>concentration</i> of the solution, and from the above hypothesis <math>c \ll 1</math>.</p>
+</div>
+<div data-bbox="164 192 833 488" data-label="Text">
+<p>Let us derive an expression for the thermodynamic potential of the solution. Let <math>\Phi_0(P, T, N)</math> be the thermodynamic potential of the pure solvent (containing no solute). According to the formula <math>\Phi = N\mu</math> (which is valid for pure substances) it can be written <math>\Phi_0 = N\mu_0(P, T)</math>, where <math>\mu_0(P, T)</math> is the chemical potential of the pure solvent. Let <math>\alpha = \alpha(P, T, N)</math> denote the small change which would occur in the thermodynamic potential if one molecule of solute were added to the solvent. Since the solution is assumed weak, the solute molecules in it are comparatively far apart, and their interaction is therefore weak. Neglecting this interaction, we can then say that the change in the thermodynamic potential when <math>n</math> molecules are added to the solvent is <math>n\alpha</math>. But the expression <math>\Phi_0 + n\alpha</math> thus obtained fails to take account of the fact that all the molecules of the solute are identical. This is the expression which would be obtained from formula (31.5) if all the solute particles were regarded as different in calculating the partition function. As we know (cf. 31.7), the partition function thus calculated must in fact be divided by <math>n!</math>.<sup>†</sup></p>
+</div>
+<div data-bbox="162 489 832 525" data-label="Text">
+<p>This leads to an additional term <math>T \log n!</math> in the free energy, and therefore in the potential <math>\Phi</math>. Thus</p>
+</div>
+<div data-bbox="314 534 681 552" data-label="Equation-Block">
+<math display="block">\Phi = N\mu_0(P, T) + n\alpha(P, T, N) + T \log n!.</math>
+</div>
+<div data-bbox="162 563 830 600" data-label="Text">
+<p>Next, since <math>n</math> is itself a very large number, though small in comparison with <math>N</math>, we can write <math>\log n! = n \log (n/e)</math> in the last term. Then</p>
+</div>
+<div data-bbox="358 611 618 651" data-label="Equation-Block">
+<math display="block">\begin{aligned} \Phi &amp;= N\mu_0 + n[\alpha + T \log (n/e)] \\ &amp;= N\mu_0 + nT \log [(n/e)e^{\alpha/T}]. \end{aligned}</math>
+</div>
+<div data-bbox="162 663 832 734" data-label="Text">
+<p>We now take into consideration the fact that <math>\Phi</math> must be a homogeneous function of the first order in <math>n</math> and <math>N</math>. For this to be so it is clearly necessary that <math>e^{\alpha/T}</math> in the argument of the logarithm should be of the form <math>f(P, T)/N</math>. Thus</p>
+</div>
+<div data-bbox="337 735 653 753" data-label="Equation-Block">
+<math display="block">\Phi = N\mu_0 + nT \log [(n/eN)f(P, T)].</math>
+</div>
+<div data-bbox="162 764 832 800" data-label="Text">
+<p>Defining a new function <math>\psi(P, T) = T \log f(P, T)</math>, we finally have for the thermodynamic potential of the solution the expression</p>
+</div>
+<div data-bbox="295 811 830 830" data-label="Equation-Block">
+<math display="block">\Phi = N\mu_0(P, T) + nT \log (n/eN) + n\psi(P, T). \quad (87.1)</math>
+</div>
+<div data-bbox="162 845 829 877" data-label="Footnote">
+<p><sup>†</sup> Here we neglect quantum effects, which is always permissible for a <b>weak</b> solution, as it is for a sufficiently rarefied gas.</p>
+</div>

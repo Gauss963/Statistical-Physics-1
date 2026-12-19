@@ -1,0 +1,45 @@
+<div data-bbox="167 70 220 87" data-label="Page-Header">§ 138</div>
+<div data-bbox="270 70 744 89" data-label="Page-Header">The Correlation Function in Two-dimensional Systems</div>
+<div data-bbox="799 72 837 88" data-label="Page-Header">437</div>
+<div data-bbox="167 98 837 154" data-label="Text">
+<p>in (138.1) and the result is averaged, the terms containing the products <math>\varrho_b \varrho_b'</math> with <math>b' \neq -b</math> disappear, as will be shown below. The product with <math>b' = -b</math> gives a contribution to (138.1)</p>
+</div>
+<div data-bbox="309 162 837 182" data-label="Equation-Block">
+<math display="block">|\varrho_b|^2 \exp [ib \cdot (r_1 - r_2)] \langle \exp [-ib \cdot (u_1 - u_2)] \rangle; \quad (138.3)</math>
+</div>
+<div data-bbox="167 192 554 210" data-label="Text">
+<p>for brevity, we write <math>u(r_1) = u_1</math>, <math>u(r_2) = u_2</math>.</p>
+</div>
+<div data-bbox="167 211 837 321" data-label="Text">
+<p>The probability distribution for the fluctuations of the displacement vector is given by formula (137.2), in which <math>\Delta F_t</math> is a quadratic functional of <math>u(r)</math>. If the values of <math>u(r)</math> for different (discrete) points in space are regarded as different fluctuating quantities <math>x_a</math> (<math>a = 1, 2, \dots</math>), this means that the probability distribution for them is Gaussian. We can then use in the averaging in (138.3) the formula</p>
+</div>
+<div data-bbox="349 328 647 349" data-label="Equation-Block">
+<math display="block">\langle \exp (\alpha_a x_a) \rangle = \exp \left( \frac{1}{2} \alpha_a \alpha_b \langle x_a x_b \rangle \right)</math>
+</div>
+<div data-bbox="167 360 442 378" data-label="Text">
+<p>(see § 111, Problem), obtaining</p>
+</div>
+<div data-bbox="320 388 834 408" data-label="Equation-Block">
+<math display="block">\langle \exp [-ib \cdot (u_1 - u_2)] \rangle = \exp \left( -\frac{1}{2} b_1 b_2 \chi_{ii} \right), \quad (138.4)</math>
+</div>
+<div data-bbox="167 407 222 422" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="350 423 644 463" data-label="Equation-Block">
+<math display="block">\begin{aligned} \chi_{ii}(r) &amp;= \langle (u_{i1} - u_{i2}) (u_{i1} - u_{i2}) \rangle \\ &amp;= 2 \langle u_i u_i \rangle - \langle u_{i1} u_{i2} \rangle - \langle u_{i2} u_{i1} \rangle \end{aligned}</math>
+</div>
+<div data-bbox="167 475 837 529" data-label="Text">
+<p>(<math>r = r_1 - r_2</math>). It remains to substitute <math>u_1</math> and <math>u_2</math> as the expansions (137.1). Noting that the mean values <math>\langle u_{ik} u_{kr} \rangle</math> are zero when <math>k' \neq -k</math>, and are given by (137.11) when <math>k' = -k</math>, we find</p>
+</div>
+<div data-bbox="310 537 837 577" data-label="Equation-Block">
+<math display="block">\chi_{ii}(r) = T \int \frac{A_{ii}(u)}{k^2} \cdot 2(1 - \cos k \cdot r) \frac{dk_x dk_y}{(2\pi)^2}. \quad (138.5)</math>
+</div>
+<div data-bbox="167 589 837 736" data-label="Text">
+<p>The integral converges for small <math>k</math>, since the factor <math>1 - \cos k \cdot r \propto k^2</math> when <math>k \rightarrow 0</math>.<sup>†</sup> For large <math>k</math>, the integral diverges logarithmically. This divergence is actually due only to the fact that the approximations used are invalid for large <math>k</math>: when <math>k \gtrsim k_{\max}</math>, <math>\hbar c k_{\max} \sim T</math> (where <math>c</math> is the velocity of sound; see § 110), the fluctuations cease to be classical. (At low temperatures this condition is violated sooner than <math>k \ll 1/a</math>, where <math>a</math> is the lattice constant.) Noting also that for large <math>k</math> the term containing the rapidly oscillating factor <math>\cos k \cdot r</math> in the integrand may be omitted, we find</p>
+</div>
+<div data-bbox="392 749 837 780" data-label="Equation-Block">
+<math display="block">\chi_{ii}(r) = \frac{T}{\pi} \overline{A_{ii}} \log k_{\max} r; \quad (138.6)</math>
+</div>
+<div data-bbox="167 800 835 877" data-label="Footnote">
+<p><sup>†</sup> If we look into the origin of this factor, we see that it arises from the fact that <math>b' = -b</math> in (138.3). It is easy to see that when <math>b' \neq -b</math> there will not be cancellation in the integrand and the integral will diverge. Since these integrals occur in the exponent (cf. (138.4)), their divergence means that the corresponding contributions to the correlation function are zero.</p>
+</div>

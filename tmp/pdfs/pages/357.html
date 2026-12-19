@@ -1,0 +1,53 @@
+<div data-bbox="167 72 203 88" data-label="Page-Header">338</div>
+<div data-bbox="444 72 554 88" data-label="Page-Header">Fluctuations</div>
+<div data-bbox="167 100 836 228" data-label="Text">
+<p>values <math>\overline{x_1}</math> and <math>\overline{x_2}</math>; since each of these is zero, so is <math>\langle x_1 x_2 \rangle</math>, and from (111.9) this implies that <math>\beta^{-1}_{12} = 0</math>. It is easy to see that for a Gaussian distribution the converse theorem is also valid: if <math>\langle x_1 x_2 \rangle = 0</math> (i.e. <math>\beta^{-1}_{12} = 0</math>), the fluctuations of <math>x_1</math> and <math>x_2</math> are statistically independent. For the probability distribution <math>w_{12}</math> of the quantities <math>x_1</math> and <math>x_2</math> is obtained by integrating the distribution (111.6) over all the other <math>x_i</math>; the result is an expression of the form</p>
+</div>
+<div data-bbox="280 227 722 248" data-label="Equation-Block">
+<math display="block">w_{12} = \text{constant} \times \exp \left\{ -\frac{1}{2} \beta'_{11} x_1^2 - \beta'_{12} x_1 x_2 - \frac{1}{2} \beta'_{22} x_2^2 \right\}</math>
+</div>
+<div data-bbox="167 257 837 369" data-label="Text">
+<p>(where the coefficients <math>\beta'_{ik}</math> are in general different from the corresponding <math>\beta_{ik}</math>). Applying formula (111.9) to this distribution, we find that <math>\langle x_1 x_2 \rangle = \beta'^{-1}_{12}</math>. If <math>\langle x_1 x_2 \rangle = 0</math>, then <math>\beta'^{-1}_{12} = 0</math>. But for a matrix of order two the vanishing of the inverse matrix element <math>\beta'^{-1}_{12}</math> implies that of the element <math>\beta'_{12}</math>.<sup>†</sup> Thus <math>w_{12}</math> separates into a product of two independent Gaussian distributions for the quantities <math>x_1</math> and <math>x_2</math>, which are therefore statistically independent.</p>
+</div>
+<div data-bbox="454 399 548 414" data-label="Section-Header">
+<h3>PROBLEM</h3>
+</div>
+<div data-bbox="167 422 836 454" data-label="Text">
+<p>Determine the mean value <math>\langle \exp(\alpha_i x_i) \rangle</math>, where the <math>\alpha_i</math> are constants and the <math>x_i</math> are fluctuating quantities subject to the Gaussian distribution (111.2).</p>
+</div>
+<div data-bbox="186 463 541 479" data-label="Text">
+<p>SOLUTION. We have to calculate the integral</p>
+</div>
+<div data-bbox="281 488 714 510" data-label="Equation-Block">
+<math display="block">\langle \exp(\alpha_i x_i) \rangle = A \int \exp(\alpha_i x_i - \frac{1}{2} \beta_{ik} x_i x_k) dx_1 \dots dx_n.</math>
+</div>
+<div data-bbox="167 519 740 535" data-label="Text">
+<p>By the transformation (111.3) the exponent in the integrand becomes</p>
+</div>
+<div data-bbox="305 544 695 586" data-label="Equation-Block">
+<math display="block">\begin{aligned} \alpha_i x_i - \frac{1}{2} \beta_{ik} x_i x_k &amp;= \alpha_i a_{ik} x'_k - \frac{1}{2} x'_k x'_k \\ &amp;= -\frac{1}{2} (x'_k - \alpha_i a_{ik})^2 + \frac{1}{2} \alpha_i a_{ik} \alpha_i a_{ik}, \end{aligned}</math>
+</div>
+<div data-bbox="167 596 413 612" data-label="Text">
+<p>and the integration then gives</p>
+</div>
+<div data-bbox="361 622 625 642" data-label="Equation-Block">
+<math display="block">\langle \exp(\alpha_i x_i) \rangle = \exp \left( \frac{1}{2} \alpha_i \alpha_i a_{ik} a_{ik} \right).</math>
+</div>
+<div data-bbox="167 650 836 683" data-label="Text">
+<p>According to (111.4), <math>a_{ik} = a^{-1}_{km} \beta^{-1}_{ml}</math> and so <math>a_{ik} a_{ik} = \beta^{-1}_{il}</math>. Thus, using (111.9), we have finally</p>
+</div>
+<div data-bbox="361 681 634 701" data-label="Equation-Block">
+<math display="block">\langle \exp(\alpha_i x_i) \rangle = \exp \left( \frac{1}{2} \alpha_i \alpha_k \langle x_i x_k \rangle \right).</math>
+</div>
+<div data-bbox="167 738 725 757" data-label="Section-Header">
+<h3>§ 112. Fluctuations of the fundamental thermodynamic quantities</h3>
+</div>
+<div data-bbox="167 767 837 822" data-label="Text">
+<p>Let us now calculate the mean square fluctuations of the fundamental thermodynamic quantities, pertaining to any small part of a body. This small part must still, of course, contain a sufficient number of particles. At very</p>
+</div>
+<div data-bbox="184 838 487 854" data-label="Footnote">
+<p><sup>†</sup> For a matrix of order two we have</p>
+</div>
+<div data-bbox="387 858 600 878" data-label="Equation-Block">
+<math display="block">\beta^{-1}_{12} = \beta_{12} / (\beta'_{12} - \beta_{11} \beta_{22}).</math>
+</div>

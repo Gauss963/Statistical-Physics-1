@@ -1,0 +1,48 @@
+<div data-bbox="163 70 215 87" data-label="Page-Header">§ 123</div>
+<div data-bbox="359 70 625 88" data-label="Page-Header">The Generalised Susceptibility</div>
+<div data-bbox="799 70 835 87" data-label="Page-Header">383</div>
+<div data-bbox="165 97 835 136" data-label="Text">
+<p>upper half-plane.<sup>†</sup> Hence we can say that Kramers and Kronig's formulae, like this property of <math>\alpha(\omega)</math>, are a direct consequence of the causality principle.</p>
+</div>
+<div data-bbox="187 136 837 154" data-label="Text">
+<p>Using the fact that <math>\alpha''(\xi)</math> is an odd function, we can rewrite (123.15) as</p>
+</div>
+<div data-bbox="299 162 697 216" data-label="Equation-Block">
+<math display="block">\alpha'(\omega) = \frac{1}{\pi} P \int_0^\infty \frac{\alpha''(\xi)}{\xi - \omega} d\xi + \frac{1}{\pi} P \int_0^\infty \frac{\alpha''(\xi)}{\xi + \omega} d\xi,</math>
+</div>
+<div data-bbox="167 219 191 234" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="299 237 837 290" data-label="Equation-Block">
+<math display="block">\alpha'(\omega) = \frac{2}{\pi} P \int_0^\infty \frac{\xi \alpha''(\xi)}{\xi^2 - \omega^2} d\xi. \quad (123.17)</math>
+</div>
+<div data-bbox="165 301 837 374" data-label="Text">
+<p>If the function <math>\alpha(\omega)</math> has a pole at the point <math>\omega = 0</math>, near which <math>\alpha = iA/\omega</math>, the semicircle avoiding this pole gives a further real term <math>-A/\omega</math>, which must be added to the left-hand side of equation (123.14). Thus formula (123.16) becomes</p>
+</div>
+<div data-bbox="341 378 835 430" data-label="Equation-Block">
+<math display="block">\alpha''(\omega) = -\frac{1}{\pi} P \int_{-\infty}^\infty \frac{\alpha'(\xi)}{\xi - \omega} d\xi + \frac{A}{\omega}, \quad (123.18)</math>
+</div>
+<div data-bbox="165 444 564 463" data-label="Text">
+<p>but (123.15) and (123.17) remain unchanged.</p>
+</div>
+<div data-bbox="165 463 835 518" data-label="Text">
+<p>We may also derive a formula which expresses the values of <math>\alpha(\omega)</math> on the positive imaginary axis in terms of the values of <math>\alpha''(\omega)</math> on the real axis. To do so, we consider the integral</p>
+</div>
+<div data-bbox="438 518 563 557" data-label="Equation-Block">
+<math display="block">\int \frac{\omega \alpha(\omega)}{\omega^2 + \omega_0^2} d\omega</math>
+</div>
+<div data-bbox="163 569 835 643" data-label="Text">
+<p>taken along a contour consisting of the real axis and an infinite semicircle in the upper half-plane (<math>\omega_0</math> being a real number). This integral can be expressed in terms of the residue of the integrand at the pole <math>\omega = i\omega_0</math>. The integral along the infinite semicircle is zero, and so we have</p>
+</div>
+<div data-bbox="377 651 620 705" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^\infty \frac{\omega \alpha(\omega)}{\omega^2 + \omega_0^2} d\omega = i\pi \alpha(i\omega_0).</math>
+</div>
+<div data-bbox="163 719 835 756" data-label="Text">
+<p>On the left-hand side the real part of the integral is zero, since the integrand is an odd function. Replacing <math>\omega</math> by <math>\xi</math> and <math>\omega_0</math> by <math>\omega</math>, we have finally</p>
+</div>
+<div data-bbox="382 764 835 816" data-label="Equation-Block">
+<math display="block">\alpha(i\omega) = \frac{2}{\pi} \int_0^\infty \frac{\xi \alpha''(\xi)}{\omega^2 + \xi^2} d\xi. \quad (123.19)</math>
+</div>
+<div data-bbox="163 829 834 878" data-label="Footnote">
+<p><sup>†</sup> The property <math>\alpha \rightarrow 0</math> as <math>\omega \rightarrow \infty</math> is not essential: if the limit <math>\alpha_\infty</math> were other than zero, we should simply take <math>\alpha - \alpha_\infty</math> in place of <math>\alpha</math>, with corresponding obvious changes in formulae (123.15), (123.16). See also § 126, Problem.</p>
+</div>

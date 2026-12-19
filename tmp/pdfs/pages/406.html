@@ -1,0 +1,51 @@
+<div data-bbox="160 72 213 90" data-label="Page-Header">§ 124</div>
+<div data-bbox="335 72 660 90" data-label="Page-Header">The Fluctuation-dissipation Theorem</div>
+<div data-bbox="798 72 836 89" data-label="Page-Header">387</div>
+<div data-bbox="163 101 836 119" data-label="Text">
+<p>or with the spectral densities of fluctuations, by the definition (122.4):</p>
+</div>
+<div data-bbox="383 124 611 164" data-label="Equation-Block">
+<math display="block">\begin{aligned}(x^2)_{\omega} &amp;= \alpha(\omega) \alpha(-\omega) (f^2)_{\omega} \\ &amp;= |\alpha(\omega)|^2 (f^2)_{\omega}.\end{aligned}</math>
+</div>
+<div data-bbox="163 170 836 206" data-label="Text">
+<p>The spectral density of the mean square of the random force is accordingly, from (124.9),</p>
+</div>
+<div data-bbox="375 206 837 241" data-label="Equation-Block">
+<math display="block">(f^2)_{\omega} = \frac{\hbar\alpha''(\omega)}{|\alpha(\omega)|^2} \coth \frac{\hbar\omega}{2T}. \quad (124.12)</math>
+</div>
+<div data-bbox="163 251 837 286" data-label="Text">
+<p>This treatment may offer certain advantages in particular applications of the theory.</p>
+</div>
+<div data-bbox="163 288 837 491" data-label="Text">
+<p>The derivation of the FDT is based on regarding the external interaction (124.5) as a small perturbation; this also ensures that the response of the system is linear (there is a linear relation between <math>\bar{x}</math> and the force <math>f</math>). It should be emphasised, however, that this does not imply any physical restrictions on the permissible values of the mean fluctuation of <math>x</math> itself. The smallness of the interaction can always be achieved by making sufficiently small the auxiliary quantity <math>f</math>, which does not appear in the final formulation of the FDT. Thus, for the class of physical quantities <math>x</math> under consideration, the properties of their fluctuations (in a system in thermodynamic equilibrium) are entirely determined by the response of the system to an infinitesimal external interaction.</p>
+</div>
+<div data-bbox="163 492 837 528" data-label="Text">
+<p>At temperatures <math>T \gg \hbar\omega</math> we have <math>\coth(\hbar\omega/2T) \approx 2T/\hbar\omega</math>, and formula (124.9) becomes</p>
+</div>
+<div data-bbox="398 528 837 546" data-label="Equation-Block">
+<math display="block">(x^2)_{\omega} = (2T/\omega) \alpha''(\omega). \quad (124.13)</math>
+</div>
+<div data-bbox="163 552 837 587" data-label="Text">
+<p>The constant <math>\hbar</math> no longer appears, in accordance with the fact that under these conditions the fluctuations are classical.</p>
+</div>
+<div data-bbox="163 589 838 644" data-label="Text">
+<p>If the inequality <math>T \gg \hbar\omega</math> is valid for all frequencies of importance (those for which <math>\alpha''(\omega)</math> is significantly different from zero), then we can take the classical limit in the integral formula (124.10) also:</p>
+</div>
+<div data-bbox="385 649 611 703" data-label="Equation-Block">
+<math display="block">\langle x^2 \rangle = \frac{2T}{\pi} \int_0^{\infty} \frac{\alpha''(\omega)}{\omega} d\omega.</math>
+</div>
+<div data-bbox="163 708 838 745" data-label="Text">
+<p>But from (123.17) this integral can be expressed in terms of the static value <math>\alpha'(0) = \alpha(0)</math>, and hence<sup>†</sup></p>
+</div>
+<div data-bbox="440 743 838 761" data-label="Equation-Block">
+<math display="block">\langle x^2 \rangle = T\alpha(0). \quad (124.14)</math>
+</div>
+<div data-bbox="163 765 840 814" data-label="Footnote">
+<p><sup>†</sup> This expression can also be derived directly from the Gibbs distribution in classical statistics. Let <math>x = x(q, p)</math> be a classical quantity. With a term <math>-xf</math> (<math>f</math> constant) in the energy of the system, the mean value of <math>x</math> is</p>
+</div>
+<div data-bbox="285 817 713 857" data-label="Equation-Block">
+<math display="block">\bar{x} = \int x(q, p) \exp \left\{ \frac{F - E(q, p) + x(q, p)f}{T} \right\} dq dp.</math>
+</div>
+<div data-bbox="163 861 839 880" data-label="Text">
+<p>By definition, <math>\alpha(0) = d\bar{x}/df</math> when <math>f \rightarrow 0</math>; differentiating the above expression, we</p>
+</div>

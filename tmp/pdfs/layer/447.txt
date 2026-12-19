@@ -1,0 +1,43 @@
+428 
+The Symmetry of Crystals 
+When the vector k has a general position in the reciprocal lattice, it has 
+no proper symmetry (its group contains only the unit element, i.e. the iden­
+tical transformation); all 3v values of a>a(k) are in general different. Degener­
+acy may occur if the proper symmetry of the wave vector is so high that its 
+group has irreducible representations with dimension/> 1. With reference 
+to the spatial symmetry only, this may take place either at isolated points 
+in the lattice or on entire straight lines (axes of symmetry) in it. The symmetry 
+under time reversal may also cause (twofold) degeneracy on entire planes 
+in k-space (F. Hund, 1936; C. Herring, 1937). According to the discussion in 
+§ 135, this degeneracy can occur on planes perpendicular to a second-order 
+screw axis; see the example of representations associated with the star 
+(135.2).f 
+In order to classify the normal vibrations of a specific crystal lattice, we 
+must first find the complete vibrational representation of the space group 
+given by all the vibrational coordinates (atomic displacement vectors) 
+together. This representation is reducible; by decomposing it into irreducible 
+parts, we find the degree of degeneracy of the frequencies and the symmetry 
+properties of the corresponding vibrations. It may happen that one represen­
+tation appears several times in the vibrational representation: this means 
+that there are several different frequencies with the same multiplicity corre­
+sponding to vibrations of the same symmetry. 
+This procedure is analogous to the method of classifying molecular vi­
+brations (Quantum Mechanics, § 100). There is an important difference, how­
+ever, in that the lattice vibrations are further characterised by the parameter 
+k, which takes a continuous series of values, and the classification must be 
+carried out for each value (or class of values) of the wave vector separately. 
+If k is specified, the star of the irreducible representation of the space group 
+is determined. It is therefore sufficient in practice to find the vibrational 
+small representation and decompose it into irreducible small representations, 
+i.e. irreducible representations of the symmetry group of the vector k. 
+The classification of the lattice vibrations in the limit as k -^ 0 is especially 
+simple. When k = 0, the irreducible small representations for all the space 
+groups (whether or not symmorphic) are the same as the irreducible rep­
+resentations of the point symmetry group of the lattice, namely its crystal 
+class. To find the vibrational representation (Dyib) we must consider only 
+* Besides degeneracies due to the lattice symmetry, there can also be degeneracy 
+for "accidental" values of k; the existence of such degeneracies could be theoreti­
+cally predicted only by actually solving the equations of motion of the atoms in a 
+specific lattice. For an analysis of possible cases, see C. Herring, Physical Review 
+52, 365, 1937 (reprinted in R.S. Knox and A. Gold, Symmetry in the Solid State, 
+Benjamin, New York, 1964). 

@@ -1,0 +1,48 @@
+376 
+Fluctuations 
+As an example of the use of the above formulae, let us consider fluctua­
+tions of a one-dimensional oscillator, i.e. a body which is at rest in the equi­
+librium position (Q = 0) but capable of executing small oscillations in some 
+macroscopic coordinate Q. Because of fluctuations, the coordinate Q will 
+in fact undergo deviations from the value Q = 0. The mean square of this 
+deviation is determined directly from the coefficient in the quasi-elastic force 
+which acts on the body during a deviation. 
+We write the potential energy of the oscillator in the form U = γ/ηω^β2, 
+where m is the "mass" (i.e. the coefficient of proportionality between the 
+generalised momentum P and the velocity ζ) : P = mQ)9 and ω0 the natural 
+frequency of the oscillator (in the absence of friction). Then the mean square 
+fluctuation is (cf. § 112, Problem 7) 
+(QP)=T\mo>%. 
+(122.22) 
+The spectral resolution of the fluctuations in the coordinate will be ob­
+tained for the general case where the oscillations are accompanied by friction. 
+The equations of motion of an oscillator with friction are 
+£ = P/m, 
+(122.23) 
+P = -mco*Q-yP/m9 
+(122.24) 
+where —γΡ/m = — γφ is the fractional force. As shown in § 121, if Q and 
+P are taken as xx and x2, the corresponding Xx and X2 are mcolQ/T and 
+P/mT. Equations (122.23) and (122.24) then represent the relations x{ = 
+-ΛΛ. SO that 
+yii = 0, 
+712 = -y2i = —7\ 
+γ22=γΤ. 
+In order to apply these equations to the fluctuations, we write (122.24) as 
+P = -mo>lQ-yP\m +y9 
+(122.25) 
+with the random force y on the right; equation (122.23), which is the defi­
+nition of the momentum, must be left unchanged. According to (122.21) 
+we have immediately the spectral density of the fluctuations of the random 
+force 
+(y% = 2y22 = 2γΤ. 
+(122.26) 
+Finally, in order to derive the required (Q\> we substitute P = mQ in 
+(122.25), obtaining 
+*"Q + ϊύ + rrm^Q = y. 
+(122.27) 
+Multiplying by ^'ω/ and integrating over time, we find 
+(-mo)a-toy + ma)8)ee = yn9 
+and hence finally 
+(β2)* = 2γΤ/[ηι%ω2-~ω®2+©V ]. 
+(122.28) 

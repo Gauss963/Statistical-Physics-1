@@ -1,0 +1,56 @@
+288 
+Solutions 
+Substituting the values of the derivatives of E with respect to V, S and n, we 
+can write these conditions as 
+I dP/dv 
+dP/ds 
+dT/dv 
+dT/ds 
+\Βμ'βν 
+B/i'/aS 
+I dP/dV 
+dP/dS 
+I dT/dV 
+dT/dS 
+These determinants are Jacobians: 
+dP/dn 
+dT/dn 
+8/I'/8II 
+0, 
+0, 
+dT/dS > 0. 
+Ί)(κ^Γ<0' (w^))„<0' Η , „ > α 
+(96·5) 
+The second and third conditions give the already known inequalities 
+(dP/dV)Tn 
+< 0 and Cv > 0. The first condition may be transformed as 
+follows: 
+8(Λ Γ, μ') 
+8(P, 7\ μ')/9(Λ Γ, π) 
+9(F, S, #i) 
+3(F, S, II)/8(P, Γ, n) 
+(8μ78κ)Λ τ 
+(a(K, s)/e(p, r». o. 
+Since the denominator is negative by the second condition (96.5), we must 
+have 
+φμ'βη)Ρ, 
+τ>0. 
+(96.6) 
+Using instead of n the concentration c = n/N, we find (since N is constant) 
+(8///8c)/>,r>0. 
+(96.7) 
+Thus, as well as the inequalities (8P/8K)r c < 0, Cr > 0, the inequality 
+(96.7) must also be satisfied in solutions. 
+It may be noted that for weak solutions ΰμ'/dc = T/c9 so that the in­
+equality (96.7) is always satisfied. 
+The case where 
+(8μ79φ, τ = 0 
+(96.8) 
+needs special consideration. 
+The equality (96.8) corresponds to the vanishing of the first determinant 
+in (96.4) (the third-order determinant). In this case the quadratic form 
+(96.3) may vanish for certain values of 05, bV and δη, and higher-order 
+terms in its expansion would have to be examined in order to ascertain the 
+conditions for the inequality (96.2) to be satisfied. 
+However, we shall see in § 97 that such a state is a critical point for the 
+equilibrium of two liquid phases (two solutions with different concentra-

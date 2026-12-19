@@ -1,0 +1,46 @@
+388 
+Fluctuations 
+Lastly, let us consider the relationship between these results and the theory 
+of quasi-stationary fluctuations (§ 118). First of all, we note that, if x is such 
+that its fluctuations are small in the sense implied in § 110 (i.e. the expansion 
+(110.3) of the entropy is permissible), the mean square (x2) = l/β. A compar­
+ison with (124.14) shows that for such a quantity 
+α(0) = 1/βΓ. 
+(124.15) 
+Next, let x be a quantity of the class whose fluctuations are quasi-station­
+ary. We assume that the body is subject to the action of a static force/. 
+This causes a displacement of the equilibrium state, in which x is now not 
+zero but a(0)/ = f/βΤ. The macroscopic equation of the relaxation of a sys­
+tem far from equilibrium will then have the form 
+χ = -λ(χ-/ΙβΤ\ 
+(124.16) 
+which differs from x = — λχ (118.5) in that x is zero not when x = 0 but 
+when x = f/βΤ. 
+Equation (124.16) may be regarded as valid also when the body is subject 
+to the action of a time-dependent perturbation, provided that the period of 
+variation of the force /(/) is large compared with the time for the establish­
+ment of the partial equilibrium corresponding to any given value of x. If 
+/(/) is a periodic function of time with frequency ω, the macroscopic value 
+of x(t) will vary with the same frequency. Substituting in equation (124.16) 
+/(/) and x(t) in the form (123.8), (123.9) and separating the terms in e'itot 
+and έω\ we obtain 
+-/ωα(ω)/0 = -λχ(ω)/ο + (λ//3Γ)/ο, 
+whence 
+α(ω) = λ/βΤ(λ-ιω). 
+(124.17) 
+According to the F D T (124.9), we then have 
+i «rv 
+2λ 
+fat) 
+_ 
+ti(D 
+„ ^ A 4ftV 
+<**=-mn#) w^w
+ 
+( 1 2 4·
+1 8 ) 
+find 
+a(0) = 1 f*» exp V-J.\ 
+dq dp = I <**>; 
+the free energy F also depends on /, but the term in the derivative 9F/8/disappears 
+when we put / = 0, i.e. x = 0. 

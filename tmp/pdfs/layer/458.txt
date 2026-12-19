@@ -1,0 +1,45 @@
+§ 139 
+Symmetry with Respect to Orientation of Molecules 
+439 
+The fact that the density function ρ is constant signifies that a relative dis­
+placement of parts of the body (without change of volume) does not affect 
+the equilibrium state of the body, i.e. does not change its thermodynamic 
+quantities. This is precisely the characteristic property of liquids (and gases). 
+We must therefore regard bodies with ρ = constant and an anisotropic 
+correlation function 912 as forming a distinct category, liquid crystals (an­
+isotropic fluids). These include bodies whose molecules are anisotropically 
+distributed in respect of their spatial orientation. 
+Two types are possible as regards the symmetry of this distribution. For 
+one type (nematic liquid crystals) the correlation function depends only on 
+the difference ri2 = ΙΊ-Γ2; when the length of this vector varies without 
+change in its direction, no periodicity of the correlation function occurs, 
+though it may undergo oscillations which become less as r±2 increases. 
+The function thus has no translational symmetry, and its symmetry group 
+must consist of various rotations and reflections, i.e. is a point group. 
+Geometrically, it may be any point group, with symmetry axes of any order, 
+but apparently all the known nematic liquid crystals have an axis of complete 
+axial symmetry, and the two directions along this axis are equivalent. The 
+point groups C ^ , D^ and D9oh have these properties.1 We shall see in 
+§ 140, however, that the symmetry D^ (which has no plane of symmetry) 
+makes the state of the liquid crystal unstable, and there consequently must 
+appear a certain "secondary" periodic structure typical of liquid crystals of 
+the other (cholesteric) type. 
+Besides these two types, there exist other anisotropic liquids with various 
+layered structures, which are usually classed together as smectic liquid crys­
+tals. It seems that at least some of these have a density function ρ(χ) that is 
+periodic in one direction only. Such substances may be regarded as consist­
+ing of freely moving plane layers at equal distances apart. In each layer the 
+molecules have an ordered orientation, but the configuration of their centres 
+of mass is random. 
+It has been shown in § 137 that structures with a one-dimensional perio­
+dicity of the density function are smoothed out by thermal fluctuations. 
+The divergence of these fluctuations is, however, only logarithmic. Although 
+this excludes the possibility of a one-dimensional periodicity extended to 
+arbitrarily large distances, it does not exlude its existence over comparatively 
+small but nevertheless macroscopic regions of space, as already noted at the 
+end of §137. 
+Finally, it may be mentioned that in ordinary isotropic liquids also there 
+are two different types of symmetry. If the liquid consists of a substance 
+which does not have stereoisomers, it is completely symmetrical not only 
+t In the other groups with axial symmetry ( C and C^ the two directions along 
+the axis are not equivalent. Such liquid crystals would in general be pyroelectric. 

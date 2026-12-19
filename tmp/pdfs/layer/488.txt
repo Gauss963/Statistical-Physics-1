@@ -1,0 +1,47 @@
+§145 
+Change in Symmetry 
+469 
+These symbols show the components of the vectors k along the edges of 
+the cubic reciprocal lattice cell (x, y, z axes) as fractions of the edge lengths. 
+In order to obtain the vectors k in the units specified above, these numbers 
+must be multiplied by 2·2π = 4π. In (145.13) only non-equivalent vectors 
+are showft, i.e. the vectors of each star. 
+The subsequent discussion is greatly simplified by the fact that not all small 
+representations need be considered in solving the problem in question. The 
+reason is that we are concerned only with the possible changes of symmetry 
+that can occur by the formation of a superlattice, that is, by an ordered 
+arrangement of atoms at existing lattice sites without relative displacement. 
+In this case the unit cell of the disordered lattice contains only one atom. 
+Hence the appearance of the superlattice can only mean that the lattice 
+points in different cells become non-equivalent. The change bq in the 
+density distribution function must therefore be invariant under all rotational 
+transformations of the group of k (without simultaneous translation). Thus 
+only the unit small representation is admissible, and accordingly ua may be 
+replaced by unity in the base functions (134.3). 
+Let us now consider in turn the stars listed in (145.13). 
+(a) The function with k = 0 has complete translational invariance, i.e. in 
+this case the unit cell is unchanged, and since each cell contains only one 
+atom no change of symmetry can occur. 
+(b) The function e27liix+y+z) corresponds to this k.The linear combination 
+(of this function and the functions obtained from it by all rotations and 
+reflections) which has the symmetry Oh of the group of k is 
+φ = cos 2πχ cos 2ny cos 2πζ. 
+(145.14) 
+The symmetry of the phase formed is that of the density function ρ = ρο+δρ, 
+bq = ηφ.* The function φ is invariant under all transformations of the class 
+Oh and under translations along any edge of the cubic cell, but not under a 
+translation through half the space diagonal, ( ~ { ) . Hence the ordered phase 
+has a simple cubic Bravais lattice with two non-equivalent points in the unit 
+cell, (000) and (y \ \)\ these will be occupied by different atoms. The alloys 
+which can be completely ordered in this way have the composition AB (e.g. 
+the alloy CuZn mentioned in § 142). 
+(c) The functions corresponding to these k which have the symmetry Td are 
+φ\ = cos πχ cos ny cos πζ, 
+. 
+. 
+. 
+. 
+(145.15) 
+02 = sm πχ sin ny sin nz. 
+t This does not mean, of course, that the change bq in an actual crystal is given 
+by the function (145.14). Only the symmetry of the expression (145.14) is important. 

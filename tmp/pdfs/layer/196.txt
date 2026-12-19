@@ -1,0 +1,44 @@
+§ 60 
+Magnetism of an Electron Gas. Strong Fields 
+177 
+of ε values near μ(ε — μ ~ T). The integral is calculated from the formula1 
+oo 
+ί 
+-e,e*d£ = 
+(^-fl) 2 
+sinhjra 
+We finally have for the oscillatory part of Ω 
+Ω 
+V2WH)*>*TV 
+~ 
+cas(*MfiH-in) 
+In calculating the magnetic moment as the derivative of (60.5), only the 
+most rapidly varying factors need be differentiated, namely the cosines in 
+the numerators. This gives 
+fe _ _ V(2fi)m^TV 
+~ 
+ύη(πΜβΗ-±π) 
+nfP Λ/Η 
+^ ι V^ sinh (n2kTtfH) 
+l■ 
+j 
+(L. D. Landau, 1939). This function oscillates with high frequency. Its 
+"period" in the variable l/His constant, 
+Α(ί/Η) = 2β/μ9 
+(60.7) 
+independent of the temperature. Here AH/H ~ βΗ/μ « l.i 
+When βΗ ~ T9 the amplitude of oscillation of the magnetic moment 
+2R ~ F/iff1/2(m/J)3/2ft-3. The "monotonic** part 2K of the magnetisation, 
+determined from the susceptibility calculated in§ 59, is ^ϊ — 
+V^HtrpvptT*. 
+Hence SD^/SJi ~ (μ/βΗ)ι/2; the amplitude of the oscillating part is large 
+compared with the monotonic part. However, if βΗ «: T, this amplitude is 
+exponentially small, as exp (—π2Τ/βΗ), and becomes negligible. 
+t By the substitution u = 1/(^+1), the integral is reduced to a beta function: 
+1 
+J (1-ι/)'β ι/-,β dw = Γ(1+/α)Γ(1-/α)/Γ(2) 
+o 
+and the result given in the text follows, since 
+Γ(1-ζ)Γ(1+ζ) = nz/sinnz. 
+* The oscillations of the magnetisation were qualitatively predicted by Landau 
+(1930). In metals, this phenomenon is called the de Haas-van Alphen effect. 

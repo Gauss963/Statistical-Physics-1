@@ -1,0 +1,41 @@
+§ 137 
+Structures Periodic in One and Two Dimensions 
+435 
+This integral is logarithmically divergent when k -+ 0. The divergence of the 
+mean square displacement implies that a point to which a particular value of 
+ρ(χ) corresponds may be displaced through very large distances; in other 
+words, the density g(x)is "smoothed out" through the whole body, so that 
+no function g(x) is possible except the trivial case ρ = constant. 
+Similar arguments for a body with ρ = ρ(χ, y) give the following expres­
+sion for the mean squares of the displacement: 
+« » - » - W F J W C T ^ · 
+(l37-,0) 
+where φ is again a quadratic function of its arguments. This integral is easily 
+seen to converge at the lower limit, so that the mean fluctuational displace­
+ment remains finite. Thus bodies having such a structure could in theory 
+exist, but it is not known whether they do in fact exist in Nature. 
+So far in this section we have been concerned with three-dimensional bod­
+ies, and only the arrangement of the atoms was assumed to have a two-
+dimensional (or one-dimensional) ordering. Let us now consider the possi­
+bility of an ordered configuration of atoms in two-dimensional systems where 
+the atoms occupy only a certain surfaced The two-dimensional analogue of 
+ordinary solid crystals would be a film in which the atoms are regularly ar­
+ranged at the points of a plane lattice. This configuration could be described 
+by a density function ρ(χ, y) (which now has a different meaning from 
+that used above, since only atoms on one surface z = constant are consid­
+ered). It is easy to see, however, that the thermal fluctuations "smooth 
+out" such a crystal, so that ρ = constant is the only possibility: the mean 
+values of the products of components of the fluctuational displacement 
+a (in the xy-plane) are again determined by expressions of the form (137.6) 
+and (137.7), except that the integration is now taken over two-dimensional 
+k-space: 
+< « « > - r J 4 £ > ^ , 
+(137,„ 
+and the integral diverges logarithmically as k — 0. 
+Here, however, the following reservation is necessary. The result obtained, 
+strictly speaking, means only that the fluctuational displacement becomes 
+infinite when the size (area) of the two-dimensional system increases without 
+limit (so that the wave number may be arbitrarily small). But, because of the 
+slow (logarithmic) divergence of the integral, the size of the film for which the 
+t Such are monomolecular adsorbed films at the interface between two iso-
+tropic phases; see § 159. 

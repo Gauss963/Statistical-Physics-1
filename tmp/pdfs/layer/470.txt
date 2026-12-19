@@ -1,0 +1,45 @@
+§ 143 
+The Discontinuity of Specific Heat 
+451 
+number of all atoms in the crystal. Clearly 
+c-c0 = λ-λ'. 
+(1) 
+We shall regard the crystal as a "solution" of atoms at other sites and of own 
+sites not occupied by atoms, the "solvent" being represented by atoms at their 
+aown" sites. The transition of atoms from "other" to their "own" sites can then 
+be regarded as a "chemical reaction" between the "solutes" (with small concentra­
+tions λ andA') to form the "solvent" (with concentration ^ 1). Applying to this 
+''reaction" the law of mass action, we obtain λλ' = Kt where K depends only on 
+P and T. For c - c0 we must haveλ = λ' = 20; hence K = λ§, and so 
+λλ'=%. 
+(2) 
+From (1) and (2) we rind the required concentrations: 
+λ = 
+\[{c-cQ)+^{(c-c0?+4)%}\ 
+§ 143. The discontinuity of specific heat 
+The quantitative theory of phase transitions of the second kind is based 
+on a consideration of the thermodynamic quantities of the body for given 
+deviations from the symmetrical state (i. e. for given values of the order 
+parameter r/); we can represent the thermodynamic potential of the body, 
+for example, as a function of P, T and η. Here it must of course be remem­
+bered that in the function Φ(Ρ, T, η) the variable η is in one sense not on the 
+same footing as the variables P and T\ whereas the pressure and temperature 
+can be specified arbitrarily, the value of η which actually occurs must itself 
+be determined from the condition of thermal equilibrium, i.e. the condition 
+that Φ is a minimum (for given P and Γ). 
+The continuity of the change of state in a phase transition of the second 
+kind is expressed mathematically by the fact that the quantity η takes arbi­
+trarily small values near the transition point. Considering the neighbourhood 
+of this point, we expand Φ(Ρ, T, η) in powers of η: 
+Φ(Ρ,Τ,η)= 
+φ0+*η + Λη2 + στ? + Βη*+ ..., 
+(143.1) 
+where the coefficients a, A, B,C, ... are functions of P and T. 
+It must emphasised, however, that writing Φ as the regular expansion 
+(143.1) does not take account of the fact already mentioned that the tran­
+sition point is a singularity of the thermodynamic potential; the same is true 
+of the later expansion of the coefficients in (143.1) in powers of the tempera­
+ture. This section and §§ 144-146 are concerned with a theory1 based on the 
+f This theory is due to L. D. Landau (1937), who also first showed the general 
+relation between phase transitions of the second kind and the change in the sym­
+metry of the body. 

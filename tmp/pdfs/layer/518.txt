@@ -1,0 +1,49 @@
+§151 
+A Two-dimensional Lattice 
+499 
+where L is the number of points in a lattice line, the lattice being regarded as 
+a large square, and N = L2.f The parameter J (> 0) determines the energy of 
+interaction of a pair of adjoining dipoles, which is —/ and +J for like and 
+unlike orientations of the two dipoles respectively. Then the configuration 
+with the least energy is the "completely polarised" (ordered) configuration, 
+in which all the dipoles are oriented in the same direction. This configuration 
+is reached at absolute zero; as the temperature increases, the degree of 
+ordering decreases, becoming zero at the transition point, when the two 
+orientations of each dipole become equally probable. 
+The determination of the thermodynamic quantities requires the calcula­
+tion of the partition function 
+Z = Ye-*W 
+= £exp Ιβ^(σ«σΑ./+ι + σ«σΛ+ι./)1, 
+(151.2) 
+taken over all the 2^ possible configurations (0 = JjT). The equation 
+exp {QoktOkfi*) = cosh 0 + okiowv sinh 0 = cosh 0(1 + akia^y tanh 0) 
+is easily verified by expanding both sides in powers of 0 and using the fact 
+that all the σ% = 1. The expression (151.2) can therefore be written 
+Z=(l-x*)~NS, 
+(151.3) 
+where 
+L 
+S = Z 
+Π 0+»/w^*./+i)(l+Wikja*+i.i) 
+(151.4) 
+and x = tanh 0. 
+The summand in (151.4) is a polynomial in the variables x and σΜ. Since 
+each point (fc, /) has four neighbours, each akl can appear in the polynomial 
+in powers from zero to four. After summation over all the σ^ = ± 1 the 
+terms containing odd powers of akl vanish, and so a non-zero contribution 
+comes only from terms containing σΜ in powers 0,2 or 4. Since σ^= akl = 
+okl= 1, each term of the polynomial which contains all the variables akl 
+in even powers gives a contribution to the sum which is proportional to the 
+total number of configurations, 2*. 
+Each term of the polynomial can be uniquely correlated with a set of lines 
+or "bonds" joining various pairs of adjoining lattice points. For example, the 
+diagrams shown in Fig. 70 correspond to the terms 
+(a) 
+&OuPl+i,flk+ij-i* 
+(b) 
+^fol+^ial+ij^atj^alj^l^j^al^j^, 
+(C) ^M/^i+l./^+l,/-!^./-!^-^/-!^-!./-! 
+XaJ_lt/_2o,J_lt/_3a|_2,/-3<J2-2,/~2· 
+t The number L is, of course, assumed macroscopically large, and edge effects 
+(due to the special properties of points near the edges of the lattice) will be neg­
+lected throughout the following discussion. 

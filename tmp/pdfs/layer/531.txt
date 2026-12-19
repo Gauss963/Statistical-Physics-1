@@ -1,0 +1,46 @@
+512 
+Phase Transitions of the Second Kind and Critical Phenomena 
+Hamiltonian (147.6), there is an exact symmetry with respect to the trans­
+formation A — — Λ, η -» — ij (because of the exact vanishing of the third-
+order term ~ rf). In critical-point theory, this symmetry is only approx­
+imate; the absence from (153.1) (and therefore from the effective Hamiltonian) 
+of terms which violate this symmetry is due only to neglecting them as small 
+in comparison with the remaining terms. We can therefore assert only that 
+the principal terms in the limiting relationships in the two cases must be 
+the same.1 
+In the theory of phase transitions with / > 0 and A = 0, we have η = 0; 
+with / < 0 and A — 0, two phases are in equilibrium which have non-zero 
+values τ?ι and r\% of the order parameter, where r\\ = — r^2 (the points A and 
+A in Fig. 64b, § 144); this equation is an exact consequence of the above-
+mentioned symmetry of the effective Hamiltonian. For a critical point, the 
+corresponding equation is 
+p-bt= 
+0, 
+(153.3) 
+which determines the critical isochore (η = 0, i.e. n = nc) for / > 0, and the 
+liquid/vapour equilibrium line for / < 0. The equation TJ2 = —rji here signi­
+fies the symmetry of the phase equilibrium line in the /77-plane, and an exten­
+sion of the analogy shows that these values tend to zero as / — 0 according 
+to 
+i?i = - i ? i c c ( - / y , 
+053.4) 
+with the same exponent as in (148.5).t But, since the invariance of the 
+effective Hamiltonian under a change in the sign of η (when A = 0) is only 
+approximate, the question arises of the limiting temperature dependence 
+of the sum τ?ι+τ?2· From the foregoing discussion we can say only that it is 
+of a higher order of smallness than ηι and η2 themselves; we shall return 
+to this at the end of the section. 
+Figure 74 shows the phase diagram in the ry/-plane. The region of separa­
+tion into two phases is hatched, and its boundary is a symmetrical curve, in 
+accordance with (153.4). 
+t The analogy described must not, of course, conceal the physical difference 
+between the two phenomena: for a phase transition of the second kind, we have 
+a whole curve of transition points, which separates (in the ΡΓ-plane) the regions of 
+existence of two phases with different symmetry. A critical point, however, is an 
+isolated point (at the end of an equilibrium curve) in the phase diagram of two 
+phases having the same symmetry. 
+* Here and in the rest of § 153, when referring to the critical indices for transi­
+tions of the second kind, we mean specifically the values of these indices for tran­
+sitions described by only one order parameter, with an effective Hamiltonian of 
+the form (147.6). The van der Waals theory of the critical point corresponds to 
+the values of the indices given for the Landau theory in the footnote to (148.11). 

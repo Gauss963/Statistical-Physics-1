@@ -1,0 +1,47 @@
+§155 
+Surface Tension of Crystals 
+521 
+rium form is determined by the condition for the free energy F to be a mini­
+mum (for given T, μ and volume V of the crystal) or, what is the same thing, 
+by the condition for its surface part to be a minimum. The latter is 
+Fs = | a . 
+the integral being taken over the whole surface of the crystal; for an isotropic 
+body a = constant, Fg = αδ, and the equilibrium form is determined simply 
+by the condition for the total area 8 to be a minimum, i.e. it is a sphere. 
+Let z = z(x, y) be the equation of the surface of the crystal, and let p = 
+8Z/8JC, q = dz/dy denote the derivatives which determine the direction of 
+the surface at each point; a can be expressed as a function of these, a = a(p, q). 
+The equilibrium form is given by the condition 
+J <*(/>> 4) V(l +P2 + q*)dxdy = minimum 
+(155.1) 
+with the added condition of constant volume 
+J z dx Ay = constant. 
+(155.2) 
+This variational problem leads to the differential equation 
+δ | f + 
+9 | £ = 2λ, 
+(155.3) 
+dx dp 
+dy dq 
+where 
+/(A q) = a(/>, q) VO +P2W) 
+(155.4) 
+and λ is a constant. 
+Next, we have by definition άζ = p dx +q dy\ with the auxiliary function 
+C = px+qy-z9 
+(155.5) 
+we find άζ = xdp +y dq or 
+x= 
+ft/dp, 
+y=Wq, 
+(155.6) 
+£ being here regarded as a function of p and #. Writing the derivatives 
+with respect to x and y in (155.3) as Jacobians, multiplying both sides by 
+9(*» y)ld(P* 4) and using (155.6), we obtain the equation 
+d(df/dp9 Βζ/dq) 
+8PC/8/>, df/dq) _ 2λ 3(3C/9/>, 3C/9g) 
+d(p>q) 
+*{p>q) 
+9(^»^) 
+This equation has an integral/= AC = X{px+qy—z\ or 
+*4(>!+Ί-')· 

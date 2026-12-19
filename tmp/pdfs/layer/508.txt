@@ -1,0 +1,43 @@
+§149 
+Scale Invariance 
+489 
+§ 149. Scale invariance 
+The relations (148.13)-(148.17) do not involve any assumptions about the 
+nature of the fluctuation pattern near the transition point.* Further conclu­
+sions about the critical indices require specific assumptions in this respect. 
+We may note that the theory in general involves two characteristic dimen­
+sions which determine the spatial distribution of the fluctuations: the corre­
+lation radius rc and the dimension r0 of the part of the body in which the 
+mean square fluctuation of the order parameter is comparable with its char­
+acteristic equilibrium value, t The inequality (146.14) which ensures the 
+applicability of the Landau theory may be written rc y> r0 (for, according to 
+(146.13) and (146.11), we have, in a volume V ~ rg, {{Δη)2) ~ Tc/gr0 and, 
+equating this to η2 ~ a|/|/fc, we find r0 ~ Tcb/gcc\t\; comparison with 
+rc (146.12) gives the condition (146.15)). As / -^ 0, r0 increases more rapidly 
+than rc, and they become comparable at the boundary of the Landau region. 
+The chief assumption about the fluctuation region (this being defined by the 
+opposite inequality to (146.15)) is that the theory here contains no small 
+parameter. In particular, we must everywhere have r0 ~ rc, so that rc is the 
+only dimension characterising the fluctuations. This is called the hypothesis 
+of scale invariance (L. P. Kadanoff, 1966; A. Z. Patashinskil and V. L. 
+Pokrovskii, 1966). 
+To estimate the fluctuations in the volume V ~ r\, we can use formula 
+(146.2).§ Substituting in the condition 
+TcX/V ~ if 
+(149.1) 
+the volume V ~ r£ and then expressing χ, re and η as powers of / according 
+to the definitions of the critical indices, we obtain vd—γ = 2β or, using 
+(148.13), 
+vd= 2 - a . 
+(149.2) 
+By combining this relation with those derived in§ 148, we can express all the 
+critical indices in terms of only two independent ones." 
+t It is therefore not surprising that all these relations are satisfied in the 
+Landau theory also. 
+t This discussion refers, of course, only to the distribution at distances large 
+compared with atomic dimensions. 
+§ In this form (i.e. expressed in terms of the susceptibility χ) this formula is 
+general and does not depend on the assumptions made in the Landau theory, as 
+mentioned after (146.2). 
+II In the Landau theory there is no scale invariance, and equation (149.2) is 
+therefore invalid. 

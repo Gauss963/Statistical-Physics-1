@@ -1,0 +1,41 @@
+264 
+Solutions 
+The chemical potentials are then expressed as functions of the pressure, the 
+temperature and the concentrations, i.e. the ratios of the numbers of particles 
+of the different substances. These numbers of particles can appear in μι only 
+as ratios, since Φ is a homogeneous function of the first order in the Ni9 and 
+the chemical potentials must therefore be homogeneous functions of zero 
+order in these variables. 
+From the fact that Φ is a homogeneous function of the first order in the 
+Nt, we have, using Euler's theorem, 
+Φ = £ΛΓ, 8Φ/8ΛΓ, = £ ^ΛΤ,, 
+(85.2) 
+which is a generalisation of the formula Φ = Νμ. 
+For the potential Ω we now have 
+Ω = 
+Ρ-ΣμιΝι 
+and hence again Ω = — PV. The last formula ceases to be valid only for 
+bodies in an external field, when the pressure in different parts of the bodies 
+is different. 
+The results of § 25 can also be generalised immediately: the conditions of 
+equilibrium for a system in an external field require the temperature and also 
+the chemical potential of each component to be constant throughout the 
+system: 
+μι = constant. 
+(85.3) 
+Finally, the Gibbs distribution for systems consisting of different particles 
+becomes 
+^Λ... = exp jfl+^-W.j t 
+(85.4) 
+an obvious generalisation of formula (35.2). 
+§ 86. The phase rule 
+Let us now consider a system consisting of different substances and com­
+prising τ phases in contact (each phase containing, in general, all the sub­
+stances). 
+Let the number of independent components in the system be n. Then each 
+phase is described by its pressure, temperature and n chemical potentials. 
+We have seen in§ 81 that the condition for equilibrium of phases consisting 
+of identical particles is that temperature, pressure and chemical potential 
+should be equal. It is evident that, in the general case of more than one com­
+ponent, the phase equilibrium condition will be that the temperature, pres­
+sure and each chemical potential are equal. Let T and P be the common 

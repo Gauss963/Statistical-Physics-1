@@ -1,0 +1,41 @@
+330 
+Properties of Matter at Very High Density 
+density and will therefore consist of electrons and nuclei. Although the 
+thickness of this "shell" may be comparable with the radius of the dense 
+inner neutron "core", the density of the outer layer is much lower, and so its 
+total mass may be regarded as small compared with the mass of the core.* 
+Let us compare the values of μ +mn<\> at two points: in the dense core near 
+its boundary and near the outer boundary of the shell. The gravitational 
+potential at these points may be taken as — GM/R and — GM/R\ where 
+R and R' are the core and shell radii, and M the mass of the core, which in the 
+approximation used here is equal to the total mass of the body. The chemical 
+potential at both points is determined mainly by the internal energy (bind­
+ing energy) of the corresponding particles, which is large compared with their 
+thermal energy. The difference between the two chemical potentials may there­
+fore be taken as simply equal to the difference between the rest energy of a 
+neutral atom (i.e. a nucleus and Z electrons) per unit atomic weight and the 
+rest energy of the neutron; let this quantity be denoted by Δ. Then, equating 
+the values of μ +mn<f> at the two points considered, we have 
+Hence, whatever the radius R\ the mass and radius of the neutron core must 
+satisfy the inequality 
+mnMG/R>A. 
+(109.1) 
+Applying the results of § 107 to a spherical body consisting of a degenerate 
+(non-relativistic) neutron gas, we find that M and R are related by 
+MR? = 91.9/ie/<73/n8 = 3.6X 103 © km3 
+(109.2) 
+(formula (107.10) with me and m' replaced by /wn). Hence expressing M in 
+terms of R and substituting in (109.1), we obtain an inequality for M, which 
+in numerical form is M > ~ 0.2 Θ. For example, with Δ for oxygen we get 
+M > 0.17Θ, and for iron M > 0.18Θ. These masses correspond to radii 
+R < 26 km.* 
+This inequality gives a lower limit of mass, beyond which the neutron 
+state of the body cannot be stable. It does not, however, ensure complete 
+stability; the state may be metastable. To determine the limit of metastabil-
+ity, we must compare the total energies of the body in two states: the neu­
+tron state and the electron-nucleus state. The conversion of the whole mass M 
+t There is, of course, no sharp boundary between the "core" and the "shell", and 
+the transition between them is continuous. 
+t It must be emphasised that no literal astrophysical significance is to be attached 
+to the numerical estimates in this section, which are based on simple assumptions 
+about the structure of the body. 

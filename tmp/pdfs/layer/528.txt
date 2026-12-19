@@ -1,0 +1,47 @@
+§ 152 
+Van der Wools Theory of the Critical Point 
+509 
+According to (158.8), the integrand in (152.10) is an odd function of η. It means 
+that 7?ι = -772· Taking to account that P\=p2 one gets then from (152.7) the 
+following values for the densities of two phases in equilibrium: 
+τ?ι = -τ? 2= V(-*'/2*). 
+(152.11) 
+The densities η[ and η2 corresponding to the limits of the metastable 
+regions (points B and C in Fig. 73) are given by the condition (9p/9r?),, 
+whence1 
+η[ = - ^ = ^(-at/6B). 
+(152.12) 
+Substitution of (152.11) makes the sum of the last two terms in (152.7) 
+zero. Hence 
+p = bt 
+(t < 0) 
+(152.13) 
+is the equation of the curve of equilibrium of liquid and vapour in the pt-
+plane (and therefore b > 0).t According to the Clapeyron-Clausius equa­
+tion (82.2), the heat of evaporation near the critical point is 
+q ~ bTe(Vl-V2)!nl 
+(152.14) 
+It then follows from (152.11) that as / -+ 0 this heat tends to zero according 
+to 
+qocy/-t. 
+(152.15) 
+From (16.10) it follows that the specific heat Cp becomes infinite at the 
+critical point while (θρ/θη), tends to zero. From (152.8) we find 
+C„oc 1/(αί + 6Βη2). 
+(152.16) 
+In particular, for states on the equilibrium curve, η oc y/—t, and therefore 
+Lastly, let us consider in this theory the density fluctuations near the criti­
+cal point. The necessary formulae have already been derived in § 116, and to 
+apply them we need only establish the specific form of AFn the change in the 
+total free energy of the body in a deviation from equilibrium. 
+We write 
+,AFt= 
+$(F-F)dV, 
+where F is the free energy per unit volume and F its mean value, which is 
+constant through the body, and expand F—F in powers of the density 
+fluctuation An = n—n (or, equivalently, Δη = η—ή) at constant temperature. 
+The first term in the expansion is proportional to An, and on integration 
+* In a theory which takes account of the singularity of the thermodynamic quan­
+tities at the boundary of the metastable states, there is no curve BC. 
+* When t > 0, equation (152.13) determines the critical isochore, the curve of 
+constant density (rj = 0) passing through the critical point. 

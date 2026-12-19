@@ -1,0 +1,44 @@
+536 
+Surfaces 
+PROBLEMS 
+PROBLEM 1. Determine the probability of formation of a nucleus of a liquid on a 
+solid surface for a given (non-zero) value of the angle of contact 0. 
+SOLUTION. The nucleus will have the shape of a segment of a sphere with base 
+radius r sin 0, r being the radius of the sphere. Its volume is F = \πι*{\—cos Of 
+(24-cos 0), and the surface areas of the curved part and the base are respectively 
+2nrH\-^ cos 0) and nr2 sin2 0. Using the relation (161.1) for the angle of contact, 
+we find that the change ΊηΩ5 on formation of the nucleus is 
+a ^ r ^ l - c o s 0 ) - a cos θ-nr2 sin2 0 = aTrrKl-cos 0)2 (2+cos 0), 
+where a is the surface-tension coefi&cient between the liquid and the vapour. This 
+change in Qs is the same as would occur in the formation, in the vapour, of a 
+spherical nucleus of volume V and surface tension 
+Accordingly, the required formulae for the formation of nuclei are obtained from 
+those derived in the text on replacing a by a^. 
+PROBLEM 2. Find the probability of formation of a nucleus of arbitrary dimen­
+sions. 
+SOLUTION. We regard the metastable phase as an external medium containing the 
+nucleus, and calculate the work of formation of the nucleus from formula (20.2): 
+Rnaa = Δ(β— T0S+PQV) or, since in this case the process occurs at constant tem­
+perature equal to the temperature of the medium, Rttun = A(F+P0 V). To determine 
+this quantity, it is sufficient to consider only the amount of substance which enters 
+the other phase (since the state of the remaining substance in the metastable phase 
+remains unchanged). Again denoting the quantities pertaining to the substance 
+in the original and the new phase by unprimed and primed letters respectively, 
+we have 
+*min= [F\P^PV/+^)-[F(P)^PV]^0,(P/)-0(P)-(P/^P)V^(xS; 
+(1) 
+for a nucleus in unstable equilibrium with the metastable phase we should have 
+φ'(/") = φ(Ρ) and thus return to (162.2). 
+Assuming the degree of metastability to be small, we have Φ'(Ρ^ ^ Φ'(Ρ)+ 
+(P,-P)V\ 
+and (1) thus reduces to 
+*min= 
+η[μ'(Ρ)-μ(Ρ)]+<χ$9 
+where n = V'\v' is the number of particles in the nucleus. For a spherical nucleus, 
+4π/-3 
+*min = —Jf W " / i W ] + 4 r t . 
+(2) 
+In the metastability range, μ(Ρ) > μ'(Ρ) and hence the first term (the volume term) 
+is negative. The expression (2) may be said to describe the potential barrier which 
+has to be overcome for the formation of a stable nucleus. It has a maximum at 
+r = r c r = 2 a ^ / | / 4 ( / 0 - M / t f ) l 

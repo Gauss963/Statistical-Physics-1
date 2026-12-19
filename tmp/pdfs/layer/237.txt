@@ -1,0 +1,40 @@
+218 
+Solids 
+§ 72. Phonon creation and annihilation operators 
+We shall now show how the ideas defined in § 71 occur in the consistent 
+quantisation of the lattice vibrations. The formulae obtained also have 
+independent significance, since they form the basis for the mathematical 
+formalism in the analysis of phonon interaction events. 
+Any vibrational motion of the crystal lattice can be represented as a super­
+position of travelling plane waves.f If the volume of the lattice is taken to be 
+large but finite, the wave vector k will take a series of close but discrete values. 
+The atomic displacements us(t> n) are then given by the discrete sum 
+Ui(/, n) = ^ 
+β | £ k.e< W ' » + flUr(k>-**·], (72.1) 
+where N is the number of unit cells in the lattice. The summation is taken over 
+all (non-equivalent) values of k and over all branches of the vibration spec­
+trum; the remaining notation is as follows. 
+The vectors e*a) in (72.1) are the vibration polarisation vectors, i.e. the 
+amplitudes which not only satisfy equations (69.7), but are now assumed 
+normalised in a particular way. The normalisation condition is written 
+(together with the orthogonality relations (69.11)) as 
+I^tfW-«TW =«-.-, 
+(72.2) 
+j -1 rn 
+where m = Ems is the total mass of the atoms in one cell. The conditions 
+(72.2) still leave arbitrary the common phase factor (independent of s) 
+in the vectors e<a). This arbitrariness enables us to impose on the vectors the 
+further conditions 
+e<">(-k) = ei*(k); 
+(72.3) 
+the possibility of such a choice is evident, since by (69.10) the vectors on each 
+side of equation (72.3) satisfy the same equations. 
+The coefficients aka in (72.1) are functions of time, satisfying the equations 
+4 a + a # k H a = 0 , 
+(72.4) 
+which are obtained by substituting (72.1) in equations (69.4). We put 
+tfk« oc exp [ - /a)e(k)/]; 
+(72.5) 
+then each term in the sum depends only on the difference k»rn—ωβ/, i.e. is a 
+wave travelling in the direction of k. 
+t Exactly as for a free electromagnetic field (cf. Fields, § 52). 

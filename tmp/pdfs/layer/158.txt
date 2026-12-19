@@ -1,0 +1,51 @@
+§ 47 
+Diatomic Gases with Molecules of Unlike Atoms 
+139 
+which arise respectively from the thermal excitation of the translational 
+motion of the molecule, its rotation and the vibrations of atoms within 
+the molecule. 
+Let us next calculate the rotational free energy. If the temperature is so 
+high that T » h2/2I (i.e. the "rotational quantum" #72/ is small compared 
+with Γ),τ then the terms with large K are the most important in the sum (47.3). 
+For large values of K, the rotation of the molecule is quasi-classical. In this 
+case, therefore, the partition function Zrot can be replaced by the corre­
+sponding classical integral: 
+ZTOt = ^-«MVTdTrot, 
+(47.9) 
+where ε(Μ) is the classical expression for the kinetic energy of rotation as 
+a function of the angular momentum M. Using a system of coordinates I, 
+% ζ rotating with the molecule, with the £-axis along the axis of the molecule, 
+and bearing in mind that a diatomic molecule has two rotational degrees of 
+freedom and the rotational angular momentum of a linear mechanical system 
+is perpendicular to its axis, we can write 
+ε(Μ) = {M% + M*)/2I. 
+The element drrot is the product of the differentials dMv άλίη and the differ­
+entials άφξ, άφη of the "generalised coordinates" corresponding to Μξ, Μη 
+(i.e. 
+the infinitesimal angles of rotation about the I and η axes), divided by 
+(2πΛ)2.Ι The product of two infinitesimal angles of rotation about the £ and 
+η axes is just the element of solid angle άοζ for the direction of the third axis 
+C, and integration over the solid angle gives 4π. Thus§ 
+Z r o t =(2§p f f
+exp [" m
+ (M*
++Mti\
+dA/? dM"=2iT,h* · 
+—oo 
+—oo 
+Hence the free energy is 
+Flot = -tfriog T-NTlog 
+(2//Λ2). 
+(47.10) 
+t In practice this condition is always satisfied for all gases except the two iso­
+topes of hydrogen. As examples, the values of fp/lklare: Hg 85.4°, D2 43°, HD 
+64°, 
+N2 2.9°, 0 2 2.1°, Cla 0.36°, NO 2.4°, HC1 15.2°. 
+t It must be remembered that this notation is to some extent arbitrary, since 
+άφξ and d ^ are not total differentials of any function of the position of the axes. 
+• This value of Zrot can also be derived in another way: 
+assuming that the num­
+bers K in the sum (47.3) are large and replacing the summation by integration with 
+respect to K, we have 
+Zrot ^ J 2Ke-Kth%l2ITάΚ = 2ΤΙΙ&. 
+o 

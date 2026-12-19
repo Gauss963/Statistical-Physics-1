@@ -1,0 +1,50 @@
+§13 
+Work and Quantity of Heat 
+45 
+Bearing in mind that the force per unit area of the surface of the body is 
+the pressure, and that the product of the area of a surface element and its 
+displacement is the volume swept out by it, we find that the work done on 
+the body per unit time when its volume changes is 
+dR/dt = -PdV/dt; 
+(13.1) 
+in compression, dV/dt < 0, so that dR/dt > 0. This formula is applicable 
+to both reversible and irreversible processes; only one condition need be 
+satisfied, namely that throughout the process the body must be in a state of 
+mechanical equilibrium, i.e. at each instant the pressure must be constant 
+throughout the body. 
+If the body is thermally isolated, the whole of the change in its energy is 
+due to the work done on it. In the general case of a body not thermally iso­
+lated, in addition to the work done, the body gains or loses energy by direct 
+transfer from or to other bodies in contact with it. This part of the change in 
+energy is called the quantity of heat Q gained or lost by the body. Thus the 
+change in the energy of the body per unit time may be written 
+^ 
+= ^ 
++ ^ 
+(13 2) 
+dt 
+dt + at ' 
+u 
+' 
+Like the work, the heat will be regarded as positive if gained by the body 
+from external sources. 
+The energy E in (13.2) must, in general, be understood as the total energy 
+of the body, including the kinetic energy of its macroscopic motion. We 
+shall, however, usually consider the work corresponding to the change in 
+volume of a body at rest, in which case the energy reduces to the internal 
+energy of the body. 
+Under conditions where the work is defined by formula (13.1), we have for 
+the quantity of heat 
+^ 
+= ^ + Ρ ^ 
+(13 3) 
+dt 
+dt ± r dt 
+^'ό) 
+Let us assume that at every instant throughout the process the body may be 
+regarded as being in a state of thermal equilibrium corresponding to its 
+energy and volume at that instant; it must be emphasised that this does not 
+mean that the process is necessarily reversible, since the body may not be in 
+equilibrium with surrounding bodies. Then, from the relation (12.3), which 
+gives the differential of the function E(S, V\ the energy of the body in the 
+equilibrium state, we can put 

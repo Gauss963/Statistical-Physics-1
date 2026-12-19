@@ -1,0 +1,43 @@
+518 
+Surfaces 
+therefore tend to increase without limit, and the phases would mix and cease 
+to exist separately. If a >- 0, on the other hand, the interface tends to become 
+as small as possible (for a given volume of the two phases). Hence, for 
+example, if one isotropic phase is surrounded by another, it will take the 
+form of a sphere (the effect of an external field, e.g. gravity, being neglected, 
+of course). 
+Let us now consider in more detail the surface tension at the interface 
+between two isotropic phases, liquid and vapour, of the same substance. 
+If an interface between two phases in equilibrium is concerned, it must be 
+remembered that their pressure and temperature are in a definite functional 
+relation given by the equation of the phase equilibrium curve, and a is then 
+essentially a function of only one independent variable, not of two. 
+When surface effects are neglected, the differential of the energy of a sys­
+tem of two phases (of the same substance), for a given total volume V of the 
+system, is άΕ = TdS+μ dN; in equilibrium, the temperatures T and chem­
+ical potentials μ of the two phases are equal, and this equation can therefore 
+be written for the whole system. When the presence of surface effects is taken 
+into account, the right-hand side of the equation must clearly include also 
+the expression (154.1): 
+dE= rdS-f/xd^+adS. 
+(154.2) 
+It is, however, more convenient to take as the fundamental thermodynamic 
+quantity not the energy but the potential Ω, the thermodynamic potential in 
+terms of the independent variables T and μ (and the volume V). The conven­
+ience of Ω in this case arises because T and μ are quantities which have 
+equal values in the two phases, whereas the pressures are not in general equal 
+when surface effects are taken into account; see § 156. For the differential 
+di2, again with V = constant, we have 
+άΩ = -8άΤ-Νάμ+αά$. 
+(154.3) 
+The thermodynamic quantities (such as E, Ω and S) for the system under 
+consideration can be written as the sum of a "volume" part and a "surface" 
+part. This division, however, is not unique, since the number of particles in 
+each phase is indeterminate to the extent of the number of particles in the 
+transition layer between the phases; the same is true of the volumes of the 
+phases. This indeterminacy is of just the same order of magnitude as the 
+surface effects with which we are concerned. The division can be made unique 
+if the following reasonable condition is imposed: the volumes V\ and V2 of 
+the two phases are defined so that, in addition to the equation V\ +V2 = V, 
+where V is the total volume of the system, the equation niV\ +W2K2 = N is 
+satisfied, where N is the total number of particles in the system, and ni = 

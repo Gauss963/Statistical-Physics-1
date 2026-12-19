@@ -1,0 +1,23 @@
+§8 
+The Law of Increase of Entropy 
+33 
+The question of the physical foundations of the law of monotonic increase 
+of entropy thus remains open: it may be of cosmological origin and related 
+to the general problem of initial conditions in cosmology; the violation 
+of symmetry under time reversal in some weak interactions between ele­
+mentary particles may play some part. The answers to such questions may 
+be achieved only in the course of further synthesis of physical theories. 
+Summarising, we may repeat the general formulation of the law of increase 
+of entropy: in all closed systems which occur in Nature, the entropy never 
+decreases; it increases, or at least remains constant. In accordance with these 
+two possibilities, all processes involving macroscopic bodies are customarily 
+divided into irreversible and reversible processes. The former comprise 
+those which are accompanied by an increase of entropy of the whole closed 
+system; the reverse processes cannot occur, since the entropy would then 
+have to decrease. Reversible processes are those in which the entropy of the 
+closed system remains constant,1 and which can therefore take place in the 
+reverse direction. A strictly reversible process is, of course, an ideal limit­
+ing case; processes actually occurring in Nature can be reversible only to 
+within a certain degree of approximation. 
+t It must be emphasised that the entropies of the individual parts of the system 
+need not remain constant also. 

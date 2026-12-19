@@ -1,0 +1,40 @@
+290 
+Solutions 
+values for phases in contact), equilibrium of two phases is represented by a 
+surface, each point of which determines P, T and μ for the two phases in 
+equilibrium. When three phases are present, the points representing their 
+equilibrium (triple points) will lie on the curves of intersection of the equi­
+librium surfaces for each pair of them. 
+The use of the variables P, Γ, μ is inconvenient, however, and in what 
+follows we shall use P, T9 x as independent variables. In terms of these 
+variables the equilibrium of two phases is represented by a surface whose 
+points of intersection with a straight line P = constant, T = constant repre­
+sent the states of the two phases in contact for the relevant values of P and 
+T (i.e. determine the concentrations of the phases, which may of course be 
+different). The points on this line between the two points of intersection 
+represent states in which a homogeneous body is unstable and therefore 
+separates into two phases (represented by the points of intersection). 
+We shall generally use two-dimensional diagrams with P and JC, or T and 
+x, as coordinates; the lines of intersection of the equilibrium surface with 
+the planes of constant temperature or pressure can then be drawn. We shall 
+call these lines equilibrium curves. 
+Let us consider the points on an equilibrium curve at which the concen­
+tration becomes equal in the two phases. Two cases are possible: (1) at such a 
+point all other properties of the two phases also become equal, i.e. the phases 
+become identical, (2) at such a point two distinct phases continue to exist. 
+In case (1) the point is said to be a critical point, in case (2) it will be called a 
+point of equal concentration. 
+Near a critical point the equilibrium curve has the form shown in Fig. 20, 
+or a similar form with a minimum at the critical point K (the abscissa being 
+x and the ordinate P or T\ the curve is then the intersection of the equilibrium 
+surface with a plane of constant temperature or constant pressure respec­
+tively). Points lying within this curve (in the hatched region) represent states 
+in which there is separation into two phases; the concentrations in these 
+phases are determined by the points of intersection of the curve with the 
+appropriate horizontal line. At the point K the two phases coalesce. A con­
+tinuous passage can be effected between any two points in the non-hatched 
+region along any path that passes round the critical point. 
+P,T 
+P.T 
+FIG. 20 
+FIG. 21 

@@ -1,0 +1,44 @@
+§123 
+The Generalised Susceptibility 
+377 
+§ 123. The generalised susceptibility 
+It is not possible to derive a general formula for the spectral distribution 
+of arbitrary fluctuations analogous to formula (122.9) for the quasi-
+stationary fluctuations, but in many cases it is possible to relate the 
+properties of fluctuations to quantities describing the behaviour of the 
+body under certain external interactions. These may be fluctuations of 
+either classical or quantum quantities. 
+Physical quantities of this type have the property that for each of them 
+there exists an external interaction described by the presence, in the Hamil-
+tonian of the body, of a perturbing operator of the type 
+? = -*/(/), 
+(123.1) 
+where x is the operator of the physical quantity concerned, and the perturb­
+ing generalisedforce f'is a given function of time. 
+The quantum mean value x is not zero when such a perturbation is present 
+(whereas x — 0 in the equilibrium state in the absence of the perturbation), 
+and it can be written in the form a/, where a is a linear integral operator 
+whose effect on the function/(/) is given by a formula of the type 
+*(') = */ = J «(r)/(/-r) dr, 
+(123.2) 
+o 
+α(τ) being a function of time which depends on the properties of the body. 
+The value of x at time / can, of course, depend only on the values of the 
+force/at previous (not subsequent) times; the expression (123.2) satisfies 
+this requirement. The quantity x{t) is called the response of the system to the 
+perturbation. 
+Any perturbation depending on time can be reduced by means of a Fourier 
+expansion to a set of monochromatic components with a time dependence 
+e~iwt. Substituting in (123.2) / and x in the forms fwe^ia>t and xwe"i(li\ we 
+find as the relation between the Fourier components of the force and the 
+response 
+χω = α(ω)/ω, 
+(123.3) 
+where the function α(ω) is given by 
+α(ω) = J 0L(t)eioit at. 
+(123.4) 
+o 
+If this function is specified, the behaviour of the body under the perturbation 
+in question is completely determined. We shall call* α(ω) the generalised 
+* For example, / may be an electric field and x the electric dipole moment 
+acquired by the body in that field. Then a is the electric polarisability of the body. 

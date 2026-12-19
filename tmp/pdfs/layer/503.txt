@@ -1,0 +1,46 @@
+484 
+Phase Transitions of the Second Kind and Critical Phenomena 
+infinite), ACV = 0.f The same is true of the derivative (dP/dT)v; substitution 
+of (148.2) in (16.10) shows that on the transition line 
+(dP/dT)v = dPJdT. 
+(148.3) 
+It should be emphasised that the above results essentially depend on the 
+occupation, by the phase transition points of the second kind, of an entire 
+line in the /T-plane, the slope of this line being finite. 
+Let the temperature dependence of the specific heat in the fluctuation 
+range be written 
+Cpoc | / | - , 
+(148.4) 
+where again / = T—Tc. We shall see later in this section that there is reason 
+to suppose the values of the exponent a equal on either side of the transition 
+point (and the same is true of the other exponents introduced below). The 
+proportionality factors in (148.4) are, of course, different on the two sides. 
+Since the quantity of heat J Cp AT must always be finite, it follows that a < 1. 
+If only dCp/dT, and not the specific heat itself, tends to infinity, then — 1 < 
+a < 0; the expression (148.4) in that case determines only the singular part 
+of the specific heat: Cp = C^ +Cpl \ t Γ". 
+The way in which the equilibrium value of the order parameter tends to 
+zero in the unsymmetrical phase may be written as 
+η oc(-ty 9 
+β>0. 
+(148.5) 
+By definition, the exponent β refers only to theunsymmetrical phase. We shall 
+assume for definiteness here and below that temperatures / < 0 correspond 
+to the unsymmetrical phase. 
+To describe the properties of the fluctuations themselves of the parameter 
+T?, an exponent v is used which defines the temperature dependence of the 
+correlation radius: 
+r coc|/|-', 
+v>0, 
+(148.6) 
+and an exponent ζ which gives the decrease of the correlation function with 
+increasing distance at / = 0: 
+<7(r)oc r-<'-2+0, 
+(148.7) 
+where d is the dimension of space (= 3 for ordinary bodies). The expression 
+(148.7) is written in this form in order to have a definition suitable also for 
+phase transitions of the second kind in two-dimensional systems (d = 2). 
+* The impossibility of infinite Cv on the transition line is also evident from the 
+fact that it would lead to Cv = Τ(ά VJdTf (dP/d V)T (cf. (143.14)), which is certainly 
+impossible, as Cv is positive and (dP/d V)T is negative. The specific heat Cv has, 
+however, an infinite derivative on the transition line (see Problem). 

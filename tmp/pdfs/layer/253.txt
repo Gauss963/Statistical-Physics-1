@@ -1,0 +1,48 @@
+234 
+Non-ideal Gases 
+of the finite compressibility of the substance. In (76.3) we substitute the 
+expression for Fid from (42.4); this gives 
+F = Nf(T)-NTlog (e/N)-NT(\og V~Nb/V)~N*a/V 
+(76.5) 
+In deriving formula (74.4) for the free energy of a gas we assumed that the 
+gas, though not sufficiently rarefied to be regarded as an ideal gas, never­
+theless occupies such a large volume that we can neglect triple and higher-
+order collisions between molecules, so that the distances between molecules 
+are in general considerably larger than their dimensions. We may say that 
+the gas volume V is always considerably greater than Nb\ hence 
+\og(V-Nb) 
+= log K+log(l-M>/F) 
+~ log V-Nb/V. 
+Hence (76.5) may be written 
+F = Nf(T)-NT\og 
+[e(V-Nb)IN]-N*alV 
+= Fid-NT log (1 -Nb/V)-N*a/V. 
+(76.6) 
+In this form the conditions stated above are satisfied, since when V is 
+large the formula for the free energy of an ideal gas is obtained, and when V 
+is small the formula shows that the gas cannot be indefinitely compressed, 
+since the argument of the logarithm becomes negative when V < Nb. 
+If the free energy is known, we can determine the gas pressure: 
+NT 
+N^a 
+p = -dF/dv = V-Nb 
+V2 
+or 
+(p+y£\(V-Nb)==NT. 
+(76.7) 
+This is the required interpolation formula for the equation of state of an 
+actual gas. It is called van der Waals* equation. 
+Van der Waals' formula is, of course, only one of an infinity of possible 
+interpolation formulae which satisfy the requirements stated, and there is no 
+physical reason to select any one of them; van der Waals' formula is merely 
+the simplest and most convenient.* 
+From (76.6) we can find the entropy of the gas: 
+S = Sid +N log (1 -NblV\ 
+(76.8) 
+and thence the energy E = F+TS: 
+E = Eia-N*ajV. 
+(76.9) 
+t In actual applications of this formula, the values of the constants a and b 
+must be chosen so as to give the best agreement with experiment. The constant b 
+cannot then be regarded as four times the molecular volume, even for a raon-
+atomic gas. 

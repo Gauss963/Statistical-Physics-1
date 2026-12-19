@@ -1,0 +1,51 @@
+420 
+The Symmetry of Crystals 
+vertex of a unit cell of the reciprocal lattice to various special points within 
+the cell, ^11 or some of whose coordinates are simple rational fractions of the 
+basic vectors bi, b2, bzS We shall call the extended group of the wave vector 
+the group consisting of the rotational elements (together with the relevant 
+translations through fractions of a period τ) and those translations for 
+which k«a/2tt is a rational fraction (< 1); the remaining translations 
+are again regarded as identical transformations. The functions φ^ which 
+give irreducible representations of the finite group thus formed (small 
+representations), together with the corresponding functions φ^α for other 
+rays in the star of k, give an irreducible representation of the space group. 
+The dimension of the small representations in these groups may be as high 
+as six (for the crystal class Oh).t 
+This procedure will now be demonstrated for a specific example. 
+Let us consider the space group (Z)^) which corresponds to the simple 
+orthorhombicBravais lattice and contains the following rotational elements:§ 
+(£|0), 
+(Q|0), 
+(Q|0), 
+(Q|0), 
+(7|r), 
+K i r ) , 
+K | r ) , 
+(<τχ|τ), 
+the x, y and z axes being taken along the three basic vectors of the lattice; 
+χ = -|-(ai +a2 +83); the axes of symmetry C2 are simple axes but the planes σ 
+perpendicular to them are glide planes. 
+t In practice these fractions are usually y, y or y, the last two values occur­
+ring for groups of the rhombohedral and hexagonal systems. 
+t If the representations of the extended group of the wave vector are regarded 
+as representations of the unextended group (one of the point groups), then the 
+relations between the matrices ό that represent the elements G of the group will be 
+different from those between these elements themselves: if GXG2 = G3, the cor­
+responding matrices of the representation will in general be related not by a simi­
+lar equation 6iG2 = (53 (as in ordinary representations), but by 0XG2 = ^2^3» 
+where ω12 is a phase factor equal to unity only in modulus: | ω 1 21=1. Such rep­
+resentations are said to be projective. All the essentially different projective re­
+presentations can be listed once and for all in each point group, and thereafter used 
+as small representations for constructing irreducible representations of space 
+groups. 
+An account of the theory of projective representations, and tables of them for the 
+prystallographic point groups, will be found in G. L. Bir and G. E. Pikus, Symmetry 
+ond Deformation Effects in Semiconductors (Simmetriya i deformatsionnye iffekty v 
+ooluprovodnikakh), Nauka, Moscow, 1972. 
+There exist also complete tables of irreducible representations of space groups, 
+which are given by O. V. Kovalev, Irreducible Representations of the Space Groups, 
+Gordon & Breach, New York, 1965; C. J. Bradley and A. P. Cracknell, The Mathe­
+matical Theory of Symmetry in Solids, Clarendon Press, Oxford, 1972. 
+δ The space groups are customarily denoted by the symbol for the crystal class, 
+with an index which arbitrarily numbers the group within the class. 

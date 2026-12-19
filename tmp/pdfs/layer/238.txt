@@ -1,0 +1,44 @@
+§ 72 
+Phonon Creation and Annihilation Operators 
+219 
+The vibrational energy of the lattice is expressed in terms of thedisplace-
+ments and velocities of the atoms by 
+E = | Σ «ΜΚ») + τ Σ 4T0» -«0 «»<(«·) "**(■»'). 
+(72.6) 
+n, s 
+n, n' 
+Here we substitute the expansion (72.1). All terms in the resulting sums that 
+contain factors cxp[±i(k±k/)*rn] 
+with k±k' ^ 0 vanish on summation 
+over n, since 
+£ / » " » = # 
+for 
+q = 0, 
+= 0 
+for 
+q 7* 0, 
+where q takes all non-equivalent values (see§ 133). Using also the conditions 
+(72.2) and (72.3), we can transform the kinetic energy into 
+y nKol{akaaix + \{akaa^.ka + a^a*^)}. 
+The potential energy in (72.6) can be rewritten by means of the equations of 
+motion (69.4), as 
+-τΣ"*Α(η)·ιι,(ιι) 
+and then transformed similarly; it then takes a form that differs from the 
+kinetic energy only in the sign of the second term in the braces. Addition of 
+the two parts of the energy gives 
+E= ]T2/na>2(k)|ake;2. 
+(72.7) 
+Thus the total energy of the lattice vibrations is expressed as the sum of the 
+energies associated with each wave separately. 
+Let us now carry out a transformation of the equations of motion of the 
+lattice into the canonical equations of mechanics. To do so, we use real 
+"canonical variables" Qka and Pka defined by 
+(72.8) 
+Expressing aka and ύ£β in terms of these and substituting in (72.7), we obtain 
+the Hamiltonian of the lattice: 
+Η = 1 ^ [ Ρ ί β + ω^)β£α]. 
+(72.9) 
+The Hamilton's equations dH/dPka = £)ke are the same as Pke = ()k(t, and 
+from dH/dQin = -P k e we obtain 
+£k«+a>2(k)eke = 0, 
+which are the equations of motion of the lattice. 

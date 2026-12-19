@@ -1,0 +1,43 @@
+96 
+The Gibbs Distribution 
+A comparison of the terms of the second and first orders in (32.3) enables 
+us to ascertain the condition for this perturbation method to be applicable. 
+Here it must be remembered that both the mean value V and the mean 
+square {{V— V)2) are roughly proportional to the number of particles; cf. 
+the discussion in § 2 concerning r.m.s. fluctuations of the thermodynamic 
+quantities for macroscopic bodies. We can therefore formulate the desired 
+condition by requiring that the perturbation energy per particle should be 
+small in comparison with T? 
+Let us now carry out the corresponding calculations for the quantum case. 
+Instead of (32.1) we must now use the analogous expression for the Hamilto-
+nian operator: 
+According to the quantum perturbation theory (see Quantum Mechanics, 
+§ 38), the energy levels of the perturbed system are given, correct to the 
+second-order terms, by 
+En = W+Ynn+Σ' #ζΤ&0>> 
+(32·4) 
+where the£^0) are the unperturbed energy levels (assumed non-degenerate); 
+the prime to the sum signifies that the term with m = n must be omitted. 
+This expression is to be substituted in the formula 
+e-FIT = £ 
+e-EJT 
+n 
+and expanded in the same way as above. We thus easily obtain 
+n 
+n m 
+*^n 
+^m 
+- -jr Σ H>„ + -^Γ (Σ V»n*^ , 
+02.5) 
+where wn = exp [(FQ-E^/T] 
+is the unperturbed Gibbs distribution. 
+The diagonal matrix element Vm is just the mean value of the perturbation 
+energy V in the given (nth) quantum state. The sum 
+/ J * nnWn Ξ V nn 
+n 
+is therefore the value of V averaged both over the quantum state of the body 
+and over the (unperturbed) statistical distribution with respect to the vari-
+t In expanding the integrand in (32.2) we have, strictly speaking, expanded in 
+terms of a quantity V/T, which is proportional to the number of particles and is 
+therefore certainly not small, but the further expansion of the logarithm causes 
+the large terms to cancel, and so a series in powers of a small quantity is obtained. 

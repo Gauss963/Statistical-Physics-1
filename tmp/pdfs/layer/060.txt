@@ -1,0 +1,44 @@
+§12 
+Pressure 
+41 
+the statistical distribution corresponding to equilibrium for a given value of 
+the parameter λ, i.e. for the external conditions prevailing at a given instant. 
+The derivative dEldt can also be written in another form by regarding the 
+thermodynamic quantity E as a function of the entropy S of the body and 
+the external parameters A. Since, in an adiabatic process, the entropy S re­
+mains constant, we have 
+d£ 
+/9£\ άλ 
+at 
+\dX)sdt' 
+U 1'^ 
+where the subscript to the parenthesis indicates that the derivative is taken 
+for constant S. 
+Comparison of (11.1) and (11.2) shows that 
+This is the required formula. It enables us to calculate thermodynamically 
+the mean values (over the equilibrium statistical distribution) of quantities 
+of the form dE(p, q\ λ)/3λ. Such quantities are continually encountered when 
+studying the properties of macroscopic bodies, and in consequence formula 
+(11.3) is of great importance in statistical physics. It appears in the calcula­
+tion of various forces acting on a body (the parameters λ being the coordi­
+nates of a particular part of the body; see § 12), the calculation of the magnet­
+ic or electric moment of bodies (the parameters λ being the magnetic or 
+electric field strengths), and so on. 
+The arguments given here for classical mechanics are entirely applicable 
+to the quantum theory, except that the energy E(p, q\ X) must be everywhere 
+replaced by the Hamiltonian operator ΪΪ, Then formula (11.3) becomes 
+3ff 
+(dE\ 
+9λ 
+\ 9 A V 
+(11.4) 
+the bar denoting complete statistical averaging (which automatically in­
+cludes the quantum averaging). 
+§12. Pressure 
+The energy E of a body, as a thermodynamic quantity, has the property of 
+being additive: the energy of the body is equal to the sum of the energies of 
+its individual (macroscopic) parts.* Another fundamental thermodynamic 
+quantity, the entropy, also has this property. 
+t In so far as we neglect the energy of interaction of these parts; this is not per­
+missible if we are interested in effects arising from the presence of interfaces between 
+different bodies. Chapter XV deals with this topic. 

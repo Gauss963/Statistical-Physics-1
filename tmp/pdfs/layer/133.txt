@@ -1,0 +1,44 @@
+114 
+Ideal Gases 
+respect to these variables. The distribution of the molecules in the volume 
+occupied by the gas is clearly just a uniform distribution, and we obtain for 
+the number of molecules per unit volume with momenta (of the translational 
+motion) in given intervals dpx> dpy, dpz the Maxwellian distribution: 
+N 
+V(2nmTY* 
+<^p = y n w r w « exP[-(/*+/*+/4>/2ιΛΓ]dpxdpydA, 
+(38.3) 
+N 
+m3/2 
+dNY = - ^ 3 / 2 exP [-«(«+«$+ *©/2T] άνχάυ,άυΜ 
+(38·4) 
+(m being the mass of a molecule), normalised to N/V particles per unit 
+volume. 
+Let us next consider a gas in an external field, in which the potential energy 
+of a molecule depends only on the coordinates of its centre of mass: u = 
+u(x, >>, z) (for example, a gravitational field). If, as always occurs in prac­
+tice, the translational motion in this field is quasi-classical, then u{x, y, z) 
+appears in the energy of the molecule as an independent term. The Max­
+wellian distribution for the velocities of the molecules remains unchanged, 
+of course, while the distribution for the coordinates of the centre of mass is 
+given by the formula 
+άΝτ = Woe—«»· Λ W dV. 
+(38.5) 
+This formula gives the number of molecules in an element of volume dV = 
+dx dy dz; the quantity 
+n(v)= noe-^y-W 
+(38.6) 
+is the number density of the particles. The constant n0 is the density at points 
+where u = 0. Formula (38.6) is called Boltzmanris formula. 
+In particular, in a uniform gravitational field along the z-axis, u = mgz, 
+and the gas density distribution is given by the barometric formula 
+n(z) = Aioe-m*z/r, 
+(38.7) 
+where no is the density at the level z = 0. 
+At large distances from the Earth, its gravitational field must be described 
+by the exact Newtonian expression, the potential energy u vanishing at in­
+finity. According to formula (38.6) the gas density should remain finite and 
+not zero at infinity, but a finite quantity of gas cannot be distributed in an 
+infinite volume with a density which is nowhere zero. This means that in a 
+gravitational field a gas (such as the atmosphere) cannot be in equilibrium 
+and must be continuously dissipated into space. 

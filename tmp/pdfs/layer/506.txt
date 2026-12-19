@@ -1,0 +1,46 @@
+§148 
+Critical Indices 
+487 
+The integral of the correlation function is determined by the region of space 
+~ r* in which this function is considerably different from zero and, according 
+to the definition (148.7), its order of magnitude is oc r~id+2+0. 
+Hence the 
+magnitude of the integral is (in J-dimensional space) 
+oc ff.r-^-2+o = ,4-c oc |/|-K2-o. 
+A comparison of the two expressions gives 
+v(2-C) = 7. 
+(148.17) 
+Thus we have five relations between the eight indices, and so they can all 
+be expressed in terms of only three independent ones. 
+From this we can, in particular, draw the conclusion already mentioned, 
+that the values of the "temperature" indices a, y, v are the same on both 
+sides of the transition point: for, if y, say, were different for / > 0 and 
+/ < 0, it would follow from (148.14) that b also depends on the sign of /. 
+This index, however, relates to strong fields A, which satisfy only the condi­
+tion h^>ht independent of the sign of /, and it too therefore cannot depend 
+on this sign; the same is true of the other two "field" indices, ε and μ. From 
+the relations (148.13) and (148.16), we then find that a and v also are inde­
+pendent of the sign of /. 
+The results obtained enable us to draw some conclusions about the ther-
+modynamic functions of the system for any relationship between / and A. 
+This will be demonstrated for the function η(ί, A), which may be written in 
+the form 
+(for given P). The choice of the first argument of/is determined by the condi­
+tion (148.12), which separates the cases of weak and strong fields (and we 
+have put β+γ = βδ in accordance with (148.14)); this argument takes all 
+values from small to large. The argument / is always small near the transi­
+tion point, and must be taken as zero in obtaining the principal term in the 
+function η(ί, A). Thus we arrive at the expression 
+η(ί, A) = A^/(//A^), 
+A > 0, 
+(148.18) 
+where /is a function of the one argument x = t/h1,fid. The expression (148.18) 
+is written for A > 0; owing to the symmetry of the system under a simulta­
+neous change of sign of A and 77, the formula for A < 0 is obtained from 
+(148.18) by simply substituting —A for A and — η for η. 
+In strong fields (x <c 1), the limiting form (148.10) must be obtained; 
+this means that 
+f(x) = constant 
+for 
+x - 0. 
+(148.19) 

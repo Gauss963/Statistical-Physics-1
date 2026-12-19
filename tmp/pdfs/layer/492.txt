@@ -1,0 +1,42 @@
+§146 
+Fluctuations of the Order Parameter 
+473 
+It is therefore useful to change to a description by another potential which 
+relates to some chosen and specified volume V in the medium, containing 
+a variable number N of particles. This can be Ω,(Τ, μ\ a function of tem­
+perature and chemical potential μ (for given V)\ the variable P is here re­
+placed by μ, which has analogous properties; like P, it is constant throughout 
+a system in equilibrium. 
+Near the transition point, the ^-dependent terms in the expansion of the 
+function Φ{Ρ, T9 η) (144.3) constitute a small increment to Φ0(Ρ, T\ and 
+after η has been determined by minimisation the remaining terms are all of 
+the same order of magnitude. According to the theorem of small increments, 
+we can therefore immediately write down a similar expansion for the poten­
+tial Ω(μ, Γ, η): 
+Ω(μ, T, η) = Ω0(μ, Τ) + α/η2 + brf - r\h, 
+(146.3) 
+with the same coefficients but expressed in terms of a different variable, 
+μ instead of T\ the potential Ω is here taken per unit volume, and so the 
+coefficients are a = a/V, b = B/V.^ 
+The expansion (146.3) relates to a homogeneous medium. In an inhomo-
+geneous body, it includes not only different powers of η itself but also deriv­
+atives of various orders with respect to the coordinates. For long-wave­
+length fluctuations, we need take only the terms in the expansion that con­
+tain derivatives of the lowest order (and the lowest powers of these). The 
+terms linear in the first-order derivatives, of the form /(η) θη/δχ,, give in­
+tegrals over the surface on integration through the volume, which represent 
+a surface effect unimportant here.t The same is true of terms proportional 
+to dhj/dXi dxk. Thus the first terms to be taken into account in the expansion 
+of Ω in derivatives are those proportional to η dhj/dxt dxk or (βη/Βχ{) (δη/θχ*). 
+The former reduce to the latter on integration over the volume. We find 
+ultimately that the function Ω written above has to be supplemented by terms 
+of the form 
+as always, summation over repeated vector suffixes is implied. We shall take 
+only the simplest case (corresponding to cubic symmetry with η = 0), when 
+t Here, however, it has to be remembered that the expansion of the coefficient 
+A 5* at must now be made in powers of the difference / = Γ— Τ€(μ\ not T— TC(P); 
+in this sense, the value of the coefficient a = a/ V changes. 
+t There are no first-order terms in the first derivatives in the expansion of Ω% 
+even when the transition is described by several order parameters. In such cases, 
+the proposition can be verified only by using also the conditions for the stability 
+of the body at the transition point (§ 145). 

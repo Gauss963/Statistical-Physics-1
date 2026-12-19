@@ -1,0 +1,44 @@
+§ 136 Symmetry Properties of Normal Vibrations of a Crystal Lattice 
+427 
+§ 136. Symmetry properties of normal vibrations of a crystal lattice 
+One physical application of the mathematical theory of the representations 
+of space groups is the classification of the normal vibrations of a lattice by 
+means of their symmetry properties.* 
+It may be recalled that a lattice with v atoms in the unit cell has for any 
+given wave vector k a total of 3v normal vibrations, each with its frequency 
+ct>(k). That is, over the whole range of variation of k the dispersion relation 
+ω = a>(k) of the vibrations has 3v branches eoa(k); each of the coa(k) takes 
+values in a certain finite range, the phonon energy band. All the essentially 
+different values of the wave vector lie in one unit cell of the reciprocal lattice; 
+if we consider the whole infinite reciprocal lattice, the functions (oa(k) are 
+periodic in it: 
+u.(k+b) = <o.(k). 
+(136.1) 
+The physical principles of the classification of lattice vibrations by means 
+of the irreducible representations of the symmetry group are the same as for 
+the corresponding classification of finite symmetrical systems (polyatomic 
+molecules: see Quantum Mechanics, § 100). The normal coordinates of the 
+vibrations, which act as the basis of an irreducible representation of the 
+symmetry group of the lattice, all belong to one frequency. 
+Each irreducible representation of the space group is specified, first of all, 
+by its star of wave vectors. From this it follows immediately that the fre­
+quency is the same for all normal vibrations that differ only by values of k 
+from the same star. Thus each function coa(k) has the complete symmetry of 
+directions for the crystal class concerned. As mentioned in § 135, the sym­
+metry under time reversal means that the star of k must be supplemented 
+by all vectors — k (if k and — k themselves do not coincide); thus we always 
+havei 
+o>.(-k) = coa(k). 
+(136.2) 
+For a given value of k (i.e. for one ray of the star), the normal coordinates 
+are distributed among the bases of the small representations corresponding 
+to various frequencies. If the dimension / of the small representation is more 
+than one, there is degeneracy for the given value of k, the frequency in / 
+branches being the same. 
+t Representations of space groups were first applied to the study of the physical 
+properties of crystal lattices by F. Hund (1936) and by L. P.Bouckaert, R. Smolu-
+chowski and E.P. Wigner (1936). 
+t From the physical point of view, the relation between the transformation 
+k -+ — k for the lattice vibrations and time reversal is obvious: a change in the 
+sign of the time reverses the direction of wave propagation (or, in terms of the 
+phonon picture, changes the sign of the phonon momentum p = ftk)· 

@@ -1,0 +1,61 @@
+§ 134 
+Irreducible Representations of Space Groups 
+421 
+Let us take, for example, the vector 
+k = (1,0,0); 
+(134.5) 
+the three numbers in parentheses give the components of the vector along the 
+reciprocal lattice axes, measured in units of the edge lengths Q>t = 2n/at) of 
+the reciprocal lattice cell. Its proper symmetry includes all the axes and 
+planes of the point group Ζ>2Λ, and so this vector is its own star. The extended 
+group is got by adding the translation (E | ai) for which k«a/2tt = \. Thus we 
+obtain a group of 16 elements in 10 classes as shown in the upper line in 
+Table 2. The fact that the elements (CJ10) and (CJ | ax), for example, are 
+conjugate (i.e. belong to the same class) may be seen as follows. We have 
+(/|T)- 1(Q|0)(/|r)=(/|-r)(Q|0)(/|r) 
+= (/|-r)(CS/|qw 
+= ( Q | - r + Qr). 
+But 
+Q* = K - a i + a2-a3)> 
+-T + Qr = -a 1-a 8 
+= ai-(2ai + a3), 
+and, since translations through a3 and 2ai must be regarded as identical 
+transformations, we have 
+(/|T)-1(CS|0)(/|T)=(C?|ei). 
+Table 2 
+(Q|0) (C||0) (I\t) 
+(ax\t) 
+(ay\t) 
+(σζ|τ) 
+{E\Oi(B\md(Ci\0)(Ci\m0 
+(QlaOiCIIaOi/lT+aO^lT-faOi^lr+aOia.lr+i 
+L 2 
+- 2 
+2 
+- 2 
+0 
+0 
+0 
+0 
+0 
+0 
+ι 
+2 
+- 2 
+- 2 
+2 
+0 
+0 
+0 
+0 
+0 
+0 
+From the numbers of elements and classes in the group we find that it has 
+eight one-dimensional and two two-dimensional irreducible representations 
+(8·12+2·22= 16). All the one-dimensional representations are obtained 
+from representations of the point group Ζ>2Λ, the translation (^|ax) being 
+assigned the character 1. These representations, however, occur here as 
+"spurious" representations and must be rejected. They do not solve the 
+problem in question: their base functions are invariant under all translations, 
+whereas the functions e*" with given k are certainly not invariant with 
+respect to the translation (2s|ai). Thus there remain only two irreducible 

@@ -1,0 +1,34 @@
+§98 
+Examples of Phase Diagrams 
+299 
+definite composition. The phase diagram is shown in Fig. 38. The straight 
+line DE gives the composition of the chemical compound. There are two 
+triple points, B and G, at which there is equilibrium between the liquid phase, 
+the solid chemical compound, and the solid phase of one of the pure com­
+ponents. Between the points B and G lies a point of equal concentration, D 
+(cf. Fig. 29). It is easy to see where separation occurs, and which are the 
+resulting phases: in the region DBE they are a liquid phase and the solid 
+chemical compound; below the line CE, the chemical compound and one of 
+the solid pure substances, and so on. The freezing of the liquid terminates 
+at one of the eutectic points G and B, according as the concentration of the 
+liquid lies to the right or to the left of the line DE. 
+FIG. 39 
+FIG. 40 
+7. In the liquid state the two components mix in any proportion, but in 
+the solid state they do not mix at all, forming only a chemical compound; 
+this compound, however, decomposes at a certain temperature, before it 
+melts. The straight line defining the composition of this compound cannot 
+terminate at a point of equal concentration as in case 6, since it does not 
+reach the melting point. It can therefore terminate at a triple point of the 
+type shown in Fig. 30, § 97 (the point A in Fig. 39). In Fig. 39, which shows 
+one possible form of the phase diagram for this case, it is easy to see which 
+phases result from the separation at various points in the hatched region. 
+8. In the solid state the components do not mix at all, and in the liquid 
+state they mix only in certain proportions. In this case there are two triple 
+points, at which the liquid is in equilibrium with the two solid pure substan­
+ces (the point B in Fig. 40) or one of the pure substances is in equilibrium 
+with two mixed liquid phases of different concentrations (the point Z>). The 
+regions not hatched in Fig. 40, above ABC and above DE, represent liquid 
+states with various concentrations; the hatched region above CD is that of 
+separation into two liquid phases, DEF is that of separation into a liquid 
+and one of the solid pure substances, and so on. 

@@ -1,0 +1,49 @@
+§118 
+Correlations of Fluctuations in Time 
+359 
+Finally 
+.. 
+gntt* 
+( 
+2(2τη\μ\Ϋ^] 
+{ — } · 
+PROBLEM 4. Determine the correlation function for a Bose gas with Γ < T0. 
+SOLUTION. For T*< TQt a finite fraction of the number of particles (N9ss0) is in 
+states with p = 0 (the condensate). Returning to the expression (117.4), we must 
+first (before changing from summation to integration) separate the terms with p 
+or p' = 0, noting that the number of particles in each quantum state with p = 0 
+is Λρ=0 = N£=0/g. The sum is then transformed as in the text, and instead of (117.7) 
+we find 
+eW% 
+ή 
+' n 
+' 
+J 
+ρ(2π/ι)3' 
+where η$ = N9=0/g; ~n is given by the Bose distribution formula with μ = 0: 
+JT= [*·' Γ-ΐ]-ι. 
+At distances r » fi/<\/(mT), the integral / = mT\2n&r (from Problem 3 with 
+μ = 0), so that 
+mTno gm*T2 
+"W=-ITO- + -
+nnfpr 
+4π2/ϊ/ϊ4/·2' 
+the second term may be neglected if T is not too close to T0 (and so HQ is not too 
+small). In the opposite case, at distances r <sc hly/{jnT)t the integral 
+- ! ' 
+_ 
+d3/? 
+n—rto 
+so that 
+,<r)s K0) = ( # - / $ / * * 
+Note that the integral f v d V for a Bose gas diverges if Γ < Γ0, and the calcula­
+tion from (116.5) would therefore lead to an infinite value of the fluctuation of the 
+number of particles, in accordance with the comment in§ 113-
+§118. Correlations of fluctuations in time 
+Let us consider a physical quantity which describes a closed system in ther-
+modynamic equilibrium, or part of such a system. (In the former case, the 
+quantity must not be one that by definition remains constant for a closed 
+the differential equation 
+Αφ—κ2φ = —4π δ(τ). 
+Multiplying this by e^ik'T and integrating overall space (with twofold integration 
+by parts in the first term), we obtain the required result. 

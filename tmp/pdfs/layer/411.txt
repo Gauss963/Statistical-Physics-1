@@ -1,0 +1,42 @@
+392 
+Fluctuations 
+the sum ct*k + ocw, and therefore αΛ itself. Thus 
+α*(ω; H) = <x*,(q>; -H). 
+(125.14) 
+Finally, let the quantities x include some which change sign under time 
+reversal. The operator corresponding to such a quantity is purely imaginary, 
+and so x^ = x^ = - ^ . If the two quantities JC„ xk are both of this 
+kind, the derivation of (125.13) is unaflFected, but if only one of them changes 
+sign under time reversal, the right-hand side of equation (125.9) changes 
+sign when the suffixes f, k are interchanged. Accordingly (125.13) becomes 
+α/*(ω) = -α*/(ω). 
+(125.15) 
+For a body in a magnetic field we have 
+α,*(ω; H) = -α^ω; -H). 
+(125.16) 
+All these relations can, of course, be derived also from formula (125.10) 
+as a consequence of the symmetry of the fluctuations with respect ot time. For 
+example, if the two quantities xt and xk behave in the same way under time 
+reversal, then the symmetry mentioned implies that (Χ/ΛΤΛ)(0 is real and sym­
+metric in the suffixes i and k (see§ 122). Then the right-hand side of (125.10) 
+must also be symmetric in these suffixes, and we return to the result (125.13). 
+This derivation of the symmetry properties of the generalised susceptibilities 
+is analogous to that of the principle of the symmetry of the kinetic coefficients 
+in§ 120; we shall see below that formulae (125.13)—(125.16) may be regard­
+ed as a generalisation of that principle. 
+The relation between the generalised susceptibilities and the kinetic co­
+efficients is shown by comparing the FDT with the theory of quasi-
+stationary fluctuations of several variables. We shall give the relevant for­
+mulae without reiterating all the arguments similar to those at the end of 
+§ 124 for the case of a single variable. 
+The static values of the susceptibilities are related to the entropy expan­
+sion coefficients β^ by 
+Ifei*(0) = irL. 
+The displacement of the equilibrium state when static forces fk act on the 
+system is therefore given by 
+xi = «Λ(0)Λ = fi'tkfk/T, Xi = fiujci = fi/T. 
+The macroscopic equations of motion of a non-equilibrium system under 
+the action of quasi-static forces/*(/) may be written 
+* = - y « ( J i - A / n 
+025.17) 
+which differs from (120.5) in that Xk is replaced by Xk-fk/T. 

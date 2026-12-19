@@ -1,0 +1,40 @@
+§98 
+Examples of Phase Diagrams 
+297 
+3. There are two phases, liquid and gas, in which the two components 
+mix in any proportion, and there is a critical point. The phase diagram is as 
+shown in Fig. 33 (K being the critical point). The region to the right of the 
+curve corresponds to liquid states, and that to the left to gaseous states. 
+It should be remembered, however, that when there is a critical point the 
+liquid and gaseous phases can, strictly speaking, be distinguished only when 
+they are in equilibrium with each other. 
+A diagram of this type leads to the following curious effect. If a liquid 
+whose composition is represented by the line AC (passing to the right of the 
+point K) is heated in a closed vessel, then, after boiling begins (at the point 
+B\ the quantity of vapour will gradually increase as heating continues, but 
+after a certain time it begins to decrease again, and the vapour disappears 
+entirely at the point C. This is called retrograde condensation. 
+τ 
+τ 
+, 
+κ 
+FIG. 33 
+FIG. 34 
+4. Two liquids which mix, but not in all proportions. The phase diagram 
+is as shown in Fig. 34. At temperatures above that of the critical point K, the 
+components mix in any proportion. Below this temperature the components 
+do not mix in the proportions represented by points within the hatched 
+region. In this region there is separation into two liquid mixtures whose 
+concentrations are given by the points of intersection of the corresponding 
+horizontal line with the equilibrium curve. Similar diagrams are possible 
+with K a minimum, or with two critical points, an upper and a lower, so 
+that the region of separation into two phases (two solutions) is bounded by 
+a closed curve. 
+5. In the liquid (or gaseous) state the two components mix in any propor­
+tion, but in the solid (or liquid) state they do not mix in all proportions (lim­
+ited miscibility). In this case there is a triple point. According as the tem­
+perature of the triple point lies below the pure-component phase equilib­
+rium temperatures (the points A and C) or between them (it obviously can­
+not lie above them on the assumption made here that the components mix 
+in any proportion in the higher phase), the phase diagram appears as in 
+Fig. 35 or Fig. 36 respectively. For example, let the phase of unlimited 

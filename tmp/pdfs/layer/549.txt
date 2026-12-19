@@ -1,0 +1,28 @@
+530 
+Surfaces 
+Let us now consider some typical cases which may occur, depending on 
+the nature of the function μ'(γ). In the diagrams given below, the continuous 
+curve shows the form of this function in the region of macroscopically thick 
+films of liquid, while the broken curve is that for adsorbed films of "molec­
+ular" thickness. It is, of course, not strictly possible to represent the func­
+tion in these two regions in one diagram to the same scale, and to this extent 
+the diagrams are a convention. 
+In the first case shown (Fig. 76a) the function μ\γ) decreases monotoni-
+cally with increasing y (i.e. with increasing film thickness) in the range of 
+macroscopic thicknesses. For molecular dimensions the function μ\γ) always 
+tends to — <» as T log y when y -+ 0, this law corresponding to a "weak 
+solution" of the adsorbate on the surface. The equilibrium concentration is 
+determined, according to (160.1), by the point of intersection of the curve 
+with a horizontal line μ = constant «s 0. In this case, this can occur only at 
+molecular concentrations, i.e. ordinary molecular adsorption must occur, 
+as discussed in§ 159. 
+FIG. 76 
+If PXY) increases monotonically but is everywhere negative (Fig. 76b), then 
+in equilibrium a liquid film of macroscopic thickness is formed on the surface 
+of the adsorbent. In particular, when the pressure P = P0 (saturated va­
+pour)» the film formed must be so thick that the properties of the substance 
+in it do not differ from those of the liquid in bulk, i.e. the saturated vapour 
+must be in contact with its own liquid phase. In that case we say that the 
+liquid completely wets the solid surface in question. 
+More complicated cases are also thoretically possible. For example, if the 
+function μ\γ) passes through zero and has a maximum (Fig. 76c) we have a 

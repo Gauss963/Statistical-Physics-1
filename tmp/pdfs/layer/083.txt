@@ -1,0 +1,48 @@
+64 
+Thermodynamic Quantities 
+Expanding bE as a series (regarding £ as a function of S and V)9 we have 
+as far as the second-order terms 
+«^Μ+Ι^^^+Σ^ΒίΚ+Ι^ 
+85 
+^dV ^2 8 5 * v ' τ 
+8S8K 
+τ 8K2 
+But 8£/85 = Γ, 8£/8K = - P , so that the first-order terms are T bS-P bV9 
+and cancel when bE is substituted in (21.1). Thus we obtain the condition 
+cfij? 
+rfiF 
+TfiF 
+W^2+2WW *^+|^(«? - °- 
+(21-2) 
+If such an inequality holds for arbitrary dS and bV, two conditions must 
+be satisfied :f 
+dW/dS* > 0, 
+(21.3) 
+^a^-(W9F) >0·
+ 
+( 2 1 ·
+4 ) 
+Since 
+dw/ds2 = (dT/dS)y = r/c„, 
+the condition (21.3) becomes T/Cv > 0, or 
+C» > 0, 
+(21.5) 
+i.e. the specific heat at constant volume is always positive. 
+The condition (21.4) may be written in terms of the Jacobian 
+g ^ - ^ 
+-Θ(Γ, P)/9(5, K) > 0. 
+Changing to the variables Γ and V, we have 
+3(Γ,Ρ) 
+8(Γ, Ρ)/8(Γ, Γ) _ (8P/8F)r 
+_Γ_ / 8P \ 
+8(5, K) " 8(5, Κ)/8(Γ, K) " (8S/87> " Cv \dVjT ^ Om 
+Since Cv > 0, this is equivalent to the condition 
+(dP/dV)T < 0, 
+(21.6) 
+i.e. an increase in volume at constant temperature is always accompanied by 
+a decrease in pressure. 
+The conditions (21.5) and (21.6) are called thermodynamic inequalities. 
+States in which these conditions are not satisfied are unstable and cannot 
+exist in Nature. 
+ΐ The special case where the equality sign holds in (21.4) will be discussed in 
+§152. 

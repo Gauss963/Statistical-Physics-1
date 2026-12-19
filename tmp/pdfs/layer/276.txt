@@ -1,0 +1,43 @@
+§83 
+The Critical Point 
+257 
+PROBLEMS 
+PROBLEM 1. Determine the specific heat of a vapour along the equilibrium curve 
+of the liquid and its saturated vapour (i.e. the specific heat for a process in which 
+the liquid is always in equilibrium with its saturated vapour). The vapour is re­
+garded as an ideal gas. 
+SOLUTION. The required specific heat h = Tds/dT, where ds/άΤ is the deriva­
+tive along the equilibrium curve: 
+h = T%= T$r)p
++T{lt)T 
+%=
+ 
+C>-
+T^)p%-
+Substituting the expression given by (82.3) for dP/dT, and v = T\P% we find 
+h = cp-qlT. 
+At low temperatures, h is negative, i.e. if heat is removed in such a way that the 
+vapour is always in equilibrium with the liquid, its temperature can increase. 
+PROBLEM 2. Determine the change in the volume of a vapour with temperature 
+in a process where the vapour is always in equilibrium with the liquid (i.e. along 
+the equilibrium curve of the liquid and its vapour). 
+SOLUTION. We have to determine the derivative dv/dT along the equilibrium 
+curve: 
+dv _ fdv\ 
+/dv\ 
+dP 
+dr ~ 
+\dTjp
++[dp)Tdr' 
+Substituting from (82.3), and v = T/P. we find 
+— = 1/ΐ-*Λ 
+At low temperatures dv/dT < 0, i.e. the vapour volume decreases with increas­
+ing temperature in the process considered. 
+§ 83. The critical point 
+The phase equilibrium curve (in the ΡΓ-plane) may terminate at a certain 
+point (Fig. 16), called the critical point; the corresponding temperature and 
+pressure are the critical temperature and the critical pressure. At tempera­
+tures above Te and pressures higher than Pc> no diflFerence of phases exists, 
+the substance is always homogeneous, and we can say that at the critical 
+point the two phases become identical. The concept of the critical point was 
+first used by D. I. Mendeleev (1860). 

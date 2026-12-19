@@ -1,0 +1,45 @@
+430 
+The Symmetry of Crystals 
+rotational elements of the group 0\ are screw rotations and reflections in 
+glide planes, obtained by combining the elements of the group Td with 
+inversion (/1 r), where rj= (j \ \); these elements move the atom at (000) to 
+the translationally non-equivalent point ( χ χ ^ ) , so that their characters are 
+yMb = 0. The decomposition of the resulting vibrational representation into 
+irreducible representations of the point group Oh is Dyib = F2g+F2uJ 
+The 
+coordinates of the acoustic vibrations which describe the movement of the 
+cell as a whole when k = 0 are transformed as the components of a vector, 
+and therefore correspond to the representation F2u by which such compo­
+nents are transformed in the group Oh. The representation F2g corresponds 
+to the triply degenerate limiting frequency of the optical vibrations.! 
+The degeneracy of the optical vibrations is generally removed on leaving 
+the point k = 0. According to the symmetry, the amount of splitting may 
+vary near k = 0 as a homogeneous function of the first or second order in 
+the components of the vector k. The appropriate criterion is easily ascer­
+tained in terms of quantum perturbation theory. The Hamiltonian of lattice 
+vibrations with a small wave vector k = ok has the form H0+Y" ok, where B0 
+is the Hamiltonian of vibrations with k = 0, and y is a vector operator; 
+the term y-ok acts as the perturbation which causes the splitting. The amount 
+of splitting is of the first order in ok if f has non-zero matrix elements for 
+transitions between states belonging to the same degenerate vibrational 
+frequency; otherwise, the splitting is of the second order in ok. Here it must 
+be noted that the operator y changes sign under time reversal, since the wave 
+vector ok changes sign while the product y*dk, like any Hamiltonian, must 
+be invariant under time reversal. Thus the solution of the problem reduces 
+to finding the selection rules for frequency-diagonal matrix elements of a 
+vector operator that changes sign under time reversal (see Quantum Mecha­
+nics, § 97). If the degenerate frequency corresponds to an irreducible rep­
+resentation Z>, these rules depend on the decomposition of the antisymmetric 
+part of its direct product with itself, {Z>2}; non-zero matrix elements exist if 
+this expansion contains parts by which the components of a vector are 
+transformed. 
+t The point group Oh may be regarded as the direct product OxCt or TdXCt; 
+here we use the second form. Accordingly, the irreducible representations of the 
+group Oh are constructed from representations of the group Td. In particular, the 
+representations F^ and F2u of Oh are obtained from the representation F2 of Tj, 
+and differ in being respectively even and odd under inversion (see Quantum Mecha­
+nics^ 95). 
+t The limiting frequency of the acoustic vibrations is always degenerate: the 
+macroscopic nature of these vibrations leads to a single value ω = 0 for all three 
+branches, even if this is not required by symmetry. In this sense the degeneracy is 
+"accidental". 

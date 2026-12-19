@@ -1,0 +1,48 @@
+§29 
+The Maxwellian Distribution 
+83 
+values of the momenta and coordinates respectively for the body concerned 
+must be equal to unity. From these conditions we can determine the constants 
+a and b in (29.1) and (29.2). 
+Let us consider the probability distribution for the momenta, and once 
+again emphasise the very important fact that in classical statistics this distri­
+bution does not depend on the nature of the interaction of particles within 
+the system or on the nature of the external field, and so can be expressed in 
+a form applicable to all bodies.1 
+The kinetic energy of the whole body is equal to the sum of the kinetic 
+energies of each of the atoms composing it, and the probability again falls 
+into a product of factors, each depending on the momenta of only one atom. 
+This again shows that the momentum probabilities of different atoms are 
+independent, i.e. the momentum of one does not affect the probabilities of 
+various momenta of any other. We can therefore write the probability distri­
+bution for the momenta of each atom separately. 
+For an atom of mass m the kinetic energy is {p2
+x+p2
+y+p])/2m, where ρχ9 
+py, pz are the Cartesian components of its momentum, and the probability 
+distribution is 
+dwp = ae-te+X+ftPinT άρχ apy 
+άρχ 
+The constant a is given by the normalisation condition. The integrations 
+over px, py and pz are separate; by means of the formula 
+j e-«x2 άχ = ν(π/°0 
+we find a = (2π/τ?Γ)~3/2, and the momentum probability distribution takes 
+the final form 
+dWp = {iJrirf* 
+€'{pl+Pl^/2mT 
+dP* dPy *P* · 
+C29·3) 
+Changing from momenta to velocities (p = mv), we can write the corre­
+sponding velocity distribution as 
+dM;y = 
+( ™\ 
+e-m( v%+ v;+v\)/2T ^ 
+^ 
+^ 
+(29.4) 
+This is the Maxwellian distribution (J. C. Maxwell, 1860). It again consists 
+of a product of three independent factors 
+dMv, = }[~e—V™dvx, 
+..., 
+(29.5) 
+t In quantum statistics this statement is not true in general. 

@@ -1,0 +1,42 @@
+§ 50 
+Diatomic Gases. Effect of Electronic Angular Momentum 
+147 
+The presence of a non-zero orbital angular momentum A causes a twofold 
+degeneracy of the electronic term, corresponding to the two possible direc­
+tions of this angular momentum with respect to the axis of the molecule.1 
+This aflfects the thermodynamic quantities: because of the doubling of the 
+partition function, a quantity 
+ζΛ= log 2 
+(50.1) 
+is added to the chemical constant. 
+The presence of a non-zero spin 5 causes a splitting into 25 +1 levels, but 
+the intervals in this fine structure are so small (when Λ = 0) that they can 
+always be neglected in calculating the thermodynamic quantities. The pres­
+ence of the spin simply increases the degree of degeneracy of each level by a 
+factor 254-1, and so the chemical constant is increased by 
+ζ5= log (25+1). 
+(50.2) 
+The fine structure which occurs when 5 ^ 0, Λ ^ 0 requires special con­
+sideration. Here the fine-structure intervals may reach values which have to be 
+taken into account in calculating the thermodynamic quantities. We shall 
+derive the formulae for the case of a doublet electron term.i Each component 
+of the electron doublet has its vibrational and rotational structure, the param­
+eters of which may be regarded as the same for each component. The 
+partition function (47.2) therefore contains a further factor 
+Zei = 
+go+gie~A/1\ 
+where g0, gi are the degrees of degeneracy of the components of the doublet, 
+and Δ their separation. The free energy must accordingly contain an "elec­
+tronic part" 
+Fel = -NT log (go +gye-*T). 
+(50.3) 
+t Strictly speaking, the term is split into two levels (Λ-doubling). but the sepa­
+ration between these is so small that it may be entirely neglected here. 
+t This case occurs for NO; the electronic ground state of the NO molecule is 
+the doublet i71/2,3/2 w*th width Δ = 178°. Each component of the doublet is 
+doubly degenerate. 
+An unusual case occurs for oxygen. The electronic ground state of the 0 2 molecule 
+is a very narrow triplet 3i7, the width of which may be neglected, but it happens 
+by chance that the next (excited) state ΧΔ (doubly degenerate) is relatively near, 
+at Δ = 11,300°, and at high temperatures it may be excited, with a consequent 
+effect on the thermodynamic quantities. 

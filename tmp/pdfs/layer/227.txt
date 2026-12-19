@@ -1,0 +1,43 @@
+208 
+Solids 
+We shall not pause to write out the relations that follow from the invariance 
+under rotations. 
+We shall seek solutions of the equations (69.4) in the form of a monochro­
+matic plane wave 
+u,(n) = e,(k) exp [i(k.r.-a>/)]. 
+(69.6) 
+The (complex) amplitude e, depends only on the suffix s, i.e. differs only for 
+different atoms in the same cell, but not for equivalent atoms in different 
+cells. The vectors e, determine both the vibration amplitude and the direc­
+tion of polarisation of the vibrations. 
+Substitution of (69.6) in (69.4) gives 
+<u2m/>,,exp(/k.rn)= Y /lg'(n-n>^ exp (zk.rn/). 
+On dividing each side by exp (/k»rn) and replacing the summation over n' by 
+one over n'—n, we find 
+£ Λ ^ ) ^ - ω 2 ™Λ , = 0, 
+(69.7) 
+where 
+/lg'(k) = Σ 4£(«) exp ( - Λ.Γ.). 
+(69.8) 
+n 
+The set of linear homogeneous algebraic equations (69.7) for the amplitudes 
+has non-zero solutions if the consistency equation 
+det \A%(V)-o>*msdikbss.\ = 0 
+(69.9) 
+is satisfied. Since the suffixes i and k take 3 values each, and s and s* v values 
+each, the order of the determinant is 3v, so that (69.9) is an algebraic equa­
+tion of degree 3v in ω2. 
+Each of the 3v solutions of this equation determines the frequency ω as a 
+function of the wave vector k; this is called the dispersion relation of the 
+waves, and equation (69.9), which determines it, is called the dispersion equa­
+tion. Thus for any given value of the wave vector the frequency can in gen­
+eral take 3v different values. We can say that the frequency is a many-valued 
+function of the wave vector, with 3v branches: ω = coe(k), where the suffix a 
+labels the branches of the function. 
+From the definition (69.8) and the equations (69.3), it follows that 
+4W0 = 4ff(-k) 
+= M#(k)r. 
+(69.10) 
+Thus the quantities A'XQL) form an Hermitian matrix, and the solution of 
+equations (69.7) is mathematically one of determining the eigenvalues and 
+corresponding "eigenvectors" of such a matrix. According to the known 

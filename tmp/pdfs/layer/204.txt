@@ -1,0 +1,60 @@
+§63 
+Black-body Radiation 
+185 
+This fonnula for the spectral energy distribution of black-body radiation is 
+called Planck*s formula? In terms of the wavelength λ — 2πο/ω, it becomes 
+dEA = \6n2cW 
+άλ 
+^5 
+^Tfhc/Τλ 
+_ 
+1 " 
+At low frequencies (δω « T\ formula (63.5) gives 
+d£„= F ^ V K d o ) . 
+(63.6) 
+(63.7) 
+This is the Ray leigh-Jeans formula. It should be noticed that formula (63.7) 
+does not contain the quantum constant Λ, and can be derived by multiplying 
+by T the number of modes (63.3); in this sense it corresponds to classical 
+statistics, in which an energy T must correspond to each "vibrational degree 
+of freedom"—the law of equipartition (§ 44). 
+In the opposite limiting case of high frequencies {ha> y> T\ formula (63.5) 
+becomes 
+άΕω = ^ / π 2 Γ > Α - « άω. 
+(63.8) 
+This is Wierts formula. 
+Figure 7 shows a graph of the function x3/(e*-1), corresponding to the 
+distribution (63.5). 
+I . O 
+1.4 -
+1.2 -
+1.0 -
+0.8 -
+0.6 - 
+/ 
+0.4 - / 
+0.2 
+L L 
+1 
+1 
+1 
+1 
+1 
+1 
+0 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+X 
+FIG. 7 
+The density of the spectral frequency distribution of the energy of black-
+body radiation, dis^/dco, has a maximum at a frequency a>m given by 
+hcoJT = 2.822. 
+(63.9) 
+* The discovery of this law by M. Planck (1900) was the foundation of the 
+quantum theory. 

@@ -1,0 +1,54 @@
+66 
+Thermodynamic Quantities 
+pertaining to the body, such that the condition for S to be a maximum rela­
+tive to y, i.e. dS/dy = 0, signifies that the body itself is in equilibrium, though 
+it is not necessarily in equilibrium with the medium. Also, let x be another 
+thermodynamic quantity pertaining to the same body, such that if both 
+dS/dy = 0 and dS/dx = 0 the body is not only in internal equilibrium but 
+also in equilibrium with the medium. 
+We shall use the notation 
+χ = - ds/dx, 
+7 = - dS/dy. 
+(22.1) 
+In complete thermodynamic equilibrium the entropy S must be a maximum. 
+For this, besides the conditions 
+χ = 0, 
+7 = 0 , 
+(22.2) 
+the conditions 
+(8*/8*), > 0, 
+(87/8^ => 0 
+(22.3) 
+and 
+©,®.-[®]'-
+must be satisfied. 
+Let us now assume that the equilibrium of the body with the medium is 
+destroyed by some small external interaction, the quantity x being somewhat 
+changed and the condition X = 0 no longer satisfied; we assume that y is 
+not directly affected by the interaction in question. Let the change in x be 
+Δχ. Then the change in A" at the instant of interaction is 
+(AX)y = 
+(βΧβχ)γΔχ. 
+The change in x at constant y leads, of course, to a violation of the condi­
+tion 7 = 0 also, i.e. of internal equilibrium of the body. When equilibrium 
+is again restored, the quantity X = Δ X will be 
+(AY)y.0 = (M78*)r-o4x, 
+where the derivative is taken at constant 7(= 0). 
+To compare the two values οΐΔΧ, using the properties of Jacobians, we 
+have 
+(dX\ 
+8(Z,7) 
+3(JT,r)/8(s,jQ _ (dX\ 
+[(dX/dy),? 
+Wr-o 
+ate*) 
+8(*.r)/a(*.j0 
+\dx), 
+(dY/dy)x ' 
+The denominator of the second term in this expression is positive by the 
+condition (22.3); using also (22.4), we find that 
+(dX/dx\ > (dX/dx)r„o > 0, 
+(22.5) 
+or 
+\{ΔΧ\\>\{ΔΧ)Υ_»\. 
+(22.6) 

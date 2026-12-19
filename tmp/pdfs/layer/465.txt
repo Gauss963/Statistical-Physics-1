@@ -1,0 +1,33 @@
+CHAPTER XIV 
+PHASE TRANSITIONS OF THE SECOND KIND 
+AND CRITICAL PHENOMENA 
+§ 142. Phase transitions of the second kind 
+IT HAS already been mentioned in § 83 that the transition between phases of 
+different symmetry (crystal and liquid; different crystal modifications) 
+cannot occur in a continuous manner such as is possible for a liquid and a 
+gas. In every state the body has either one symmetry or the other, and there­
+fore we can always assign it to one of the two phases. 
+The transition between different crystal modifications is usually effected by 
+means of a phase transition in which there is a sudden rearrangement of the 
+crystal lattice and the state of the body changes discontinuously. As well as 
+such discontinuous transitions, however, another type of transition involv­
+ing a change of symmetry is also possible. 
+9 
+I 
+Θ 
+» 
+P 
+Ba 
+© 0 
+3> Ti 
+Fio.60 
+To elucidate the nature of these transitions, let us consider a specific 
+example. At high temperatures, BaTiOa has a cubic lattice whose unit cell is 
+as shown in Fig. 60 (the barium atoms are at the vertices, the oxygen atoms 
+at the centres of the faces, and the titanium atoms at the centres of the cells). 
+As the temperature decreases below a certain value, the titanium and oxygen 
+atoms begin to move relative to the barium atoms parallel to an edge of the 
+cube. It is clear that, as soon as this movement begins, the symmetry of the 
+lattice is affected, and it becomes tetragonal instead of cubic. 
+This example is typical in that there is no discontinuous change in state of 
+446 

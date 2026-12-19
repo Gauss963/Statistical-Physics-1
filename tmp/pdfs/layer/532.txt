@@ -1,0 +1,62 @@
+§153 
+Fluctuation Theory of the Critical Point 
+t4r 
+513 
+S 
+«· 
+-~*e^& % 
+***^&p^ ■*^i^**. 
+*·*■ 
+^^y^ 
+>cr" V 
+' 
+Sjr 
+^ ^ 
+- % 
+- 1 — 
+/ 
+\^ 
+/ 
+\ 
+/ 
+\ 
+/ 
+\ 
+-w 
+1 
+V<l'l' 
+FIG. 74 
+The heat of evaporation is related to the difference η\-η* by (152.14). 
+It therefore tends to zero as 11\ -* 0, by the same law 
+qoc(-ty. 
+(153.5) 
+The general equation of state of a homogeneous substance throughout the 
+neighbourhood of the critical point (in the ι^Γ-plane) may be written 
+p-bt 
+= ±\n\'f{tl\n\11?), 
+(153.6) 
+where the two signs correspond to η > 0 and η < 0 (B. Widom, 1965). 
+This formula corresponds to equation (148.18) in the theory of phase tran­
+sitions (when solved for A). 
+The same considerations of analyticity apply to f(x) in (153.6) as were 
+discussed in § 149 for transitions of the second kind. 
+For example, with a given non-zero value of tj, a change in the sign of 
+/ nowhere causes a passage through the critical point; hence t = 0 is not a 
+singularity of (153.6). This function may therefore be expanded in integral 
+powers of /. Thus/(jc) is expanded in integral powers of x. The first two terms 
+of this expansion are 1 +cxx9 so that the equation of state becomes 
+p-btoz±W*\l+c1jjiF+ 
+...1 
+for |/|<tc|Tj|W; 
+(153.7) 
+the first term in the expansion corresponds to the definition (148.10) for a 
+strong field in the theory of phase transitions. In Fig. 74 the dotted lines 
+show diagrammatically the boundaries of the region to which this equation 
+of state applies. In this region, two further limiting cases may be distin­
+guished. If /«c/> (in particular, on the critical isotherm, i.e. on the line 
+/ = 0), then 
+poc±|tj|·. 
+053.8) 
+If / 5> p (in particular, on the critical isobar, i.e. on the line p = 0), then 
+roc±|ij|·. 
+053.9) 

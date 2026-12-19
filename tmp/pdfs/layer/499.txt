@@ -1,0 +1,45 @@
+480 
+Phase Transitions of the Second Kind and Critical Phenomena 
+the value of Tc is determined by the short-wavelength components excluded 
+from rj. This means that the expansion of Ω[ή] must have the form (146.5) 
+directly: 
+Ω[ή] = Ω0 + J[a^2 + brj*+g(vfj)2-hfj)dV. 
+Finally, omitting the tilde, we arrive at the following expression for the 
+thermodynamic potential Ω: 
+£ - £ o = -riog/exp(-// c f f/r c) π (KdrjUrfc), (147.5) 
+k ·<. KQ 
+where 
+i/eff = J [α/r?2 + brf+g(v*?)2-AT?] dV 
+(147.6) 
+acts as the effective Hamiltonian of the system undergoing a phase transition. 
+In the range where the Landau theory is applicable, the fluctuations are 
+small. This means that, in the integral over states (147.5), the important 
+values of η are those lying in a narrow range near the value fj that minimises 
+the effective Hamiltonian. Using the saddle-point method (i.e. replacing 
+the exponent by its expansion about the minimum), we ought to recover the 
+thermodynamic potential as in the Landau theory; hence the coefficients in 
+the effective Hamiltonian and in the Landau thermodynamic potential 
+must be exactly the same. The fluctuation corrections, however, cause a 
+certain shift of the transition temperature Tc relative to the value Γ<0) which 
+occurs in (147.6) through the difference t = 
+T-Tf\ 
+The integral (147.5) is taken over an infinity of variables η^ (when the 
+effective Hamiltonian has been expressed in terms of these variables by 
+substituting η{τ) from (147.4)). If this "continuum integral" could be calculat­
+ed, we should know the nature of the singularity οΐΩ(μ, T) near the tran­
+sition point. The calculation is impossible, however. 
+In the creation of the singularity, the significant fluctuations are those 
+with wave numbers k ~ l/rc. When / -*· 0, the correlation radius rc -+ <», 
+so that very small values of k become important. It is therefore very prob­
+able that the nature of the singularity does not depend on the choice of the 
+cut-off parameter ko. If this singularity is assumed to consist in the presence 
+in the thermodynamic potential of terms containing fractional powers of 
+the temperature / and the field A, the above assertion implies that the indices 
+of these powers (the critical indices) are independent of k0. 
+Hence it must in turn follow that these indices are independent of the 
+specific values of the coefficients b and g in the effective Hamiltonian, and 
+therefore of μ or P, on which b and g depend. For a change k0 — ko/λ is 
+equivalent to a change in the coordinate scale (r -* Ar), and such a change 
+therefore cannot affect the critical indices. On the other hand, the transforma­
+tion r -► Ar changes the coefficient g in the effective Hamiltonian, but not b; 
+the critical indices must thus be independent of g. Similarly, by making the 

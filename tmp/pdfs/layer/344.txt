@@ -1,0 +1,54 @@
+§107 
+Equilibrium of Bodies of Uirge Mass 
+325 
+M0 is the only value of the mass for which equilibrium is possible: for M > 
+Mo the body will tend to contract indefinitely, and for M < Mo it will ex­
+pand. 
+For an exact calculation of the "critical mass" Mo, it is necessary to inte­
+grate numerically the equation 
+ϋ ( ξ 2 " ^ ) = ~ Λ 
+/'(°) = 0> /0) = 0, 
+(107.16) 
+which is satisfied by the function/(I) in (107.14). The result is/(0) = 6.897> 
+/'(l) = -2.018. For the total mass we find 
+GM0 = R*[d<t>/drUR = -f'(\)lm 
+^λ, 
+whence 
+3 1 /hc\*12 
+Mo = is* \h~)
+ 
+= 5-
+8(
+m«/
+m')
+2 Θ · 
+(
+107·
+17> 
+Putting m' = 2mn, we find M0 = 1.45 Θ. Finally, the ratio of the central 
+density to the mean density is ρ(0)/ρ = -f*(0)/3f'(l) 
+= 54.2. Curve 2 in 
+Fig. 50 shows ρ(/·)/ρ(0) in the extreme relativistic case as a function 
+ofr/R.f 
+The results obtained above concerning the relation between the mass and 
+the radius of a "cold" spherical body in equilibrium can be represented by a 
+single relation M = M(R) for all radii R. For large R (and therefore for 
+small densities), the electron gas may be regarded as non-relativistic, and the 
+function M(R) decreases as 1/R3. When R is sufficiently small, however, the 
+density is so large that we have the extreme relativistic case, and the function 
+M(R) is almost a constant M0; strictly M(R) -*· M0 when R — 0. Figure 51 
+shows the curve M = M(R) calculated with m' = 2mrt.t It should be noted 
+that the limiting value 1.45 Θ is reached only very gradually; this is because 
+the density decreases rapidly away from the centre of the body, and so the 
+extreme relativistic case may hold near the centre while the gas remains non-
+relativistic in a considerable part of the volume of the body. We may also 
+mention that the initial part of the curve (R small) has no real physical 
+significance: at sufficiently small radii the density becomes so large that nu­
+clear reactions begin to occur. The pressure will then increase with density less 
+f The formal problem of the equilibrium of a gravitating gaseous sphere with a 
+power-law dependence of P on ρ was investigated by R. Emden (1907). The phys­
+ical deduction of the existence of the limiting mass and its value (107.17) was 
+made by S. Chandrasekhar (1931) and L. Landau (1932). 
++ The intermediate part of the curve is constructed by numerical integration of 
+equation (107.3) with the exact relativistic equation of state for a degenerate gas, 
+see § 61, Problem 3. 

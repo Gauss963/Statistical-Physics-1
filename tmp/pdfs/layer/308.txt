@@ -1,0 +1,44 @@
+§97 
+Equilibrium Curves 
+289 
+tions), which is analogous to the critical point of a liquid and a vapour. 
+As in the latter case, the critical point in solutions is actually a singularity 
+of the thermodynamic functions of the substance, and a regular expansion 
+of these becomes impossible there. We shall merely mention that the regular 
+expansion would lead (as in§ 152 for the critical point of a liquid and a va­
+pour) to the conditions 
+(8Y/dc*)Pt T = 0, 
+(9*μ'β<*)Ρ, τ > 0, 
+(96.9) 
+which would have to be satisfied together with (96.8). 
+§ 97. Equilibrium curves 
+The state of a body consisting of identical particles is defined by the values 
+of any two quantities, for instance P and T. To define the state of a system 
+having two components (a binary mixture) it is necessary to specify three 
+quantities, for instance P, T and the concentration. In this and subsequent 
+sections, the concentration of the mixture will be defined as the ratio of the 
+quantity of one of the substances to the total quantity of both, and will be 
+denoted by x; clearly x takes values from 0 to 1. The state of a binary mixture 
+may be represented by a point in a three-dimensional coordinate system, 
+whose axes correspond to these three quantities (just as the state of a system 
+of identical particles was represented by a point in the ΡΓ-plane). 
+According to the phase rule, a two-component system can consist of not 
+more than four phases in contact. The number of degrees of freedom of such 
+a system is two when there are two phases, one for three phases, and none 
+for four phases. The states in which two phases are in equilibrium are there­
+fore represented by points forming a surface in the three-dimensional 
+coordinate system; states with three phases (triple points) by points forming 
+a line (called the line of triple points or the three-phase line) and states with 
+four phases by isolated points. 
+It has already been shown in § 81 that, for systems with only one compo­
+nent, the states in which two phases are in equilibrium are represented by a 
+curve in the ΡΓ-plane; each point on this curve determines the pressure and 
+temperature (which are the same in both phases, from the conditions of 
+equilibrium). Points not lying on the curve represent homogeneous states of 
+the system. If the temperature and volume are taken as coordinates, the 
+phase equilibrium is represented by a curve such that points within it repre­
+sent states where there is separation into two phases represented by the 
+points of intersection of a straight line T = constant with the equilibrium 
+curve. 
+The situation is similar for mixtures. If we take as coordinates P, T and 
+the chemical potential of one component (i.e. quantities which have equal 

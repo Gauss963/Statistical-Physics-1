@@ -1,0 +1,41 @@
+§ 80 
+Thermodynamic Quantities for a Degenerate Plasma 
+245 
+to the boundary condition as r — 0 imposed on the function <£(r) in (78.7). 
+The solution of equation (79.8) is 
+e2 e-** 
+"(r) = - — — , 
+(79.9) 
+and this determines the binary correlation functions in the plasma. 
+To calculate the energy, it is now sufficient to substitute w^ from (79.4), 
+(79.7) and (79.9) in (79.1). Changing to integration with respect to the rela­
+tive coordinates of the two particles, we find 
+oo 
+0 
+the term 1 in w^ makes no contribution to the energy because of the electri­
+cal neutrality of the plasma. On carrying out the integration, we return to 
+the previous result (78.11). 
+In the next approximation the calculations become more laborious. In par­
+ticular, the assumption (79.5) is now insufficient, and ternary correlations 
+which do not reduce to binary ones must be introduced. For these we obtain 
+an equation analogous to (79.3) but involving quaternary correlations; in this 
+(the second) approximation the latter reduce to ternary ones.1" 
+§ 80. Thermodynamic quantities for a degenerate plasma 
+In the theory given in§ 78, it was assumed that the plasma is far from degen­
+eracy, i.e. obeys Boltzmann statistics. Let us now consider a situation where 
+the plasma temperature is so low that its electron component is degenerate: 
+Tz—n2*, 
+(80.1) 
+m 
+where m is the electron mass (cf. (57.8)); the ion component may still be far 
+from degeneracy, because of the large mass of the ions. It will be recalled 
+that the condition for the plasma to be only slightly non-ideal is 
+mzme2jh2nvz 
+<<: i 
+(80.2) 
+(see (57.9)); this is better satisfied at high plasma densities. 
+For a degenerate gas, convenient variables are (together with the tempera­
+ture T and the volume V) its chemical potentials μα instead of the particle 
+t The terms of next higher order in the thermodynamic quantities for a plasma 
+have in fact been calculated (using a different method) by A. A. Vedenov and A. I. 
+Larkin. Soviet Physics JETP (36) 9, 806, 1959. 

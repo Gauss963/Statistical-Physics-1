@@ -1,0 +1,39 @@
+§ 54 
+The Bose Distribution 
+159 
+required mean number of particles in the kth quantum state is here obtained 
+as the derivative 
+"*~ 
+Βμ 
+1-f^-*)^' 
+or finally 
+^ = ^ * - / ^ + i · 
+( 5 3' 2 ) 
+This is the distribution function for an ideal gas obeying Fermi statistics, 
+or in short a Fermi gas. All the ~nk <* 1, as is to be expected. When 
+^-•*)/r ^ 1, formula (53.2) tends to the Boltzmann distribution function, as 
+it should. 
+The Fermi distribution is normalised by the condition 
+?g(,J/r+1 =*. 
+(53-3) 
+where N is the total number of particles in the gas. This equation implicitly 
+determines the chemical potential as a function of T and N. 
+The thermodynamic potential Ω of the gas as a whole is obtained by sum­
+mation of Qk over all quantum states: 
+Ω = - T Y log (1 + ^-^V7). 
+(53.4) 
+§ 54. The Bose distribution 
+Let us now consider the statistics obeyed by an ideal gas consisting of 
+particles described by symmetrical wave functions, namely Bose statistics or 
+Bose-Einstein statistics^ 
+The occupation numbers of the quantum states when the wave functions 
+are symmetrical are unrestricted and can take any values. The distribution 
+function may be derived as in § 53; we put 
+Qk = -Tlog £ (^-β*)/7>· 
+This geometric progression is convergent only if e(/i"**)/r < 1. Since 
+this condition must be satisfied for all ek> including eh = 0, it is clear that 
+we must certainly have 
+μ < 0. 
+(54.1) 
+t This was introduced by S. N. Bose (1924) for light quanta, and generalised by 
+Einstein. 

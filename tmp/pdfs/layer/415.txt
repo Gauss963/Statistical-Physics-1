@@ -1,0 +1,37 @@
+396 
+Fluctuations 
+The generalised susceptibilities αΛ(ω) which determine the response of the 
+system to a perturbation affecting several quantities xt are given by a similar 
+formula, 
+**(ω) = χ I *«"<*,(/) xk(0)-xk(0)*,(/)> 
+at. 
+(126.9) 
+-ίί 
+PROBLEM 
+Determine the asymptotic form of α(ω) for ω -+■ <*>, if a(«>) = 0. 
+SOLUTION. When ω -* » , small values of / are important in (126.8). Putting 
+*(/) as *iO)+/i(0),wefind 
+χ(ω) ^i-<ije-jei> f / ^ d / , 
+the uniform argument t = 0 of the operators being omitted. The integral is calcu­
+lated by differentiating (126.7) with respect to ω, and gives 
+α ( ω ) ^ - ^ < * * - * * > ; 
+(1) 
+this formula is valid if the mean value of the commutator is other than zero. 
+The expression (1), being an even function of ω, is real, so that it is the asymptotic 
+form of α'(ω). From (123.15) we have within -+ «> 
+α ' ( ω ) ^ - - ^ | 
+|a"(|)d|, 
+'i* 
+using the fact that a"(f) is odd. Comparison with (1) gives the following "sum 
+rule" for α"(ω); 
+ί 
+ωα"(ω) do = — (**-**). 
+(2) 
+2ft 
+§ 127. Fluctuations in the curvature of long molecules 
+In ordinary molecules, the strong interaction between atoms reduces the 
+thermal motion within molecules to small oscillations of the atoms about 
+their equilibrium positions, which have practically no effect on the shape of 
+the molecule. Molecules consisting of very long chains of atoms (e.g. long 
+polymer hydrocarbon chains) behave quite differently, however. The great 
+length of the molecule, together with the relative weakness of the forces tend-

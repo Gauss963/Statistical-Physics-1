@@ -1,0 +1,51 @@
+§32 
+Thermodynamic Perturbation Theory 
+97 
+ous quantum states. This value gives the correction to the free energy in the 
+first-order approximation, formally the same as the classical result above. 
+Formula (32.5) may be rewritten as 
+F= Ρ0+νηη-±ΣΣ' 
+^
+^
+'
+^ 
+-~{{Vnn-Vnnf). 
+(32.6) 
+All the second-order terms in this expression are negative, since wm — wn has 
+the same sign as E^—Ef^K Thus the correction to the free energy in the 
+second-order approximation is negative in the quantum case also. 
+As in the classical case, the condition for this method to be applicable is 
+that the perturbation energy per particle should be small compared with T. 
+On the other hand, the condition for the applicability of the ordinary quan­
+tum perturbation theory (leading to the expression (32.4) for E„) is, as we 
+know, that the matrix elements of the perturbation should be small compared 
+with the separations of the corresponding energy levels; roughly speaking, 
+the perturbation energy must be small compared with the separations of the 
+energy levels between which allowed transitions can take place.1" 
+These two conditions are not the same, since the temperature is unrelated 
+to the energy levels of the body. It may happen that the perturbation energy 
+is small compared with Γ, but is not small, or indeed is even large, compared 
+with the significant separations between energy levels. In such cases the "per­
+turbation theory" for thermodynamic quantities, i.e. formula (32.6), will be 
+applicable while the perturbation theory for the energy levels themselves, i.e. 
+formula (32.4), is not; that is, the limits of convergence of the expansion rep­
+resented by formula (32.6) may be wider than those of (32.4), from which 
+the former expansion has been derived. 
+The converse case is, of course, also possible (at sufficiently low tempera­
+tures). 
+Formula (32.6) is considerably simplified if not only the perturbation 
+energy but also the differences between energy levels are small in comparison 
+with T. Expanding the difference wm - wH in (32.6) in powers of 
+(Ε^-Ε^/Τ, 
+we find in this case 
+F = Ρθ+Γηη-^ΐΣ 
+{\Vnm\2) + 
+({Vnn-Vnnf)\. 
+The rule of matrix multiplication gives 
+/ , I * nm i ~r V nn = 
+2-i I ' nm \ 
+= = JL * nm * mn =z 
+\Λ 
+)nn » 
+t These are in general the transitions in which the states of only a small number 
+of particles in the body are changed. 

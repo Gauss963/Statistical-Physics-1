@@ -1,0 +1,40 @@
+62 
+Thermodynamic Quantities 
+Another thermodynamic significance may also be ascribed to the minimum 
+work. Let St be the total entropy of the body and the medium. If the body 
+is in equilibrium with the medium, St is a function of their total energy Et: 
+St = St(Et). 
+If the body is not in equilibrium with the medium, their total entropy differs 
+from St(Et) for the same value of the total energy Et by some amount ASt 
+< 0. In Fig. 3 the continuous line shows the function St(Et) and the vertical 
+/ 
+«-AS, 
+ZJL 
+Jb 
+/ 
+Rmin 
+I 
+Er 
+Fio.3 
+segment ab is — ASr The horizontal segment be is the change in the total 
+energy when the body goes reversibly from the state of equilibrium with the 
+medium to the state corresponding to the point b. In other words, this seg­
+ment represents the minimum work which must be done by some external 
+source to bring the body from the state of equilibrium with the medium to 
+the state considered; the equilibrium state in question (the point c in Fig. 
+3) is, of course, not the same as that corresponding to the given value of Et 
+(point a). 
+Since the body is a very small part of the whole system, the processes 
+involving it cause only a negligible relative change in the total energy and 
+entropy. Figure 3 therefore shows that 
+ASt
+ 
+== 
+-Tp 
+jRmin · 
+But the derivative dEt/dSt is the equilibrium temperature of the system, i.e. 
+the temperature To of the medium. Thus 
+ASt = - i p = ~(AE-T0AS+PoAV). 
+(20.8) 
+This formula determines the amount by which the entropy of a closed system 
+(body 4-medium) differs from its greatest possible value if the body is not in 

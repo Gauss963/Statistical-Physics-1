@@ -1,0 +1,48 @@
+§ 153 
+Fluctuation Theory of the Critical Point 
+515 
+The behaviour of the specific heat of the substance in the critical region 
+can be ascertained from the expression for the thermodynamic potential, 
+Φ(ρ, t) = |A|2-«<K//|A|W+y)), 
+A = p-bty 
+(153.11) 
+which is written down immediately by analogy with (149.7) in the theory 
+of phase transitions, with the identical substitution of indices dv = 2—a, 
+μ/ν = \/(β +y). Without repeating the whole argument, we can put down 
+at once, by analogy with (149.9) and (149.10), the necessary limiting expres­
+sions^ 
+Φ(ρ, 0 oc /2— 
+for 
+/ > 0, 
+A - 0, 
+(153.12) 
+Φ(Λ ') oc (-/) 2-* [1 +ci |A|/(-0*+*] 
+for 
+/ < 0, 
+A - 0. 
+(153.13) 
+By twice differentiating (153.12), we find the specific heat on the critical 
+isochore p—bt = 0, / > 0: 
+C„oc f—. 
+(153.14) 
+Since differentiation with A = 0 and / > 0 signifies differentiation with η = 0, 
+this is the specific heat at constant volume. Thus the specific heat Cv on the 
+critical isochore behaves like Cp in a phase transition of the second kind. 
+According to (16.10), 
+As the critical point is approached, the derivative (dp/dt)v tends to a con­
+stant limit 6, as is easily seen from the equation of state (153.7) or (153.10). 
+Hence 
+Cpoc(dp/dtirl. 
+(153.15) 
+The divergence of this expression as the critical point is approached is 
+stronger than that of Cv\ the term Cv has therefore been omitted in compari­
+son with Cp. 
+Lastly, let us consider the asymmetry of the curve of coexistence of phases 
+near the critical point (V. L. Pokrovskfl, 1972). As already mentioned, this 
+asymmetry can occur only when terms are taken into account in the effective 
+Hamiltonian which make it no longer symmetrical under the transformation 
+* It may be recalled that Φ here denotes (as in § 149) the singular part of the 
+thermodynamic potential. While it is a small correction to the principal (non-
+singular) part, it also gives a similar correction to the other thermodynamic 
+potentials. On the phase equilibrium curve, the characteristic magnitude of this 
+correction is oc i2-*, a point that will be made use of in § 154. 

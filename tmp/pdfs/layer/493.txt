@@ -1,0 +1,37 @@
+474 
+Phase Transitions of the Second Kind and Critical Phenomena 
+gik = gdik; this case already shows all the characteristic features of the 
+correlation function. Thus we write the thermodynamic potential density as 
+Ω = Q0+*ty2 + brf+g(drtdr)2-r)h. 
+(146.5) 
+It is evident that, for stability of a homogeneous body, g >- 0; otherwise, 
+Qt cannot have a minimum when η = constant. 
+Considering fluctuations for given μ and 7\ we must write their proba­
+bility as 
+w oc 
+expi-ΑΩ,/Τ), 
+since the minimum work needed in these conditions to bring the system out 
+of equilibrium is Rmin = — ΔΩν Specifying the value of η in a chosen volume 
+V does not prevent the exchange of particles (or energy) between this volume 
+and the surrounding "medium". We can therefore consider the fluctuations 
+of η for constant μ (and T); cf. the beginning of§ 115. 
+Let us take the particular case of fluctuations in the symmetrical phase 
+(in the absence of a field A); then fj = 0, so that Δη = η. As far as the second-
+order terms, the change in the potential Qt isf 
+ΔΩ, = J [αί(Αη)2 +g(d Δη/dr)2] dV. 
+(146.6) 
+We now proceed as in § 116, expanding the fluctuation Δη(τ) as a Fourier 
+series in the volume V: 
+Δη = ξ Ζ ΐ ι ^ · ' , 
+Zhj_k = Δτίί ; 
+(146.7) 
+the gradient is 
+On substitution of these expressions in (146.6), the integration over the vol­
+ume causes all terms to vanish except those which contain the products 
+ΔηχΔη^ = | Δη^2. The result is 
+and hence 
+flJifrl*) = T/2V(gk*+oLt); 
+(146.8) 
+The theory of fluctuations based on an expression of this type was first devel­
+oped by L. S. Ornstein and F. Zernicke (1917) for fluctuations near the critical 
+point. 

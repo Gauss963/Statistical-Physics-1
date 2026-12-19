@@ -1,0 +1,42 @@
+22 
+Fundamental Principles of Statistical Physics 
+the usual matrix condition that a quantity is conserved in quantum mechan­
+ics, namely that the matrix of such a quantity can be brought to diagonal 
+form simultaneously with the Hamiltonian. 
+As in § 3, we can now apply the results obtained to quasi-closed subsystems, 
+for intervals of time during which they behave to a sufficient approximation 
+as closed systems. Since the statistical distributions (or in this case the statis­
+tical matrices) of subsystems must be stationary, by the definition of statis­
+tical equilibrium, we first of all conclude that the matrices wmn are diagonal 
+for all subsystems.1" The problem of determining the statistical distribution 
+therefore amounts to a calculation of the probabilities wn = wnn, which 
+represent the "distribution function" in quantum statistics. Formula (5.4) 
+for the mean value of any quantity/becomes simply 
+and contains only the diagonal matrix elements fnn. 
+Next, using the facts that w must be a quantum-mechanical integral of 
+the motion and that the subsystems are quasi-independent, we find in a 
+similar way to the derivation of (4.5) that the logarithm of the distri­
+bution function for subsystems must be of the form 
+log vv^ = a(fl)+/?£<*>, 
+(6.4) 
+where the index a corresponds to the various subsystems. Thus the probabil­
+ities wn can be expressed as a function of the energy level alone: wrt = w(En). 
+Finally, the discussion in § 4 concerning the significance of additive inte­
+grals of the motion, and in particular the energy, as determining all the statis­
+tical properties of a closed system, remains entirely valid. This again enables 
+us to set up for a closed system a simple distribution function suitable for 
+describing its statistical properties though (as in the classical case) certainly 
+not the true distribution function. 
+To formulate mathematically this "quantum microcanonical distribution" 
+we must use the following device. The energy spectra of macroscopic bodies 
+being "almost continuous", we make use of the concept of the number of 
+quantum states of a closed system which "belong" to a particular infinitesi­
+mal range of values of its energy.* We denote this number by diH; it plays a 
+t Since this statement involves neglecting the interactions between subsystems, 
+it is more precise to say that the non-diagonal elements wmn tend to zero as the 
+relative importance of these interactions decreases, and therefore as the number 
+of particles in the subsystems increases. 
++ It will be remembered that in § 4 we agreed to ignore entirely the momentum 
+and angular momentum of the system as a whole, for which purpose it is sufficient 
+to consider a system enclosed in a rigid "box" with coordinates such that the box 
+is at rest. 

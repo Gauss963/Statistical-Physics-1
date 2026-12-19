@@ -1,0 +1,44 @@
+§146 
+Fluctuations of the Order Parameter 
+475 
+cf. the derivation of (116.12) from (116.10). We see that as / -^ 0 it is in fact 
+the long-wavelength fluctuations with k — Vfa/g) which increased It must 
+be emphasised that the formula (146.8) itself is valid only for sufficiently 
+long wavelengths 1/fc, which must always be large compared with interatomic 
+distances. 
+The required correlation function will be denoted by 
+G(r) = <Jij(ri) Jij(r,)>, 
+r = n - r 2 , 
+(146.9) 
+and is calculated as the sum 
+G(r) = ^<|Jr^|V k- r 
+or, changing to integration in k-space, 
+G(r) = J<!zl7?k|2yk·'Fd3fe/(2π)3. 
+(146.10) 
+Using the Fourier transformation formula given in the footnote to § 117, 
+Problem 3, we find (foi r ^ 0) 
+G(r) = (TJ&ngr) exp (-r/rc\ 
+(146.11) 
+where 
+rc = V(g/*0 
+(146.12) 
+is called the correlation radius of the fluctuations; it determines the order 
+of magnitude of distances at which the correlation decreases significantly. 
+As the transition point is approached, the correlation radius increases as 
+l/V» and at the transition point itself the correlation function decreases as 
+Mr. 
+When r = 0, the integral (146.10) determines the mean square fluctuation 
+of the parameter η in an infinitesimal volume element; it diverges for large k. 
+This divergence, however, is simply due to the invalidity, in this region, of 
+the expression (146.8) (which relates to long-wavelength fluctuations), and 
+signifies only that ((Δη)2) contains a term independent of t. 
+It must be emphasised, to avoid misunderstanding, that the previous 
+expression (146.2) determines the fluctuations of the parameter η averaged 
+t Analogous results are, of course, obtained on the other side of the transition 
+point, in the unsymmetrical phase. Here fj = (—aZ/2^)1^2, and the change in the 
+potential Qt (again as far as quantities ~ (ΔηΊ*) is 
+AQt = J [-2a<Aj?+*@ Δφχη 
+dV. 
+instead of (146.6). It is clear that the results obtained for (| Δη^ |2) (and for the corre­
+lation function below) will differ from the above only in that a/ is replaced by 
+2a |/|. 

@@ -1,0 +1,45 @@
+§ 142 
+Phase Transitions of the Second Kina 
+449 
+shown below that the symmetry at the transition point itself is the same as 
+the symmetry everywhere on one side of that point, i.e. the symmetry of one 
+of the phases. Thus the change in symmetry of the body in a phase transition 
+of the second kind has the following very important general property: 
+the symmetry of one phase is higher than that of the other.f It should be 
+emphasised that in a phase transition of the firstkind the change in symmetry 
+of the body is subject to no restriction, and the symmetries of the two phases 
+may be unrelated. 
+In the great majority of the known instances of phase transitions of the 
+second kind, the more symmetrical phase corresponds to higher tempera­
+tures and the less symmetrical one to lower temperatures. In particular, a 
+transition of the second kind from an ordered to a disordered state always 
+occurs with increasing temperature. This is not a law of thermodynamics, 
+however, and exceptions are therefore possible.* 
+For brevity we shall arbitrarily call the more symmetrical phase simply 
+the symmetrical one, and the less symmetrical phase the unsymmetrical one. 
+To describe quantitatively the change in the structure of the body when it 
+passes through the phase transition point, we can define a quantity η, 
+called the order parameter; in such a way that it takes non-zero (positive 
+or negative) values in the unsymmetrical phase and is zero in the symmetrical 
+phase. For instance, in transitions where the atoms are displaced from their 
+positions in the symmetrical phase, η may be taken as the amount of this 
+displacement For transitions with a change in the ordering of the crystal 
+(e.g. in the CuZn alloy mentioned above), the parameter η may be defined 
+as 
+η = (WCa-^Zn)/(Wcu + WZll), 
+where w^ and w^ are the probabilities of finding a copper atom and a zinc 
+atom respectively at any given lattice site. For magnetic transitions, η may 
+be taken as the macroscopic magnetic moment per unit volume of a ferro-
+magnet or the magnetic moment of the sub-lattice for an antiferromagnet. 
+It must again be emphasised that the symmetry of the body is changed 
+(namely, increased) only when η becomes exactly zero; any non-zero value 
+of the order parameter, however small, brings about a lowering of the 
+t It will be recalled that the term "higher symmetry" refers to a symmetry which 
+includes all the symmetry elements (rotations, reflections and translational periods) 
+of the lower symmetry, together with additional elements. 
+The condition mentioned is necessary but not sufficient for a phase transition 
+of the second kind to be possible; we shall see later that the possible changes of sym­
+metry in such a transition are subject to further restrictions. 
+* One exception, for example, is the "lower Curie point" of Rochelle salt, below 
+which the crystal is orthorhombic, but above which it is monoclinic. 
+30· 

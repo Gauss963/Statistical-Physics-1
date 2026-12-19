@@ -1,0 +1,41 @@
+§ 59 
+Magnetism of an Electron Gas. Weak Fields 
+171 
+The third term in the expansion is given for reference; it will not needed 
+here. 
+Putting/ --= ε3/2 in formula (58.1) and substituting in (56.6), we obtain the 
+required next term in the expansion of the potential Ω at low temperatures: 
+Ω = Ωο-νΊ-^φ^, 
+(58.2) 
+where Ω0 denotes the value of Ω at absolute zero. 
+Regarding the second term as a small correction to Ω0 and expressing μ in 
+it in terms of T and V by means of the "zero-order approximation" (57.5), 
+we can immediately write down an expression for the free energy (according 
+to the theorem of small increments (24.16)): 
+F = Fo-$fiNTHy/NY*, 
+(58.3) 
+using for brevity the notation 
+> - ( ! ) " » · 
+<58·41 
+Hence we find the entropy 
+specific heatf 
+S = βΝΤ(ν/Ν)2'\ 
+(58.5) 
+C = 
+fiNT(yiNY*9 
+(58.6) 
+and energy of the gas: 
+E=E0 + &NT2(yiNf* 
+= E0[l + 0.1 S(mT/h2)2 (V/N)™]. 
+(58.7) 
+Thir» the specific heat of a degenerate Fermi gas at low temperatures is 
+proportional to the temperature. 
+§ 59. Magnetism of an electron gas. Weak fields 
+The magnetisation of an electron gas in weak magnetic fields is made up of 
+two independent parts: a paramagnetic part due to the intrinsic (spin) 
+magnetic moment of the electrons (the Fault paramagnetism: W. Pauli, 
+1927) and a diamagnetic part due to the quantisation of the orbital motion 
+of the electrons in the magnetic field (the Landau diamagnetism: L. D. 
+t The suffix v or p to the specific heat is omitted, since Cv and Cp are the same 
+in this approximation. We have seen in § 23 that, if S tends to zero as Tn when 
+T -♦ 0, the difference CP—CV tends to zero as T2"*1, and so in this case Cp— Cv oc Γ3. 

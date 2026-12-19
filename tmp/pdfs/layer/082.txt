@@ -1,0 +1,41 @@
+§21 
+Thermodynamic Inequalities 
+63 
+equilibrium with the medium; AE, AS and AV are here the differences be­
+tween the energy, entropy and volume of the body and their values in a 
+state of complete equilibrium. 
+§ 21. Thermodynamic inequalities 
+In deriving the conditions of thermal equilibrium from that of maximum 
+entropy, we have so far considered only the first derivatives. By equating to 
+zero the derivatives with respect to energy and volume, we have deduced in 
+§§ 9 and 12 the equality of temperature and pressure in all parts of the body as 
+the conditions of equilibrium. But the vanishing of the first derivatives is 
+only a necessary condition for an extremum and does not ensure that the 
+entropy is in fact a maximum. The determination of the sufficient conditions 
+for a maximum involves, of course, an examination of the second derivative 
+of the function. 
+Such an examination is, however, more conveniently carried out not from 
+the condition of maximum entropy of a closed system but from another 
+equivalent condition.1 Let us consider some small but macroscopic part of 
+the body concerned. With respect to this part, the remainder of the body may 
+be regarded as an external medium. Then, as shown in§ 20, we can state that 
+in equilibrium the quantity 
+E-ToS+PoV 
+has a minimum, where is, S and V are the energy, entropy and volume of 
+the part considered, and T0, Po the temperature and pressure of the medium, 
+i.e. of the remainder of the body. Clearly T0 and P0 are also the temperature 
+and pressure of the part considered when in equilibrium. 
+Thus in any small deviation from equilibrium the change in the quantity 
+E—ToS+PoV must be positive, i.e. 
+δΕ-Το dS + Po bV > 0. 
+(21.1) 
+In other words, the minimum work which must be done to bring this part of 
+the body from equilibrium to any neighbouring state is positive. 
+In what follows the equilibrium values will be implied for any coefficients 
+appearing in the deviations of thermodynamic quantities from their equi­
+librium values, and the zero suffixes will therefore be omitted. 
+t As regards the dependence of the entropy on the momenta of macroscopic 
+motion, we have already investigated the conditions to be imposed on both the 
+first and the second derivatives (§ 10), obtaining in this way the conditions that 
+internal macroscopic motions in the body be absent and that the temperature be 
+positive. 

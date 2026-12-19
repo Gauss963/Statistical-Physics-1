@@ -1,0 +1,45 @@
+464 
+Phase Transitions of the Second Kind and Critical Phenomena 
+Assuming this condition to be satisfied, we write the expansion as far as 
+the fourth-order terms in the form 
+Φ = Φ0 + Α(Ρ, rtf+ ηιΣ*.('\ T)WKYi)· 
+(145.7) 
+« 
+Since the second-order term does not involve the yi9 the latter are deter­
+mined simply from the condition for a minimum of the fourth-order terms, 
+i.e. of the coefficient of η* in (145.7).1" Denoting the minimum value of this 
+coefficient simply by B(P, T) (which must be positive, as shown above), we 
+return to the expansion of Φ in the form (143.3), η being determined from the 
+condition that0 is a minimum regarded as a function of η alone, as in§ 143. 
+The values of the y{ thus found determine the symmetry of the function 
+δρ=τ?Ι>/Φ,, 
+(145.8) 
+i.e. the symmetry G of the crystal which is formed in the transition of the 
+second kind from a crystal of symmetry G0.t 
+In this formalism, the set of quantities ηξ acts as an order parameter de­
+scribing the difference between the unsymmetrical and symmetrical phases. 
+We see that in general this parameter has several components; the ratios 
+Ύι = Vtfa determine the symmetiy of the unsymmetrical phase, and the 
+common factor η gives a quantitative measure of the deviation from the 
+specified symmetry. 
+The conditions derived above, however, are not yet sufficient to ensure 
+the possibility of a phase transition of the second kind. A further essential 
+condition is obtained if we consider a fact (hitherto deliberately ignored) 
+relating to the classification properties of representations of space groups.§ 
+It may happen than there is only one fourth-order invariant, (Ση?)2 = ηΑ. 
+In this case, the fourth-order term is independent of the yh and higher-order terms 
+must be used to determine the y{\ these terms depend on the yt. The use of 
+higher-order terms may also be necessary when the minimisation of the fourth-
+order terms depending on the yt reduces them to zero. 
+t In § 143 we have considered a transition with a given change of symmetry. 
+Using the concepts defined here, we can say that the quantities yt were assumed 
+to have given values (so that the function bq had a given symmetry). With the 
+problem stated in these terms, the absence of the third-order term (in the expan­
+sion (143.3)) could not be a sufficient condition for the existence of a line of tran­
+sition points of the second kind, since it does not exclude the possibility that there 
+are third-order terms in the general expansion with respect to several Ύ\Ι (if the 
+irreducible representation is not one-dimensional). For example, if there are three 
+r\i and the product y^yz is invariant, the expansion of Φ contains a third-order 
+term, whereas this term will vanish if the function δρ has a certain symmetry 
+which requires that one or two yt should be zero. 
+* The results and examples given below are due to E.M. Lifshitz (1941). 

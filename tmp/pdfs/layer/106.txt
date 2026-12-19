@@ -1,0 +1,37 @@
+§ 30 
+The Probability Distribution for an Oscillator 
+87 
+PROBLEM 6. Find the mean squares of the absolute magnitudes of the angular 
+velocity and angular momentum of a molecule. 
+SOLUTION. The above distributions give 
+jif* = r(Ji+/a+/8). 
+§ 30. The probability distribution for an oscillator 
+Let us consider a body whose atoms are executing small oscillations about 
+some equilibrium positions. They may be atoms in a crystal or in a gas mole­
+cule; in the latter case the motion of the molecule as a whole does not affect 
+the oscillations of the atoms within it and so does not influence the results. 
+As we know from mechanics, the Hamiltonian (the energy) of a system 
+consisting of an arbitrary number of particles executing small oscillations can 
+be written as a sum : 
+a 
+where qa are what are called the normal coordinates of the oscillations (equal 
+to zero at points of equilibrium), pa = qa are the corresponding generalised 
+momenta, and ωα are the oscillation frequencies. In other words, E(p, q) is 
+a sum of independent terms, each corresponding to a separate normal oscil­
+lation (or, as we say, to an oscillator). In quantum mechanics the same is true 
+of the Hamiltonian operator of the system, so that each oscillator is independ­
+ently quantised and the energy levels of the system are given by the sums 
+£/koe(«a +1), 
+a 
+the na being integers. 
+As a result of these facts the Gibbs distribution for the whole system is a 
+product of independent factors, each giving the statistical distribution for a 
+separate oscillator. In consequence we shall consider a single oscillator in 
+what follows. 
+Let us determine the probability distribution for the coordinate q of an 
+oscillator ;f the suffix a which gives the number of the oscillator will be omit­
+ted henceforward. In classical statistics the solution to this problem would be 
+very simple: since the potential energy of the oscillator is {ωΥ, the probabil­
+ity distribution is 
+awq = Ae—*+*Toq9 
+t The normal coordinate has the dimensions cm^g^2. 

@@ -1,0 +1,45 @@
+§63 
+Black-body Radiation 
+189 
+power is entirely determined by the function 
+Λ(ω, 0) = α?0(ω) cos 0, 
+(63.24) 
+which is the same for all black bodies. It may be noted that the intensity of 
+emission from a black body is a very simple function of direction, being pro­
+portional to the cosine of the angle to the normal to the surface of the body. 
+The total intensity of emission from a black body, /o, is obtained by integrat­
+ing (63.24) over all frequencies and over a hemisphere: 
+Jo = c J e0(co) dco j In cos 0 sin 0 d0 = cE/4Vy 
+0 
+0 
+where E is given by (63.14). Thus 
+Λ = σΤ4, 
+(63.25) 
+i.e. the total intensity of emission from a black body is proportional to the 
+fourth power of its temperature. 
+Finally, let us consider radiation not in thermal equilibrium, having a non-
+equilibrium spectral or directional distribution. Let e(co9 n) dco do be the 
+volume density of this radiation in the frequency interval dco and with the 
+direction n of the wave vector lying in the solid-angle element do. We can 
+use the concept of the temperature of the radiation in each small interval of 
+frequency and direction, defined as the temperature for which the density 
+e(co, n) is equal to that given by Planck's formula, i.e. e(co9 n) = β0(ω). 
+Denoting this temperature by Tw% n, we have 
+fico 
+(63.26) 
+log \l + 
+>,«)} 
+4TZ3C3 
+e(co, 
+Let us imagine a black body emitting into a surrounding vacuum. The 
+radiation is propagated freely along straight lines and will not be in thermal 
+equilibrium outside the body; it is by no means isotropic, as equilibrium 
+radiation must be. Since the photons are propagated in a vacuum and do not 
+interact with one another, we are in a position to apply Liouville's theorem 
+rigorously to the photon distribution function in the corresponding phase 
+space of coordinates and wave-vector components^ According to this theo­
+rem, the distribution function remains constant along the phase trajectories. 
+But tjie distribution function is, apart from a factor dependent on frequency, 
+the same as the volume density of radiation of a given frequency and 
+f When considering the limiting case of geometrical optics, we can speak of 
+coordinates of a photon. 

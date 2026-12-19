@@ -1,0 +1,33 @@
+CHAPTER V 
+THE FERMI AND BOSE DISTRIBUTIONS 
+§ 53. The Fermi distribution 
+IF THE temperature of an ideal gas (at a given density) is sufficiently low, 
+Boltzmann statistics becomes inapplicable, and a different statistics must be 
+devised, in which the mean occupation numbers of the various quantum 
+states of particles are not assumed small. 
+This statistics, however, differs according to the type of wave functions by 
+which the gas is described when regarded as a system of N identical particles. 
+These functions must be either antisymmetrical or symmetrical with respect 
+to interchanges of any pair of particles, the former case occurring for particles 
+with half-integral spin, and the latter case for those with integral spin. 
+For a system of particles described by antisymmetrical wave functions, 
+Paul?sprinciple applies: in each quantum state there cannot simultaneously 
+be more than one particle. The statistics based on this principle is called 
+Fermi statistics, or Fermi-Dirac statistics.1" 
+As in § 37, we shall apply the Gibbs distribution to the set of all particles 
+in the gas which are in a given quantum state; as already mentioned in § 37, 
+this may be done even if there is an exchange interaction between the par­
+ticles. We again denote by Qk the thermodynamic potential of this set of 
+particles; by the general formula (35.3), 
+Qk = -riog£(^-«*>">, 
+(53.1) 
+since the energy of nk particles in the fcth state is just nkek. According to 
+Pauli's principle, the occupation numbers of each state can take only the 
+values 0 and 1. Hence 
+Qk = 
+-Tlogil+e^-^7). 
+Since the mean number of particles in the system is equal to minus the 
+derivative of the potential Ω with respect to the chemical potential μ, the 
+t It was proposed by E. Fermi (1926) for electrons, and its relation to quantum 
+mechanics was elucidated by P. A. M. Dirac (1926). 
+138 

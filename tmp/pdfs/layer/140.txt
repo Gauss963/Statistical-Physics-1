@@ -1,0 +1,36 @@
+§ 42 
+The Equation of State of an Ideal Gas 
+121 
+only once.1" We must therefore again divide the expression (41.2) by the 
+number of possible permutations of N molecules, i.e. by N\3 Thus 
+Substitution of this expression in (41.1) gives 
+F = -TNlog Y e-^+Tlog Nl. 
+Since N is very large, we can use the formula (40.3) for log N\. This gives the 
+formula 
+F = -NT log \(e/N) Y e-^Λ, 
+(41.4) 
+i(e/JV)£ e - ^ 1 
+which enables us to calculate the free energy of any gas consisting of identical 
+particles obeying Boltzmann statistics. 
+In classical statistics, formula (41.4) must be written in the form 
+F = -NT log [(e/N) j e~*» «>/r dr]; 
+(41.5) 
+the integration is taken over the phase space of the molecule, and at is defined 
+by (38.1). 
+§ 42. The equation of state of an ideal gas 
+It has already been mentioned in § 38 that the translational motion of the 
+molecules in a gas is always quasi-classical; the energy of a molecule may be 
+written in the form 
+e*(Px> Py> Pz) = (Pi +P2y+Pi)/2m + ek, 
+(42.1) 
+where the first term is the kinetic energy of the translational motion, and ek 
+denotes the energy levels corresponding to the rotation and internal state of 
+the molecule; e'k is independent of the velocities and coordinates of the centre 
+of mass of the molecule (assuming that there is no external field). 
+The partition function in the logarithm in formula (41.4) must now be 
+replaced by the expression 
+? ( S 3 ? f f «φ[-β*(ρ)/Γ]#/ιάΚ= V{nPI2*drp*^e-*Vr\ 
+(42.2) 
+t See the second footnote to § 31. 
+ΐ Here it is important that in Boltzmann statistics the terms containing the 
+same ek in (41.2) are of negligible significance. 

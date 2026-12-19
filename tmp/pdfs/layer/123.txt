@@ -1,0 +1,39 @@
+104 
+The Gibbs Distribution 
+Thus we see that the correction to the classical distribution function for 
+the momenta is equivalent to adding to the kinetic energy in the exponent an 
+expression quadratic in the momenta, with coefficients depending on the law 
+of interaction between the particles in the body. 
+if it is desired to find the probability distribution for any one momentum 
+/?,·, then (33.17) must be integrated with respect to all the other momenta. All 
+the terms involving the squares pi (fe 5* i) will then give constants negligible 
+compared with unity, while the terms containing products of diflFerent 
+momenta give zero. The result is, again in exponential form, 
+aWpi= c o n s t a n t x e x p j - ^ f l - ^ ^ j d / , , 
+(33.19) 
+Thus the distribution obtained differs from the Maxwellian only in that the 
+true temperature T is replaced by a somewhat higher "effective tempera­
+ture": 
+Similarly we can calculate the corrected coordinate distribution function 
+by integrating / with respect to the momenta: 
+awq = constant X aq j I dp. 
+The same calculations as led to (33.13) give 
+6wq = constantxexp | - - [ U - ^ - 
+( ^ ) +
+^
+- 
+M \ \ 
+^ 
+(33.20) 
+§ 34. The Gibbs distribution for rotating bodies 
+The problem of the thermodynamic relations for rotating bodies has already 
+been considered in § 26. Let us now see how the Gibbs distribution is to be 
+formulated for rotating bodies. This will complete the investigation of their 
+statistical properties. As regards the uniform translational motion, Galileo's 
+relativity principle shows that, as already mentioned in § 26, this motion 
+has only a trivial effect on the statistical properties and so needs no special 
+consideration. 
+In a system of coordinates rotating with the body, the usual Gibbs distri­
+bution is valid; in classical statistics, 
+ρ = {2nh)-° eV'-E'(r> MT, 
+(34.1) 

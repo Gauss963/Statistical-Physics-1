@@ -1,0 +1,48 @@
+§123 
+The Generalised Susceptibility 
+383 
+upper half-plane.1 Hence we can say that Kramers and Kronig's formulae* 
+like this property of α(ω), are a direct consequence of the causality principle. 
+Using the fact that a"(£) is an odd function, we can rewrite (123.15) as 
+71 J *—ω 
+π 
+J £ + ω « , 
+or 
+α'(ω) = -P I - | ^ > d|. 
+(123.17) 
+„ 2 p f fa"( 0 
+/ ] |2-ω2 
+If the function α(ω) has a pole at the point ω = 0, near which α = /Λ/ω, 
+the semicircle avoiding this pole gives a further real term —A/co, which must 
+be added to the left-hand side of equation (123.14). Thus formula (123.16) 
+becomes 
+—ι' ίΐ2 
+* J * - < 
+α"(ω) = - - Ρ 
+| - f ^ - d | + — , 
+(123.18) 
+but (123.15) and (123.17) remain unchanged. 
+We may also derive a formula which expresses the values of α(ω) on the 
+positive imaginary axis in terms of the values of α"(ω) on the real axis. To do 
+so, we consider the integral 
+ωα(ω) 
+ί 
+ω2+ω% άω 
+taken along a contour consisting of the real axis and an infinite semicircle 
+in the upper half-plane (ω0 being a real number). This integral can be 
+expressed in terms of the residue of the integrand at the pole ω = ιω0. The 
+integral along the infinite semicircle is zero, and so we have 
+oo 
+J 
+ωα(ω) 
+. 
+dft) = ιπα(ιωο). 
+G>2 + ft)g 
+On the left-hand side the real part of the integral is zero, since the integrand 
+is an odd function. Replacing ω by ξ and ω0 by ω, we have finally 
+"(*») = ^ I ^T^tt- 
+023.19) 
+π J ω2-
+t The property a -► 0 as ω -* » is not essential: if the limit α^ were other 
+than zero, we should simply take α— a^ in place of a, with corresponding obvious 
+changes in formulae (123.15), (123.16). See also§ 126, Problem. 

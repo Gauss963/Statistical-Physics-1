@@ -1,0 +1,42 @@
+486 
+Phase Transitions of the Second Kind and Critical Phenomena 
+of this range of / can be estimated from the condition ^ ( A ) ~ r}ip(0 men­
+tioned above, if this is now taken as a condition on / for given A. According 
+to the definitions (148.5) and (148.8), we have 
+*7sP °c \Λβ, 
+rjind= %h oc A|/|-y, 
+and equating the two gives 
+|/|0+>OcA. 
+(148.12) 
+On the other hand, the same smoothing range can be estimated from the 
+requirement that the field part of the thermodynamic potential, — F77A, is of 
+the same order of magnitude as the thermal part, which is ~ PCp> since 
+Cp = -Γ82Φ/9Γ2. Hence we find |/j-2-«-0 oc A, and, expressing A in terms 
+of / from (148.12), obtain the equation 
+a+2£ + y = 2 
+(148.13) 
+(J. W. Essam and M. E. Fisher, 1963). 
+We next use the obvious fact that, at the edge of the region of smoothing 
+of the transition (i.e. with the condition (148.12)), we can equally well express 
+each thermodynamic quantity in terms of the temperature / or the field A. 
+Hence we find, for example, 
+r?oc|/|/>oc A1", 
+and, expressing A in terms of / from (148.12), obtain the equation 
+βδ = β + γ 
+(148.14) 
+(B. Widom, 1964). By a similar method starting from the two limiting forms 
+of the specific heat Cp, we find 
+e ( 0 + y ) = a. 
+(148.15) 
+The equations (148.14) and (148.15) relate the indices that determine the 
+temperature dependence of the thermodynamic quantities in weak fields and 
+their dependence on A in strong fields. 
+An analogous equation is found by the same method for the indices 
+giving the behaviour of the correlation radius: 
+μ(β + γ)= 
+v. 
+(148.16) 
+Lastly, one further relation can be derived by an estimate of the expressions 
+on either side of (146.13). According to (146.2) and the definition (148.8), 
+the mean square fluctuation in a given volume V is 
+({anf)v = Tc%IVoz\t\-r. 

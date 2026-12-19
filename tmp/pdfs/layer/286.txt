@@ -1,0 +1,43 @@
+§88 
+Osmotic Pressure 
+267 
+The assumption, made at the beginning of this section, about the addition 
+of a term of the form net to the potential of the pure solvent amounts essen­
+tially to an expansion in powers of n, retaining only the leading terms. The 
+term of the next order in n is proportional to n\ and by the homogeneity 
+in the variables n and N it must be η2β(Ρ9 T)/2N, where β is a function of P 
+and T only. Thus the thermodynamic potential of a weak solution as far as 
+the second-order terms is 
+Φ = Νμ<£Ρ, T) + nTlog (n/eN) + ny>(P9 Γ)+(/ι*/2#)/3(Ρ, T). 
+(87.2) 
+The generalisation of this to the case of a solution of more than one 
+substance will obviously be 
+Φ = Νμ0 + £ ntT log (nJOf) + £ nm + £ (η^/2Ν)βίΙζ, 
+(87.3) 
+where the π, are the numbers of molecules of the various solutes. 
+From (87.1) we can easily find the chemical potentials for the solvent (μ) 
+and the solute (μ*): the former is 
+μ = d<P/dN = μο-Τη/Ν = μο-Tc, 
+(87.4) 
+and the latter is 
+μ' = d0/dn = T log (n/N) +φ = Γ log c + y>. 
+(87,5) 
+§ 88. Osmotic pressure 
+In this and the following sections we shall discuss some properties of solu­
+tions, again assuming them weak and therefore using the results of § 87. 
+Let us suppose that two solutions of the same substance in the same sol­
+vent but with different concentrations ci and C* are separated by a partition 
+through which solvent molecules can pass but solute molecules cannot (a 
+semi-permeable membrane). The pressures on the two sides of the membrane 
+will then be different; the argument in § 12 to prove the equality of pressures 
+is invalid here, because of the presence of the semi-permeable membrane. 
+The difference between the pressures is called the osmotic pressure. 
+The condition of equilibrium between the two solutions is (apart from the 
+equality of their temperatures) that the chemical potentials of the solvent in 
+them should be equal. The chemical potentials of the solute need not be the 
+same, since the semi-permeability of the membrane means that there is equi­
+librium only with respect to the solvent. 
+Denoting the pressures in the two solutions by P\ and P^ and using the 
+expression (87.4), we obtain the equilibrium condition in the form 
+μο(Ρι, T)-c{T = μ0(Ρ2, T)-c{T. 
+(88.1) 

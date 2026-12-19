@@ -1,0 +1,43 @@
+§8 
+The Law of Increase of Entropy 
+29 
+complete statistical equilibrium has its greatest possible value (for a given 
+energy of the system). 
+Finally, we may mention another interesting interpretation of the function 
+S = S(E), the entropy of any subsystem or closed system; in the latter case it 
+is assumed that the system is in complete equilibrium, so that its entropy 
+may be expressed as a function of its total energy alone. The statistical 
+weight ΔΓ = eS{E\ by definition, is the number of energy levels in the inter­
+val ΔΕ which describes in a certain way the width of the energy probability 
+distribution. Dividing ΔΕ by ΔΓ, we obtain the mean separation between 
+adjoining levels in this interval (near the energy E) of the energy spectrum 
+of the system considered. Denoting this distance by D(E)9 we can write 
+D(E) = AE-e~sw. 
+(7.18) 
+Thus the function S(E) determines the density of levels in the energy spec­
+trum of a macroscopic system. Since the entropy is additive, we can say that 
+the mean separations between the levels of a macroscopic body decrease 
+exponentially with increasing size of the body (i.e. with increasing number of 
+particles in it). 
+§ 8. The law of increase of entropy 
+If a closed system is not in a state of statistical equilibrium, its macroscop­
+ic state will vary in time, until ultimately the system reaches a state of 
+complete equilibrium. If each macroscopic state of the system is described 
+by the distribution of energy between the various subsystems, we can say 
+that the sequence of states successively traversed by the system corresponds 
+to more and more probable distributions of energy. This increase in proba­
+bility is in general very considerable, because it is exponential, as shown in 
+§ 7. We have seen that the probability is given by e5, the exponent being an 
+additive quantity, the entropy of the system. We can therefore say that the 
+processes occurring in a non-equilibrium closed system do so in such a way 
+that the system continually passes from states of lower to those of higher 
+entropy until finally the entropy reaches the maximum possible value, cor­
+responding to complete statistical equilibrium. 
+Thus, if a closed system is at some instant in a non-equilibrium macroscopic 
+state, the most probable consequence at later instants is a steady increase 
+in the entropy of the system. This is the law of increase of entropy or 
+second law of thermodynamics, discovered by R. Clausius (1865); its statisti­
+cal explanation was given by L. Boltzmann in the 1870s. 
+In speaking of the "most probable" consequence, we must remember that 
+in reality the probability of transition to states of higher entropy is so enor­
+mous in comparison with that of any appreciable decrease in entropy that 

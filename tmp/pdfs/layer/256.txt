@@ -1,0 +1,42 @@
+§ 77 Relationship of the Virial Coefficient and the Scattering Amplitude 237 
+If we denote by Zint the part of Z(2) which depends on the interaction of 
+the particles, we can write Ω in the form 
+Ω = 
+Qid-TVe*K<T(mT/nh2)WZirti. 
+Regarding the second term as a small correction to the first term, and express­
+ing it in terms of Γ, V and N by means of formula (45.5) for the chemical 
+potential of an ideal gas, we obtain for the free energy the expression 
+Differentiation with respect to V gives the pressure, and the required part of 
+the virial coefficient that is due to the interaction of the atoms is 
+BUT) = - Χρ&ΙηίΤΥ* Zfm. 
+(77.3) 
+The spectrum of energy levels ε consists of a discrete spectrum of negative 
+values (corresponding to a finite relative motion of the atoms) and a contin­
+uous spectrum of positive values (infinite motion). We denote the former 
+by εη\ the latter may be written in the form p2/m, where p is the momentum 
+of the relative motion of the atoms when the distance between them has be­
+come very large. The whole of the sum 
+over the discrete spectrum 
+appears in Zint; from the integral over the continuous spectrum we must sep­
+arate the part corresponding to the free motion of non-interacting particles. 
+To do this we proceed as follows. 
+At large distances r, the wave function of a stationary state with orbital 
+angular momentum / and positive energy p2/m has the asymptotic form 
+(see Quantum Mechanics,§ 33) 
+constant 
+. f p 
+1 . 
+k \ 
+V = 
+Xsm n j " r ~ 2 / π + *'Ρ 
+where the phase shifts bt = dt(p) depend on the specific form of the field 
+Ui2(r). Let us formally suppose that the range of variation of the distance r 
+is bounded by some very large but finite value R. Then the momentum p can 
+take only a discrete series of values given by the boundary condition that 
+ψ = Oforr = R: 
+jR—jln 
++ di= sn, 
+where s is an integer. For large R these values are very close together and the 
+summation in 
+V 
+e-p*/mT 

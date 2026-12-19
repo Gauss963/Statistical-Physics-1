@@ -1,0 +1,39 @@
+§ 116 
+Spatial Correlation of Density Fluctuations 
+353 
+We shall show how the correlation function v(r) may be found from the 
+function #(r).f 
+Let us consider a body of large but finite volume K, and expand An as a 
+Fourier series: 
+An = ΥΔη^*\ 
+^^ = y f zto.*-'*·' dV\ 
+(116.9) 
+since An is real, An_k = Ank. When these expressions are substituted in 
+(116.8) and the integration is carried out, all the terms containing products 
+An^An^ef^*^* with k' 5* - k give zero, and the result is 
+^Ft^\V^\An^^k\ 
+(116.10) 
+where the same letter φ with the new argument k denotes the Fourier com­
+ponent of Φ(Γ): 
+4>{k) = j φ(/>- Λ·' dV. 
+(116.11) 
+Since each term in the sum (116.10) depends on only one of the Ank, the 
+fluctuations of the diflFerent Ank are statistically independent. Each square 
+|Λ/^|2 appears in the sum twice (for ±k), so that the probability distribution 
+for its fluctuations is 
+w oc exp {--£#*) I J*|«L 
+Lastly, since \Ank\2 is the sum of the squares of two independent quantities 
+{Δη^ being complex), we find from this for the mean square fluctuation 
+<|Zl/ik|2> = r/K0(fe). 
+(116.12) 
+Multiplying both sides of (116.3) by exp (—/k«r) = exp[—Λ·(Γ2—ri)]and 
+again integrating with respect to V\ and K2, we have 
+(\Ank\*) = n[l + v{k)]/V> 
+K*) = J K ^ " * " dV. 
+(116.13) 
+Substitution of (116.12) finally gives the required result 
+PROBLEM 
+Find the first term in an expansion of the correlation function for a rarefied 
+gas in powers of NJ V. 
+t In mathematical parlance, φ(τ) is the second variational derivative of AF* 
+with respect to /i(r). 

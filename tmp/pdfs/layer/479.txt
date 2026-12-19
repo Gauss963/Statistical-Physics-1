@@ -1,0 +1,42 @@
+460 
+Phase Transitions of the Second Kind and Critical Phenomena 
+invariant. Here we mean, of course, the complete symmetry of the lattice, 
+including rotations, reflections and also the infinite (discrete) set of all pos­
+sible parallel displacements (translations); that is, we are concerned with 
+one of the 230 space groups. 
+Let Go be the symmetry group of the crystal at the transition point itself. 
+As we know from group theory, an arbitrary function ρ(χ, >>, z) can be rep­
+resented as a linear combination of several functions φχ, 02, · · - having the 
+property of being transformed into combinations of one another by all the 
+transformations in the group concerned. In general the number of these 
+functions is equal to the number of elements in the group, but when the 
+function ρ itself has a certain symmetry the functions φ{ may be fewer in 
+number. 
+Bearing this in mind, we write the density function ρ(χ, y, z) of the crystal 
+as the sum 
+2 = ^νιΦί, 
+where the functions φι are transformed into combinations of one another 
+by all transformations in the group G0. The matrices of these transformations 
+form a representation of the group G0. The choice of the functions φί is not 
+unique; they can obviously be replaced by any linear combinations of them­
+selves. The functions φι can always be so chosen as to form a number of 
+independent sets containing the minimum number of functions, the functions 
+in each set being transformed only into combinations of one another by all 
+transformations in the group G0. The matrices of the transformations of the 
+functions in each of these sets form irreducible representations of the group 
+Go, and the functions themselves are the basis of these representations. Thus 
+we can write 
+&=Σ\4Η)Φ\"\ 
+(145.1) 
+n being the number of the irreducible representation and i the number of the 
+function in its basis. In what follows we shall assume the functions φ\Η) to be 
+normalised in some definite manner. 
+The functions $Λ) always include one which is invariant under all the 
+transformations in the group G0 and gives what is called the unit representa­
+tion of the group. Thus this function (which we denote by ρ0) has the 
+symmetry of Go. Denoting the remaining part of ρ by όρ, we can write 
+<?=(>ο + δρ, « β - Σ ' ? ^ ? 0 . 
+(145·2) 
+where now the unit representation is excluded from the summation (as 
+indicated by the prime to the summation sign). The function δρ has a lower 
+symmetry than that of Go, since δρ may also remain invariant under some 

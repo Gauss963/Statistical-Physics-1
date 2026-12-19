@@ -1,0 +1,39 @@
+156 
+Ideal Gases 
+In the expression (52.5) for 5, the second term may be neglected. The first term 
+(which might be large because its denominators, the multiplet spacings, are small) 
+gives zero on averaging over the components of the multiplet: in the sum 
+\{JMj\mz\J'M'j)\* 
+L 
+εφ-εψ 
+which is now taken over all numbers /, /', Mj9 M'j9 the terms which differ by the 
+interchange of / and J' cancel. The susceptibility is therefore 
+*=^[4S(S+1)+L(L+1)]. 
+PROBLEM 2. Determine the magnetic susceptibility of a diatomic gas when the 
+tine-structure spacings of the electron ground state of the molecule are large in 
+comparison with Tf 
+SOLUTION. In this case it is sufficient to consider only the ground level of the 
+molecule, i.e. the lowest component of the ground-state multiplet. The mean 
+value of the magnetic moment of the molecule in a state where the projections of 
+the orbital angular momentum and the spin on the axis of the molecule are Λ 
+and Σ is 
+</1Γ | m | ΛΣ) = 
+-βη(Λ+2Σ), 
+where n is the unit vector along the axis of the molecule. For classical rotation, 
+n\ — 3, and the magnetic susceptibility is 
+χ = !^(Λ+2Σ?. 
+PROBLEM 3. The same as Problem 2, but with the fine-structure spacings small 
+in comparison with T (molecular term case b). 
+SOLUTION. In this case the averaging must be taken over all components of the 
+multiplet. The diagonal matrix elements of the z-component of the magnetic 
+moment for given values of Λ and the spin z-component Ms are 
+(AMS \mz\ AMS) = 
+-β{ηχΛΛ·2Μ8). 
+Averaging the square of this over the values of Ms and the directions of n, we find 
+the susceptibility 
+% = |J;W2+4S(S+1)]. 
+PROBLEM 4. Determine the magnetic susceptibility of the gas NO. The electron 
+ground term of the molecule is 2Π (i.e. Λ = 1, S = -§-), and the spacingZl between 
++ At ordinary temperatures the multiplet spacings are certainly large in compari­
+son with the rotational structure of the levels, so that the molecular term belongs 
+to case a coupling (see Quantum Mechanics, § 83). 

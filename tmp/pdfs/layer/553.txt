@@ -1,0 +1,50 @@
+534 
+Surfaces 
+of the phase transition is governed by the probability that nuclei of just this 
+minimum necessary size occur. See further Physical Kinetics, § 99. 
+Let us consider the formation of nuclei in isotropic phases: the formation 
+of liquid droplets in supercooled vapour, or of vapour bubbles in superheat­
+ed liquid. A nucleus may be regarded as spherical, since, owing to its very 
+small size, the effect of gravity on its shape is entirely negligible. For a nu­
+cleus in equilibrium with the surrounding medium we have, from (156.2), 
+F—P = 2a/r, and the radius of the nucleus is therefore 
+rcr = 2a/(P--P); 
+(162.1) 
+the primed and unprimed letters everywhere refer to the nucleus and to the 
+main (metastable) phase respectively. 
+According to the general formula (112.1), the probability H> of a fluctua­
+tion producing a nucleus is proportional to exp {—R^aJT)^ where / ^ is the 
+minimum work needed to form the nucleus. Since the temperature and chem­
+ical potential of the nucleus have the same values as in the surrounding 
+medium (the main phase), this work is given by the change in the potential Ω 
+in the process. Before the formation of the nucleus, the volume of the meta­
+stable phase was V'+V and its potential Ω = -P(V+V); 
+after the forma­
+tion of the nucleus of volume V\ the potential Ω of the whole system is 
+-PV-FV'+OLZ. 
+We therefore have 
+*min = -(1"-Ρ)Κ'+αβ. 
+(162.2) 
+For a spherical nucleus V = 4πΓ3/3 and 8 = 4πτ2, and replacing r by (162.1) 
+we find 
+Kmin = 16πα3/3(Ρ'-Ρ)2. 
+(162.3) 
+As in § 156, we denote by P0 the pressure of both phases (at a given tem­
+perature T) when the interface between them is plane; in other words, P0 is 
+the pressure for which the given value of T is the ordinary phase transition 
+point, from which the superheating or supercooling is measured. If the 
+metastable phase is only slightly superheated or supercooled, the differ­
+ences bP = P—P0, bF = F—Po are relatively small and satisfy the equa­
+tion (156.4): 
+v' bF = v bP, 
+(162.4) 
+where v' and v are the molecular volumes of the nucleus and the metastable 
+phase. Replacing F—P by bF—bP in (162.3) and expressing bF in terms of 
+bP from (162.4), we find for the probability of formation of a nucleus in a 
+slightly superheated or supercooled phase 
+f 
+16παν2 
+1 
+„ „ ^ 
+w*exp{-3Tiv-vyibpyy 
+(1625) 

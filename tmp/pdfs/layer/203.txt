@@ -1,0 +1,47 @@
+184 
+The Fermi and Bose Distributions 
+It should be remembered that at least a small amount of matter must be 
+present if thermal equilibrium is to be reached in the radiation, since the 
+interaction between the photons themselves may be regarded as completely 
+absent.1 The mechanism by which equilibrium can be established consists in 
+the absorption and emission of photons by matter. This results in an im­
+portant specific property of the photon gas: the number of photons N in it 
+is variable, and not a given constant as in an ordinary gas. Thus N itself must be 
+determined from the conditions of thermal equilibrium. From the condition 
+that the free energy of the gas should be a minimum (for given T and V\ wc 
+obtain as one of the necessary conditions dF/dN = 0. Since (dF/dN)T v = /x, 
+this gives 
+μ = 0, 
+(63.1) 
+i.e. the chemical potential of the photon gas is zero. 
+The distribution of photons among the various quantum states with 
+definite values of the momentum fik and energies ε = Λω = tick (and defi­
+nite polarisations) is therefore given by formula (54.2) with μ = 0: 
+^ = l / O ^ - l ) . 
+(63.2) 
+This is called Planck's distribution. 
+Assuming that the volume is sufficiently large, we can make the usual 
+change (see Fields,§ 52) from the discrete to the continuous distribution of eigen-
+frequencies of the radiation. The number of modes of oscillation for which 
+the components of the wave vector k lie in the intervals d3fc = dkx dky dk2 is 
+V dzk/(2n)3, and the number of modes for which the absolute magnitude 
+of the wave vector lies in the range dfe is correspondingly V>4nk2 dk/(2nf. 
+Using the frequency ω — ck and multiplying by 2 (for the two independent 
+directions of polarisation of the oscillations), we obtain the number of 
+quantum states of photons with frequencies between ω and ω -fdco: 
+Vco2d(o/n2c\ 
+(63.3) 
+Multiplying the distribution (63.2) by this quantity, we find the number of 
+photons in this frequency interval: 
+V 
+co2 do> 
+^-"l&'ew-l 
+' 
+(63*4) 
+and a further multiplication by fao gives the radiation energy in this segment 
+of the spectrum: 
+, _ 
+Vh 
+ω3 dco 
+t Apart from the entirely negligible interaction (the scattering of light by light) 
+which is due to the possible production of virtual electron-positron pairs. 

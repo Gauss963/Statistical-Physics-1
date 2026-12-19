@@ -1,0 +1,43 @@
+266 
+Solutions 
+us first take the case of a solution with only one solute; the generalisation to 
+a solution with more than one solute is immediate. 
+Let N be the number of solvent molecules in the solution, and n the num­
+ber of solute molecules. The ratio c = n/N is the concentration of the solu­
+tion, and from the above hypothesis c <c 1. 
+Let us derive an expression for the thermodynamic potential of the solu­
+tion. Let Φο(Λ Γ, N) be the thermodynamic potential of the pure solvent 
+(containing no solute). According to the formula Φ = Νμ (which is valid 
+for pure substances) it can be written Φ0 = Νμ0(Ρ, T\ where μο(Λ T) 
+is the chemical potential of the pure solvent. Let a = a(P, Γ, N) denote the 
+small change which would occur in the thermodynamic potential if one 
+molecule of solute were added to the solvent. Since the solution is assumed 
+weak, the solute molecules in it are comparatively far apart, and their inter­
+action is therefore weak. Neglecting this interaction, we can then say that 
+the change in the thermodynamic potential when n molecules are added 
+to the solvent is πα. But the expression Φ0+πα thus obtained fails to take 
+account of the fact that all the molecules of the solute are identical. This is 
+the expression which would be obtained from formula (31.5) if all the solute 
+particles were regarded as different in calculating the partition function. 
+As we know (cf. 31.7)), the partition function thus calculated must in fact 
+be divided by n!.f 
+This leads to an additional term T log n\ in the free energy, and therefore 
+in the potential Φ. Thus 
+Φ = Νμ0(Ρ, T) + n<x(P, T9 N) + Tlog n\. 
+Next, since n is itself a very large number, though small in comparison 
+with N, we can write log n\ = n log (n/e) in the last term. Then 
+Φ = Νμ0 + n[<x + T log (n/e)] 
+= ^ 0 + nTlog[(n/e)e«<T]. 
+We now take into consideration the fact that Φ must be a homogeneous 
+function of the first order in n and N. For this to be so it is clearly necessary 
+that <?β/Γ in the argument of the logarithm should be of the form/(P, T)/N. 
+Thus 
+φ = Νμο + riTlog [(n/eN)f(P, 
+T)). 
+Defining a new function ψ(Ρ, T) = T\ogf(P, 
+Γ), we finally have for the 
+thermodynamic potential of the solution the expression 
+Φ = Νμ^Ρ, T) + nT log (n/eN) + ηψ(Ρ, T). 
+(87.1) 
+t Here we neglect quantum effects, which is always permissible for a weak solu­
+tion, as it is for a sufficiently rarefied gas. 

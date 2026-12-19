@@ -1,0 +1,43 @@
+322 
+Properties of Matter at Very High Density 
+The physically meaningful solutions of this equation must not have singular* 
+ities at the origin: μ -*■ constant for r — 0. This requirement necessarily 
+imposes on the first derivative the condition 
+άμ/dr = 0 
+for 
+r = 0, 
+(107.6) 
+as follows immediately from equation (107.5) after integration over r: 
+o 
+A number of important results can be derived from equation (107.5) by 
+simple dimensional considerations. The solution of (107.5) contains only two 
+constants, λ and (for instance) the radius R of the body, a knowledge of 
+which uniquely defines the solution. From these two quantities we can form 
+only one quantity with the dimensions of length, the radius R itself, and one 
+with the dimensions of energy, l/X2R* (the constant λ having dimensions 
+cm"2 erg""172). It is therefore clear that the function μ(τ) must have the form 
+M-m'iit} 
+(m7) 
+where/is some function of the dimensionless ratio r/R only. Since the den­
+sity ρ is proportional to μ8/2, the density distribution must be of the form 
+, . 
+constant 
+/ r \ 
+*> = —Sr- F(*)· 
+Thus, when the size of the sphere varies, the density distribution in it 
+remains similar in form, the density at corresponding points being inversely 
+proportional to Λβ. In particular, the mean density of the sphere is inversely 
+proportional to Λβ: 
+ροζ 
+1/R*. 
+The total mass M of the body is therefore inversely proportional to the cube 
+of the radius: 
+Moc 1/Λ3. 
+These two relations may also be written 
+RocM-1*, 
+qozAP. 
+(107.8) 
+Thus the dimensions of an equilibrium sphere are inversely proportional to 
+the cube root of its total mass, and the mean density is proportional to the 
+square of the mass. The latter result confirms the assumption made above 
+that the density of a gravitating body increases as its mass increases. 

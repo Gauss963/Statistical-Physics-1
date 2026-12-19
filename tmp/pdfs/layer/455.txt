@@ -1,0 +1,42 @@
+436 
+The Symmetry of Crystals 
+fluctuations are still small may be very great.* In such cases, a film of finite 
+size might have practically "solid-crystal" properties and be approximately 
+describable as a two-dimensional lattice. We shall see in § 138 that such 
+properties of two-dimensional systems become more marked at lower tem­
+peratures. 
+§ 138. The correlation function in two-dimensional systems 
+The expression (137.11) gives the mean square fluctuational displacement at 
+any specified point in a two-dimensional crystal system. A fuller under­
+standing of the properties of such systems can be achieved by considering 
+the correlation function between the fluctuations at different points in the 
+system. 
+Let us note first of all that, when T = 0, a two-dimensional lattice of any 
+size could exist: the divergence of the integral (137.11) is due to the thermal 
+fluctuations (T j* 0). Let ρ0(Γ) be the density function of the system at T = 0Λ 
+We can determine the correlation function of the density fluctuations for 
+non-zero but sufficiently low temperatures (much less than the Debye tem­
+perature). Under these conditions, only long-wavelength vibrations are ex­
+cited in the lattice, i.e. the variation of the density function is determined 
+mainly by the long-wavelength fluctuations. 
+Let the atoms at the points r in the lattice undergo fluctuational displace­
+ments u(r). If the function u(r) varies only slightly over distances of the order 
+of a lattice constant (corresponding to the fluctuations with small wave 
+numbers that we are concerned with here), the change in the density at each 
+point in space may be regarded as simply the result of a shift of the lattice 
+by an amount equal to the local value of the displacement vector. The 
+fluctuating density is then written ρ(Γ) = ρο[Γ—u(r)], and the correlation 
+between its fluctuations at different points ri and Γ2 is determined by the 
+mean value 
+<ίΚη) e(ra)> = <eo[ri-u(n)] eo[r2-u(ra)]>. 
+(138.1) 
+The periodic function ρο(Γ) can be expanded as a Fourier series (cf. (133.2)): 
+ρο(Γ)=£+Σ <***·% 
+(138.2) 
+MO 
+where the b are the vectors of the (plane) reciprocal lattice and the constant 
+term ρ has been separated from the sum. When these series are substituted 
+t The same applies to three-dimensional bodies with one-dimensional period­
+icity, for which the integral (137.9) diverges logarithmically. 
+i Here and in the rest off 138, r = (JC, y) is the two-dimensional radius vector 
+in the plane of the system. 

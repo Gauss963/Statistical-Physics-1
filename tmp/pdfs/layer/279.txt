@@ -1,0 +1,41 @@
+260 
+Phase Equilibrium 
+between this curve and the phase equilibrium curve correspond to super­
+heated liquid and supercooled vapour.* It is evident that at the critical point 
+the two curves must touch. 
+Of the points lying on the curve AKB itself, only the critical point K 
+corresponds to an actually existing state of the homogeneous body; this is 
+the only point where the curve reaches the region of stable homogeneous 
+states. 
+It is worth mentioning that the condition (83.1) at the critical point can 
+also be derived from the following simple considerations. Near the critical 
+point, the specific volumes of the liquid and the vapour are almost the same; 
+denoting them by V and K+oF, we can write the condition for equal pres­
+sures of the two phases as 
+P(V, T) = P(V + bV, T). 
+(83.2) 
+Expanding the right-hand side in powers ofbV and dividing by the small but 
+finite quantity bV, we have 
+(£)r+HR+--a 
+Hence we see that, when bV tends to zero, i.e. at the critical point, {jbPjdV)T 
+must tend to zero. 
+In contrast to the ordinary phase-equilibrium points, the critical point is a 
+mathematical singularity of the thermodynamic functions of the substance 
+(and the same applies to the whole curve AKB which bounds the region 
+where homogeneous states of the body exist). The nature of this singularity 
+and the behaviour of matter near the critical point will be discussed in 
+§153. 
+§ 84. The law of corresponding states 
+Van der Waals' interpolation formula for the equation of state, 
+NT 
+N*a 
+P =
+ V-Nb 
+pr» 
+(84·]) 
+t The segment of the isotherm that corresponds to superheated liquid (be in 
+Fig. 18) may lie partly below the abscissa axis. Thus a superheated liquid may have 
+a negative pressure. Such a liquid exerts an inward force on its boundary surface. 
+Thus the pressure is not necessarily positive, and there can exist in Nature states 
+(though only metastable ones) of a body with negative pressures, as already men­
+tioned in § 12. 

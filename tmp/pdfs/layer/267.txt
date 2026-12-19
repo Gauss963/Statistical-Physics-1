@@ -1,0 +1,39 @@
+248 
+Non-ideal Gases 
+the minus sign arises from the interchange of the operators ά+σ and d9ta 
+that is needed to bring the product ά^β^β^Αχαto 
+t h e f o r m KA*A*Ai* 
+(for fermions, these operators anticommute). 
+The terms (80.8) give just the energy of the direct Coulomb interaction of 
+electrons uniformly distributed in space. As already noted in § 78, because 
+of the electrical neutrality of the plasma these terms in fact cancel exactly 
+the corresponding terms giving the energy of interaction of the other parti­
+cles (ions) with one another and with the electrons (and for this reason the 
+divergence of the integral in (80.8) is unimportant). The terms (80.9), which 
+contain non-diagonal matrix elements of the Coulomb potential, express the 
+required exchange effect.* 
+Bearing in mind that with a macroscopic volume V the electron momenta 
+have an almost continuous sequence of values, we can change from summa­
+tion overpi and P2 to integration over V2 d3pid3p2/(2nh)*; the limitation 
+Pi 5* Pa then becomes unimportant. The integral in (80.9) ist 
+FjV<pi-p.)T/AdK/r= Κ·4πΛ2/(ρι-ρ2)2. 
+The expression (80.9) then becomes 
+- 2 » V V [[ "**"** 
+d*Pld*P* 
+£JJ(Pi-P*)
+2 (2^)eft4 " 
+The statistical averaging of this expression is taken (in the approximation 
+considered) over the equilibrium distribution for an ideal gas. Because the 
+particles of an ideal gas in different quantum states are statistically independ­
+ent, we then have 
+the mean values on the right are given by the Fermi distribution 
+^ = [ < * - * > / r + l ] - \ 
+where μ€ is the chemical potential of the electrons. Lastly, since the resulting 
+expression is simply proportional to e2, according to (80.4) it gives 
+t For a better understanding of the structure of the terms (80.8) and (80.9), 
+it may be noted that in the former the pairs of operators ά^ and ά£, with the same 
+indices come from ^-operators taken at the same point in space (r2 or r2); in (80.9) 
+they come from y-operators taken at different points. 
+t Here we make use of the familiar expression for the Fourier component of 
+the Coulomb potential: 
+see the footnote to § 117, Problem 3. 

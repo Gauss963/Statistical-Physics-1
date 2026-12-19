@@ -1,0 +1,42 @@
+§ 74 
+Deviations of Gases from the Ideal State 
+229 
+of On corresponds to a stable equilibrium. The absolute value C/0'of the 
+energy at this point is usually small, being of the order of the critical temper­
+ature of the substance. 
+For a polyatomic gas, the interaction energy has a similar form, but it 
+cannot, of course, be represented by the curve in Fig. 11, since it is a function 
+of a larger number of variables. 
+This information as to the nature of the function Uu is sufficient to deter­
+mine the sign of B(T) in the limiting cases of high and low temperatures. 
+At high temperatures ( Γ » U0) we have | U^l/T^c 1 throughout the region 
+r > 2r0, and the integrand in B(T) (74.5) is almost zero. Thus the value of 
+the integral is mainly determined by the region r < 2r0, where Un/T is 
+large and positive; in this region, therefore, the integrand is positive, and so 
+the integral itself is positive. Thus B(T) is positive at high temperatures. 
+At low temperatures (T <sc U0), on the other hand, the region r > 2r0 is 
+the important one in the integral, and in this region U12/T is large and nega­
+tive. At sufficiently low temperatures, therefore, B(T) must be negative, and 
+its temperature dependence is essentially given by the exponential factor 
+- e
+U o / T . 
+Being positive at high temperatures and negative at low temperatures, 
+B(T) must pass through zero at some temperature.1 
+Finally, let us consider a Joule-Thomson process involving a non-ideal 
+gas. The variation of temperature during the process is given by the derivative 
+see (18.2). For an ideal gas this derivative is of course zero, but for a gas with 
+the equation of state (74.8) we have 
+(£l=£(^-*)=£Jh<1'-£)-'h· <74"» 
+As in the discussion of B(T% it is easy to see that at high temperatures 
+(dT/dP)w < 0, i.e. when the gas goes from a higher to a lower pressure 
+in a Joule-Thomson process its temperature rises; at low temperatures, 
+(dT/dP)w > 0, i.e. the gas temperature falls with the pressure. At a def­
+inite temperature for each gas, called the inversion point, the Joule-
+Thomson effect must therefore change sign.t 
+t The temperature TB for which B(TB) = 0 is called the Boyle point. If PV/T is 
+plotted against P for various given Γ, the isotherm T= TB has a horizontal tan­
+gent as P -* 0, and separates isotherms with positive and negative initial slopes; 
+all the isotherms start from the point PV/T = 1, P = 0. 
+t It will be recalled that we are considering a gas which is only slightly non-ideal, 
+so that the pressure is relatively low. The result that the inversion point is independ­
+ent of pressure is valid only in this approximation; cf. § 76, Problem 4. 

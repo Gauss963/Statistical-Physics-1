@@ -1,0 +1,47 @@
+§12 
+Pressure 
+43 
+In defining the temperature by formula (9.1) we were essentially consider­
+ing a body which is not in direct contact with any other bodies, and in 
+particular is not surrounded by any external medium. Under these conditions 
+it was possible to speak of the change in energy and entropy of the body 
+without making more specific the nature of the process. In the general case 
+of a body in an external medium, or surrounded by the walls of a vessel, 
+formula (9.1) must be made more precise. For if during the process the 
+volume of the body changes, this will necessarily affect the state of the bodies 
+in contact with it, and in order to define the temperature we should have to 
+take into consideration at the same time all the bodies in contact (for exam­
+ple, both the body in question and the vessel containing it). If it is desired to 
+define the temperature in terms of thermodynamic quantities for the given 
+body only, its volume must be regarded as constant. In other words, the 
+temperature is defined as the derivative of the energy of the body with respect 
+to its entropy, taken at constant volume: 
+T= (dE/dS)v. 
+(12.2) 
+The equations (12.1), (12.2) can also be written together as a relation 
+between differentials: 
+dE= TdS-PdV. 
+(12.3) 
+This is one of the most important relations in thermodynamics. 
+The pressures of bodies in equilibrium with one another are equal. This 
+follows immediately from the fact that thermal equilibrium necessarily 
+presupposes mechanical equilibrium; in other words, the forces exerted 
+on each other by any two of these bodies at their surface of contact must be 
+equal in magnitude and opposite in direction, and thus balance. 
+The equality of pressures in equilibrium can also be derived from the 
+condition of maximum entropy, in the same way as the equality of tempera­
+tures was shown in § 9. To do this, we consider two parts, in contact, of a 
+closed system in equilibrium. One necessary condition for the entropy to be 
+a maximum is that it should be a maximum with respect to a change in the 
+volumes V± and V2 of these two parts when the states of the other parts 
+undergo no change (this means, in particular, that Ki+ V2 remains constant). 
+If the entropies of the two parts are Si and S2, we have 
+J95_=aSi_ 
+dS2 dV2 
+95Ί 
+dS2 _ 0 
+9^i " 3Fi + BV2 9Κχ " BVi 
+dV2 ~~ 
+From the relation (12.3) in the form 
+dS = 
+±dE+^dV 

@@ -1,0 +1,38 @@
+§ 59 
+Magnetism of an Electron Gas. Weak Fields 
+173 
+Neglecting the temperature effect, which is small when T «c μ, i.e. assuming 
+the gas to be completely degenerate, we have from (57.3) 
+y 
+Wfi3 
+' 
+and differentiation gives 
+_^(2m)3/y,x 
+_PpFm 
+Let us now calculate the diamagnetic susceptibility. The energy levels of 
+the orbital motion of an electron in a magnetic field are 
+e = £ 
++ V"+WH> 
+(59.6) 
+where n — 0, 1, 2, ..., and pz is the momentum in the direction of the field, 
+taking a continuous range of values from — » to <» (see Quantum Mechanics; 
+§ 112). The number of states in the interval d/?z for any given value of n is 
+the factor 2 taking account of the two directions of the spin. The expression 
+(53.4) for the potential Ω is 
+Ω = 2/3// f /[μ-(2*+ ltfff], 
+(59.8) 
+oo 
+>«—HF J"'41+"p(?-^)]<""· 
+(59" 
+— OO 
+The sum (59.8) can be calculated to the necessary accuracy by means of 
+the formula1 
+£ F(* + l ) - J F(*)cLc+£F'(0). 
+(59.10) 
+rt«0 
+o 
+t According to the familiar Euler-Maclaurin sum formula, 
+\F(a)+ £ F{a+n) ~ J F(JC) d*-^F'(a). 
+(59.10a) 
+Formula (59.10) is obtained from this by putting a = y and representing the func­
+tion F(JC) in the range 0 « JC ■* y by F(JC) ~ F(0)+*F'(0). 

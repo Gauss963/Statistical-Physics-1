@@ -1,0 +1,46 @@
+176 
+The Fermi and Bose Distributions 
+where 
+/* = -
+oo 
+oo 
+2βΗ f h o g i l + e x p ^ - ^ - ^ j l ^ d x d / * , , 
+(60.4) 
+and Ω(£μ) is the thermodynamic potential in the absence of the field. 
+In the integrals Ik, we replace the variable x by ε = p]/2m +2χβΗ. For the 
+required oscillatory part of the integrals, denoted by Ik, we have 
+h=" (I
+iog [
+i+exp (^)]
+exp (w)
+exp (~s®)
+de άρ-
+In the integral over pz> the important values are/?*/2/w ~ /?J¥. The oscillatory 
+part of the integral, however, comes from the range of values of ε near μ 
+(see below); the lower limit of integration over ε is therefore taken as zero 
+instead oip\j2m. 
+The integration over pz is separable and is effected by means of the for­
+mula* 
+f tf^M1^ =*-'*« ] / " - , 
+leaving 
+oo 
+Ik = -e-w 
+y 2*#H Γ l o g [χ 
++eto-wT)gi*rtHdem 
+In this integral, we integrate twice by parts, and in the remaining integral 
+make the change of variable (ε—μ)/Τ = £. Omitting the non-oscillatory part, 
+we have 
+. _ V(2m)CMTF 
+ik 
+— 
+TnW2 
+'i* 
+linkp 
+in\ 
+Γ 
+e< 
+/ijtkT Λ .„ 
+The lower limit — μ/Τ of the integral over ζ is replaced by — » , since μ^>Τ 
+When /5# £; Γ, the range £ ~ 1 predominates in the integral, i.e. the range 
+t This is derived by rotating the path of integration in the complex p-plane: 
+we put p = e~intku and integrate over real u from — oo to oo. 

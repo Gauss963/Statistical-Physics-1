@@ -1,0 +1,46 @@
+250 
+Non-ideal Gases 
+When T ~ μ„ the exchange correction F^^ ~ ΚΛι^, whereas the 
+correlation correction found in § 78 is F ^ ~ ΚΛι^/Γ17*; from the condi­
+tion for slight non-ideality, 
+Fcorr/Fexch ~ (^Π^/Τ)^ 
+«C 1, 
+i.e. the electron exchange correction is in fact the principal one. As the tem­
+perature increases, however, Ftgldk decreases more rapidly than Feon (for 
+T ^ /i„ Ftxth oc Γ~\ but Fcan oc Γ"1/2). There is consequently a region in 
+which the two contributions are of the same order of magnitude, but in 
+this region the degeneracy of the plasma is already slight and the classical 
+formulae (78.11)-(78.14) are therefore applicable for the correlation cor­
+rection^ 
+In the foregoing discussion we have assumed that the ion component of 
+the plasma is not degenerate and also that it is nearly ideal, i.e. that the ion 
+interaction energy is small in comparison with the ion thermal energy: 
+/J^V <sc Γ.Ϊ If the plasma density is not too large, 
+m*2/*2 ^ n™ <*: ΛΙ//Λ2, 
+(80.15) 
+where M is the ion mass, the temperature T ~ π1/3£* exceeds the ion degener­
+acy temperature: 
+T - e*nV* » n2nM/M 
+(80.16) 
+(and T <c e*M/h*). Under these conditions, the ion component forms a 
+non-degenerate but far from ideal system. Then an ordered configuration 
+of the nuclei corresponds to the minimum interaction energy of the ions 
+with one another and with the electrons, i.e. the nuclei form a crystal lattice 
+(A. A. Abrikosov, 1960). This leads to the result that the energies of the direct 
+Coulomb interaction of various particles do not completely balance. In each 
+lattice cell, the ion field is balanced by the electrons in the cell, but the 
+interaction energy of the particles within one cell (dimensions ^ /f~1/3)isnot 
+zero. A rough estimate of this energy is ~ eW8, and for the whole lattice 
+(with N — Vn cells) the binding energy is 
+|£i»til ~ Mn1* ~ Ve*n«*. 
+(80.17) 
+This agrees in order of magnitude with the exchange energy of the degenerate 
+electron component of the plasma. For a stable lattice the binding energy is, 
+of course, negative.8 
+f The question of calculating the correlation correction for any degree of degen­
+eracy of the electrons has some methodological interest, nevertheless. This will 
+be discussed in Part 2. 
+ί In this and the following estimates we put for simplicity z = 1 (a hydrogen 
+plasma). 
+* For a quantitative calculation of the lattice binding energy see A. A. Abri­
+kosov, Soviet Physics JETP 12, 1254, 1961. 

@@ -1,0 +1,47 @@
+§ 58 
+The Specific Heat of a Degenerate Electron Gas 
+169 
+values of the energy ε close to the limiting energy ε^. The width of this "tran­
+sition zone" of the Fermi distribution is of the order of T. 
+The expressions (57.6), (57.7) are the first terms in the expansions of the 
+corresponding quantities in powers of the small ratio T/TF. Let us now 
+determine the next terms in the expansions. 
+Formula (56.6) involves an integral of the form 
+0 
+f /(e)de 
+J <λ—χ)ΐτ+ι 
+where/(fi) is a function such that the integral converges; in (56.6),/(ε) = ε"1· 
+We transform this integral by the substitution ε-μ = Tz: 
+T+l 
+= 
+f / ( ^ 
+J «■-
+-μΙΤ 
+μ/Τ 
+oo 
+J e~*+] 
+J e'+l 
+o 
+o 
+in the first integral we put l/(e~* + \) = 1 - \/(ez + \), obtaining 
+μ 
+μΙΤ 
+oo 
+0 
+0 
+0 
+In the second of these integrals we replace the upper limit by infinity, since 
+μ/Τ ^> 1 and the integral is rapidly convergent.* This gives 
+/=|/(,)df + rf^+r^-:rz)dz. 
+We now expand the numerator of the second integrand as a Taylor series of 
+powers of z and integrate term by term: 
+/= |7oode+27y'00 
+o 
+b 
+f/(e)de+27y'oof^-
+0 
+Γ z*dz 
+'"(μΊ ^ Η 
++ j7T"M I ^ " + 
+t This amounts to neglecting exponentially small terms. It must be remembered 
+that the expansion (58.1) derived below is an asymptotic, not a convergent, series. 

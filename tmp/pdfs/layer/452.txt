@@ -1,0 +1,52 @@
+§ 137 
+Structures Periodic in One and Two Dimensions 
+433 
+the components of the vector k take both positive and negative values, 
+and the coefficients ν± are related by u_k = u£, since a is real. The series (137.1) 
+will include only terms with not too large wave numbers, k & l/d, where dis 
+the linear dimension of the region undergoing displacement We shall 
+consider the fluctuations at constant temperature; then their probability is 
+given by 
+w oc exp (~AFtIT\ 
+(137.2) 
+where 
+AFt= 
+j{F~F)dV 
+(137.3) 
+is the change in the total free energy of the body in the fluctuation, and F 
+now denotes the free energy per unit volume of the body (cf. (116.7)). 
+To calculate AFV we must expand F—F in powers of the displacement. 
+The expansion will involve not the function u(x, y, z) itself but only its deriv­
+atives, since F—F must vanish when u = constant, corresponding to a simple 
+displacement of the body as a whole. It is evident that the terms in the ex­
+pansion which are linear in these derivatives must be absent, since otherwise 
+F could not have a minimum for u = 0. Next, owing to the smallness of the 
+wave numbers Λ, we need go only as far as the terms quadratic in the first 
+derivatives of u in the expansion of the free energy, neglecting the terms 
+containing the higher-order derivatives. Hence we find that AFt has the 
+form 
+Δρ* = \ v £ W*M**, k,9 kz\ 
+(137.4) 
+where the elements of the real tensor φα (i and / being the tensor indices, 
+over which summation is implied) are quadratic functions of the compo­
+nents of the vector k.f 
+According to (111.9), we hence find for the mean square fluctuations of 
+the Fourier components of the displacement vector 
+<«*Λ>=(Γ/Κ)φ-Κ*« */.*#). 
+<"*«*-> = 0 
+for 
+k ' * - k , 
+(137.5) 
+where 4>~]t are the components of the tensor inverse to φαΛ For clarity, 
+this expression may be written 
+<«*"&> = £
+^
+, 
+(137.6) 
+t The terms containing products u^ft^ exp [/(k-fkO-r] with k' ^ —k disappear 
+on integration over the volume. 
+* To determine the constant numerical coefficient in (137.5), we have to note 
+that each product ΗΛΙ#£ appears twice (for ±k) in (137.4), giving 2 re (w^wj^)· 
+and the real part of the product u^u^ is itself the sum of two independent pro­
+ducts. 
+29· 

@@ -1,0 +1,57 @@
+§ 25 
+Equilibrium of a Body in an External Field 
+73 
+PROBLEM 
+Derive an expression for the specific heat Cv in terms of the variables T, μ, V. 
+SOLUTION. We transform the derivative Cv = T(dSldT)VN 
+to the variables T, 
+V, μ, writing (with V regarded as a constant throughout) 
+fdS\ 
+d(StN) 
+_ 9(5,Λ0/9(7» 
+/dS\ 
+Q5/9/x)r &ΝβΤ)μ 
+(dS\ 
+_ 9(5, AQ _ 9(S,AQ/9(7» _ (dS\ 
+(95/9/χ)Γ(3Λ 
+[dT)N 
+~ d(T,N) " 
+Β(Τ,Ν)/Β(Τ,μ) 
+" \Βτ)μ 
+φΝ/Βμ) 
+But(9S/9/i)r = -Θ2ί2/3Γ 6μ = (dN/dT)^ and therefore 
+§ 25. Equilibrium of a body in an external field 
+Let us consider a body in an external field which is constant in time. The 
+different parts of the body are in different conditions, and the body will 
+therefore be inhomogeneous. One of the conditions of equilibrium of such a 
+body is again that the temperature should be constant throughout it, but the 
+pressure will now vary from point to point. 
+To derive the second condition of equilibrium, let us consider two ad­
+joining volumes in the body and maximise their entropy S = Si + S^ when 
+the remainder of the body is in a fixed state. One necessary condition for a 
+maximum is that the derivative dS/dNx should be zero. Since the total 
+number of particles Ni + N2 in these two parts of the body is regarded as 
+constant, we have 
+95 
+95i 
+9S2 dN2 _ 35i 
+dS2 _ Q 
+9#i 
+9#i ' dN2 dNx 
+8ΛΓι 
+dN2 
+The equation dE = T dS+μ dN, written in the form 
+d 5 = 
+^ _ ^ d A r , 
+T 
+T 
+shows that the derivative dS/dN for constant E and V is -μ/Τ. Thus μ^Τχ = 
+μ2/Τ2. But in equilibrium Τχ = Γ2, so that μι = μ2. We therefore conclude 
+that in equilibrium in an external field, in addition to the constancy of 
+temperature, we must have 
+μ = constant, 
+(25.1) 
+i.e. the chemical potential of every part of the body must be the same. The 
+chemical potential of each part is a function of its temperature and pressure, 
+as well as of the parameters which define the external field. If there is no field, 
+the constancy of μ and T necessarily implies that of the pressure. 

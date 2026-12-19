@@ -1,0 +1,38 @@
+336 
+Fluctuations 
+Substituting this expression in (110.1), we obtain for the required probability 
+distribution 
+w = Ae-Ww. 
+(111.2) 
+The constant A is determined from the normalisation condition 
+jwdxi... 
+dx„ = 1. 
+Here, for the same reason as in § 110, the integration over each xt can be 
+taken from — ©o to oo. To calculate this integral we proceed as follows. The 
+linear transformation 
+Xi = aikxk 
+(111.3) 
+of xv JC2, ..., xn converts the quadratic form β^χ^ into a sum of squares 
+χ\χ\. In order that 
+fitkXiXk = XiXi = XiXk^ik 
+should be valid, the transformation coefficients must satisfy the relations 
+fiik<*il<*km = <5/m· 
+(1H.4) 
+The determinant of the matrix of quantities on the left of this equation is the 
+product of the determinantβ = \βΛ\ and two determinants a = \aik\. The 
+determinant \6ik\ = 1. The above relation therefore shows that 
+βα2= 1. 
+(111.5) 
+The Jacobian of the linear transformation from the variables xi to the x[ is 
+a constant, the determinant a. After the transformation, therefore, the nor­
+malisation integral separates into a product of n identical integrals and, 
+using (111.5), we find 
+Aa fexp(-i*^d*' - ^ < w - ' · 
+Thus we obtain finally the Gaussian distribution for more than one vari­
+able in the form 
+w = Wr* exp (-yA****)· 
+(
+11L6> 
+Let us define the quantities 
+jr, = -8s/a*, = A»*4, 
+(in.7) 

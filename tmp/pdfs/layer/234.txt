@@ -1,0 +1,45 @@
+§71 
+Phonons 
+215 
+§ 71. Phonons 
+Let us now consider the quantum treatment of lattice vibrations. 
+Instead of the waves (69.6), in which the atoms have definite displacements 
+at any instant, quantum theory uses the concept of phonons, which are 
+"quasi-particles" propagated through the lattice, with definite energies and 
+directions of motion. Since the energy of an oscillator in quantum mechanics 
+is an integral multiple of Ηω (where ω is the frequency of the classical wave), 
+the phonon energy ε is related to the frequency ω by 
+ε = Λω, 
+(71.1) 
+in the same way as for light quanta or photons. The wave vector k determines 
+the quasi-momentum p of the phonon: 
+p = 
+ftk. 
+(71.2) 
+This is a quantity in many ways analogous to the ordinary momentum, but 
+there is an important difference between them due to the fact that the quasi-
+momentum is defined only to within an arbitrary additive constant vector of 
+the form /zb; values of p differing by such a quantity are physically equiva­
+lent. 
+The velocity of a phonon is given by the group velocity of the correspond­
+ing classical waves, v = dco/dk. This formula may also be written 
+ν=3ε(ρ)/θρ, 
+(71.3) 
+which is exactly analogous to the usual relation between the energy, momen­
+tum and velocity of particles. 
+The whole of the discussion in §§ 69 and 70 of the properties of the classical 
+vibration spectrum of a crystal lattice is entirely applicable (with the appro­
+priate change of terminology) to the phonon energy spectrum, i.e. the de­
+pendence of the phonon energy on the quasi-momentum. In particular, the 
+phonon energy spectrum ε(ρ) has 3v branches, including three acoustic 
+branches. The vibration number density considered in § 70 here becomes 
+the phonon quantum state number density. 
+In the quantum picture, free movement of non-interacting phonons takes 
+the place of free wave propagation in the harmonic approximation. In sub­
+sequent approximations, various elastic and inelastic phonon collision pro­
+cesses occur. These collisions provide the mechanism for the establishment 
+of thermal equilibrium in the phonon gas, i.e. of an equilibrium thermal 
+motion in the lattice. 
+The laws of conservation of energy and quasi-momentum must be satisfied 
+in all such processes. The latter law, however, demands the conservation of 
+the total quasi-momentum of the phonons only to within any additive vector 

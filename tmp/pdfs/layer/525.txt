@@ -1,0 +1,48 @@
+506 
+Phase Transitions of the Second Kind and Critical Phenomena 
+The correlation function is defined as the mean value of the product of the 
+fluctuations of the dipole moment at two lattice points. The correlation 
+radius is found to tend to infinity as l/\T-Tc\ 
+when T ·* Tc, and at the 
+point T—Tc itself the correlation function decreases with increasing dis­
+tance according to 
+{AaklAamn) 
+oc [{k-mf 
++ 
+(l-n?]-™. 
+These results, and those of solving the problem of the properties of the same 
+model in an external field, show that the behaviour of the model near the 
+phase transition point satisfies the requirements of the scale invariance 
+hypothesis. The critical indices have the following values: 
+a = 0, 
+β=\, 
+γ = j , 
+ό = 1 5 , 
+ε = 0, 
+μ= £, 
+v = l , 
+C = | ; 
+(151.16) 
+C is found from (148.7) with d = 2.t 
+§ 152. Van der Waals theory of the critical point 
+It has been noted in§ 83 that the critical point of liquid/gas phase transitions 
+is a singularity of the thermodynamic functions of the substance. The phys­
+ical nature of "this singularity is similar to that which occurs at phase transi­
+tion points of the second kind: in the latter case it is due to the increased 
+fluctuations of the order parameter, and in the approach to the critical point 
+there are increased fluctuations of the density of the substance. This analogy 
+in the physical nature results in a certain analogy in the possible mathemati­
+cal description of the two phenomena, to be discussed in § 153. 
+First, however, let us consider as a necessary preliminary the description 
+of critical phenomena based on neglecting the fluctuations. In such a theory 
+(analogous to the Landau approximation in the theory of phase transitions 
+of the second kind) the thermodynamic quantities for the substance as 
+functions of the variables V and T are assumed to have no singularities, so 
+that they can be expanded in powers of the small changes in these variables. 
+The results given in the rest of this section therefore depend only on the 
+vanishing of the derivative (9P/9K)r. 
+Let us first ascertain the conditions for the substance to be stable when 
+(dP/dV)T = 0. 
+(152.1) 
+t As regards the critical indices, a logarithmic increase corresponds to a zero 
+exponent (see after (148.7)). 

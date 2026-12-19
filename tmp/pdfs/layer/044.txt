@@ -1,0 +1,41 @@
+§7 
+Entropy 
+25 
+The quantity ΔΓ is called the statistical weight of the macroscopic state of 
+the subsystem, and its logarithm 
+S=\ogAF 
+(7.7) 
+is called the entropy of the subsystem. In the case of classical statistics the 
+corresponding expression is 
+The entropy thus defined is dimensionless, like the statistical weight itself. 
+Since the number of states AT is not less than unity, the entropy cannot be 
+negative. The concept of entropy is one of the most important in statistical 
+physics. 
+It is apposite to mention that, if we adhere strictly to the standpoint of 
+classical statistics, the concept of the "number of microscopic states" cannot 
+be defined at all, and we should have to define the statistical weight simply as 
+ApAq. But this quantity, like any volume in phase space, has the dimensions 
+of the product of s momenta and s coordinates, i.e. the .yth power of action 
+((erg«sec)*). The entropy, defined as log ApAq, would then have the peculiar 
+dimensions of the logarithm of action. This means that the entropy would 
+change by an additive constant when the unit of action changed: if the unit 
+were changed by a factor a, ApAq would become a!1 ApAq, and log ApAq 
+would become log ApAq +S log a. In purely classical statistics, therefore, the 
+entropy is defined only to within an additive constant which depends on the 
+choice of units, and only differences of entropy, i.e. changes of entropy in a 
+given process, are definite quantities independent of the choice of units. 
+This accounts for the appearance of the quantum constant h in the defi­
+nition (7.8) of the entropy for classical statistics. Only the concept of the 
+number of discrete quantum states, which necessarily involves a non-zero 
+quantum constant, enables us to define a dimensionless statistical weight and 
+so to give an unambiguous definition of the entropy. 
+We may write the definition of the entropy in another form, expressing 
+it directly in terms of the distribution function. According to (6.4), the loga­
+rithm of the distribution function of a subsystem has the form 
+log w(En) = α +βΕ„. 
+Since this expression is linear in En, the quantity 
+logw(is) = *+βΕ 
+can be written as the mean value (log w(En)). The entropy S = log ΑΓ = 
+= — log w(E) (from (7.3)) can therefore be written 
+S = -<log *(£„)>, 
+(7.9) 

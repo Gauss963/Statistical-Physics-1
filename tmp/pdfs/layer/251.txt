@@ -1,0 +1,34 @@
+232 
+Non-ideal Gases 
+where 
+Λ-lU /.-J(r—-l)dP.. 
+etc. The structure of the integrals /„ is evident; the integrand in /„ is appreci­
+ably different from zero only if n atoms are close together, i.e. in a collision 
+of n atoms. 
+Differentiating (75.4) with respect to μ> we obtain the number of particles 
+in the gas, since N = — (8ί2/δμ)ΓνΚ = Κ(9Ρ/9μ)Γ> v. Bearing in mind that 
+by definition (75.3) ^ξ/^μ = ξ/Τ, we have 
+ITie two equations (75.4) and (75.6) give in parametric form (with para­
+meter £) the relation between P, V and Γ, i.e. the equation of state of the 
+gas. Eliminating I, we can obtain the equation of state in the form of the 
+series (75.1) with any desired number of terms.1 
+§ 76. Van der Waals9 formula 
+In gases the interaction between molecules is very weak. As this inter­
+action increases, the properties of the gas differ more and more from those 
+of ideal gases, and finally the gas condenses into a liquid. In the latter, the 
+interaction between molecules is strong, and the properties of this interaction 
+(and therefore those of the liquid) depend considerably on the particular 
+liquid concerned. For this reason it is, as already mentioned, impossible to 
+derive any general formulae giving a quantitative description of the proper­
+ties of a liquid. 
+We can, however, find an interpolation formula which gives a qualitative 
+description of the transition between the liquid and gaseous states. This for­
+mula must give the correct results in the two limiting cases. For rarefied 
+gases it must become the formulae valid for ideal gases. When the density 
+increases and the gas approaches the liquid state, it must take account of 
+the finite compressibility of the substance. Such a formula will then give 
+f In the first approximation, P = Τξ9Ν = νξ, whence P = NT/ V = Pid. In the 
+second approximation, P— 7£(ΐΗ-γ/2£)» ^ = Ρ£θ+Λ£)ί eliminating £ from 
+these equations (with the same accuracy), we have 
+NT N2T 
+in agreement with (74.6). 

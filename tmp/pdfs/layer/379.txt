@@ -1,0 +1,45 @@
+360 
+Fluctuations 
+system, such as the energy.) This quantity will undergo small variations in time, 
+fluctuating about its mean value. Let x(t) again denote the difference between 
+the quantity and its mean value (so that x = 0). 
+There is some correlation between the values of x(t) at different instants; 
+this means that the value of x at a given instant / affects the probabilities 
+of its various values at a later instant f. In the same way as for the spatial 
+correlation discussed in the preceding sections, we can characterise the time 
+correlation by the mean value of the product (*(/) x(f)). The averaging here 
+is, as usual, understood in a statistical sense, i.e. as an averaging over the 
+probabilities of all possible values of the quantity x at the times / and f. 
+As has been mentioned in § 1, this statistical averaging is equivalent to a time 
+averaging—in this case over one of the times t and f for a given difference 
+f — f. The quantity thus obtained, 
+W - 0 = <*(0 *(0>. 
+0"·ΐ) 
+depends only on the difference f — /, and the definition may therefore also be 
+written 
+W) = <*(0)*(0>. 
+(118-2) 
+As the time difference increases without limit, the correlation clearly tends 
+to zero, and accordingly the function φ(ί) likewise tends to zero. Note also 
+that, because of the obvious symmetry of the definition (118.1) as regards 
+the interchange of t and /', the function φ(ί) is even: 
+Φ(0 = Φ(-0· 
+(ii8·3) 
+By regarding x(t) as a function of time, we have implicitly assumed that it 
+behaves classically. The definition given above can, however, be put in a 
+form that is applicable to quantum variables also. To do this, we must 
+consider in place of the quantity x its quantum-mechanical time-dependent 
+(Heisenberg) operator x(t). The operators x(t) and χ(0 relating to different 
+instants do not in general commute, and the correlation function must now 
+be defined as 
+W - 0 = !<*(')*('')+ *('')*(')>> 
+(H8.4) 
+where the averaging is with respect to the exact quantum stated 
+Let us assume that the quantity x is such that by specifying a definite 
+value of it (considerably greater than the mean fluctuation (χ2)υ2) one could 
+t It may be again mentioned that, according to the basic principles of statistical 
+physics, the result of the averaging does not depend on whether it is done mechani­
+cally with respect to the exact wave function of a stationary state of the system, 
+or statistically by means of the Gibbs distribution. The only difference is that in 
+the former case the result is expressed in terms of the energy of the body, and in 
+the latter case as a function of its temperature. 

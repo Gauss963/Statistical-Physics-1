@@ -1,0 +1,46 @@
+§93 
+Mixtures of Ideal Gases 
+279 
+PROBLEM 
+Find the change in the solubility (assumed small) of a strong electrolyte when a 
+certain quantity of another electrolyte is added to the solution (all the ions of 
+the second electrolyte being different from those of the first). 
+SOLUTION. The solubility (i.e. the concentration of a saturated solution) of the 
+strong electrolyte is given by the equation 
+μ/,Ρ, Γ) = Σ V . =ΤΣ*α 
+log (nJN)+ 
+£ 
+Vafa 
+a 
+a 
+a 
+- ΐ (jrar)™ (? '-*) (ϊ'**Γ 
+(1) 
+Here μ5 is the chemical potential of the pure solid electrolyte, and va the number 
+of ions of the oth kind per molecule of the electrolyte. When other ions are added 
+to the solution, the chemical potentials of the original ions are changed because 
+of the change in the sum Ζ/ι^ζ^, which must include all ions present in the solution. 
+Having defined the solubility c0 by nJN — vacQ, we find the change in it by varying 
+the expression (1) for given P and T: 
+0 ~ 2ε^ν^2Τ^Ν3'2Σνα 
+°^nbZb)' 
+The sum following ό includes only the added kinds of ion. It should be noted that 
+the solubility is raised under the conditions assumed. 
+§ 93. Mixtures of ideal gases 
+The additivity of the thermodynamic quantities (such as energy and en­
+tropy) holds good only so long as the interaction between the various parts of 
+a body is negligible. For a mixture of several substances, e.g. a mixture of 
+several liquids, the thermodynamic quantities are therefore not equal to the 
+sums of the thermodynamic quantities for the individual components of the 
+mixture. 
+An exception is formed by mixtures of ideal gases, since the interaction 
+between their molecules is by definition negligible. For example, the entropy 
+of such a mixture is equal to the sum of the entropies which each of the gases 
+forming the mixture would have if the other gases were absent and the vol­
+ume of the one gas were equal to that of the mixture, its pressure therefore 
+being equal to its partial pressure in the mixture. The partial pressure Pt of 
+the ith gas is expressed in terms of the pressure P of the whole mixture by 
+Pi = NjT/V = Nf/N, 
+(93.1) 
+where N is the total number of molecules in the mixuture, and N{ the number 
+of molecules of the ith gas. Hence, by (42.7), the entropy of a mixture of two 

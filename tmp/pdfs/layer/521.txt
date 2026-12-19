@@ -1,0 +1,39 @@
+502 
+Phase Transitions of the Second Kind and Critical Phenomena 
+of three or more loops. Thus the sum S becomes 
+j-0 
+SI r u r u . . . el 
+Since S includes sets of loops with every total length rx +r2 + ..., the num­
+bers rv r2, ... in the inner sum take independently all values from 1 to «> .f 
+Hence 
+Σ 
+**+···+'·/Γ,..·/Γ. = (£*£)' 
+Ί 
+r. 
+V- 1 / 
+and S becomes 
+S=cxp(-f^*fX 
+(151.6) 
+This completes the first stage of the calculation. 
+It is now convenient to assign to each lattice point the four possible direc­
+tions from it and to number them by a quantity v = 1,2,3,4, say, as follows: 
+2 
+t 
+3 - . - 1 
+4 
+We define as an auxiliary quantity Wr(k> /, v) the sum over all possible 
+paths of length r from some given point fe0, /0, vQ to a point k> /, v (each bond 
+having as usual the factor e*'*, where φ is the change of direction to the next 
+bond); the final step to the point fe, /, v must not be from the point to which 
+the arrow v is directed.! With this definition, Wr(k0, /0, v0) is the sum over 
+all loops leaving the point k0, l0 in the direction v0 and returning to that point. 
+It is evident that 
+/r = i 
+Σ ^r(fco,/o,v0): 
+051.7) 
+both sides contain the sum over all single loops, but Y,Wr contains each loop 
+2r times, since it can be traversed in two opposite directions and can be 
+assigned to each of r starting points on it. 
+t Loops with more than N points make no contribution to the sum, since they 
+must necessarily contain repeated bonds. 
+* In fact Wr(kt /, v) depends, of course, only on the differences k—k0, /—/0. 

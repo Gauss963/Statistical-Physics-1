@@ -1,0 +1,45 @@
+494 
+Phase Transitions of the Second Kind and Critical Phenomena 
+In the Landau theory, the properties of a substance near such a point may 
+be investigated by the method (§ 143) of expansion in powers of the order 
+parameter (L. D. Landau, 1935). 
+In the expansion (143.3) the critical point is given by the vanishing of the 
+two coefficients A(P, T) and B(P, T)\ if A = 0 but B > 0 we have a transition 
+of the second kind, and so the curve of such transitions terminates only where 
+B changes sign. For the state of the body at the critical point itself to be 
+stable, it is necessary that the fifth-order term should be identically zero and 
+the sixth-order term should be positive. Thus we start from the expansion 
+Φ(Ρ,Τ,η) = Φ0(Ρ,Τ) + Α(Ρ,Τ)η* + Β(Ρ,Τ)η* + Ό{Ρ,Τ)η*, 
+(150.1) 
+with Aa = 0, Bct = 0, DCT > 0 at the critical point. 
+In the unsymmetrical phase, the minimisation of the thermodynamic po­
+tential gives 
+η2 = JD l~B + V(B2-UD)]. 
+(150.2) 
+For the entropy S = — ΘΦ/ΘΓ of this phase we have, omitting terms of 
+higher order in 77, S = So—αη2, where a = dA/dT. A further differentiation 
+gives the specific heat 
+Ta2 
+Cp= 
+2^{B2-3AD)9 
+( 1 5°' 3 ) 
+where only the term whose denominator vanishes at the critical point is 
+shown. 
+Let To = T0(P) be the temperature for which B2-3AD 
+= 0; it is evident 
+that T0 = 7^ when P = PCT. The first term in the expansion of B2—3AD in 
+powers of T— T0 is 
+B2-3AD = -3a0D0(T-T0). 
+(150.4) 
+Near the critical point, the difference TC(P)—T0(P) is a second-order small 
+quantity: since we have A = 0 when T = TC{P\ the difference 
+TC(P)-T0(P) 
+= -B2l3aoD0, 
+(150.5) 
+and tends to zero as B2 when P — PCT. 
+Substitution of (150.4) in (150.3) gives 
+«H-BBLWWV 
+(|5α6) 
+to the same accuracy, the coefficient in this formula may be taken at Ta 
+instead of 7Ό. Thus the specific heat of the unsymmetrical phase increases as 
+l/'s/lTo—T) as the critical point is approached. 

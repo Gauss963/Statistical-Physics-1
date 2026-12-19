@@ -1,0 +1,54 @@
+§451 
+A Two-dimensional Lattice 
+505 
+or, changing from summation to integration, 
+Φ = -NTlog 
+2+NTlog 
+(1 -x2) 
+In 
+In 
+log [(1 -f x2)2- 2x(l -x 2) (cos ωι + cos ω2)] de>i dω2 
+0 
+0 
+(151.12) 
+(remembering that x = tanh (J/T)). 
+Let us now examine this expression. The function Φ(Τ) has a singularity 
+at the value of x for which the argument of the logarithm in the integrand can 
+vanish. As a function of ωλ and ω2, this argument is a minimum for cos ωι = 
+cos ω2 = 1, when it equals (1 +Χ 2) 2-4Λ:(1-Λ: 2) = (x 2+2x-l) 2. This ex­
+pression has a minimum value of zero for only one (positive) value of Λ% 
+xe = \Z2~1; the corresponding temperature Tc (tanh (J/Tc) = JCC) is the 
+phase transition point. 
+The expansion of Φ(ή in powers of / = T— Tc near the transition point 
+includes a singular term as well as the regular part. Here we are interested 
+only in the singular term, the regular part being simply replaced by its value 
+at t = 0. To find the form of the singular term, we expand the argument of 
+the logarithm in (151.12) in powers of ωΐ9 ω2 and /about the minimum; the 
+integral then becomes 
+2n 2π 
+J / log fo/2 + ^(ωι+ω1)] άωι ά(ύ2 » 
+0 
+0 
+where cx and c2 are constants. Carrying out the integration, we find that the 
+thermodynamic potential near the transition point has the form 
+Φ - a+\b{T-Tc)2\og\T-Tc\, 
+(151.13) 
+where a and b are further constants (with b > 0). The potential itself is 
+continuous at the transition point, but the specific heat becomes infinite in 
+accordance with the formula 
+C - - 6 r c l o g | : T - r c | , 
+(151.14) 
+which is symmetrical about the transition point. 
+In this model, the order parameter is represented by the mean dipole 
+moment at the lattice point (the spontaneous polarisation of the lattice), 
+which is non-zero below the transition point and zero above it. The tempera­
+ture dependence of this quantity can also be ascertained; near the transition 
+point, the order parameter tends to zero according to 
+η = constantX(r c-r)^ 
+(151.15) 
+(L. Onsager, 1947).f 
+t A comparatively simple method of solving this problem is given by N. V. 
+Vdovichenko, Soviet Physics JETP 21, 350, 1965. 
+NT 
+r 
+2(2π)2 J 

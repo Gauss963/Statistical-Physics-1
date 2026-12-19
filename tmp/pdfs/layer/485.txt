@@ -1,0 +1,44 @@
+466 
+Phase Transitions of the Second Kind and Critical Phenomena 
+derivatives must be positive-definite, but this imposes no restriction on the 
+iji, since such a quadratic form exists for tjf which are transformed by any of 
+the irreducible representations.) 
+Among the terms linear in the derivatives, the only ones that can be of 
+interest are those simply proportional to d^/dx9 ..., and those containing 
+the products ηξ θτ^/θχ, 
+The higher-order terms are clearly of no im­
+portance. The thermodynamic potential of the whole crystal, i.e. the inte­
+gral J Φ dV over the whole volume, is to be a minimum. The integration of all 
+the total derivatives in Φ gives a constant which does not affect the deter­
+mination of the minimum of the integral. We can therefore omit all terms 
+in Φ which are simply proportional to derivatives of the η{. Among the terms 
+containing products r\{ d^/dx, ... we can omit all symmetrical combina­
+tions %3ij//8x+ij|8%/8*= 9(W?*)/9*» ···» leaving the antisymmetrical 
+parts 
+^-aF-^aT·- '
+ 
+( 1 4 5 ·
+9 ) 
+The expansion of Φ can contain only invariant linear combinations of the 
+quantities (145.9). Hence the condition for a phase transition to be possible 
+is that such invariants do not appear. 
+The components of the gradients vr?/ are transformed as the products of 
+the components of a vector and the quantities η(. The differences (145.9) are 
+therefore transformed as the products of the components of a vector and the 
+antisymmetrised products of the quantities TJ,. Consequently the require­
+ment that no linear scalar can be formed from the quantities (145.9) is 
+equivalent to the requirement that no combinations which transform as the 
+components of a vector can be formed from the antisymmetrised products 
+Jto = M * - M i ' ; 
+(145.10) 
+here the φξ and φ\ are the same base functions of the relevant irreducible 
+representation, which we regard as taken at two different points x9 y9 z and 
+x\ y\ z' in order that the difference shall not be identically zero.1 Labelling 
+the base functions by the two suffixes ka (as in§ 134), we write the difference 
+(145.10) in the form 
+Zk*w = *k«*if*-*kAtf· 
+(145.11) 
+where k, k', ... are vectors of the same star. 
+t In the language of the theory of representations, this means that the antisym­
+metric square {Γ2} of the representation Γ in question must not contain the irre­
+ducible representations by which the components of a vector are transformed. 

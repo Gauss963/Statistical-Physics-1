@@ -1,0 +1,42 @@
+68 
+Thermodynamic Quantities 
+Now let x be the volume V of a body. Then X = *-(P-P0)/T0. 
+In equi­
+librium X = 0, i.e. P = P0. The inequalities (22.5) and (22.6) give 
+(ΘΡ/3Κ), < (9Ρ/9Κ)Κβ=0 < 0, 
+(22.10) 
+| ( J m ^ | ( J P ) r . o | . 
+(22.11) 
+if the body is disturbed from equilibrium by a change in its volume at 
+constant temperature, then, in particular, its pressure is changed; the res­
+toration of equilibrium in the body leads to a decrease in the absolute value 
+of the change in pressure. Since a decrease in the volume of the body causes 
+an increase in its pressure, and vice versa, we can say that decreasing or 
+increasing the volume of a body brings about processes in it which tend to 
+lower or raise the pressure respectively. 
+Later we shall meet with numerous applications of these results (to solu­
+tions, chemical reactions and so on). 
+It may also be noted that, if y in the inequalities (22.8) is taken to be the 
+volume of the body, we have 
+(dT/dS)y = (dT/dS)v= 
+r/c„, 
+(dT/dS)Y=0 
+= (dT/dS)P = T/CP9 
+since the condition 7 = 0 then denotes P = P0, i.e. constant pressure. 
+Thus we again obtain the already familiar inequalities Cp > C0 > 0. Simi­
+larly, if in (22.10) y is taken as the entropy of a body, the condition 7 = 0 
+implies that the temperature is constant, T = JO, and we find 
+(dP/dV)s < (dP/dV)T < 0, 
+another result already known. 
+§ 23. Nernst's theorem 
+The fact that the specific heat Cv is positive means that the energy is a 
+monotonically increasing function of the temperature. Conversely, when 
+the temperature falls the energy decreases monotonically, and therefore, 
+when the temperature has its least possible value, i.e. at absolute zero, a body 
+must be in the state of least possible energy. If we regard the energy of a 
+body as the sum of the energies of the parts into which it may be imagined to 
+be divided, we can say that each of these parts will also be in the state of 
+least energy; it is clear that the minimum value of the sum must correspond 
+to the minimum value of each term. 
+Thus at absolute zero any part of the body must be in a particular quan­
+tum state, the ground state. In other words, the tsatistical weights of these 

@@ -1,0 +1,41 @@
+§71 
+Phonons 
+217 
+In conclusion, we shall give the formulae for the thermodynamic quantities 
+of a solid in terms of the phonon spectrum in it. 
+The free energy of a solid in thermodynamic equilibrium is given by (64.1). 
+Changing from summation to integration over a continuum of phonon states, 
+we have 
+/· = m0 + T Σ j log [ l - e x p ( - - _ L L ) j w
+. 
+(71.7) 
+where the summation is over all branches of the spectrum and the integration 
+over the values of k in one reciprocal lattice cell.* In terms of the number 
+density of states gjco) in each branch of the spectrum, with a change to 
+integration over frequencies, we can also write this formula as 
+F = Neo + TV £ J log (1 -e-w^g^co) 
+άω. 
+(71.8) 
+The non-equilibrium macroscopic state of a solid is described by some non-
+equilibrium distribution of phonons among their quantum states, as for an 
+ideal gas. The entropy of a body in such a state can be calculated by means 
+of the formulae derived in § 55 (for a Bose gas). In particular, when there are 
+many phonons in each state, the entropy is 
+S = 
+^Gjlog(eNj/Gj), 
+where Nj is the number of phonons in a group of G, neighbouring states (see 
+(55.8)). This case corresponds to high temperatures (Γ » Θ). 
+We can rewrite this formula in an integral form corresponding to the 
+classical picture of thermal vibrations. The number of phonon states (of 
+each branch of the spectrum) which correspond to the interval d?k of values 
+of the wave vector and the space volume element dV is 
+d3fc dV 
+Let t/e(r, k) dx be the energy of thermal vibrations in the same phase-space 
+element dr. The corresponding number of phonons is C/e(r, k) dr/fcoe(k). 
+Substituting these expressions for Gj and Nj and changing to integration, 
+we have the following formula for the entropy of a solid with a given non-
+equilibrium distribution of energy in the spectrum of thermal vibrations: 
+S = £ J log [rff.(r, k)/«a>.(k)] dr. 
+(71.9) 
+f This formula has already been used in § 68 for the free energy contribution 
+from the acoustic branches of the spectrum. 

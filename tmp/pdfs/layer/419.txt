@@ -1,0 +1,15 @@
+400 
+Fluctuations 
+The calculation of the integral gives the final formula 
+<Λ*> = 2 ^ i^-- 
+l + e-πή. 
+(127.7) 
+For low temperatures (LT<z a) this becomes 
+(R*) = L2(l-LT/3a); 
+(127.8) 
+as T -* 0 the mean square (R2) tends to the square of the total length of the 
+molecule, as it should. If LT » a (high temperatures or great lengths L), 
+(R2) = 2La/T. 
+(127.9) 
+Then (R2) is proportional to the length of the molecule, and as L increases 
+the ratio (R2)/L2 tends to zero. 

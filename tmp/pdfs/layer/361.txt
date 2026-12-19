@@ -1,0 +1,35 @@
+342 
+Fluctuations 
+iV2, we find the volume fluctuation per particle: 
+(WriN)r) = --^(%)T- 
+012.12) 
+This fluctuation must obviously be independent of whether we consider it for 
+constant volume or for constant number of particles. From (112.12) we can 
+therefore find the fluctuation of the number of particles in a fixed volume in 
+the body. Since V is then constant, we must put A(V/N) = V A(\/N) = 
+-(V/N*)AN. Substitution in (112.12) gives 
+((AN)2) = -(TN*/V*)(dVldP)T. 
+(112.13) 
+For certain calculations it is convenient to write this formula in a different 
+form. Since the derivative (dV/dP)T is regarded as taken with N constant, we 
+write 
+The number of particles N, as a function of P, T and K, must be of the form 
+N = K/(P, r),as shown by considerations of additivity (cf. § 24); that is, 
+N/V is a function of P and T only, and it therefore does not matter whether 
+N/V is differentiated at constant N or constant V. Hence we can write 
+_/{«) ff) -Ιψ) , 
+where we have used the equation N/V = (8Ρ/9μ)Γ^ K, which follows from 
+formula (24.14): άΩ = - F d P = -SdT-Νάμ. 
+Thus we have for the 
+fluctuation of the number of particles the formula1 
+((AN)*) = Γ(9ΛΓ/3/Χ)Γ, V. 
+(112.14) 
+t This formula can also be easily derived directly from the Gibbs distribution. 
+According to the definition of the mean value, 
+fj = e
+QfT Y Nef*N/T £ e-****. 
+Differentiation of this expression with respect to μ (for constant V and T) gives 
+But ΰΩβμ = -N, and so 
+which gives (112.14). 
+We could also use the Gibbs distribution to derive expressions for the fluctua­
+tions of the other thermodynamic quantities. 

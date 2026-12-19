@@ -1,0 +1,41 @@
+76 
+Thermodynamic Quantities 
+where μ0 is the chemical potential of the body at rest, m the mass of a mole­
+cule, and r the distance from the axis of rotation. 
+For the same reason, the total energy E of a rotating body may be written 
+as the sum of its internal energy (here denoted by 25^) and its kinetic energy 
+of rotation: 
+Ε=Είη+ΛΡ/2Ι, 
+(26.10) 
+where /is the moment of inertia of the body with respect to the axis of rota­
+tion. It should be remembered that rotation in general changes the distribu­
+tion of mass in the body, and so the moment of inertia and internal energy 
+of the body are themselves in general functions of Ω (or of M). They may be 
+regarded as constants independent of Ω only when the rotation is sufficiently 
+slow. 
+Let us consider an isolated uniformly rotating solid with a given mass 
+distribution. Since the entropy of a body is a function of its internal energy, 
+we have in this case S — SiE—AP/lI). 
+Because the body is a closed system, 
+its total energy and angular momentum are conserved, and the entropy must 
+have the maximum value possible for the given M and E. We therefore con­
+clude that the equilibrium rotation of the body takes place about the axis 
+with respect to which the moment of inertia has the greatest possible value. 
+This assumes that the axis of rotation is necessarily a principal axis of inertia 
+of the body, but the latter result is evident: if the body rotates about an axis 
+other than a principal axis of inertia, then, as we know from mechanics, the 
+axis of rotation will itself precess in space, and the rotation will be non-
+uniform, and therefore not an equilibrium rotation. 
+§ 27. Thermodynamic relations in the relativistic region 
+Relativistic mechanics leads to a number of changes in the usual thermo­
+dynamic relations. Here we shall discuss the most interesting of these changes. 
+If the microscopic motion of the particles forming a body becomes relativ­
+istic, the general thermodynamic relations are unchanged, but there is an 
+important inequality between the pressure and energy of the body: 
+P < E/3V, 
+(27.1) 
+where E is the energy of the body including the rest energy of the particles 
+in it.1 
+t See Fields, § 35. It should be mentioned, however, that there is as yet no general 
+proof of this inequality valid for all types of interaction (not only electromagnetic) 
+which exist between particles in Nature. 

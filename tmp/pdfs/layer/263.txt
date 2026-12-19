@@ -1,0 +1,45 @@
+244 
+Non-ideal Gases 
+where the summation in the last term is over all the kinds of ions, and we6c is 
+the ternary correlation function, defined by 
+analogously to (79.2). 
+Assuming the gas sufficiently rarefied and considering only the first-order 
+terms, we can express the ternary correlation function in terms of binary cor­
+relations: neglecting the possibility that all three ions are close together, we 
+have w^c = ^ V e c · *n ^ c s a m e approximation we can suppose that even 
+the pairs of particles are not so close together that the w^ are appreciably 
+different from unity. We define the small quantities 
+<*„b = wab-\ 
+(79.4) 
+and write 
+Wabc = <>>ab + <»bc + <»ac + 1, 
+(79.5) 
+neglecting the higher powers of the ω^. 
+When this expression is substituted in the integral on the right-hand side 
+of (79.3), only the term in coac remains; the others give zero identically, be­
+cause of the isotropy of the gas. In the first term on the right of (79.3) it is 
+sufficient to put wab= \. Thus 
+θωβ6 
+1 du^ 
+1 ^ΑΓ f 
+3tt6c 
+coac —— dVc 
+vV'j' 
+drb 
+T drb 
+TV<? c) ac 8r6 
+We now take the divergence of both sides of this equation, using the facts 
+that ίί^ = z^e2//·, r = rb—re, and the well-known formula Δ(1/Γ) = 
+—An o(r). The integration is then trivial because of the presence of the delta 
+function, and we have 
+ΔΜΟ = ^φ^- Kr)+^r^cz^e(r). 
+(79.6) 
+The solution of this system of equations can be sought in the form 
+«Mr) = z^yco{i\ 
+(79.7) 
+whereby they are reduced to a single equation 
+Aco(T)-xWr) = ^ 
+W . 
+(79.8) 
+This final equation has the same form as equation (78.7) in Debye and 
+HiickePs method; the term containing the delta function in(79.8)corresponds 

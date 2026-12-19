@@ -1,0 +1,44 @@
+4 
+Fundamental Principles of Statistical Physics 
+distribution function, for the body concerned. This function must obviously 
+satisfy the normalisation condition 
+JQdpdq=\ 
+(1.4) 
+(the integral being taken over all phase space), which simply expresses the 
+fact that the sum of the probabilities of all possible states must be unity. 
+The following circumstance is extremely important in statistical physics. 
+The statistical distribution of a given subsystem does not depend on the 
+initial state of any other small part of the same system, since over a sufficient­
+ly long time the effect of this initial state will be entirely outweighed by the 
+effect of the much larger remaining parts of the system. It is also independent 
+of the initial state of the particular small part considered, since in time this 
+part passes through all possible states, any of which can be taken as the 
+initial state. Without having to solve the mechanical problem for a system 
+(taking account of initial conditions), we can therefore find the statistical 
+distribution for small parts of the system. 
+The determination of the statistical distribution for any subsystem is in 
+fact the fundamental problem of statistical physics. In speaking of "small 
+parts" of a closed system, we must bear in mind that the macroscopic bodies 
+with which we have to deal are usually themselves such "small parts" of a 
+large closed system consisting of these bodies together with the external 
+medium which surrounds them. 
+If this problem is solved and the statistical distribution for a given subsys­
+tem is known, we can calculate the probabilities of various values of any 
+physical quantities which depend on the states of the subsystem (i.e. on the 
+values of its coordinates q and momenta /?). We can also calculate the mean 
+value of any such quantity /(/?, q), which is obtained by multiplying each of 
+its possible values by the corresponding .probability and integrating over all 
+states. Denoting the averaging by a bar, we can write 
+T=ff(p,i)e(p,q)dpdq, 
+(1.5) 
+from which the mean values of various quantities can be calculated by using 
+the statistical distribution function.1 
+The averaging with respect to the distribution function (called statistical 
+averaging) frees us from the necessity of following the variation with time of 
+the actual value of the physical quantity/(/?, q) in order to determine its mean 
+value. It is also obvious that, by the definition (1.1) of the probability, the 
+statistical averaging is exactly equivalent to a time averaging. The latter 
+t In this book we shall denote averaging by a bar over the symbol or by angle 
+brackets: / or (/), being influenced in this solely by convenience in writing the for­
+mulae. The second way is preferable for writing the mean values of lengthy ex­
+pressions. 

@@ -1,0 +1,46 @@
+§157 
+Surface Tension of Solutions 
+525 
+The surface-tension coefficient of the solution is a function of two inde­
+pendent variables, not one. Since the derivative of the potential Ω with 
+respect to the chemical potential is minus the corresponding number of par­
+ticles, ns can be found by differentiating Ω, = αδ with respect to the chem­
+ical potential μ of the solute:1 
+n, = -ΘΩ,/θ/ι' = -8(8α/θ/θΓ. 
+(157.1) 
+Let us assume that the pressure of the gas phase is so small that its effect 
+on the properties of the liquid phase may be neglected. Then the derivative 
+of a in formula (157.1), which must be taken along the phase equilibrium 
+curve at the temperature concerned, can be replaced by the derivative at 
+constant (viz. zero) pressure (and constant T). Regarding a as a function of 
+the temperature and the concentration c of the solution, we can rewrite for­
+mula (157.1) as 
+ns = -g(9a/9c)r (9c/9/Or. p. 
+(157.2) 
+According to the thermodynamic inequality (96.7), the derivative (Βμ'Ι&ΰτ,ρ 
+is always positive. Hence it follows from (157.2) that ns and (9a/9c)r have 
+opposite signs. This means that, if the solute raises the surface tension 
+(a increases with increasing concentration of the solution), it is negatively 
+adsorbed. Substances which lower the surface tension are positively adsorbed. 
+If the solution is a weak one, the chemical potential of the solute is of the 
+form μ' = T log c+tp(P, T); substituting this in (157.2), we find 
+n, = -Z(c/T) (9a/9c)r. 
+(157.3) 
+A similar formula, 
+ns = -3(Ρ/Γ) (9α/9Ρ)Γ, 
+(157.4) 
+is obtained for the adsorption of a gas (at pressure P) by a liquid surface. 
+If not only the solution but also the adsorption from it is weak, a can be 
+expanded in powers of c; we have approximately a = a0+aic, where a0 is 
+the surface tension at the interface between two phases of pure solvent. Then 
+we have from (157.3) OL1 = —n^T/Sc, and hence 
+α-αο = -π,Γβ. 
+(157.5) 
+The resemblance between this formula and van't HofFs formula for the os­
+motic pressure should be noticed (the volume being here replaced by the 
+surface area). 
+t The coefficient a is now a function of two independent variables» e.g. μ 
+and T\ the derivative θΩ,/9/χ' must be taken at constant T and chemical potential 
+μ of the solvent. The condition Ns = —φΩ,/Βμ)μ^ T — 0 used here implies that 
+we formally take (θα/θμ)^ T = 0 and therefore we can write equation (157.1) (cf. 
+the second footnote to § 154). 

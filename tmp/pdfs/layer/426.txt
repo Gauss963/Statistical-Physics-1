@@ -1,0 +1,45 @@
+§130 
+Crystal Systems 
+407 
+3. The orthorhombic system corresponds to the point group D^. This is 
+the symmetry of a rectangular parallelepiped with edges of any length. The 
+system has four types of Bravais lattice. In the simple orthorhombic lattice 
+(Γ0), the lattice points are at the vertices of rectangular parallelepipeds. In 
+the base-centred lattice (Γ*), there are in addition lattice points at the centres 
+of two opposite faces of each parallelepiped. In the body-centred lattice (JTJ), 
+the points are at the vertices and centres of the parallelepipeds; finally, in the 
+face-centred lattice (Γ{) ,the points are at the vertices and at the centre of each 
+face. 
+4. The tetragonal system represents the point group D^; this is the sym­
+metry of a right square prism. The Bravais lattice for this system can be 
+constructed in two ways, giving the simple and body-centred tetragonal 
+Bravais lattices (Γ9 andrj), whose points lie respectively at the vertices and at 
+the vertices and centres of right square prisms. 
+5. The rhombohedral or trigonal system corresponds to the point group 
+D^: this is the symmetry of a rhombohedron (a solid formed from a cube 
+by stretching or compressing it along a spatial diagonal). In the only Bravais 
+lattice possible in this system (ΓΛ) the lattice points are at the vertices of 
+rhombohedra. 
+6. The hexagonal system corresponds to the point group Z)6A; this is the 
+symmetry of a regular hexagonal prism. The Bravais lattice for this system 
+(ΓΛ) can be constructed in only one way; its lattice points are at the vertices 
+of regular hexagonal prisms and at the centres of their hexagonal bases. It is 
+useful to mention the following difference between the rhombohedral and 
+hexagonal Bravais lattices. In both, the lattice points lie in planes perpendic­
+ular to the axis of order 3 or 6, and form a network of equilateral triangles; 
+but in the hexagonal lattice the points are directly superimposed in successive 
+such planes (in the direction of the Ce axis); these planes are shown in plan in 
+Fig. 57. In the rhombohedral lattice, on the other hand, the points in each 
+plane lie above the centres of the triangles formed by the points in the pre­
+vious plane, as shown by the circles and crosses in Fig. 57. 
+7. The cubic system corresponds to the point group Oh\ this is the symmetry 
+of a cube. This system has three types of Bravais lattice: the simple cubic (Γ€), 
+the body-centred cubic (Γ*) and the face-centred cubic (Γ{). 
+In the sequence of systems: triclinic, monoclinic, orthorhombic, tetragonal, 
+cubic, each has higher symmetry than those which precede it, i.e. each con­
+tains all the symmetry elements which appear in the preceding ones. The 
+rhombohedral system is similarly of higher symmetry than the monoclinic, 
+while at the same time it is of lower symmetry than the cubic and hexagonal 
+systems: its symmetry elements are present in both of the latter, which are the 
+two systems of highest symmetry. 
+We may also mention the following fact It might appear at first sight 

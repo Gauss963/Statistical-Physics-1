@@ -1,0 +1,48 @@
+52 
+Thermodynamic Quantities 
+Similarly we find 
+(dCP!dP)T = -T{d*V/dT*)P9 
+(16.2) 
+formulae (15.8) being used in the calculation. 
+We shall show how some of the thermodynamic derivatives most often 
+encountered may be transformed. 
+The derivatives of the entropy with respect to volume or pressure can be 
+calculated from the equation of state by means of the following formulae, 
+which are a direct consequence of the expressions for the differentials of the 
+thermodynamic quantities. We have 
+fdS\ 
+3 /dF\ 
+3 /3F> 
+/dS\ 
+3 /3F\ 
+3 /3F\ 
+\dv)T~ 
+dV\dTJy~ 
+dT [dv)7 
+or 
+Similarly 
+or 
+(dSldV)r = (dP/dT)y. 
+(16.3) 
+/35\ 
+3 /3Φ\ _ 
+3 /3Φ\ 
+\dP)T ~~dP 
+\df)P 
+~~ 8Γ \dP)T 
+(dS/dP)T = - (dV/dT)P. 
+(16.4) 
+The derivative (dE/dV)T is calculated from the equation 
+dE=TdS-PdV 
+as 
+or, substituting (16.3), 
+Similarly we can derive 
+®,"Ί?).-'(?),· 
+Finally, we shall show how the specific heat CO may be calculated from 
+the specific heat Cp and the equation of state, using T and P as the basic 
+variables. Since Cv = T(dS/dT)V9 we have to transform the derivative 
+(16.5) 
+(16.6) 
+(16.7) 
+(16.8) 
+(S),--tS),-'(5),· 

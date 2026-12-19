@@ -1,0 +1,42 @@
+§161 
+The Angle of Contact 
+531 
+case of wetting but with formation of a film stable only at thicknesses below a 
+certain limit. The film of finite thickness corresponding to the point A is in 
+equilibrium with the saturated vapour. This state is separated from the other 
+stable state (equilibrium of the solid wall with the bulk liquid) by a metastable 
+region AB and a region of complete instability BC. 
+The type of curve shown in Fig. 76d corresponds to a film which is unstable 
+over a certain range of thickness. The line BF which cuts off equal areas BCD 
+and DEF joins points B and F which have equal values of a (and equal μ% 
+as is easily seen from (160.2). The branches AB and FG correspond to stable 
+films; the range CE is completely unstable, while BC andEF are metastable. 
+The two boundaries of the instability range (the points B and F) corre­
+spond in this case to macroscopic film thicknesses. Instability in the range from 
+a certain macroscopic thickness to molecular thicknesses would correspond 
+to a curve of the type shown in Fig. 76e, but such a curve would more likely 
+lead to non-wetting, since the limit of stability would correspond to a point 
+on BC where a horizontal line cuts off* equal areas below the upper part and 
+above the lower part of the curve. But this is usually impossible, since the 
+latter area, which is related to the van der Waals forces (see below), is small 
+compared with the former, which is related to the considerably greater forces 
+at molecular distances. This means that the surface tension everywhere on 
+BC is greater than that which would correspond to molecular adsorption on a 
+solid surface, and the film will therefore be metastable. 
+The chemical potential of the liquid film (measured from μ7) represents the 
+difference between the energy of the substance in the film and that in the 
+bulk liquid. It is therefore clear that μ' is determined by the interaction forces 
+between atoms at distances large compared with atomic dimensions and 
+~ / (van der Waals forces). The potential /*'(/) can be calculated in a general 
+form, the result being expressed in terms of the permittivities of the solid 
+wall and the liquid (see Part 2). 
+§ 161. The angle of contact 
+Let us consider three bodies in contact, solid, liquid and gas (or one solid 
+and two liquid), distinguishing them by suffixes 1,2,3 respectively and denot­
+ing the surface-tension coefficients at the interfaces by <xi2, ais, ocas (Fig. 77). 
+Three surface-tension forces act on the line where all three bodies meet, 
+each force being in the interface between the corresponding pair of bodies. 
+We denote by 0 the angle between the surface of the liquid and the plane 
+surface of the solid, called the angle of contact. The value of this angle is 
+determined by the condition of mechanical equilibrium: the resultant of the 
+three surface-tension forces must have no component along the surface of the 

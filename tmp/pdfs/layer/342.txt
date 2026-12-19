@@ -1,0 +1,47 @@
+§107 
+Equilibrium of Bodies of Large Mass 
+323 
+The fact that a gravitating sphere of non-relativistic degenerate Fermi gas 
+can be in equilibrium for any total mass M can be seen a priori from the fol­
+lowing qualitative argument. The total kinetic energy of the particles in such 
+a gas is proportional to N(N/V)2/3 (see (57.6)), or, what is the same thing, 
+to M5/3/JR2, and the gravitational energy of the gas as a whole is negative and 
+proportional to M2/R. The sum of two such expressions can have a minimum 
+(as a function of R) for any M, and at the minimum R oc M~1/3. 
+Substituting (107.7) in (107.5) and using the dimensionless variable I = 
+r/R, we find that the function /(£) satisfies the equation 
+F^(|2f) = -^
+ 
+( 1 0 7·
+9 ) 
+with the boundary conditions /'(0) = 0,/(l) = 0. This equation cannot be 
+solved analytically, and must be integrated numerically. It may be mentioned 
+that as a result we find/(0) = 178.2,/'(l) = -132.4. 
+Using these numerical values it is easy to determine the value of the con­
+stant MR3. Multiplying equation (107.1) by r2 dr and integrating from 0 to R> 
+we obtain 
+GM = R*[dcl>/dr]r=R = -(Λ2//*') [άμ/dr]^ 
+= 
+-f'(\)lm'X*R\ 
+whence 
+MR3 = 91.9/ze/G*m3m'5 = 2.2X 1013 {mjm')* Q km3, 
+(107.10) 
+where Θ = 2xl0 3 3g is the Sun's mass. Finally, the ratio of the central 
+density ρ(0) to the mean density ρ = 3Μ/4πΛ3 is easily found to be 
+ρ(0)/ρ = -f»2(0)/3f'(l) 
+= 5.99. 
+(107.11) 
+Curve 1 in Fig. 50 (p. 324) shows the ratio ρΜ/ρ(0) as a function of r/R? 
+Let us now examine the equilibrium of a sphere consisting of a degenerate 
+extreme-relativistic electron gas. The total kinetic energy of the particles of 
+such a gas is proportional to N(N/V)1/3 (see (61.3)), and hence to Mi/3/R; the 
+gravitational energy is proportional to —M2/R. Thus the two quantities de­
+pend on R in the same manner, and their sum will also be of the form con­
+stant//*. It follows that the body cannot be in equilibrium: if the constant is 
+positive, the body will tend to expand until the gas becomes non-relativistic; 
+if the constant is negative, a decrease of R to zero corresponds to a decreased 
+total energy, i.e. the body will contract without limit. The body can be in 
+t In § 106 we have seen that matter may be regarded as a non-relativistic degener­
+ate electron gas at densities ρ :» 20Z2 g/cm3. If this inequality is satisfied for the 
+mean density of the sphere considered, its mass must satisfy the condition M » 
+5X 10~3ZQ. The corresponding radii are less than 5X104 Z"m km. 

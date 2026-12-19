@@ -1,0 +1,42 @@
+§ 111 
+The Gaussian Distribution for More than One Variable 
+337 
+which we refer to as thermodynamically conjugate to the xt? and let us 
+determine the mean values of the products x{Xk: 
+(xtXk) = ^ 
+... 
+xfiklxt exp ( - jfiikXiXk\ d*i... dxn. 
+To calculate the integral, let us assume for the moment that the mean 
+values ~xt are not zero but xi09 say. Then in (111.6) xi must be replaced by 
+xi~xi09 and the definition of the mean gives 
+Xi = J^C/2 
+· · · *' exP - y t o - ^ f e " " ^ ) 
+d^i... dxn = x,0. 
+DiflFerentiating this equation with respect to x^ and then again putting all 
+the xi0 equal to zero, we have bik on the right and the required integral on 
+the left. 
+Thus we find 
+<**> = **. 
+(111.8) 
+Substituting (111.7) gives β^χ^ 
+= δΛ, whence 
+<*A> = 0-L, 
+(Π1.9) 
+where /?"}* is an element of the matrix inverse to β^. 
+Lastly, let us determine (XfXk). According to (111.7) and (111.8), 
+(XiXk) = fin(xiXk) = /?//£/*» 
+i.e. 
+<*Α> = 0 Λ. 
+(111.10) 
+It is easy to determine also the mean square fluctuation of any function 
+φ(χΐ9 ..., *„). Since the deviations from the mean values are small, Δφ = 
+{βφΙΰχ^Δχ^ where the δφ/δ*, denote the values of the derivatives for 
+xx = ... = xM = 0. Hence 
+If the fluctuations of any two of the xi (xx and x29 say) are statistically 
+independent, the mean value (X1X2) is equal to the product of the mean 
+t Note that, with the linear relation (111.7), the conjugacy is reciprocal: if the 
+same entropy is expressed in terms of the quantities Xi% then 
+Xi = -dSldXi9 
+(111.7a) 
+since, from (111.7), 
+dS = -Xk 6xk = -fik0idxk = -^diAfc**) = -xtaXt. 

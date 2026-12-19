@@ -1,0 +1,47 @@
+352 
+Fluctuations 
+Let us now integrate (116.3) with respect to V\ and V2 over a finite volume 
+V. With N the total number of particles in this volume (so that fiV = N\ 
+we find 
+((AN)*) = N+n JJ v(r) dVx dVu 
+or changing from the integration over V\ and V2 to one over the coordinates 
+of one particle and the relative coordinates r = r2—Γι, 
+vdV=<Wm.-l. 
+(Π6.5) 
+ft 
+ί 
+ί' 
+Thus the integral of the correlation function over a certain volume is 
+expressed in terms of the mean square fluctuation of the total number of 
+particles in that volume. Using for the latter the thermodynamic formula 
+(112.13), we can express the integral in terms of the thermodynamic quanti­
+ties: 
+'•"--£(5),-'· 
+In an ordinary (classical) ideal gas this gives J v dV = 0, as it should: in 
+such a gas there is no correlation between the positions of different particles, 
+since they do not interact with one another, either directly or by exchange 
+interaction as in a quantum ideal gas. 
+On the other hand, in a liquid (far from the critical point) the first term in 
+(116.6) is small compared with unity, because the compressibility of a 
+liquid is small. In this case the integral is close to — l.1" The principal 
+interaction forces between the liquid particles have a range of the order 
+of the molecular dimensions a. When these forces are taken into account, 
+the correlation function v(r) decreases exponentially with increasing distance, 
+the exponent being ~ — r/a.t 
+Since the fluctuations of density and temperature are statistically independ­
+ent, the temperature may be regarded as constant in considering the fluctua­
+tions of density. The total volume of the body is also constant, by definition. 
+Under these conditions the minimum work needed to bring the body out of 
+equilibrium is equal to the change AFt in the total free energy of the body, 
+so that the probability of the fluctuation may be written as 
+woe e-wr. 
+(116.7) 
+The change AFt due to the density fluctuations can be put in the form 
+AFt = \jj 
+Φ(Γ) Am An2 dVx dV2. 
+(116.8) 
+t The value — 1 corresponds, as it were, to the mutual impenetrability of the 
+liquid particles, regarded as closely packed solid spheres. 
+t There are also, however, weak longer-range (van der Waals) interaction forces, 
+which give rise to a term in the correlation function that decreases less rapidly 
+(by a power law) with increasing distance (see Part 2). 

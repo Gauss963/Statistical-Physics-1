@@ -1,0 +1,36 @@
+310 
+Chemical Reactions 
+heat Cp - T(dSldT)P. From (1) we calculate the derivative 
+Q = y A O 
+;ntropy (3) 
+2Γ 
+with KP from (2). Now differentiating the entropy (3), we have finally 
+9+α+α(1-
+PROBLEM 3. Determine the dependence of the concentration of hydrogen dis­
+solved as H atoms in a metal on the pressure of H2 gas over the metal. 
+SOLUTION. Regarding the process as a chemical reaction H2 = 2H, we can 
+write the equilibrium condition as μ^ = 2μ\ι\ μηζ is written as the chemical poten­
+tial of an ideal gas, μΗ: = T log Ρ+χ(Τ), and μΗ as that of the solute in a solution, 
+μΗ = 7* log c+ψ. Since ψ depends only slightly on the pressure (cf. § 90), we find 
+c = constant X y/P. 
+§ 103. Heat of reaction 
+A chemical reaction is accompanied by the absorption or evolution of heat. 
+In the former case the reaction is said to be endothermic, and in the latter 
+case exothermic. It is evident that, if any particular reaction is exothermic, 
+the reverse reaction will be endothermic, and vice versa. 
+The amount of heat involved in a reaction depends on the conditions under 
+which the reaction occurs. Hence, for instance, we must distinguish the heats 
+of reaction at constant volume and at constant pressure (although the differ­
+ence is usually quite small). 
+As in calculating the heat of solution (§91), we first find the maximum work 
+which can be obtained by means of the chemical reaction. We call a reaction 
+between one group of molecules as shown by the reaction equation an "ele­
+mentary reaction", and calculate the change in the thermodynamic potential 
+of a mixture of reacting substances when a small number δη of elementary 
+reactions take place, assuming that the reaction occurs at constant tempera­
+ture and pressure. We have 
+The change in the number of molecules of the z'th substance after δη elemen­
+tary reactions is clearly δΝ{ = — v, bn. Thus 
+δΦ=-δηΣνίμί. 
+(103.1) 
+In equilibrium δΦ/δη is zero, as we should expect. 

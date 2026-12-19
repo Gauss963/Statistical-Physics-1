@@ -1,0 +1,33 @@
+228 
+Non-ideal Gases 
+same form for polyatomic gases, the only difference being that in (74.5) dV 
+is now the product of the differentials of coordinates defining both the dis­
+tance between two molecules and their relative orientation.* 
+All the above formulae are meaningful, of course, only if the integral (74.5) 
+converges. For this to be so it is certainly necessary that the forces of inter­
+action between the molecules should decrease sufficiently rapidly with 
+increasing distance: U12 must decrease at large distances more rapidly than 
+l/r3.! 
+If this condition is not satisfied, a gas consisting of identical particles can­
+not exist as a homogeneous body. In this case every region of matter will be 
+subject to very large forces exerted by distant parts of the gas. The regions 
+near to and far from the boundary of the volume occupied by the gas will 
+therefore be in quite different conditions, and so the gas is no longer homo­
+geneous. 
+FIG. 11 
+For monatomic gases the function Uii(r) has the form shown in Fig. 11; 
+the abscissa is the distance r between the atoms. At small distances, Uu in­
+creases with decreasing distance, corresponding to repulsive forces between 
+the atoms; beginning approximately at the place where the curve crosses the 
+abscissa axis, it rises steeply, so that C/12 rapidly becomes very large, corre­
+sponding to the mutual "impenetrability" of the atoms (for which reason the 
+distance r0 is sometimes called the radius of the atom). At large distances, 
+U12 increases slowly, approaching zero asymptotically. The increase of C/12 
+with distance corresponds to a mutual attraction of the atoms. The minimum 
+t If the particles in the gas have spin, the form of the function Ul2 depends in 
+general on the orientation of the spins. In that case a summation over spin ori­
+entations must be added to the integration with respect to dV, 
++ This condition is always satisfied for atomic and molecular gases: the forces 
+of interaction between electrically neutral atoms or molecules (including dipoles)» 
+when averaged over the relative orientations of the particles, decrease at large 
+distances as £/12 oc l/re; see Quantum Mechanics, § 89. 

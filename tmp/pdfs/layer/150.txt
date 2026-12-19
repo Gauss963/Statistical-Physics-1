@@ -1,0 +1,44 @@
+§44 
+The Law of Equipartition 
+131 
+rapidly with increasing q, the integration may be extended to the whole range 
+from — oo to oo, as well as over all the momenta. The above-mentioned 
+change of variables then leaves the limits of integration unaltered, and the 
+whole integral is a constant independent of temperature. Using also the fact 
+that the integration with respect to the coordinates of the centre of mass of 
+the molecule gives the volume V occupied by the gas, we obtain for the free 
+energy an expression of the form 
+F = 
+~NT\og(AVe-^TT^/N)y 
+where A is a constant. Expanding the logarithm, we have an expression of 
+exactly the type (43.1) with a constant specific heat equal to 
+cv=\L 
+(44.1) 
+The specific heat cp = cv -f 1 is accordingly 
+<:,= ! ( / + 2). 
+(44.2) 
+Thus we see that a purely classical ideal gas must have a constant specific 
+heat. Formula (44.1) enables us to state the following rule. Each variable in 
+the energy ε(/?, q) of the molecule gives an equal contribution of \ to the 
+specific heat cv of the gas [\k in ordinary units) or, what is the same thing, 
+an equal contribution of \T to its energy. This is called the law of equiparti­
+tion. 
+Since for the translational and rotational degrees of freedom the energy 
+ε(ρ, q) contains only the corresponding momenta, we can say that each of 
+these degrees of freedom gives a contribution of \ to the specific heat. Each 
+vibrational degree of freedom corresponds to two variables (coordinate and 
+momentum) in the energy e(p, q\ and its contribution to the specific heat 
+isl. 
+For the model considered here it is easy to find a general formula for the 
+energy distribution of the gas molecules. For convenience we shall measure 
+the energy of a molecule from the value εο, i.e. omit this constant from the 
+expression for ε(ρ, q). Let us consider the volume in the phase space of the 
+molecule whose points correspond to values of ε(ρ, q) not exceeding a given 
+value ε, i.e. determine the integral τ(ε) = J at taken over the region ε(ρ, q) 
+•β ε. According to the foregoing discussion, ε(ρ, q) is a quadratic function of 
+/ variables. We replace those / quantities p, q on which the energy ε(ρ, q) 
+depends by new variables/?' = ply/e, q' = q/Ve- Then the condition ε(ρ, q) 
+·* ε becomes ε(ρ\ q*) ^ 1, and J dr becomes ε112 J άτ'. The integral J άτ' is 
+clearly independent of ε, and so r = constantΧε//2, whence άτ(ε) = con-
+stantXεi/~1 dε and the energy probability distribution is 
+dwe = Ae—tTe*1-1 άε. 

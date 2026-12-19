@@ -1,0 +1,50 @@
+§79 
+The Method of Correlation 
+Functions 
+243 
+§ 79. The method of correlation functions 
+The advantage of the Debye-Hiickel method described in § 78 lies in its 
+simplicity and physical clarity. Its basic drawback, however, is that it cannot 
+be generalised to calculate further approximations with respect to the concen­
+tration. We shall therefore also give a brief description of another method 
+(proposed by N. N. Bogolyubov, 1946), which, though more complicated, 
+allows in principle the calculation of further terms in the expansion of the 
+thermodynamic quantities. 
+This method is based on a consideration of what are called correlation 
+functions 
+between the simultaneous positions of several particles at given 
+points in space. The simplest and most important of these is the binary corre­
+lation function κ^, which is proportional to the probability of finding two 
+particles (ions) simultaneously at given points rfl and r6; the ions a and b may 
+be of either the same or different kinds. Because the gas is isotropic and ho­
+mogeneous, this function of course depends only on r = jre —r6|. We choose 
+the normalisation coefficient in the function w^ such that this function 
+tends to unity asr-*oo. 
+If the function wab is known, the required energy Ecorr can be obtained 
+by integration, using the obvious formula* 
+wJiN*Nb 
+Uab 
+^corr = 2F"2 Σ NaNb | I uabwabdVaaVb, 
+(79.1) 
+where the summation is over all the kinds of ions, and u^ is the Coulomb 
+interaction energy of a pair of ions at distance r. 
+According to the Gibbs distribution formula, the function w^ is given by 
+w°» = yL· 
+[ exP \F~FT~U 
+} dKa dV2 ... dK„-2, 
+(79.2) 
+where U is the Coulomb interaction energy of all the ions, and the integration 
+is over the coordinates of all the ions except the two considered. For an ap­
+proximate calculation of this integral we proceed as follows. 
+We differentiate equation (79.2) with respect to the coordinates of ion b: 
+dwaD 
+wab duab 
+1 ~ 
+C dubc 
+■W'-T 
+-9FT-7T ?"<J 9iT^ d K-
+ 
+( 7 9 ·
+3 ) 
+t This formula itself is, of course, independent of the Coulomb nature of the 
+interaction between the particles, and assumes only a binary interaction. 

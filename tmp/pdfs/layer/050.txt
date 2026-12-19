@@ -1,0 +1,39 @@
+§8 
+The Law of Increase of Entropy 
+31 
+Classical mechanics itself is entirely symmetrical with respect to· the two 
+directions of time. The equations of mechanics remain unaltered when the 
+time t is replaced by — f; if these equations allow any particular motion, 
+they will therefore allow the reverse motion, in which the mechanical system 
+passes through the same configurations in the reverse order. This symmetry 
+must naturally be preserved in a statistics based on classical mechanics. 
+Hence, if any particular process is possible which is accompanied by an 
+increase in the entropy of a closed macroscopic system, the reverse process 
+must also be possible, in which the entropy of the system decreases. The 
+formulation of the law of increase of entropy given above does not itself 
+contradict this symmetry, since it refers only to the most probable conse­
+quence of a macroscopically described state. In other words, if some non-
+equilibrium macroscopic state is given, the law of increase of entropy asserts 
+only that, out of all the microscopic states which meet the given macroscop­
+ic description, the great majority lead to an increase of entropy at subse­
+quent instants. 
+A contradiction arises, however, if we look at another aspect of the prob­
+lem. In formulating the law of increase of entropy, we have referred to the 
+most probable consequence of a macroscopic state given at some instant. 
+But this state must itself have resulted from some other states by means of 
+processes occurring in Nature. The symmetry with respect to the two direc­
+tions of time means that, in any macroscopic state arbitrarily selected at 
+some instant t = t0, we can say not only that much the most probable con­
+sequence at / > to is an increase in entropy, but also that much the most 
+probable origin of the state was from states of greater entropy; that is, 
+the presence of a minimum of entropy as a function of time at the arbitra­
+rily chosen instant t = t0is much the most probable.1" 
+t For a better understanding of this symmetry, we may plot diagrammatically the 
+variation of the entropy of a system that is closed during a very long interval of 
+time (Fig. 1). Let a macroscopic state with entropy S = S1 < 5max be observed in 
+s, 
+FIG. 1 
+such a system, arising from a (very improbable) large fluctuation. Then we can say 
+that it will be, with very high probability, a point of type 1, at which the entropy 
+has reached a minimum, and not one of type 2, at which the entropy will decrease 
+further. 

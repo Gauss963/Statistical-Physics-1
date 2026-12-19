@@ -1,0 +1,41 @@
+§82 
+The Clapeyron-Clausius Formula 
+255 
+the quantity PV may be neglected for the solid, and0 taken as equal to F. Equat­
+ing the two expressions, we find 
+P = constantx7^c»«-c>)^*e»-«e«Vr 
+where the suffix 1 refers to the solid and 2 to the vapour. 
+In the same approximation, the heat function of the solid may be taken as equal 
+to its energy; the heat of transition (heat of sublimation) q = w2—wl is 
+q = («to-cOr+ieot-eo!). 
+In particular, for 7 = 0 the heat of transition is q0 = e02—fQlt so that we can 
+write 
+P = constant χΓ<<>·-*1>*-«·/Γ. 
+PROBLEM 2. Determine the rate of evaporation from a condensed state into a 
+vacuum. 
+SOLUTION. The rate of evaporation into a vacuum is determined by the number of 
+particles which leave unit surface area of the body per unit time. Let us consider 
+a body in equilibrium with its saturated vapour. Then the number of particles 
+leaving the surface is equal to the number which strike and "adhere to" this surface 
+in the same time, i.e. PQ(\—R)l\/(2jwiT)t where P0 = P0(T) is the saturated vapour 
+pressure, and R a mean reflection coefficient for gas particles colliding with the 
+surface (see (39.2)). If PQ is not too large, the number of particles leaving the surface 
+of the body is independent of whether there is vapour in the surrounding space, 
+so that the above expression gives the required rate of evaporation into a vacuum. 
+§ 82. The Clapeyron-Clausius formula 
+Let us differentiate both sides of the equilibrium condition μι(Ρ, T) = 
+μ2(Ρ* T) with respect to temperature, bearing in mind, of course, that the 
+pressure P is not an independent variable but a function of temperature 
+determined by this same equation. We therefore write 
+6>ι 
+6>! dP 
+o>2 
+5>2 dP 
+dT t 8 P 
+d r 
+dT "*" dP dT · 
+since (Θ^/8Γ)Ρ = - s9 (9/χ/ΘΡ)Γ = v (see (24.12)), this gives 
+where su vu s2, v2 are the molecular entropies and volumes of the two 
+phases. 
+In this formula the difference si—s2 may conveniently be expressed in 
+terms of the heat of transition from one phase to the other. Substituting 

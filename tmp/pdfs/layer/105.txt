@@ -1,0 +1,37 @@
+86 
+The Gibbs Distribution 
+In particular, if n is even ( = 2/*), then 
+^ = (F/m)r(2r+l)!!; 
+if n = 2/-+1, then 
+2 
+/27V2r+i>/2 
+^+i = - i _ ( f i ) 
+(r+l)!. 
+y/π \ m ) 
+PROBLEM 2. Find the mean square fluctuation of the velocity. 
+SOLUTION. The result of Problem 1 with n = 1 and n = 2 gives 
+((Avf) = tf-ϋ* = ( 7 » ( 3 - 8 / π ) . 
+PROBLEM 3. Find the mean energy, the mean square energy, and the mean square 
+fluctuation of the kinetic energy of an atom. 
+SOLUTION. From the results of Problem 1 we find 
+e = \mv*= 3772, 
+ε* = 15Γ2/4, 
+((Αε)*)= 3Γ2/2. 
+PROBLEM 4. Find the probability distribution for the kinetic energy of an atom. 
+SOLUTION. 
+PROBLEM 5. Find the probability distribution for the angular velocities of rota­
+tion of molecules. 
+SOLUTION. Just as for translational motion, we can write the probability distri­
+bution for the rotation of each molecule separately (in classical statistics). The 
+kinetic energy of rotation of a molecule regarded as a rigid body (which is permis­
+sible, owing to the smallness of the atomic vibrations within the molecule) is 
+where 7X, 72, 73 are the principal moments of inertia, Ω1%Ω1% Ω3 are the components 
+of the angular velocity along the principal axes of inertia, and Mi = lfilt M2 = 
+72ί22, Λ*3 = 73ί23 are the components of the angular momentum, which act as 
+generalised momenta with respect to the velocities Ω1% Ω2* Ωζ, The normalised 
+probability distribution for the angular-momentum components is 
+dwM = ( 2 π 7 Τ n w ^ exp Γ - ± 
+0 - + ^ 
++ ^ \ 1 άΜ, dM2 dA/3 
+and for the angular velocity 
+dwa = (2πΤ)-3* ( W ^ exp Γ - - L (/χβ|+/2i3|+/3.Q|)j d ^ di32 άΩ3. 

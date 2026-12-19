@@ -1,0 +1,43 @@
+§123 
+The Generalised Susceptibility 
+381 
+To calculate the integral, we write it as 
+1 
+r da 
+2ui j a - a ' 
+c 
+the integration being round a contour C in the plane of the complex variable 
+a which is the map of the contour C in the ω-plane. The whole infinite semi­
+circle is mapped on to the point a = 0, and the origin (ω = 0) is mapped on 
+to another real point a0. The right and left halves of the real axis of ω are 
+mapped in the α-plane on to some very complicated (generally self-intersect­
+ing) curves which are entirely in the upper and lower half-planes respectively. 
+It is important to note that these curves nowhere meet the real axis (except 
+at a = 0 and a = ao), since a does not take real values for any real finite ω 
+except ω = 0. Because of this property of the contour C", the total change of 
+the argument of the complex number cn—a on passing round C is 2π (if a 
+lies between 0 and ao as shown in Fig. 53) or zero (if a lies outside that range), 
+whatever the number of self-intersections of the contour. Hence it follows 
+that the expression (123.13) is equal to 1 if 0 < a < ao and zero for any other 
+value of a. 
+Thus we conclude that the function α(ω) takes, in the upper half-plane of 
+ω, each real value of a in this range once only, and values outside this range 
+not at all. Hence we can deduce first of all that on the imaginary axis, where 
+the function α(ω) is real, it cannot have either a maximum or a minimum, 
+since otherwise it would take some values at least twice. Consequently, α(ω) 
+varies monotonically on the imaginary axis, taking on that axis, and nowhere 
+else, all real values from a0 to zero once only. 
+If a o = oo (i.e. α(ω) has a pole at the point ω = 0), the above proof is 
+affected only in that on passing along the real axis (in the ω-plane) it is 
+necessary to avoid the origin by means of an infinitesimal semicircle above 
+it. The change in the contour C" in Fig. 53 can be regarded as the result of 
+moving ao to infinity. The function α(ω) then decreases monotonically from 
+oo to 0 on the imaginary axis. 
+Let us now derive a formula relating the real and imaginary parts of the 
+function α(ω). To do so, we choose some real positive value ω0 of ω and 
+integrate the expression α/(α>—ω0) round the contour shown in Fig. 54. This 
+-00 
+0 
+(JJQ 
++ 00 
+FIG. 54 

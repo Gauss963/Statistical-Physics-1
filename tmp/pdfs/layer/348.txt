@@ -1,0 +1,43 @@
+§ 109 
+Equilibrium of a Neutron Sphere 
+329 
+For a non-relativistic degenerate gas n = -§·, an(* s ° f 
+In the extreme relativistic case, « = 3, so that 
+3 GAP 
+Egr = - £ = - - - ^ - , 
+£tot = 0. 
+(108.11) 
+The total energy is zero in this case, in accordance with the qualitative argu­
+ments given in§ 107 concerning the equilibrium of such a V ">dy.t 
+§ 109. Equilibrium of a neutron sphere 
+For a body of large mass there are two possible equilibrium states. One cor­
+responds to the state of matter consisting of electrons and nuclei, as assumed 
+in the numerical estimates in§ 107. The other corresponds to the "neutron" 
+state of matter, in which almost all the electrons have been captured by pro­
+tons and the substance may be regarded as a neutron gas. When the body is 
+sufficiently massive, the second possibility must always become thermody-
+namically more favourable than the first (W. Baade and F. Zwicky, 1934). 
+Although the transformation of nuclei and electrons into free neutrons in­
+volves a considerable expenditure of energy, when the total mass of the body 
+is sufficiently great this is more than counterbalanced by the release of grav­
+itational energy owing to the decrease in size and increase in density of the 
+body. 
+First of all, let us examine the conditions in which the neutron state of a 
+body can correspond to any thermodynamic equilibrium (which may be 
+metastable). To do this, we start from the equilibrium condition μ +ηιηφ = 
+constant, where μ is the chemical potential (the thermodynamic potential per 
+neutron), τηΛ the neutron mass, and φ the gravitational potential. 
+Since the pressure must be zero at the boundary of the body, it is clear that 
+in an outer layer of the body the substance will be at low pressure and 
+t In this case 2E = — Efft in agreement with the virial theorem of mechanics, 
+applied to a system of particles interacting according to Newton's law; see Mecha­
+nics^ 10. 
+* In order to avoid misunderstanding, it may be mentioned that the energy E 
+(and therefore Etoi in (108.11)) includes the rest energy of the particles (which pro­
+duce the pressure P). If 2itot is defined as the "binding energy" of the body (with 
+the energy of the matter dissipated through space taken as zero), the rest energy 
+of the particles must be subtracted from it. 
+6 GM2 
+3 GAP 
+3 GM2 
+(108.10) 

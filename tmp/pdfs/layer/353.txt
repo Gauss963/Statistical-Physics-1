@@ -1,0 +1,45 @@
+334 
+Fluctuations 
+As we know from quantum mechanics, the relation ΔΕΔχ ~ hx exists 
+between the quantum uncertainties of energy and of some quantity *, Λ: being 
+the classical rate of change of x (see Quantum Mechanics, § 16). 
+Let r be a timef expressing the rate of change of the quantity x which is 
+considered here and which has a non-equilibrium value; then x ~ x/t9 and 
+so ΔΕΔχ ~ hxft. It is clear that the quantity x may be said to have a definite 
+value only if its quantum uncertainty is small: Δχ <?c x, whence ΔΕ » h/t. 
+Thus the quantum uncertainty of energy must be large in comparison with 
+hit. The entropy of the system will then have uncertainty ΔΞ » h/tT. 
+If formula (110.1) is to be meaningful, it is clearly necessary for the uncer­
+tainty of entropy to be small compared with unity: 
+Γ » Λ / τ , 
+τ » Λ / Γ . 
+(110.2) 
+This is the required condition. When the temperature is too low or when the 
+quantity x varies too rapidly (r is too small) the fluctuations cannot be treated 
+thermodynamically, and the purely quantum fluctuations become of major 
+importance. 
+Let us now return to formula (110.1). The entropy S has a maximum for 
+x = x = 0. Hence dS/dx = 0 and d2S/dx2 < 0 for x = 0. In fluctuations 
+the quantity x is very small. Expanding S(x) in powers of x and retaining 
+only terms of up to the second order, we obtain 
+S(x) = S(0)-tfx\ 
+(110.3) 
+where β is a positive constant. Substitution in (110.1) gives the probability 
+distribution in the form 
+w(x)dx= 
+Ae-M*te. 
+The normalisation constant A is given by the condition f w(x) dx = 1; 
+although the expression for w(x) is valid for small JC, the integrand de­
+creases so rapidly with increasing | JC | that the range of integration may be 
+extended from — ~ to ~ . The integration gives A = 
+\/(β/2π). 
+Thus the probability distribution of the various values of the fluctuation 
+x is given by the formula 
+w(x) dx = τ/(βΙ%κ)β-Μ** dx. 
+(110.4) 
+t The time r need not be the same as the relaxation time for equilibrium to be 
+reached with respect to x, and may be less than this time if x approaches x in an 
+oscillatory manner. For example, if we consider the variation of pressure in a 
+small region of the body (with linear dimensions ~ a\ t will be of the order of the 
+period of acoustic vibrations with wavelength λ ~ a, i.e. t ~ a/c, where c is the 
+velocity of sound. 

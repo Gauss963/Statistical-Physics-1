@@ -1,0 +1,45 @@
+§118 
+Correlations of Fluctuations in Time 
+361 
+characterise a definite state of partial equilibrium. That is, the relaxation 
+time for the establishment of partial equilibrium for a given value of x is 
+assumed to be much less than that required to reach the equilibrium value of 
+x itself. This condition is satisfied for a wide class of quantities of physical 
+interest. The fluctuations of such quantities will be said to be quasi-station­
+ary? In the rest of this section we shall consider fluctuations of this type and, 
+moreover, shall assume the quantity x to be classical.? 
+We shall also assume that, as complete equilibrium is approached, no 
+other deviations from equilibrium arise in the system which would require 
+the use of further quantities to describe them. In other words, at every instant 
+the state of the non-equilibrium system must be entirely defined by the value 
+of x; a more general case will be discussed in § 119. 
+Let the quantity x have at some instant / a value which is large compared 
+with the mean fluctuation, i.e. the system be far from equilibrium. Then we 
+can say that at subsequent instants the system will tend to reach the equi­
+librium state, and accordingly x will decrease. Under the assumptions made, 
+its rate of change will be at every instant entirely defined by the value of x at 
+that instant: x = x(x). If x is still comparatively small, then x(x) can be 
+expanded in powers of x, keeping only the linear term: 
+dx/di = -Ax, 
+(118.5) 
+where λ is a positive constant; there is no zero-order term in this expansion, 
+since the rate of change dx/dt must be zero in complete equilibrium (i.e. at 
+x = 0). Equation (118.5) is the linearised macroscopic "equation of motion" 
+of the non-equilibrium system, describing its relaxation process (the physical 
+nature of which depends entirely on the nature of the quantity x). The 
+constant l/λ determines the order of magnitude of the relaxation time for the 
+establishment of complete equilibrium. 
+Returning to fluctuations in an equilibrium system, let us define a quan­
+tity ζχ(ί) as the mean value of x at an instant t >- 0 with the condition that it 
+had some given value x at the prior instant / = 0; such a mean value is in 
+general not zero. Evidently the correlation function φ(ί) may be written in 
+terms of ξχ(ί) as 
+<«') = W)>, 
+(118·6) 
+where the averaging is only over the probabilities of the various values of x at 
+the initial instant / = 0. 
+* This term is more appropriate than thermodynamic, as used in the previous 
+edition of the book. 
+* The final formulae for the quasi-stationary fluctuations of quantum variables 
+are obtained from that for classical variables by a simple modification described 
+in §124 (see (124.19)). 

@@ -1,0 +1,45 @@
+§11 
+Adiabatic Processes 
+39 
+own, since the interaction would depend not only on the coordinates of the 
+molecules of the body in question but also on those of the molecules in the 
+other bodies. 
+This leads to the result that the law of increase of entropy is valid not 
+only for closed systems but also for a thermally isolated body, since here 
+we regard the external field as a completely specified function of coordinates 
+and time, and in particular neglect the reaction of the body on the field. 
+That is, the field is a purely mechanical and not a statistical object, whose 
+entropy can in this sense be taken as zero. This proves the foregoing state­
+ment. 
+Let us suppose that a body is thermally isolated, and is subject to external 
+conditions which vary sufficiently slowly. Such a process is said to be adiabat­
+ic. We shall show that, in an adiabatic process, the entropy of the body re­
+mains unchanged, i.e. the process is reversible. 
+We shall describe the external conditions by certain parameters which 
+are given functions of time. For example, suppose that there is only one 
+such parameter, which we denote by A. The time derivative dS/dt of the 
+entropy will depend in some manner on the rate of variation άλ/dt of the 
+parameter A. Since άλ/dt is small, we can expand dS/dt in powers of dA/d/. 
+The zero-order term in this expansion, which does not involve dA/d/, is zero, 
+since if άλ/dt — 0 then dS/dt = 0 also, because the entropy of a closed 
+system in thermodynamic equilibrium must remain constant under constant 
+external conditions. The first-order term, which is proportional to dA/d/, 
+must also be zero, since this term changes sign with dA/d/, whereas dS/dt 
+is always positive, according to the law of increase of entropy. Hence it 
+follows that the expansion of dS/dt begins with the second-order term, 
+i.e. for small άλ/dt we have 
+dS/dt= 
+A(dX/dt)\ 
+or 
+dS/άλ = A άλ/dt. 
+Thus, when dA/d/ tends to zero, so does dS/dA, which proves that the adia­
+batic process is reversible. 
+It must be emphasised that, although an adiabatic process is reversible, 
+not every reversible process is adiabatic. The condition for a process to be 
+reversible requires only that the total entropy of the whole of a closed 
+system be constant, while the entropies of its individual parts may either 
+increase or decrease, in an adiabatic process, a stronger condition holds: 
+the entropy of a body which is only a part of a closed system also remains 
+constant. 
+We have defined an adiabatic process as one which is sufficiently slow. 
+More precisely, we can say that the external conditions must change so 

@@ -1,0 +1,38 @@
+354 
+Fluctuations 
+SOLUTION. We start from formula (79.2). In the first approximation, we can 
+assume that all particles except for two specified ones are far apart and their inter­
+action is negligible, so that the integration gives FN~2. To the same accuracy, 
+F= /id. The result is 
+K r ) = u [ e " w y r - l l 
+where U(r) is the interaction energy for two gas particles. 
+It may be noted that substituting this expression in (79.1)~gives as the energy 
+of the gas 
+This result is, of course, in agreement with formulae (74.4) and (74.5) for the free 
+energy of a slightly non-ideal gas. 
+§ 117. Correlation of density fluctuations in a degenerate gas 
+As already mentioned in§ 116, in a classical ideal gas there is no correlation 
+between the positions of the various particles. In quantum mechanics, 
+however, such a correlation exists, because particles in an ideal gas interact 
+indirectly, on account of the principle of symmetry of wave functions.1" 
+The problem of determining the correlation function in a degenerate gas 
+can be most simply solved by the second quantisation method, which has 
+already been used in § 80 to calculate the energy of an electron gas. In this 
+method, the particle number density corresponds to the operator 
+Λ(Γ) = v+(r)y(r); 
+on substitution of the ^-operators (80.5), it is expressed by the sum 
+Λ(Γ)= 
+Σ 
+^P'a^^r) Vpv(r), 
+(117.1) 
+o, OTP» P' 
+where the summation is taken over all values of the momenta p and p' (for 
+free particles in the volume V) and over the spin components σ, σ'.ί However, 
+since the spin wave functions for different values of a are orthogonal, only 
+t The correlation of fluctuations in a Fermi gas was considered by V. S. Fursov 
+(1937), and in a Bose gas by A. D. Galanin (1940). 
+* It may be recalled that the wave functions of a particle having spin are spinors, 
+and that the product of wave functions in (117.1) is in fact the "scalar product" of 
+covariant and contravariant spinors with the appropriate summation over spinor 
+indices; the latter should not be confused with the suffixes a and & which denote 
+the eigenvalues of the spin component in the states concerned. 

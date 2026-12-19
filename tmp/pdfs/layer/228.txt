@@ -1,0 +1,48 @@
+§69 
+Crystal Lattice Vibrations 
+209 
+properties of Hermitian matrices, the eigenvectors corresponding to differ­
+ent eigenvalues are orthogonal. In the present case, this means that 
+Σ /M,U<«>.II<»'>· = 0 
+for 
+a * «', 
+(69.11) 
+*—1 
+where the superscript (a) to the displacement vector indicates the branch of 
+the vibration spectrum to which it belongs.* The equations (69.11) express 
+the orthogonality of the polarisations in different branches of the spectrum. 
+Owing to the symmetry of the mechanical equations of motion under 
+time reversal, if the propagation of a wave (69.6) is possible, then so is that 
+of a similar wave in the opposite direction. This change of direction is equiv­
+alent to a change in the sign of k. The function co(k) must therefore be even: 
+ωί-k) = co(k). 
+(69.12) 
+The wave vector of the lattice vibrations has the following important 
+property. The vector k appears in the expression (69.6) only through the 
+exponential factor exp (/k«rn). But this factor is unchanged when k is replaced 
+according to 
+k - k + b, 
+b = />ibi+/?2b2+/>3b3, 
+(69.13) 
+where b is any vector of the reciprocal lattice, bi, b2, b3 are the basic vectors 
+of that lattice, and p±9 p2, pz are integers.* This means that the wave vector 
+of the lattice vibrations is physically indeterminate: values of k differing by 
+b are physically equivalent. The function o>(k) is periodic in the reciprocal 
+lattice: 
+a>(k + b) = c»(k), 
+and in each branch it is therefore sufficient to consider values of the vector k 
+that lie in a certain finite range, a single cell of the reciprocal lattice. If the 
+coordinate axes (in the general case, oblique) are along the three basic vectors 
+of the reciprocal lattice, we can take, for example, just the range 
+-i&,<=*/-*i6i. 
+(69.14) 
+When k takes values in this range, the frequency co(k) in each branch of 
+the spectrum takes values that occupy a band or zone of finite width. Differ­
+ent zones may, of course, partly overlap. 
+In geometrical terms, the functional relation ω = co(k) is represented by a 
+four-dimensional hypersurface, different sheets of which correspond to 
+the different branches of the function. These sheets may be not completely 
+t The occurrence of the "weighting" factor ms in the relations (69.11) is duj to 
+the fact that the ω* are eigenvalues not of the matrix A$QL) itself, but of 
+Afkly/{mfns)9 and the corresponding eigenvectors are y/mjal&. 
+t The concepts used here are considered in detail in § 133. 

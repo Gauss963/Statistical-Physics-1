@@ -1,0 +1,45 @@
+§7 
+Entropy 
+23 
+part analogous to that of the phase volume element dpdq in the classical 
+case. 
+If we regard a closed system as consisting of subsystems, and neglect the 
+interaction of the latter, every state of the whole system can be described by 
+specifying the states of the individual subsystems, and the number άΓ is a 
+product 
+dr = ]Jdra 
+(6.5) 
+a 
+of the numbers dTa of the quantum states of the subsystems (such that the 
+sum of the energies of the subsystems lies in the specified interval of energy 
+of the whole system). 
+We can now formulate the microcanonical distribution analogously to the 
+classical expression (4.6), writing 
+aw = constant X δ(Ε-Ε0) Π dl * 
+(6·6) 
+a 
+for the probability aw of finding the system in any of the dF states. 
+§ 7. Entropy 
+Let us consider a closed system for a period of time long compared with 
+its relaxation time; this implies that the system is in complete statistical 
+equilibrium. 
+The following discussion will be given first of all for quantum statistics. 
+Let us divide the system into a large number of macroscopic parts (sub­
+systems) and consider any one of them. Let wn be the distribution function 
+for this subsystem; to simplify the formulae we shall at present omit from wn 
+(and other quantities) the suffix indicating the subsystem. By means of the 
+function wn we can, in particular, calculate the probability distribution of 
+the various values of the energy E of the subsystem. We have seen that wn 
+may be written as a function of the energy alone, wn = w(En). In order to 
+obtain the probability W{E)dE that the subsystem has an energy between 
+E and E+dE, we must multiply w(E) by the number of quantum states with 
+energies in this interval; here we use the same idea of a "broadened" energy 
+spectrum as was mentioned at the end of § 6. Let Γ(Ε) denote the number of 
+quantum states with energies less than or equal to E. Then the required 
+number of states with energy between E and E+dE can be written 
+dl\E) 
+dE 
+and the energy probability distribution is 
+dE, 
+W(E)=^W-w(E). 
+(7.1) 

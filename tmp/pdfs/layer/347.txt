@@ -1,0 +1,57 @@
+328 
+Properties of Matter at Very High Density 
+Thus the gravitational energy of an equilibrium body can be expressed as an 
+integral of the pressure over the volume. 
+Let us apply this formula to the degenerate Fermi gases considered in § 107. 
+We make the calculation for the general case, and take the chemical potential 
+of the substance to be proportional to some power of its density: 
+μ = Κρ1'». 
+(108.5) 
+Since άμ = v άΡ = (m'/ρ) dP, we have 
+P= —L. .* ρι/»+ι. 
+(io8.6) 
+H+l m/tr 
+v 
+' 
+In the equilibrium condition μΐτη' +φ = constant, the constant is just the 
+potential at the boundary of the body, where μ vanishes; this potential is 
+—GM/R (M = M(R) being the total mass of the body), and so we can 
+write 
+μ 
+GM 
+We substitute this expression in the integral (108.1) which gives the gravi­
+tational energy, and use formulae (108.5), (108.6), obtaining 
+GAP 
+^-^J«-K-«J.dK-^iJ,dr-
+2R 
+Finally, expressing the integral on the right in terms of Ev by (108.4), we 
+have 
+3 
+GAP 
+„ Λ„^ 
+**=-$=*-*- 
+m ^ 
+Thus the gravitational energy of the body can be expressed by a simple for­
+mula in terms of its total mass and its radius. 
+A similar formula can also be obtained for the internal energy E of the 
+body. The internal energy per particle is μ—Ρυ (for zero temperature and 
+entropy); the energy per unit volume is therefore 
+v 
+m 
+where (108.5) and (108.6) have been used to derive the second equation. 
+The internal energy of the whole body is therefore 
+1 
+n 
+GM2 
+E=n\PdV 
+= -jnEgr 
+= -£- 
+- = - . 
+(108.8) 
+-l· 
+Finally, the total energy of the body is 
+3-w GAp 
+5-n 
+R 
+Em = Ε+Ε„ = - -g-;; —s-. 
+(108.9) 

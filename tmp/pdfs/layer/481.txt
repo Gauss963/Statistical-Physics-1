@@ -1,0 +1,48 @@
+462 
+Phase Transitions of the Second Kind and Critical Phenomena 
+Thus, if the potential Φ is regarded as a functional of δρ only, with a given 
+function ρ0, it will be invariant under transformations of the group C0, and 
+only them. Thus the expansion of Φ in powers of the η{"] can contain in each 
+term only an invariant combination of the η\η) that is of the appropriate 
+power. 
+No linear invariant can be formed from quantities which are transformed 
+according to a (non-unit) irreducible representation of a group, for other­
+wise that representation would contain the unit representation, i.e. would be 
+reducible. Only one second-order invariant exists for each representation: 
+a positive-definite quadratic form in the η\*\ which can always be 
+reduced to a sum of squares. 
+Thus the leading terms in the expansion of Φ are of the form 
+Φ^Φο + Σ^ΣΜ'Ψ, 
+<
+145·
+3) 
+n 
+i 
+where the Ain) are functions of P and T. 
+At the transition point itself, the crystal must have the symmetry G0, i.e. 
+the equilibrium values of the η\η) must be zero. It is evident that Φ can have 
+a minimum when every rfp = 0 only if all the A{n) are non-negative. 
+If all the Ain) were positive at the transition point, they would also be 
+positive near that point, so that the η\Η) would remain zero and there would 
+be no change of symmetry. For some η\η) to be non-zero, one of the coeffi­
+cients A(n) must change sign, and this coefficient must therefore vanish at 
+the transition point.1 (Two coefficients Ain) can vanish simultaneously only 
+at an isolated point in the JT-plane, which is the intersection of more than 
+one line of transitions of the second kind.) 
+Thus on one side of the transition point all the A(n) > 0, and on the other 
+side one of the coefficients A(n) is negative. Accordingly, all the η\η) are always 
+Strictly speaking, this condition should be more accurately stated as follows. 
+The coefficients /4(n) depend, of course, on the particular form of the functions 
+φγ*\ being quadratic functional of these which depend on P and T as parameters. 
+On one side of the transition point, all these functionals Α^η){φ\η)\ P, 7*}are posi­
+tive-definite. The transition point is defined as that at which (as P or T varies 
+gradually) one of the Λ(Λ) can vanish: 
+^ { ^ ; ? J } > 0 . 
+This vanishing corresponds to a definite set of functions φ^"\ which may in 
+principle be determined by solving the appropriate variational problem. These 
+will also be the functions φ\η) which determine the change δρ at the transition 
+point. Substituting these functions in Λ(Λ){φ}π); P% T}$ we obtain just the function 
+A^n\P9 T) which satisfies the condition of vanishing at the transition point. The 
+functions φψ> may then be regarded as given, as will be assumed below; the allow­
+ance for the variation of the φ\η) with P and T would lead to correction terms 
+of higher order than those of interest here. 

@@ -1,0 +1,55 @@
+§63 
+Black-body Radiation 
+187 
+Finally, the pressure is 
+p = -(QF/dV)T = 4oT*/3c, 
+(63.16) 
+PF = \E. 
+(63.17) 
+Thus for a photon gas the same limiting value of the pressure is obtained as 
+for an extreme relativistic electron gas (§ 61); this is as it should be, since the 
+relation (63.17) is a direct consequence of the linear relation (ε = cp) be­
+tween the energy and momentum of a particle. 
+The total number of photons in black-body radiation is 
+N- — f 
+ω2άω 
+_ 
+VT* f* 2<k 
+•d* 
+■1 
+5 
+ό 
+The integral can be expressed in terms of C(3); see the second footnote to 
+§ 58. Thus 
+"-^(l)'r-°»i£)'r-
+In an adiabatic expansion (or compression) of the photon gas, the volume 
+and temperature are related by VT3 = constant. From (63.16), the pressure 
+and volume are then related by PVm = constant. A comparison with (61.8) 
+shows that the equation of the adiabatic for a photon gas coincides (as we 
+should expect) with that for an extreme relativistic gas. 
+Let us consider a body in thermal equilibrium with black-body radiation 
+around it. The body continually reflects and absorbs photons incident on it, 
+and at the same time emits new ones, and in equilibrium all these processes 
+balance in such a way that the distribution of photons in frequency and direc­
+tion remains unchanged on the average. 
+Owing to the complete isotropy of the black-body radiation, each volume 
+element emits a flux of energy uniformly in all directions. We use the notation 
+*ο(ω) = -7—— —Λ— = 
+. , ., . /r—Τ7- 
+(63.19) 
+v 
+AnV dco 
+4jr3c3(^a,/r-1) 
+v 
+' 
+for the spectral density of black-body radiation per unit volume and unit 
+solid angle. Then the energy flux density with frequencies in the interval da> 
+leaving each point and entering the solid angle element do is ce0(co) do άω. 
+The radiation energy (with frequencies in άω) incident in unit time on unit 
+area of the surface of the body at an angle Θ to the normal is therefore 
+ce0(co) cos Θ do doo, do = 2π sin Θ d0. 
+Let Λ(ω, Θ) denote the absorbing power of the body as a function of the 
+frequency and direction of incidence of the radiation; this quantity is defined 
+as the fraction of the radiation energy incident on the surface of the body, in 
+the given frequency interval, which is absorbed by the body, not including 
+the radiation (if any) which passes through the body. Then the quantity of 

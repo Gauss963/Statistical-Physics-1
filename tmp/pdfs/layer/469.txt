@@ -1,0 +1,43 @@
+450 
+Phase Transitions of the Second Kind and Critical Phenomena 
+symmetry. A passage through a phase transition point of the second kind 
+has a continuous change of η to zero. 
+The absence of any discontinuous change of state at a phase transition 
+point of the second kind has the result that the thermodynamic functions of 
+the state of the body (its entropy, energy, volume, etc.) vary continuously as 
+the transition point is passed. Hence a phase transition of the second kind, 
+unlike one of the first kind, is not accompanied by evolution or absorption 
+of heat. We shall see, however, that the derivatives of these thermodynamic 
+quantities (i.e. the specific heat of the body, the thermal expansion coefficient, 
+the compressibility, etc.) are discontinuous at a transition point of the second 
+kind. 
+We must remember that mathematically a phase transition point of the 
+second kind is a singularity of the thermodynamic quantities, and in partic­
+ular of the thermodynamic potential Φ; the nature of this singularity is 
+discussed in §§ 148 and 149. In order to see this, let us first recall that a 
+phase transition point of the first kind is not a singularity; it is a point at 
+which the thermodynamic potentials Φι(Ρ, T) and Φ*{Ρ, T) of the two phases 
+are equal, and each of the functions Φχ and Φ^ on either side of the transition 
+point corresponds to an equilibrium (though possibly metastable) state of 
+the body. In a phase transition of the second kind, however, the thermody­
+namic potential of each phase, if formally regarded on the far side of the 
+transition point, corresponds to no equilibrium state, i.e. to no minimum of 
+Φ; we shall see in§ 143 that the thermodynamic potential of the symmetrical 
+phase would indeed correspond to a maximum of Φ beyond the transition 
+point. 
+This last result implies that superheating and supercooling effects are 
+impossible in phase transitions of the second kind (whereas they can occur 
+in ordinary phase transitions). In this case neither phase can exist beyond 
+the transition point (here we ignore, of course, the time needed to establish 
+the equilibrium distribution of atoms, which in solid crystals may be con­
+siderable). 
+PROBLEM 
+Let c be the concentration of atoms of one component of a binary solid solu­
+tion, and cQ the concentration of these atoms' "own" sites. If c 7* c0 the crystal 
+cannot be completely ordered. Assuming the difference c—c0 small and the crystal 
+almost completely ordered, determine the concentration λ of atoms at "other" 
+sites, expressing it in terms of the value XQ which it would have at c *= c0 for given 
+P and T (C. Wagner and W. Schottky, 1930). 
+SOLUTION. Considering throughout only the atoms of one component, we use the 
+concentration λ of atoms at other sites and the concentration λ' of their own sites 
+not occupied by these atoms; concentrations are defined with respect to the total 

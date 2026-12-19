@@ -1,0 +1,43 @@
+§ 153 
+Fluctuation Theory of the Critical Point 
+511 
+§ 153. Fluctuation theory of the critical point 
+The formulae derived in § 152 enable us to establish a certain analogy be­
+tween the thermodynamic description of the properties of a substance near 
+the critical point and near phase transition points of the second kind. 
+To do so, we proceed in the spirit of the Landau theory by first regarding 
+η not as a definite function of P and T but as an independent variable whose 
+equilibrium value is given by minimising a thermodynamic potential 
+Φ(Ρ, Γ, η). The latter is to be chosen so that this minimisation in fact gives 
+the correct equation (152.7). The requirement is met by the expression1 
+Φ(Ρ, Γ, η) = Φ0(Ρ, Γ) + ^ [-(/> -6/)ij + aftj2+Afl. 
+(153.1) 
+Comparing (153.1) and (144.3), we now see that there is an analogy be­
+tween the description of a phase transition of the second kind in an external 
+field in the Landau theory and the description of a critical point between a 
+liquid and a gas in the van der Waals theory. In the latter case, the order 
+parameter is represented by the change in density of the substance, η = 
+n—wc, and the external field by the difference 
+h = p-bt. 
+(153.2) 
+If Φ(/, A) is the thermodynamic potential of the body near the phase transi­
+tion point of the second kind (for some fixed value of the pressure), the 
+expression Φ(/, p—bt) gives the form of the thermodynamic potential near 
+the critical point. The whole of the discussion in § 146 about the change 
+from the potential to the potential Ω is valid for any case, and so the analo­
+gy applies also to the potentials Ω in the two problems. 
+It has been shown in§ 147 how we can go from the thermodynamic poten­
+tial Ω in the Landau theory to the effective Hamiltonian which describes 
+the phase transition in exact fluctuation theory. The analogy mentioned 
+therefore leads us to expect that the laws of behaviour of the thermody­
+namic quantities near the critical point are the same (with the appropriate 
+change of significance off? and h) as the limiting laws in the fluctuation region 
+of the phase transition of the second kind in an external field (which is 
+described by only one order parameter). 
+It must be emphasised immediately that this identification can only be 
+approximate. In the theory of phase transitions based on the effective 
+t The (here unimportant) coefficient of the square bracket is chosen so that after 
+minimisation the expression (153.1) gives the correct potential Φ(Ρ, T). It may seem 
+strange that (153.1) is not symmetrical in p and /, in that the coefficient ofrf does 
+not involve p . In reality, the η2 term is significant only if the coefficient p—bt of 
+η is small, and in that case we can equally well write atrf or apif/b. 

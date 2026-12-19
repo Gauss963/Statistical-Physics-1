@@ -1,0 +1,43 @@
+§ 74 
+Deviations of Gases from the Ideal State 
+227 
+whose differentials will be denoted by dV). We can therefore integrate with 
+respect to the coordinates of the centre of mass, again obtaining the volume 
+V. The final result is 
+F = Fid+N*TB(T)IV, 
+(74.4) 
+where 
+B(T) = {- j (1 -*-«wr) dF. 
+(74.5) 
+From this we find the pressure P = —dFldV: 
+since Pid = NT/V. Equation (74.6) is the equation of state of the gas in the 
+approximation considered. 
+As we know from the theorem of small increments (§ 15), the changes in 
+the free energy and the thermodynamic potential resulting from small 
+changes in the external conditions or properties of a body are equal, one 
+being taken at constant volume and the other at constant pressure. 
+If we regard the deviation of a gas from the ideal state as such a change, 
+we can change directly to Φ from (74.4). To do so, we need only express the 
+volume in terms of the pressure in the correction term in (74.4) by means 
+of the equation of state for an ideal gas, obtaining 
+φ = Φιά+ΝΒΡ. 
+(74.7) 
+The volume may hence be expressed as a function of the pressure: 
+NT 
+V=—+NB. 
+(74.8) 
+The whole of the foregoing discussion applies to monatomic gases. The 
+same formulae remain valid, however, for polyatomic gases also. In this 
+case the potential energy of interaction of the molecules depends not only on 
+their distance apart but also on their relative orientation. If (as almost always 
+happens) the rotation of the molecules may be treated classically, we can say 
+that t/i2 is a function of the coordinates of the centres of mass of the mole­
+cules and of rotational coordinates (angles) which define the spatial orienta­
+tion of the molecules. It is easy to see that the only difference from the case 
+of a monatomic gas amounts to the fact that dVa must be taken as the prod­
+uct of the differentials of all these coordinates of the molecule. But the 
+rotational coordinates can always be so chosen that the integral J dVa is 
+again equal to the volume V of the gas. For the integration over the coordi­
+nates of the centre of mass gives this volume V, while the integration over 
+angles gives a constant, and the angles can always be normalised so that this 
+constant is unity. Thus all the formulae derived in this section have the 

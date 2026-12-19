@@ -1,0 +1,44 @@
+§ 27 
+Thermodynamic Relations in the Relativistic Region 
+77 
+The changes caused by the general theory of relativity in the conditions of 
+thermal equilibrium, taking account of the gravitational field of the body 
+itself, are of fundamental importance. Let us consider a macroscopic body 
+at rest; its gravitational field is, of course, constant. In a constant gravi­
+tational field we must distinguish the conserved energy E0 of any small part 
+of the body from the energy E measured by an observer situated at a given 
+point. These two quantities are related by 
+Eo = E<\/goo, 
+where goo is the time component of the metric tensor; see Fields, § 88, 
+formula (88.9) with v = 0, mc2 = E. But, from the sense of the proof given 
+in § 9 that the temperature is constant throughout a body in equilibrium, it 
+is clear that the quantity obtained by differentiating the entropy with re­
+spect to the conserved energy E0 must be constant. The temperature T 
+measured by an observer situated at a given point in space is, however, 
+obtained by differentiating the entropy with respect to the energy E9 and 
+will therefore be different at different points in the body. 
+To derive a quantitative relation, we note that the entropy, by definition, 
+depends only on the internal state of the body and so is unchanged by the 
+presence of a gravitational field (provided that this field does not affect the 
+internal properties of the body, a condition which is always satisfied in prac­
+tice). The derivative with respect to entropy of the conserved energy Eo is 
+therefore T Vgoo* and so one of the conditions of thermal equilibrium is 
+that 
+T V#oo = constant 
+(27.2) 
+throughout the body. 
+A similar change occurs in the second condition of equilibrium, the con­
+stancy of the chemical potential. The latter is defined as the derivative of the 
+energy with respect to the number of particles. Since this number is of course 
+unaffected by a gravitational field, we have for the chemical potential meas­
+ured at any given point a relation of the same kind as for the temperature: 
+μ V&oo = constant. 
+(27.3) 
+We may note that the relations (27.2), (27.3) may be written 
+T = constantXdx°/ds, 
+μ = constantXdjc°/dy, 
+' " ' 
+which enable us to consider the body not only in the frame of reference in 
+which it is at rest but also in those where it is moving (rotating as a whole). 
+The derivative dx°/ds must be taken along the world line described by the 
+point considered in the body. 

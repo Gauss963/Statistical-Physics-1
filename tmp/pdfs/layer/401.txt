@@ -1,0 +1,50 @@
+382 
+Fluctuations 
+contour includes the whole of the real axis, indented upwards at the point 
+co = ω0 > 0 (and also at the point ω = 0 if the latter is a pole of the function 
+α(ω)), and is completed by an infinite semicircle. At infinity, a -* 0, and the 
+function α/(ω—ω0) therefore tends to zero more rapidly than l/ω. The 
+integral 
+α(ω) 
+I ω—ω0 άω 
+consequently converges; and since α(ω) is regular in the upper half-plane, and 
+the point co = ω0 has been excluded from the region of integration, the func­
+tion α/(ω —ω0) is analytic everywhere inside the contour C, and the integral 
+is therefore zero. 
+The integral along the infinite semicircle is also zero. The point ω0 is 
+avoided by means of an infinitesimal semicircle whose radius ρ tends to zero. 
+The direction of integration is clockwise, and the contribution to the integral 
+is —ζπα(ω0). If ao is finite, the indentation at the origin is unnecessary, and 
+the integration along the whole real axis therefore gives 
+lim \ 
+ω 0—0 
+<*> 
+da> + 
+dco 
+J 
+(O — COo 
+J 
+CO —(Oo 
+-oo 
+a>0+Q 
+-/πα(α)ο) = 0. 
+The first term is the principal value of the integral from — ©o to «>. Indicating 
+this in the usual way, we have 
+J ω~€ 
+/πα(ωο) = P j - ΐ Γ ^ - άω- 
+(123.14) 
+Here the variable of integration ω takes only real values. We replace it by f, 
+call the given real value ω instead of ω0, and write the function α(ω) of the 
+real variable ω in the form α = α' +ia". Taking the real and imaginary parts 
+of (123.14), we obtain the following two formulae: 
+α/(ω) - ip j τΒ *· 
+(123·15) 
+-ω 
+α"(ω) = - 1 ρ Γ - ^ - d l , 
+(123.16) 
+71 
+J £-<" 
+-co 
+called the dispersion relations and first derived by H. A. Kramers and 
+R. de L. Kronig (1927). It should be emphasised that the only essential 
+property of the function α(ω) used in the proof is that it is regular in the 

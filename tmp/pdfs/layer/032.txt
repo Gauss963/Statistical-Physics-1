@@ -1,0 +1,44 @@
+§4 
+The Significance of Energy 
+13 
+In order to exclude the momentum and angular momentum from the sub­
+sequent discussion we may use the following device. We imagine the system 
+to be enclosed in a rigid "box" and take coordinates such that the "box" is 
+at rest. Under these conditions the momentum and angular momentum are 
+not integrals of the motion, and the only remaining additive integral of the 
+motion is the energy. The presence of the "box", on the other hand, clearly 
+does not affect the statistical properties of small parts of the system (subsys­
+tems). Thus for the logarithms of the distribution functions of the subsystems, 
+instead of (4.2), we have the still simpler expressions 
+log qa = αβ +βΕα(ρ, q). 
+(4.5) 
+The microcanonical distribution for the whole system is 
+ρ = constantXo^-^o). 
+(4.6) 
+So far we have assumed that the closed system as a whole is in statistical 
+equilibrium; that is, we have considered it over times long compared with its 
+relaxation time. In practice, however, it is usually necessary to discuss a 
+system over times comparable with or even short relative to the relaxation 
+time. For large systems this can be done, owing to the existence of what are 
+called partial (or incomplete) equilibria as well as the complete statistical 
+equilibrium of the entire closed system. Such equilibria occur because the 
+relaxation time increases with the size of the system, and so the separate 
+small parts of the system attain the equilibrium state considerably more 
+quickly than equilibrium is established between these small parts. This 
+means that each small part of the system is described by a distribution func­
+tion of the form (4.2), with the parameters /?, y, δ of the distribution having 
+different values for different parts. In such a case the system is said to be in 
+partial equilibrium. In the course of time, the partial equilibrium gradually 
+becomes complete, and the parameters β9 y, δ for each small part slowly 
+vary and finally become equal throughout the closed system. 
+Another kind of partial equilibrium is also of frequent occurrence, namely 
+that resulting from a difference in the rates of the various processes occurring 
+in the system, not from a considerable difference in relaxation time between 
+the system and its small parts. One obvious example is the partial equilibrium 
+in a mixture of several substances involved in a chemical reaction. Owing to 
+the comparative slowness of chemical reactions, equilibrium as regards the 
+motion of the molecules will be reached, in general, considerably more rapid­
+ly than equilibrium as regards reactions of molecules, i.e. as regards the com­
+position of the mixture. This enables us to regard the partial equilibria of the 
+mixture as equilibria at a given (actually non-equilibrium) chemical com­
+position. 

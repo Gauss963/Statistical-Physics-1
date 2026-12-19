@@ -1,0 +1,48 @@
+72 
+Thermodynamic Quantities 
+Differentiating Φ in the form (24.4), we find that μ = ΘΦ/8ΛΓ = f(P9 T\ 
+i.e. 
+Φ = Νμ. 
+(24.11) 
+Thus the chemical potential of a body (consisting of identical particles) is 
+just its thermodynamic potential per molecule. When expressed as a function 
+of P and T9 the chemical potential is independent of N. Thus we can imme­
+diately write down for the differential of the chemical potential 
+άμ = -ϊάΤ+νάΡ9 
+(24.12) 
+where s and v are the entropy and volume per molecule. 
+If we consider (as we have usually done hitherto) a definite amount of 
+matter, the number of particles in it is a given constant, while the volume 
+is variable. Let us now take a certain volume within the body, and consider 
+the matter enclosed therein; the number of particles N will now be variable, 
+and the volume V constant. Then, for example, equation (24.8) reduces to 
+άΡ = 
+-δάΤ+μάΝ. 
+Here the independent variables are T and N. We may define a thermodynamic 
+potential such that the second independent variable is μ, not N. To do so, 
+we substitute μάΝ = ά(μΝ)—Νάμ9 obtaining 
+diF-μΝ) = -S 
+άΤ-Νάμ. 
+But μΝ = Φ, and F—Φ = —PV. Thus the new thermodynamic potential 
+(denoted by Ω) is just 
+Ω = -ΡΥ9 
+(24.13) 
+and 
+άΩ = - S dT-N άμ. 
+(24.14) 
+The number of particles is obtained by differentiating Ω with respect to the 
+chemical potential at constant temperature and volume: 
+N = -(&0/8/*)Γ§ v = ν(βΡβμ)τ. V- 
+(24.15) 
+In the same way as we proved the equality of small changes in E, W9 F 
+and Φ (with the appropriate pairs of quantities constant), we can easily show 
+that the change (δΩ)Τμ v at constant Γ, μ, V has the same property: 
+(iE)s.y,N = (&F)T.V.N = (WT.P.N 
+= QW)S.P.N = WT.V.M- 
+(24.16) 
+These equations refine and extend the theorem of small increments (15.12). 
+Finally, as in §§ 15 and 20 for the free energy and the thermodynamic 
+potential, we may show that the work in a reversible process occurring at 
+constant Γ, V and μ is equal to the change in the potential Ω. In a state of 
+thermal equilibrium the potential Ω is a minimum with respect to any change 
+of state at constant Γ, V9 μ. 

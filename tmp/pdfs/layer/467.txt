@@ -1,0 +1,47 @@
+448 
+Phase Transitions of the Second Kind and Critical Phenomena 
+change places, i.e. non-zero probabilities of finding atoms of either kind 
+exist at every lattice site. Until the probabilities of finding copper (or zinc) 
+atoms at the vertices and at the centres of the cells become equal (that is, 
+while the crystal is not completely ordered) ,these sites remain non-equiv­
+alent, and the symmetry of the lattice is unchanged. But when the probabil­
+ities become equal, all sites become equivalent, and the symmetry of the 
+crystal is raised: a new lattice vector appears, from a vertex to the centre of 
+a cell, and the crystal acquires a body-centred cubic Bravais lattice (Fig. 
+61b).* 
+(a) 
+(b) 
+F-
+\ N N 
+o 
+\ 
+I 
+\ 
+NI , _ \ ! N 
+) 
+_^j 
+oCu 
+*Zn 
+Fio.61 
+So far we have discussed only transitions between different crystal modi­
+fications, but phase transitions of the second kind need not necessarily in­
+volve a change in symmetry of the configuration of atoms in the lattice. 
+A transition of the second kind can also bring about a transformation be­
+tween two phases differing in some other property of symmetry, as for exam­
+ple at the Curie points of ferromagnetic or antiferromagnetic substances. 
+In this case there is a change in symmetry of the arrangement of the elemen­
+tary magnetic moments in the body, or more precisely a disappearance of 
+the currents j in it; see the first footnote to § 128. Other phase transitions 
+of the second kind are the transition of a metal to the superconducting state 
+(in the absence of a magnetic field) and that of liquid helium to the super-
+fluid state. In both these cases the state of the body changes continuously, 
+but it acquires a qualitatively new property at the transition point. 
+Since the states of the two phases are the same at a transition point of the 
+second kind, it is clear that the symmetry of the body at the transition point 
+itself must contain all the symmetry elements of both phases. It will be 
+t Cases are in principle possible where the occurrence of ordering does not cause 
+a change in the symmetry of the crystal. A phase transition of the second kind is 
+then impossible: even if the transition from the ordered to the disordered state of 
+the crystal were to occur continuously, there would still be no discontinuity of 
+specific heat (see below). In such cases a phase transition of the first kind is, of 
+course, possible. 

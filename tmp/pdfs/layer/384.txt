@@ -1,0 +1,45 @@
+§ 120 
+The Symmetry of the Kinetic Coefficients 
+365 
+relaxation process. We see that the set of equations for the correlation 
+functions of the fluctuations is obtained by simply replacing the quantities 
+xt(t) in these "equations of motion" by functions φα(ί) with a free suffix / 
+that takes all values from 1 to n. The equations thus obtained refer to times 
+t > 0, and are to be integrated with the "initial condition" 
+Φ*(0) = <x,(0) x*(0)> = (Xixk) = 
+fl~h; 
+(119.9) 
+the mean values (xtxk) must be equal to their known values (111.9). For 
+times / < 0, the correlation functions are then found directly from their 
+symmetry properties. 
+§ 120. The symmetry of the kinetic coefficients 
+Let us return to the macroscopic equations (119.6), which describe the rela­
+xation of a slightly non-equilibrium system:* 
+Xi = -likXk. 
+(120.1) 
+These equations have a deep-lying internal symmetry, which becomes 
+explicit only when the right-hand sides are expressed not in terms of the 
+macroscopic quantities xt themselves (whose rates of change are on the 
+left-hand sides) but in terms of the thermodynamically conjugate quantities 
+jr, = -asyajc,, 
+(120.2) 
+which have already been used in § 111. In a state of equilibrium, the entropy 
+of the system is a maximum, so that all the Xt = 0. If xl9 x2, ... are not 
+zero but comparatively small (i.e. in slightly non-equilibrium states of the 
+system), the Xt may be expressed as linear functions: 
+Χι = βΜ. 
+(120.3) 
+The constant coefficients βΛ are the first derivatives of the Xi9 i.e. the second 
+derivatives of S, and therefore 
+A* = 
+flw. 
+(120.4) 
+t In particular applications, cases occur where the complete equilibrium which 
+is being approached depends on external parameters (such as volume or external 
+field) which themselves vary slowly with time; the equilibrium (mean) values of 
+the quantities considered therefore vary also. If this variation is sufficiently slow, 
+we can again use the relations derived here, except that the mean values x] can­
+not be regarded as always equal to zero. If they are denoted by *J0), then (120.1) 
+must be replaced by 
+* = -M**-4 0 )). 
+(120.1a) 

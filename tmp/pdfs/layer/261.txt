@@ -1,0 +1,45 @@
+242 
+Non-ideal Gases 
+Expanding the potential (78.9) in series for small xr> we have 
+φ --= 
+ezbx+ ... . 
+The terms omitted vanish when r = 0. The first term is the Coulomb field of 
+the ion itself; the second term is clearly the potential produced by all the 
+other ions in the cloud at the point occupied by the ion considered, and is the 
+quantity to be substituted in formula (78.3): φα = —ezjt. 
+Thus we have the following expression for the correlation part of the 
+plasma energy: 
+10) 
+^cor,=~y^^E^2 = - ^ / j ( Z ^ 5 ) 
+, 
+(78. 
+or, in terms of the total numbers of different ions in the gas Na = n^V, 
+ΕΜη 
+= -«* ^γρ 
+(ΣΛ^)" 2 
+(78.11) 
+This energy is inversely proportional to the square root of the temperature 
+and to that of the volume of the gas. 
+Integrating the thermodynamic relation E/T2 = -(d/dT)(F/T), we can 
+deduce from 2?^ the corresponding change in the free energy. 
+F = Fu-ψ ^ 
+(Σ^)1" Ϊ 
+<
+78·
+12> 
+the constant of integration must be taken as zero, since when T — «> we 
+must have F = Fid. Hence the pressure is 
+p=™-4& ft (ξ*-*)*·
+ 
+(78·
+13) 
+where Ν=ΣΝα. The thermodynamic potential Φ can be obtained from F 
+by 
+means of the theorem of small increments (as in § 74), i.e. by regarding the 
+second term in (78.12) as a small increment to F,d and expressing it with the 
+appropriate accuracy in terms of P and T:f 
+#-*·-ΙΓ(ΤΓ) (?«) ·
+ 
+(7814> 
+t This method was not available for going from (78.11) to (78.12), since the 
+energy (78.11) was not expressed in terms of the requisite variables 5 and V. 

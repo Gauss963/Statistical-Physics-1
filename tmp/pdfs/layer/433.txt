@@ -1,0 +1,49 @@
+414 
+The Symmetry of Crystals 
+where the vectors b, are given in terms of the a,· by 
+bi = 2rca2Xa3/t\ 
+b2 = 2rca3Xai/i\ 
+b3 = 2rcaiXa2/i;, 
+v = ai»a2Xas. 
+(133.4) 
+We have thus determined the possible values of the vector b. The summation 
+in (133.2) is taken over all integral values of/?i,/>2,/>3. 
+Geometrically, the product v = ai»a2Xa3 represents the volume of the 
+parallelepiped formed by the vectors ai, a a, a3, i.e. the volume of the unit cell; 
+the products aiXa2, etc., represent the areas of the three faces of this cell. 
+The vectors b, therefore have the dimensions of reciprocal length, and in 
+magnitude are equal to 2π times the reciprocal altitudes of the parallelepiped 
+formed by the vectors ai, a2, 83. 
+From (133.4) it is seen that b, and a, are related by 
+a/-b* = 0 
+if 
+/ 5* k9 
+= 2π 
+if 
+i = k. 
+(133.5) 
+Hence the vector bi is perpendicular to a2 and a3, and similarly for b2 and be. 
+Having defined the vectors b,, we can formally construct a lattice with 
+bi, b2, be as basic vectors. This is called the reciprocal latticey and the vectors 
+bi, b2, b3 are called the (basic) vectors of the reciprocal latticed 
+Let us calculate the volume of the unit cell of the reciprocal lattice. This 
+is v' = bi«b2Xb3. Substitution of the expressions (133.4) gives 
+(2π)3 
+v' = 
+—3-a2Xa3»(a3Xai)X(aiXa2) 
+(2π)3 
+= —3-(a2Xa3»ai)(a3Xai«a2) 
+= (Infjv. 
+(133.6) 
+It is evident that the reciprocal lattice cell corresponding to a triclinic 
+Bravais lattice will also be an arbitrary parallelepiped. Similarly, the recipro­
+cal lattices of the simple Bravais lattices of the other systems are also simple 
+lattices of the same system; for example, the reciprocal lattice of a simple 
+cubic Bravais lattice also has a simple cubic cell. It is also easy to see by a 
+straightforward construction that the reciprocal lattices of the face-centred 
+Bravais lattices (orthorhombic, tetragonal and cubic) are body-centred 
+lattices of the corresponding systems; the volume of the Bravais parallelepi­
+ped in the reciprocal lattice is v'v = (2π)3 8/ty, where vf is the volume of the 
+Bravais parallelepiped in the original lattice. Conversely, the body-centred 
+t The definition (133.4), which is now customary in the physics literature, differs 
+by factors of 2π from that usual in pure crystallography. 

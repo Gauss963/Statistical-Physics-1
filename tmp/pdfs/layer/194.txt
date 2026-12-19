@@ -1,0 +1,42 @@
+§ 60 
+Magnetism of an Electron Gas. Strong Fields 
+175 
+(59.7), and that with n = 0 by half the amount. The potential Ω is then given 
+by the sum 
+Ω = 20#{ΐ/ΟΟ+ Σ/(μ -2βΗη)1 
+(59.14) 
+and is calculated by means of the formula* 
+±F(0) + J F(«) = J F(x) d*-£F(0). 
+(59.15) 
+§ 60. Magnetism of an electron gas. Strong fields 
+Let us now consider fields for which βΗ is again small in comparison with /», 
+but need not be small in comparison with T: 
+Τ<βΗ^μ. 
+(60.1) 
+Under these conditions, the effects of the quantisation of orbital motion 
+cannot be separated from the spin effects, and both must be considered 
+together; thus we must start from (59.14) in calculating Ω. 
+We shall see that the magnetisation of the electron gas for βΗ £ T con­
+tains a part which oscillates with a large amplitude as a function of H, and it is 
+this oscillatory part of the magnetisation that will concern us here. 
+To separate the oscillatory parts of the thermodynamic quantities, it is 
+convenient to transform the sum (59.14) by means of Poisson's formula:* 
+|F(0) + £ F(n) = J F(x) dx + 2 re £ 
+J F(x)e*»»<* dx9 
+(60.2) 
+n - l 
+0 
+* - l 
+0 
+after which it becomes 
+TmV 
+°° 
+Ω = Ωο00 + - ^ Γ re glk, 
+(60.3) 
+t Obtained from the Euler-Maclaurin formula by putting a = 0. 
+* This formula follows from the equation 
+the sum of the delta functions on the left is a periodic function of x with unit 
+period, and the sum on the right is the expansion of this function as a Fourier 
+series. On multiplying the equation by any function F(x) and integrating over x 
+from 0 to oo, we get equation (60.2); the integral JF(x) δ(χ) άχ, which is the term 
+with n = 0, extended only over the region on one side of x = 0, gives yF(0). 

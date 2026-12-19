@@ -1,0 +1,43 @@
+§15 
+The Free Energy and the Thermodynamic Potential 
+49 
+We still lack a thermodynamic potential with respect to the variables Ρ,Γ 
+To derive this we substitute in (15.3) PdV = d(PV)-VdP, 
+take d(PV) to 
+the left-hand side of the equation, and obtain 
+with a new quantity 
+d<£ = -Sdr+KdP, 
+(15.6) 
+<P = 
+E-TS+PV 
+= F+PV 
+= W-TS, 
+(15.7) 
+called the thermodynamic potential (in a restricted sense of the term).* 
+From (15.6) we clearly have 
+S = - (ΘΦ/ΘΓ)Ρ, 
+K = (d<P/dP)T. 
+(15.8) 
+The heat function is expressed in terms of Φ in the same way as E in terms 
+ofF: 
+W = 0-T(d<P/dT)P 
+-"(wrl 
+If there are other parameters A, besides the volume which define the state 
+of the system, the expression for the differential of the energy must be aug­
+mented by terms proportional to the differentials cU,: 
+d £ = TdS-PdV+YAtdXi, 
+(15.10) 
+where the A{ are some functions of the state of the body. Since the transfor­
+mation to other potentials does not affect the variables λ,, it is clear that 
+similar terms will be added to the differentials of F,09 W\ 
+dF = 
+-SdT-PdV+YAidXi, 
+?■ 
+etc. Hence the quantities Ai can be obtained by differentiation with respect to 
+Xt of any of these potentials (it must be remembered which other variables 
+are treated as constant in the differentiation). Using also formula (11.3), we 
+can write down the analogous relation 
+**&*·&)„· 
+<ΐ5·"> 
+t In Western literature, the functions F and Φ are often called respectively the 
+Helmholtz free energy and the Gibbs free energy. 

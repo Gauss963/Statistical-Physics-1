@@ -1,0 +1,44 @@
+442 
+The Symmetry of Crystals 
+If the liquid crystal does not have a plane of symmetry, then b ^ 0.f We 
+can rewrite (140.1) (with a±2 = 0) as 
+F = F0 + |fli(div n)2 + |a2(n.curl n+q0)2 + |urs[(n.grad)n]2, 
+(140.3) 
+where qo = b/a2 (and the constant — b2/2az is included in F0). The equilibrium 
+state of such a substance corresponds to a distribution of directions of the 
+director such that 
+div n = 0, 
+(n»grad)n = 0, 
+n^curl n = —qQ. 
+These equations have the solutions 
+nx = 0, 
+ny = cos qox, 
+nx = sin q<>x> 
+(140.4) 
+This structure (corresponding to cholesteric liquid crystals) can be imag­
+ined as the result of a uniform twisting about the x-axis of a nematic medium 
+originally oriented with n = constant in one direction in the >>z-plane. 
+The orientational symmetry of a cholesteric crystal is periodic in one direc­
+tion (the x-axis) in space, so that the correlation function ρΐ2 = Qit(x, Γ12). 
+The vector n reverts to its original value after each interval of length 2n/qo 
+along the x-axis; but since the directions of n and — n are physically equiva^ 
+lent, the actual period of repetition of the structure is n/q0. A structure of 
+this type is usually said to be helicoidal. 
+The above theory is, of course, valid only if the period of the helicoidal 
+structure is large in comparison with molecular dimensions. This condition 
+is in fact satisfied in cholesteric liquid crystals (the period n/qQ ~ 10"s cm). 
+§141. Fluctuations in liquid crystals 
+Let us consider the fluctuations of the direction of the director o in a nematic 
+liquid crystal (P. G. de Gennes, 1968). 
+We express n as no+v, where no = h is the equilibrium direction, constant 
+throughout the volume, and v = An is the fluctuation from this value. Since 
+n2 = nj = 1, η0·ν ^ 0, i.e. the vector v is perpendicular to HQ. Accordingly, 
+the correlation function of the fluctuations, 
+(^(rO^r,)), 
+(141.1) 
+is a two-dimensional tensor in the plane perpendicular to no (a and β being 
+vector suffixes in that plane). In a homogeneous but anisotropic liquid, this 
+This symmetry will always occur for a liquid crystal consisting of one stercoiso-
+mer of a substance that has molecules with mirror-type asymmetry (such as all the 
+known cholesteric liquid crystals). Crystals consisting of two different stereoiso-
+mers of the same substance differ in the sign of the constant b. 

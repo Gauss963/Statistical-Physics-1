@@ -1,0 +1,50 @@
+§24 
+Dependence on the Number of Particles 
+71 
+Let us express the energy of the body as a function of the entropy, vol­
+ume, and number of particles. Since S and V are themselves additive, this 
+function must be of the form 
+E=Nf(S/N9V/N)9 
+(24.1) 
+the most general homogeneous function of the first order in JV, S and V. 
+The free energy F is a function of TV, T and V. Since the temperature is 
+constant throughout the body, and the volume is additive, a similar argu­
+ment gives 
+F = Nf{V/N, T). 
+(24.2) 
+In exactly the same way we have for the heat function W9 expressed as a 
+function of TV, S and the pressure P9 
+W = Nf(S/N9P). 
+(24.3) 
+Finally, the thermodynamic potential as a function of TV, P and T is 
+Φ = Nf{P9 T). 
+(24.4) 
+In the foregoing discussion we have essentially regarded the number of 
+particles as a parameter which has a given constant value for each body. 
+We shall now formally consider TV as a further independent variable. Then 
+the expressions for the differentials of the thermodynamic potentials must 
+include terms proportional to dTV. For example, the total differential of the 
+energy will be written 
+άΕ = TdS-PdV+μ 
+dTV, 
+(24.5) 
+where μ denotes the partial derivative 
+μ = φΕβΝ)3,ν 
+(24.6) 
+The quantity μ is called the chemical potential of the body. Similarly we 
+have 
+dW = T dS + V dP + μ dN, 
+(24.7) 
+dF =-SdT-PdV 
++ μdN9 
+(24.8) 
+d0 =-ΞάΤ+νάΡ+μάΝ, 
+(24.9) 
+with the same μ. These formulae show that 
+μ = (dW/dN)SiP 
+= (dF/dN)T, v = (d0/dN)Pt 
+r, 
+(24.10) 
+i.e. the chemical potential can be obtained by differentiating any of the 
+quantities is, Wy F and Φ with respect to the number of particles, but the 
+result is expressed in terms of different variables in each case. 

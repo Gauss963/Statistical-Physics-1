@@ -1,0 +1,36 @@
+452 
+Phase Transitions of the Second Kind and Critical Phenomena 
+validity of such expansions; the conditions for it to be applicable will be 
+considered in § 146. 
+It can be shown (see§ 144) that, if the states with η = 0 and η ^ 0 are of 
+different symmetry (as we assume), the first-order term in the expansion 
+(143.1) is identically zero: a = 0. The coefficient A(P, T) in the second-order 
+term is easily seen to vanish at the transition point, since in the symmetrical 
+phase the value η = 0 must correspond to a minimum of Φ, and for this to 
+be so it is evident that A > 0 is necessary, while on the other side of the 
+transition point, in the unsymmetrical phase, non-zero values of η must 
+correspond to the stable state (i. e. to the minimum of Φ), and this is possible 
+only if A < 0; Fig. 62 shows the form of the function Φ(τ;) for A < 0 and 
+A > 0. Since A is positive on one side of the transition point and negative 
+on the other, it must vanish at the transition point itself. 
+Φ 
+A > 0 / 
+/ A < 0 
+FIG. 62 
+But if the transition point itself is a stable state, i. e. if Φ as a function of 
+η is a minimum at η — 0, it is necessary that the third-order term should be 
+zero and the fourth-order term positive there : 
+AC(P, T) = 0, 
+CC(P, T) = 0, 
+Be(P, T) > 0, 
+(143.2) 
+where the suffix c refers to the transition point. 
+The coefficient if, being positive at the transition point, is of course also 
+positive in the neighbourhood of that point. 
+Two cases can occur. In one, the third-order term is identically zero owing 
+to the symmetry of the body: C(P, T) = 0. Then there remains at the 
+transition point only the one condition A(P, T) = 0, which determines P as a 
+function of T or vice versa. Thus in the ΡΓ-plane there is a line of phase 
+transition points of the second kind.f 
+t This condition, however, needs to be made more precise; see the sixth footnote 
+to§ 145. 

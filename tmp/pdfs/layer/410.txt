@@ -1,0 +1,40 @@
+§ 125 The Fluctuation-dissipation Theorem for More than One Variable 391 
+From these results we can draw some conclusions concerning the sym­
+metry properties of the generalised susceptibilities α/Λ(ω) (H. B. Callen, M. L. 
+Barasch, J.L. Jackson and R.F. Greene, 1952). Let us first suppose that the 
+quantities xt and xk are invariant under time reversal; then their operators 
+xt and xk are real. We shall also suppose that the body has no magnetic 
+structure (see the first footnote to § 128) and is not in an external magnetic 
+field; then the wave functions of its stationary states are also real,* and con­
+sequently so are the matrix elements of the quantities x. Since the matrices 
+x^ are Hermitian, we have x^ = x^ = xmn. Then the right-hand side 
+of (125.9), and consequently the left-hand side, are symmetrical in the suffixes 
+i and fc. Hence cc*ik—xki = a*,— α/Α. or α^+α,* = αλι·+α^·, i.e. we conclude 
+that the real part of αΛ is symmetric. 
+But the real and imaginary parts (α^ and aik) of each αΛ are related by 
+linear integral equations, namely Kramers and Kronig's formulae. Hence 
+the symmetry of v!ik implies that of oc'ik and therefore that of ccik itself. 
+Our final result is therefore 
+α,*(ω) = α*/(ω). 
+(125.13) 
+These relationships are somewhat modified if the body is in an external 
+magnetic field H. The wave functions of a system in a magnetic field are not 
+real, but have the property ψ*(Κ) = y(-H). Accordingly the matrix ele­
+ments of the quantities x are such that x„Jli) = *„„,(-H), and the 
+expression on the right of (125.9) is unchanged, when the suffixes i and k are 
+transposed, only if the sign of H is simultaneously changed. We therefore 
+obtain the relation 
+α^(Η)-α*,(Η) = afc(-H)-a,*(-H). 
+Another relation is given by Kramers and Kronig's formula (123.14), 
+according to which 
+acki = ι/(α*,·), 
+where J is a real linear operator. Adding this to the Hermitian conjugate 
+equation a*k = — iJ(ot.*k)9 we obtain 
+a** + a*/ = — iJ(a*k—&ki) \ 
+here all the αΛ are, of course, taken for a fixed value of H. Hence we see that, 
+if the difference <xfk—xki has a particular symmetry property, then so has 
+t The exact energy levels of a system of interacting particles can be degenerate 
+only with respect to the directions of the total angular momentum of the system. 
+This source of degeneracy can be eliminated by assuming the body to be enclosed 
+in a vessel with immovable walls. The energy levels of the body will not then be 
+degenerate, and so the corresponding exact wave functions can be taken as real. 

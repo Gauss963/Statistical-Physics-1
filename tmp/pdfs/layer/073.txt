@@ -1,0 +1,50 @@
+54 
+Thermodynamic Quantities 
+In adiabatic expansion (or contraction) of a body its entropy remains 
+constant. The relation between the temperature, volume and pressure of the 
+body in an adiabatic process is therefore determined by various derivatives 
+taken at constant entropy. We shall derive formulae whereby these derivatives 
+may be calculated from the equation of state of the body and its specific 
+heat. 
+For the derivative of the temperature with respect to volume we have, 
+changing to independent variables V, 7\ 
+/ dT\ 
+_ 6(Γ, S) 
+d(T, S)/8(K, T) 
+\dV)s~ 
+8(K,S) " 8(K, S)/8(K, Γ) 
+(dS/dV)r 
+(dS/dT)v 
+T 
+fdS\ 
+_ 
+T 
+/dS\ 
+or, substituting (16.3), 
+(£).--£(£),-
+Similarly we find 
+/dT\ 
+T 
+fdV\ 
+These formulae show that, according as the thermal expansion coefficient 
+(dV/dT)P is positive or negative, the temperature of the body falls or rises in 
+an adiabatic expansion^ 
+Let us next calculate the adiabatic compressibility (dV/dP)sof 
+the body, 
+writing 
+(dV\ 
+_ 8(K, S) _ 8(K, S)/d(V, T) 
+d(V9 T) _ (dS/dT)v 
+/dV\ 
+\dP)s 
+- 6(P, S) " S(P, S)/8(P, T) ' 9(P, T) " (dS/dT)r 
+' 
+\dPjT 
+or 
+The inequality Cp > Cv therefore implies that the adiabatic compressibility 
+is always smaller in absolute value than the isothermal compressibility. 
+* In § 21 it will be shown rigorously that Cv is always positive, and therefore so 
+isC,. 
+(16.12) 
+(16.13) 
+(16.14) 

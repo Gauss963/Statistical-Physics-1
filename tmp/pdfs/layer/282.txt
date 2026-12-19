@@ -1,0 +1,35 @@
+CHAPTER IX 
+SOLUTIONS 
+§ 85. Systems containing different particles 
+HITHERTO we have considered only bodies consisting of identical particles. 
+Let us now go on to discuss systems which contain different particles. These 
+include all kinds of mixtures of more than one substance; if the mixture con­
+tains much more of one substance than of the others, it is called a solution 
+of the other substances in the predominant substance (the solvent). 
+The number of independent components of the system customarily sig­
+nifies the number of substances whose quantities in a state of complete equi­
+librium can be specified arbitrarily. All the thermodynamic quantities for a 
+system in complete equilibrium are entirely determined, for example, by the 
+temperature, the pressure and the numbers of particles of the independent 
+components. The number of independent components may not be the same 
+as the total number of different substances in the system if a chemical reac­
+tion can occur between the latter; if such a system is in partial equilibrium 
+only, the determination of its thermodynamic quantities requires, in general, 
+a knowledge of the amounts of all the substances present in it. 
+It is easy to generalise the results of § 24 to bodies consisting of different 
+substances. Firstly, all the thermodynamic quantities must be homogeneous 
+functions of the first order in all the additive variables—the numbers of the 
+different particles and the volume. 
+Next, instead of the concept of a single chemical potential of the body as 
+the derivative of some one of its thermodynamic potentials with respect 
+to the number of particles (§ 24), there are chemical potentials μι for each 
+component of the mixture, which are the derivatives of the thermodynamic 
+potential with respect to the numbers Nt of particles of the components. 
+Accordingly, the sum Σμι dNt must now replace μ dN in all the formulae 
+(24.5) and (24.7)-(24.9). 
+For example, the expression for the differential άΦ becomes 
+d<P = - S dT+ V dP+ £ μι dNi 
+and the chemical potential is 
+/χ, = (8Φ/ΘΛΓ,)ΛΓ. 
+(85.1) 
+263 

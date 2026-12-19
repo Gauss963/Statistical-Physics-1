@@ -1,0 +1,48 @@
+§145 
+Change in Symmetry 
+463 
+zero on one side of the transition point, and on the other side non-zefo η\η) 
+appear. We conclude, therefore, that on one side of the transition point the 
+crystal has the higher symmetry Co, which is retained at the transition point 
+itself, while on the other side of the transition point the symmetry is lower, 
+and so the group G is a sub-group of the group G0. 
+The change in sign of one of the Λ(η) causes the appearance of non-zero 
+η\η) belonging to the nth representation. Thus the crystal with symmetry G0 
+becomes one with density ρ = ρ0 +δρ, where 
+δρ=Σ^Λ)<#π) 
+(145·4) 
+is a linear combination of the base functions of any one of the irreducible 
+representations of the group Go (other than the unit representation). Accord­
+ingly we shall henceforward omit the index n which gives the number of 
+the representation, meaning always the one which corresponds to the tran­
+sition considered. 
+We shall use the notation 
+V2 = ^nt, 
+η, = ηγ„ 
+045.5) 
+(so that Σ-fi — 1) and write the expansion of Φ as 
+Φ = Φ0(Ρ, T)+rfA(P, T)+ifY.C.(P, 
+T)fp(y,) 
+WILBJ.P, T)/J«>(yf)+ ·"· ·, 
+045.6) 
+a 
+where/a
+(3),y][4), ... are invariants of the third, fourth, etc., orders formed 
+from the quantities y,; in the sums over a there are as many terms as there 
+are independent invariants of the appropriate order which can be formed 
+from the y,. In this expansion of the thermodynamic potential, the coefficient 
+A must vanish at the transition point. In order that the transition point itself 
+should be a stable state (i.e. in order that0 should have a minimum at that 
+point when fy = 0), the third-order terms must vanish and the fourth-order 
+terms must be positive-definite. As has been mentioned in § 143, a line of 
+phase transitions of the second kind (in the ΡΓ-plane) can exist only if the 
+third-order terms in the expansion of Φ vanish identically. This condition 
+may now be formulated as requiring that it should be impossible to con­
+struct from the η{ third-order invariants which are transformed according 
+to the corresponding irreducible representation of the group (7o.f 
+t In the language of the theory of representations, this signifies that the symmet­
+ric cube [Γ3] of the representation Γ in question must not contain the unit repre­
+sentation. For the (literally) irreducible representations of the space groups, there 
+cannot be more than one third-order invariant (the proof is given by M. S. Shur, 
+Soviet Physics JETP 24, 845, 1967). When two representations are combined as 
+one physically irreducible representation, two third-order invariants may occur. 

@@ -1,0 +1,54 @@
+§ 56 
+Fermi and Bose Gases of Elementary Particles 
+163 
+integrating over V (which simply involves replacing dV by the total volume 
+V of the gas) we find the distribution for the components of the particle 
+momentum; using spherical polar coordinates in momentum space and 
+integrating over angles, we find the distribution for the absolute magnitude 
+of the momentum: 
+dN^inW^±vy 
+<
+56·
+3> 
+where £ =■ p2/2m, or the energy distribution 
+dN< = W*¥ ϊ^τ±\-
+ 
+( 5 6 ·
+4 ) 
+These formulae take the place of the classical Maxwellian distribution. 
+Integrating (56.4) with respect to ,% we obtain the total number of particles 
+in the gas 
+N=*Vni ijw p 
+y^de 
+2ι«π2Λ3 
+In terms of a new variable of integration z = e/T, this equation can be written 
+ΛΓ _ g(mTy* 
+7 
+yzdz 
+V " l^nW 
+I e*-K'T±\ 
+" 
+K 
+} 
+This formula implicitly determines the chemical potential μ of the gas as a 
+function of its temperature T and density N/V. 
+With the same change from summation to integration in formulae (53.4), 
+(54.4), we find for the potential Ω the expression 
+β = T - ^ S S f V*log(1 ±^-'>/r)d*. 
+o 
+21«π2/τ 
+Integration by parts gives 
+n 
+2 gVm™ p 
+s**de 
+A = - - 
+m » ^ , j ^,-,ντ , i · 
+(56·6) 
+0 
+This expression is the same, apart from the factor — -|, as the total energy of 
+the gas, 
+E=\ 
+£dN^ 
+-T^W] 
+e^±\- 
+(56J) 

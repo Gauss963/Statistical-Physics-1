@@ -1,0 +1,43 @@
+138 
+Ideal Gases 
+Quantum Mechanics, § 82) 
+ενκ = ε0 + ϋω(ν + ±) + Λ*Κ(Κ+ l)/2/, 
+(47.1) 
+where ε0 is the electron energy, hu> the vibrational quantum, v the vibrational 
+quantum number, K the rotational quantum number (angular momentum of 
+the molecule), / = mr\ the moment of inertia of the molecule (m = 
+mimdimi+mu 
+is the reduced mass of the two atoms and r0 the equilibrium 
+value of the distance between the nuclei). 
+When the expression (47.1) is substituted in the partition function, the 
+latter is resolved into three independent factors: 
+Z=^o/r Z r o t Z v i b ? 
+(47.2) 
+where the "rotational" and "vibrational" sums are defined by 
+Zrot = f (2K+])e^tK^+^2T\ 
+(47.3) 
+Zvib = J e-w+WT, 
+(47.4) 
+the factor 2K + 1 in Zrot taking account of the degeneracy of the rotational 
+levels with respect to the orientations of the angular momentum K. Accord­
+ingly, the free energy is the sum of three parts: 
+[
+eV I mT \3/2l 
+WyL·*) 
++F'ot + i,vib + ^o, 
+(47.5) 
+where m = nti+ m2 is the mass of the molecule. The first term may be called 
+the translational part F^ (since it arises from the degrees of freedom of the 
+translational motion of the molecules), and 
+FTot = -NT\ogZroU 
+Fvib = -JVriogZvib 
+(47.6) 
+the rotational and vibrational parts. The translational part is always given 
+by a formula of the type (43.1) with a constant specific heat ctr = -§· and 
+chemical constant 
+C" = Ίlog Ί& · 
+( 4 7· 7 ) 
+The total specific heat of the gas is the sum of several terms: 
+cv — ctr ~l· Crot + £vib > 
+Cp = CtT + CTOt -f Cyib + 1, 
+(47.8) 

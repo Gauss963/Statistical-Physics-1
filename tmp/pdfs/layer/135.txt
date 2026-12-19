@@ -1,0 +1,48 @@
+116 
+Ideal Gases 
+the volume of a cylinder of unit base area and height v2: 
+dvT = ^ / ^ j 3 / 2 e x p [-m(t£+ t$ + vl)/2T]Xvzdvxdvydv2. 
+(39.1) 
+From this we easily find the total number v of impacts of gas molecules on 
+unit area of the vessel wall per unit time. To do so, we integrate (39.1) over 
+all velocities vz from 0 to oo and over vx and vy from — oo to oo ; integration 
+over v2 from — oo to 0 is not required, since when vz < 0 the molecule is 
+travelling away from the wall, and so does not collide with it. Hence 
+T 
+2nm ~" \/(2nmT) ' 
+* = ψ^γ= 
+= -πέ=π\ 
+(39-2) 
+here we have expressed the density of the gas in terms of its pressure by 
+means of Clapeyron's equation. 
+Formula (39.1) may be written in spherical polar coordinates in velocity 
+space, using instead of vx, vy, vz the absolute magnitude of the velocity 
+and the polar angles 0 and φ which define its direction. Taking the polar axis 
+along the z-axis, we have vz — v cos 0 and 
+N / m \ 3/2 
+dv? = — I γ - \ 
+β-™*'2Τν? sin 0 cos 0 άθ άφ άν. 
+(39.3) 
+Let us now consider collisions between gas molecules. To do this, we must 
+first find the velocity distribution of the molecules (the term velocity every­
+where referring to the velocity of the centre of mass) relative to one another. 
+We take any one gas molecule and consider the motion of all the other mole­
+cules relative to it, i.e. consider for each molecule not its absolute velocity v 
+(relative to the walls of the vessel) but its velocity if relative to some other 
+molecule. That is, instead of dealing with individual molecules, we always 
+consider the relative motion of a pair of molecules, ignoring the motion of 
+their common centre of mass. 
+We know from mechanics that the energy of the relative motion of two 
+particles of masses m\ andm2 is ~mV2, where m' = mxm^irni^-m^ is their 
+"reduced mass" and tf their relative velocity. The relative-velocity distribu­
+tion of the molecules of an ideal gas therefore has the same form as the 
+absolute-velocity distribution, except that m is replaced by the reduced mass 
+m'. Since all the molecules are alike, m' = \m9 and the number of molecules 
+per unit volume with a velocity relative to the selected molecule between v' 
+and v' + dif is 
+N π I m \ 3/2 
+d^ = v ? (w) 
+e~mv'mTv'*άν' · 
+(
+39·
+4) 

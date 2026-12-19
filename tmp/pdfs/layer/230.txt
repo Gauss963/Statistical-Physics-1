@@ -1,0 +1,41 @@
+§70 
+Number Density of Vibrations 
+211 
+If, however, the limiting frequencies of several branches coincide, the 
+functions co(k) for these branches cannot be expanded in powers of k, 
+since the point k = 0 is a singular one (a branch point) for them. We can 
+say only that, near k = 0, the difference ω—ω0 will be a homogeneous 
+function of the components of k, of either the first or the second order 
+(depending on the symmetry of the crystal). 
+Concerning the whole of the foregoing discussion, it must be emphasised 
+once more that this has related only to the harmonic approximation, in 
+which only those terms are taken into account, in the potential energy of the 
+vibrating particles, which are quadratic in the displacements of the atoms. 
+It is only in this approximation that the various monochromatic waves 
+(69.6) do not interact but are freely propagated through the lattice. When the 
+subsequent anharmonic terms are taken into account, various processes of 
+decay and scattering of these waves by one another appear. The interaction 
+may also lead to the formation of "bound states" of waves (phonons; see 
+below), as new branches of the spectrum that do not exist in the harmonic 
+approximation. 
+Moreover, it is assumed that the lattice is perfectly periodic, but it must 
+be borne in mind that the perfect periodicity is to some extent perturbed, 
+even without allowing for possible impurities and other lattice defects, if the 
+crystal contains randomly distributed atoms of different isotopes. This 
+perturbation, however, is comparatively small if the relative diflFerence of 
+atomic weights of the isotopes is small or if the abundance of one isotope 
+greatly exceeds those of the others. In such cases the above description 
+remains valid in a first approximation, and in subsequent approximations 
+there occur various processes of scattering of waves by inhomogeneities 
+in the latticed 
+§ 70. Number density of vibrations 
+The number of vibrations corresponding to a range dzk = dkx dky dkx of the 
+values of components of the wave vector is d?k/(2nf per unit volume of the 
+crystal. The frequency distribution function gipS) of the vibrations, which 
+gives the number #(ω) dco of vibrations whose frequencies lie in a given range 
+between ω and ω -f dco, is a characteristic of the vibration spectrum of a 
+particular lattice. This number is, of course, different for different branches 
+t The presence of lattice defects also brings about certain changes in its vibra­
+tion spectrum, with new frequencies that correspond to "local" vibrations near 
+the defects. For a study of these effects see I.M. Lifshitz and A.M. Kosevich, 
+Reports on Progress in Physics 29, 217, 1966. 

@@ -1,0 +1,50 @@
+§26 
+Rotating Bodies 
+75 
+Thus the energy E'(p, q) depends on the angular velocity Ω as a parameter, 
+and 
+dE'(p9q)ldQ=-M(p9q). 
+Averaging this equation over the statistical distribution and using formula 
+(11.3), we obtain 
+(Θ£7Θ#)5 = - Μ , 
+(26.2) 
+where E' = £'(/?, q\ M = M(p, q) are the mean (thermodynamic) energy 
+and angular momentum of the body. 
+From this relation we can write down the differential of the energy of a 
+rotating body of given volume: 
+dE'^TdS-Μ'άΩ. 
+(26.3) 
+Similarly, for the free energy F' = E'—TS (in the rotating coordinate sys­
+tem) we have 
+dF' = -S άΤ-Μ-άΩ. 
+(26.4) 
+Averaging equation (26.1) gives 
+E' = Ε-Μ-Ω. 
+(26.5) 
+Differentiating this equation and substituting (26.3), we obtain the differen­
+tial of the energy in the fixed coordinate system: 
+dE= TdS + 
+fi.dM. 
+(26.6) 
+Correspondingly, for the free energy F = E—TS 
+dF = - S d r + i 2 . d M . 
+(26.7) 
+Thus in these relations the independent variable is not the angular velocity 
+but the angular momentum, and 
+Ω = (dE/dM)s = (9F/8M)r- 
+(26.8) 
+As we know from mechanics, a uniform rotation is in a certain sense equiv­
+alent to the presence of two fields of force, centrifugal and Coriolis. The 
+centrifugal forces are proportional to the size of the body, as they involve the 
+distance from the axis of rotation; the Coriolis forces are independent of the 
+size of the body. For this reason the effect of the Coriolis forces on the ther­
+modynamic properties of a rotating macroscopic body is entirely negligible 
+in comparison with that of the centrifugal forces, and the former can usually 
+be neglected.* The condition of thermal equilibrium of a rotating body is 
+thereiore obtained by simply substituting for u(x, y9 z) in (25.2) the centrifugal 
+energy of the particles: 
+μ0(Ρ, T)-\mQ2r2 
+= constant, 
+(26.9) 
+t It may be shown that in classical statistics the Coriolis forces do not affect 
+the statistical properties of the body; see § 34. 

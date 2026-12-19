@@ -1,0 +1,37 @@
+§108 
+The Energy of a Gravitating Body 
+327 
+§ 108. The energy of a gravitating body 
+The gravitational potential energy Ev of a body is given by the integral 
+£«r=-i-Je*dK, 
+(108.1) 
+taken over the whole volume of the body. It will, however, be more conven­
+ient for us to start from a different expression for this quantity, which may 
+be found as follows. Let us imagine the body to be gradually "built up" 
+from material brought from infinity. Let M(f) be the mass of substance within 
+a sphere of radius r. Let us suppose that a mass M(r) with a certain value of r 
+has already been brought from infinity; then the work required to add a fur­
+ther mass dM(r) is equal to the potential energy of that mass (in the form of 
+a spherical shell of radius r and thickness dr) in the field of the mass M(r\ 
+i.e. —GM{r) dM(r)/r. The total gravitational energy of a sphere of radius R 
+is therefore 
+GrMV)M(r). 
+(108.2> 
+- J 
+Differentiation of the equilibrium condition (107.2) gives 
+dr 
+dr 
+the differentiation must be at constant temperature, and (3μ/9Ρ)Γ = v is the 
+volume per particle. The derivative —άφ/dr is the force of attraction on unit 
+mass at a distance r from the centre, and equals —GM(r)/r2. Using also the 
+density ρ = m'/v, we have 
+ρ dr 
+r2 
+Expressing GM(r)/r from this in terms of dP/dr and writing άΜ(r) = 
+q{r)4nr2 dr, we can put (108.2) in the form 
+£gr = -*J-£*. 
+and then integrate by parts (bearing in mind that at the boundary of the 
+body P(R) = 0 and that i*P - 0 as r - 0): 
+R 
+EgT = - \2π j Pr2 dr = - 3 j P dV. 
+(108.4) 

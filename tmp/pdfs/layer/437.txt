@@ -1,0 +1,43 @@
+418 
+The Symmetry of Crystals 
+where the k are constant wave vectors, the uka are functions invariant under 
+translations, and the suffix a = 1,2, . . . labels functions with the same k. 
+As a result of a parallel displacement r — r + a (where a is any vector of 
+the lattice), the functions (134.3) are multiplied by constants e^*". In other 
+words, the matrices of translations are diagonal in the representation given by 
+the functions (134.3). It is evident that two vectors k which differ by b 
+(where b is any vector of the reciprocal lattice) will give the same law of 
+transformation of the functions <£ke by translations: since a*b is an integer 
+times 2rr, eu'b = 1. Such vectors k will be said to be equivalent. If we imagine 
+the vectors k drawn from a vertex of a reciprocal lattice cell to various points, 
+the non-equivalent vectors will correspond to the points in one unit cell. 
+By the application of a rotational element of symmetry (P | r), the function 
+0ke is transformed into a linear combination of the functions $k,a with vari­
+ous values of a and a vector k' which is obtained from k by means of the 
+rotation or reflection in question, performed in the reciprocal lattice: 
+k' = Pk.1 The set of all (non-equivalent) vectors k which can be obtained 
+from one another by the application of all n rotational elements of the group 
+is called the star of the wave vector k. In the general case of arbitrary k the 
+star contains n vectors (rays). The functions <£kot which form the basis of an 
+irreducible representation must always include functions having all the 
+different rays of the star of k: since functions with non-equivalent k are 
+multiplied by different factors under translations, no choice of linear combi­
+nations of them can bring about a decrease in the number of functions which 
+are transformed into combinations of one another. 
+For certain values of k the number of rays in its star may be less than n> 
+since it may happen that some of the rotational elements of symmetry leave k 
+unchanged or transform it into an equivalent vector. For example, if the vec­
+tor k is along an axis of symmetry, it is unchanged by rotations about this 
+axis; a vector k from a vertex to the centre of the unit cell,i.e. k = \bi9 
+where b, is one of the basic vectors of the reciprocal lattice, is transformed 
+by inversion into the equivalent vector — k = — \b{ = k—b,. 
+The set of rotational elements of symmetry (regarded as all being simple 
+rotations or reflections P) which appear in a given space group and which do 
+not alter the vector k (or which transform it into an equivalent vector) is 
+called the proper symmetry group of the vector k, or simply the group of k; it 
+is one of the ordinary point symmetry groups. 
+Let us first consider the simple case of symmorphic space groups. The 
+base functions of an irreducible representation of such a group can be written 
+t In transforming the vector k in the reciprocal lattice all axes and planes of 
+symmetry must, of course, be treated as simple ones, i.e. only the direction 
+group is to be considered. 

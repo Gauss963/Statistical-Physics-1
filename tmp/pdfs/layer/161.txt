@@ -1,0 +1,68 @@
+142 
+Ideal Gases 
+statistical weight are called parahydrogen molecules. Thus for the H2 and D 2 
+molecules the statistical weights are 
+s 
+( _ * u ~ 
+Λ 
+_ 
+2 
+f ortho 
+gu = h 
+f 
+H2 (1 = T ) { 
+x 
+D 2 (1= IK 
+I para 
+ft 
+= j , 
+[ 
+ortho 
+gg = 3, 
+para 
+&, = -§. 
+The suffix g denotes that the molecule has an even total nuclear spin (0 for 
+H2, 0 or 2 for D2) and even rotational angular momenta K\ the sufiix u 
+signifies odd total nuclear spins (1 for H2 and D2) and odd values of K. 
+Whereas, in molecules with unlike nuclei, the nuclear degrees of degenera­
+cy of all the rotational levels are the same, and so the allowance for this degen­
+eracy simply gives an unimportant change in the chemical constant, here it 
+causes a change in the form of the partition function, which must now be 
+written 
+ZTOt = g8Zg+guZu, 
+(48.2) 
+where 
+Zg= 
+Y 
+(2K+ l)e-*'*(X+WiT9 
+*=°·2"· 
+(48.3) 
+Zu= 
+Y 
+(2K+ iy-*»wn>/OT 
+K=i\$,... 
+Similarly the free energy becomes 
+Frot = - # r i o g (ggZg+guZu), 
+(48.4) 
+and the remaining thermodynamic quantities are likewise changed. At high 
+temperatures, 
+Zg = Zu = y-Zrot = Tljn , 
+so that the previous classical expression is obtained for the free energy, as it 
+should be. 
+As T -*- 0 the sum Zg tends to unity and Zu tends exponentially to zero; 
+at low temperatures, therefore, the gas behaves as if monatomic (the specific 
+heat crot = 0) and the chemical constant simply contains a nuclear part 
+£nuc = loS 8g-
+The above formulae relate, of course, to a gas in complete thermal equi­
+librium. In such a gas the ratio of the numbers of molecules of parahydrogen 
+and orthohydrogen is a definite function of temperature, which from the 
+Boltzmann distribution is 
+*H, = Northo-Hx/Wpara-Ht = guZu/ggZg 
+= 
+3ZU/Zg, 
+1/*D, = iVortho-Dj/^para-D, = ggZglgyZu 
+= 
+2Zg/Zu. 
+t The normalisation of the nuclear statistical weights which we use (such that 
+gg+gu = 1) signifies that the entropy is measured from log (2/4-1)2, in accordance 
+with the condition stated at the end of § 46. 

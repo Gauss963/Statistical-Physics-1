@@ -1,0 +1,46 @@
+92 
+The Gibbs Distribution 
+This notation has the advantage that any complete set of wave functions may 
+be used in order to calculate the trace. 
+A similar formula in classical statistics is obtained from the normalisation 
+condition for the distribution (31.2). First of all, however, we must take ac­
+count of the following fact, which was unimportant so long as we were discuss­
+ing the distribution function as such and not relating the normalisation 
+coefficient to a particular quantitative property of the body, viz. its free 
+energy. If, for example, two identical atoms change places, then afterwards 
+the microstate of the body is represented by a different phase point, obtained 
+from the original one by replacing the coordinates and momenta of one atom 
+by those of the other. On the other hand, since the interchanged atoms are 
+identical, the two states of the body are physically identical. Thus a number of 
+points in phase space correspond to one physical microstate of the body. 
+In integrating the distribution (31.2), however, each state must of course be 
+taken only once.f In other words, we must integrate only over those regions 
+of phase space which correspond to physically different states of the body. 
+This will be denoted by a prime to the integral sign. 
+Thus we have the formula 
+F = - T log j" e-***)/r dT; 
+(31.5) 
+here and in all similar cases below, dT denotes the volume element in phase 
+space divided by {InKf: 
+dT= 
+dpdql(2nh)s. 
+(31.6) 
+Thus the partition function in the quantum formula (31.3) becomes an inte­
+gral over states. As already mentioned in § 29, the classical energy E(p, q) can 
+always be written as the sum of the kinetic energy K{p) and the potential 
+energy U(q). The kinetic energy is a quadratic function of the momenta, and 
+the integration with respect to the latter can be effected in a general form. 
+The problem of calculating the partition function therefore actually reduces 
+to that of integrating the function e~U{q),T with respect to the coordinates. 
+In the practical calculation of the partition function it is usually convenient 
+to extend the region of integration and include an appropriate correction 
+t This becomes particularly evident if we consider the classical partition function 
+(integral over states) as the limit of the quantum partition function. In the latter 
+the summation is over all the different quantum states, and there is no problem 
+(remembering that, because of the principle of symmetry of wave functions in 
+quantum mechanics, the quantum state is unaffected by interchanges of identical 
+particles). 
+From the purely classical viewpoint the need for this interpretation of the statis­
+tical integration arises because otherwise the statistical weight would no longer 
+be multiplicative, and so the entropy and the other thermodynamic quantities 
+would no longer be additive. 

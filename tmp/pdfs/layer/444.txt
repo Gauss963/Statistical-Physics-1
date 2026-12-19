@@ -1,0 +1,44 @@
+§135 
+Symmetry under Time Reversal 
+425 
+where x and λ are arbitrary numbers between 0 and \; the x- and >>-axes are 
+oblique, in a plane perpendicular to the axis of symmetry. The star includes 
+k and — k, since the vectors (—κ, — λ, —|-) and(—κ, — λ, γ) are equivalent 
+This star corresponds to two equivalent (with the same real characters) 
+two-dimensional irreducible representations of the group, given respectively 
+by the base functions 
+e±2n(ycx+ky)^nx 
+and their complex conjugates. A physically irreducible representation is 
+obtained by combining these two complex-conjugate representations. Its 
+four base functions fall into two pairs each corresponding to one of the two 
+wave vectors in the star: 
+#7d(xx+Xy)e±inz 
+a n ( J 
+€~2ηί(κχ+Xy)e±inz 
+# 
+If the irreducible representation is found together with its base functions, 
+there is no difficulty in seeing whether it is real or complex. Nevertheless, 
+in more complicated cases (and for the investigation of certain general 
+problems) it is useful to have a criterion for answering this question from the 
+characters of the small representation. Such a criterion can be obtained from 
+the following general theorem in the theory of group representations.1 
+For each of the irreducible representations of the group, the following 
+sum can have one of three values: 
+j g %(G2) = +1 (a), 0 (b), - 1 (c). 
+(135.3) 
+The summation is over all the elements in the group, and g is the order of 
+the group. Correspondingly the representation is (a) real, (b) complex with 
+non-equivalent complex-conjugate representations (they have complex-
+conjugate characters), (c) complex with equivalent complex-conjugate repre­
+sentations (they have equal real characters). 
+We shall outline the way in which this criterion can be converted for 
+application to space groups, but not give the details. According to the method 
+described in § 134 for the construction of irreducible representations of 
+space groups, their characters may be expressed as 
+%[(JP|* + ·)] = Σ Λ Κ * Ι *)]«Φ(**·*λ 
+035.4) 
+i 
+where %k[(P\ k)] are the characters of the rotational elements of the group in 
+the small representation, and the summation is over those rays ki, k2, ... of 
+t It is proved, for instance, in the books mentioned in the footnotes to§§ 132 
+and 134. 

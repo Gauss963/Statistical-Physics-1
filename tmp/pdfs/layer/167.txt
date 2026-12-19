@@ -1,0 +1,38 @@
+148 
+Ideal Gases 
+We may also give the "electronic" specific heat which must be added to the 
+other parts of the specific heat: 
+C l 
+W 
+(504) 
+In the Umits T — 0 and T -*» » , cd is of course zero, and it has a maximum 
+at some temperature T ~ Δ. 
+PROBLEM 
+Determine the correction to the free energy for oxygen due to the first excited 
+electronic state of the 0 2 molecule (see the last footnote). The temperature is large 
+compared with the vibrational quantum, but small compared with the distance A 
+between the ground state ΖΣ and the excited state XA. 
+SOLUTION. The partition function is 
+T TI 
+T ΤΓ 
+where the two terms on the right are the partition functions for the ground and 
+excited states, each of which is the product of electronic, vibrational and rotational 
+factors. The required correction to the free energy is therefore. 
+F*A 
+= -"""("SM-"-·^· 
+where ω, r0,co\ r'0 are the frequencies and equilibrium distances between the nuclei 
+in the ground and excited electronic states. 
+§ 51. Polyatomic gases 
+The free energy of a polyatomic gas, like that of a diatomic gas, can be 
+written as the sum of translational, rotational and vibrational parts. The 
+translational part, as before, is characterised by values of the specific heat 
+and chemical constant 
+c« = |, 
+ftr = I log (m/2*ft2). 
+(51.1) 
+Owing to the large moments of inertia of polyatomic molecules (and the 
+corresponding smallness of their rotational quanta) their rotation may always 
+be treated classically^ The polyatomic molecule has three rotational degrees 
+t Rotation quantisation effects would be observable only in methane CH4, where 
+they should occur at temperatures of about 50°K; see the Problem at the end of this 
+section, 

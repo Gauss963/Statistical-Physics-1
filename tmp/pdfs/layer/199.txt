@@ -1,0 +1,34 @@
+180 
+The Fermi and Bose Distributions 
+SOLUTION. The previous formulae (57.1) and (57.2) give the number of states 
+and the limiting momentum, and the total energy is 
+πΗΡ ^ 
+whence 
+E = 8 - ^ - {p^pHm^ 2) ^(pF+m*<?)-{mcf sinh"1 (pFl>nc)}. 
+The pressure P = — (dEldV)s=0 is 
+F = slfiP \PF(JPF-^2A 
+<</{A+n**)+(mcl· sinh"1 (pF/mc) 
+These formulae are conveniently put in parametric form, using as parameter the 
+quantity ξ — 4 sinh"1 (pF/mc). Then 
+Λ7 V = (mciny*-(l Ι3π2) sinh3 \ξ. 
+P = ^<*β2πΗΡ) (|sinhξ-f sinh |£+ξ), 
+£/ K = (/tA*/32aWP) (sinh { - | ) . 
+The chemical potential μ of the gas (including the rest energy of the particle) is 
+equal to the limiting energy eF = e(pF). It is related to the density by 
+7 = w($- / M vr 
+§ 62. Λ degenerate Bose gas 
+At low temperatures the properties of a Bose gas bear no resemblance to 
+those of a Fermi gas. This is evident from the fact that for a Bose gas the 
+state of lowest energy, occupied by the gas at T = 0, must be that with 
+E = 0 (all the particles being in the quantum state with ε = 0), whereas a 
+Fermi gas has a non-zero energy at absolute zero. 
+If the temperature of the gas is lowered at constant density N/V, the 
+chemical potential μ given by equation (56.5) (with the lower sign) will 
+increase, i.e. its absolute magnitude will decrease (since μ is negative). It 
+reaches the value μ = 0 at a temperature determined by the equation 
+oo 
+P \/zdz 
+"J ^ 7' 
+N 
+gfrgy.-v— 
+(621) 

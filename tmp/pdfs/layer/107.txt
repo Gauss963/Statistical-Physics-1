@@ -1,0 +1,46 @@
+88 
+The Gibbs 
+Distribution 
+or, determining A from the normalisation condition, 
+^ = ν&^€~^Τά"; 
+(3al) 
+the integration with respect to q may be taken from - « to + «>, since the 
+integral is rapidly convergent. 
+Let us now consider the solution of this problem in the quantum case. Let 
+ipjiq) be the wave functions of the stationary states of the oscillator, corre­
+sponding to the energy levels 
+εη = Ηω(η + \). 
+If the oscillator is in the nth state, the quantum probability distribution 
+for its coordinate is given by y% (in the present case the functions ψΗ are real, 
+and so we write simply y% instead of the squared modulus |ψ„\2). The re­
+quired statistical probability distribution is obtained by multiplying y% by the 
+probability wn of finding the oscillator in the wth state, and then summing over 
+all possible states. 
+According to the Gibbs distribution, 
+w„ — 
+ae-e^T
+9 
+where a is a constant. Thus we have the formula 
+dwg=adqY 
+e-^Txpl 
+(30.2) 
+which is, of course, entirely in agreement with the general formula (5.8). 
+To calculate the sum, we can proceed as follows. With the notation dwQ = 
+qq dq, we form the derivative 
+dq 
+ntT0
+ 
+r 
+dq 
+Using the momentum operator p = itt d/dq and the fact that the oscillator 
+momentum has non-zero matrix elements (see Quantum Mechanics, § 23) 
+only for transitions with n -* n± 1, we can write 
+dy„ 
+i m 
+- 
+-τ(Ρη-1,ηψη-1+Ρη+1,ηψ»+ΐ) 
+h 
+ω 
+~h 
+CO 
+= x(?«--l,«V/i-l-?n+l,/iY>#i+j). 

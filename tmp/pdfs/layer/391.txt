@@ -1,0 +1,51 @@
+372 
+Fluctuations 
+formal derivations below, whose purpose is to calculate the mean squares, 
+which are certainly finite.* 
+Substituting (122.2) in the definition (118.1) of the correlation function, 
+we obtain 
+= J J < ^ y - ( — > ^ 1 . 
+(122.3) 
+—oo 
+— oo 
+If this integral is to be a function of the difference t—t' only, the integrand 
+must contain a delta function of ω +ω', i.e. we must have 
+(x„xj) = 2π(χ\ δ(ω +ω'). 
+(122.4) 
+This relation is to be regarded as the definition of the quantity symbolically 
+denoted by (x\. 
+Although the quantities χω are complex, (x\ 
+is clearly 
+real. The expression (122.4) is zero except when co' = — ω, and is symmetrical 
+with respect to interchange of ω ande/; hence (χ2)ω = (χ2)_ω; and a change 
+in the sign of ω is equivalent to taking the complex conjugate. 
+Substituting (122.4) in (122.3) and eliminating the delta function by inte­
+grating with respect to ω, we find 
+oo 
+Φ(0= f ^ e -
+1 0 " ^ · 
+<
+122·
+5) 
+oo 
+In particular, φ(0) is the mean square of the fluctuating quantity: 
+oo 
+oo 
+<*
+2>= j
+( ^ s = j
+2 ( x 2 ) ^ · 
+(12Z6) 
+—oo 
+0 
+We see that the spectral density of the mean square fluctuation is just the 
+quantity (x2)^, or 2(x\ if the integral is taken only over positive frequen­
+cies. The same quantity is also, by (122.5), the Fourier component of the 
+correlation function. Conversely 
+(χ2)ω= J 0(/)e** d/. 
+(122.7) 
+— oo 
+In the formulae given above, x(t) has been regarded as a classical quantity. 
+For a quantum variable, the expansions (122.1) and (122.2) must relate to 
+t We follow S. M. Rytov in the treatment of the spectral resolution of fluctua­
+tions. 

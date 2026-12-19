@@ -1,0 +1,48 @@
+§ 20 
+Maximum Work Done by a Body in an External Medium 
+61 
+If the body is in an equilibrium state at every instant during the process 
+(but not, of course, in equilibrium with the medium), then for an infinitesi­
+mal change in its state formula (20.2) may be written differently. Substitut­
+ing άΕ = TdS-PdV 
+in dRmin = dE-T0 dS+P0 dV9 we find 
+dRmin = (Γ-7Ό) dS-(P-P0) 
+dV. 
+(20.4) 
+Two important particular cases may be noted. If the volume and tempera­
+ture of the body remain constant, the latter being equal to the temperature 
+of the medium, (20.2) gives RBUn = A(E~TS)> or 
+Rmin = AFy 
+(20.5) 
+i.e. the minimum work is equal to the change in the free energy of the body. 
+Secondly, if the temperature and pressure of the body are constant and equal 
+to To and P0, we have 
+Rmin = ΑΦ, 
+(20.6) 
+i.e. the work done by the external source is equal to the change in the ther-
+modynamic potential of the body. 
+It should be emphasised that in both these particular cases the body con­
+cerned must be one not in equilibrium, so that its state is not defined by T and 
+V (or P) alone; otherwise, the constancy of these quantities would mean that 
+no process could occur at all. We must consider, for example, a chemical 
+reaction in a mixture of reacting substances, a process of dissolution, or the 
+like. 
+Let us now assume that a body in an external medium is left to itself and 
+no work is done on it. Spontaneous irreversible processes will occur in the 
+body and bring it into equilibrium. In the inequality (20.1) we must now put 
+R = 0, and so 
+A(E-ToS + PoV) *s 0. 
+(20.7) 
+This means that the processes occurring in the body will cause the quantity 
+E—ToS+PoV to decrease, and it will reach a minimum at equilibrium. 
+In particular, for spontaneous processes at constant temperature T = T0 
+and constant pressure P = P0, the thermodynamic potential Φ of the body 
+decreases, and for processes at constant temperature T = T0 and constant 
+volume of the body its free energy F decreases. These results have already 
+been derived by a different approach in § 15. It may be noted that the deri­
+vation given here does not essentially assume that the temperature and vol­
+ume (or pressure) of the body remain constant throughout the process: we 
+may say that the thermodynamic potential (or free energy) of a body de­
+creases as a result of any process for which the initial and final temperature 
+and pressure (or volume) are the same (and equal to the temperature and 
+pressure of the medium), even if they vary during the process. 

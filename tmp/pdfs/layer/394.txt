@@ -1,0 +1,47 @@
+§122 
+Spectral Resolution of Fluctuations 
+375 
+this is easily seen by writing the integral from - « to » asa sum of two 
+integrals from — «> to 0 and from 0 to <», replacing /by — / in the first, and 
+using the symmetry property (119.2). Thus we have finally 
+(*/**)* = (C-toft-}k + (C + 
+toft-i,. 
+(122.17) 
+By the symmetry properties of the matrices Cik and /?/Λ, the quantities (122.17) 
+necessarily have the properties (122.13) and (122.14).1 
+The results obtained above can be put in a different form by using in the 
+relaxation equations "random forces" in the same way as was done at the 
+end of § 118 for a single fluctuating quantity. The correlation properties 
+of these forces take an especially simple form if they are brought into the 
+equations written in terms of thermodynamically conjugate quantities, as 
+in (120.5) or (120.13). For example, with random forces Yi9 the equations 
+(120.13) become 
+*t = -tikXk + Yil 
+(122.18) 
+the quantities Yt may be neglected when the xt exceed their mean fluctuations. 
+As in the derivation of (122.10), a simple calculation gives for the spectral 
+resolution of the correlation functions of the random forces 
+<ΧιΥ& = ζ*+ζΜ. 
+022.19) 
+As in (122.10), these are independent of the frequency. 
+If random forces yt are used in equation (120.5), 
+*ι = - ) Ί * * * + Λ , 
+(122.20) 
+their correlation function is given by the analogous formula 
+{yffkU = Yik + 7ki · 
+(122.21) 
+This is obvious without further calculations if we again use the reciprocity 
+of the relation between the xt and the Xt (see the second footnote to § 111). 
+The advantage of formulae (122.19) and (122.21) is that they involve the 
+elements of the matrices Cik and yik themselves, and not of their inverses.* 
+t The matrix of the quantities^ is always symmetrical. But, if certain xf and xk 
+behave differently under time reversal, the corresponding fiik = 0. This follows 
+because fiik is the coefficient of the product xtxk in the quadratic form (111.1) 
+which determines the change of entropy in a deviation from equilibrium. Since the 
+entropy is invariant under time reversal, while the product xtxk changes sign, 
+the entropy cannot contain any such term, and we must have βί1ς = 0. 
+t Since the expressions (122.19) and (122.21) are independent of the frequency» 
+it follows (as with (122.10) for a single fluctuating quantity) that the correlation 
+functions (1^(01*(0)) and (y^t)yk(0)) themselves contain a delta function of time: 
+(yi(t) yk(0)) = (yik+yki) o(t). 
+(122.21a) 

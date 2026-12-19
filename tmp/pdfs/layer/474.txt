@@ -1,0 +1,48 @@
+§143 
+The Discontinuity of Specific Heat 
+455 
+bility at a phase transition point of the second kind (W. H. Keesom and 
+P.Ehrenfest, 1933). 
+Differentiating along the curve of transition points the equations AS — 0 
+and AP = 0 (the pressure is, of course, unchanged in the transition), but with 
+temperature and volume as independent variables, we find 
+A(dPldT)y+(dV/dT)A(dP/dV)T 
+= 0, 
+(143.11) 
+ACJT+(dV/dT) 
+A(dP/dT)y = 0. 
+(143.12) 
+It may be noted that 
+ACP = T(dP/dT)2A(-dV/dP)T, 
+(143.13) 
+ACO = -T(dV/dT)2A(~dV/dP)^, 
+(143.14) 
+so that the discontinuities of the specific heat and the compressibility have 
+the same sign. From the previous statement about the discontinuity of the 
+specific heat, it follows that the compressibility decreases discontinuously 
+on going from the unsymmetrical to the symmetrical phase. 
+To conclude this section, let us return to the first part and consider the 
+meaning of the function Φ(Ρ, T> η). 
+The formal introduction of this function for any values of η does not, 
+in general, require the possible existence of actual macroscopic states (par­
+tial equilibria) corresponding to such values. We must emphasise, however, 
+that such states do in fact exist near a phase transition point of the second 
+kind: as the transition point is approached, the minimum of Φ as a function 
+of η becomes steadily flatter. This means that the "restoring force" that 
+tends to bring the body to the state having the equilibrium value of η be­
+comes steadily weaker, so that the relaxation time for the establishment of 
+equilibrium with respect to the order parameter increases without limit (and 
+certainly becomes much longer than the time for equalisation of pressure 
+throughout the body). 
+PROBLEM 
+Find the relation between the discontinuities of specific heat and heat of solution 
+in a transition of the second kind in a solution (I. M. Lifshitz, 1950). 
+SOLUTION. The heat of solution per molecule of solute is given by q = 
+dW/dn—WQ, where W is the heat function of the solution and w'0 the heat func­
+tion per particle of the pure solute. Since w'0 is not affected by the phase transition 
+in solution, we have for the discontinuity of q 
+Aq = A&fVldn) =^i- 
+(0~TW) 
+= -TA(dWldn 9Γ), 
+where we have used the fact that the chemical potential μ' = ΒΦ/dn is continuous 
+at the transition. On the other hand, differentiation of the equation A(d0/dT) = 0 

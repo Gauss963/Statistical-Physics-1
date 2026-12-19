@@ -1,0 +1,41 @@
+14 
+Fundamental Principles of Statistical Physics 
+The existence of partial equilibria leads to the concept of macroscopic 
+states of a system. Whereas a mechanical microscopic description of the system 
+specifies the coordinates and momenta of every particle in the system, a 
+macroscopic description is one which specifies the mean values of the physi­
+cal quantities determining a particular partial equilibrium, for instance the 
+mean values of quantities describing separate sufficiently small but macroscop­
+ic parts of the system, each of which may be regarded as being in a separate 
+equilibrium. 
+§ 5. The statistical matrix 
+Turning now to the distinctive features of quantum statistics, we may note 
+first of all that the purely mechanical approach to the problem of determin­
+ing the behaviour of a macroscopic body in quantum mechanics is of course 
+just as hopeless as in classical mechanics. Such an approach would require 
+the solution of Schrodinger's equation for a system consisting of all the par­
+ticles in the body, a problem still more hopeless, one might even say, than the 
+integration of the classical equations of motion. But even if it were possible 
+in some particular case to find a general solution of Schrodinger's equation, 
+it would be utterly impossible to select and write down the particular solution 
+satisfying the precise conditions of the problem and specified by particular 
+values of an enormous number of different quantum numbers. Moreover, we 
+shall see below that for a macroscopic body the concept of stationary states 
+itself becomes to some extent arbitrary, a fact of fundamental significance. 
+Let us first elucidate some purely quantum-mechanical features of macro­
+scopic bodies as compared with systems consisting of a relatively small 
+number of particles. 
+These features amount to an extremely high density of levels in the energy 
+eigenvalue spectrum of a macroscopic body. The reason for this is easily seen 
+if we note that, because of the very large number of particles in the body, a 
+given quantity of energy can, roughly speaking, be "distributed" in innumer­
+able ways among the various particles. The relation between this fact and the 
+high density of levels becomes particularly clear if we take as an example a 
+macroscopic body consisting of a "gas" of N particles which do not interact 
+at all, enclosed in some volume. The energy levels of such a system are just 
+the sums of the energies of the individual particles, and the energy of each 
+particle can range over an infinite series of discrete values.1" It is clear that, on 
+choosing in all possible ways the values of the N terms in this sum, we shall 
+t The separations between successive energy levels of a single particle are inverse­
+ly proportional to the square of the linear dimensions L of the volume enclosing 
+it ( ~ /f*/mL2, where m is the mass of the particle and h the quantum constant). 

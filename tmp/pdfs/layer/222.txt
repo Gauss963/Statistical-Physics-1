@@ -1,0 +1,42 @@
+§ 68 
+Highly Anisotropic Crystals 
+Taking the ratio of the two expressions for a and C, we obtain 
+a _ 
+1 
+άΘ 
+C " θν0(Ρ) 
+UP # 
+Thus, within the limits of validity of the law of corresponding states, the 
+ratio of the thermal expansion coefficient to the specific heat of a solid is 
+independent of temperature (Gruneiseris law). 
+It has already been mentioned that in solids the difference between the 
+specific heats Cp and C„ is very slight. At low temperatures this is a general 
+consequence of Nernst's theorem, which applies to all bodies. At high 
+temperatures we have, using the thermodynamic relation (16.9), 
+c -c - τ **ν* 
+where a = <z(P) is the thermal expansion coefficient (67.6). We see that the 
+difference Cp—Cv is proportional to T; essentially this means that its expan­
+sion in powers of Τ/ε0 begins with a first-order term, whereas that of the 
+specific heat itself begins with a zero-order (constant) term. Hence it follows 
+that in solids Cp—Cv <sc C at high temperatures also. 
+§ 68. Highly anisotropic crystals 
+it has been noted at the end of § 66 that Debye's formula is inapplicable in 
+practice to crystals of complex structure. These include, in particular, highly 
+anisotropic crystal structures of the "layer" and "chain" types. The former 
+may be described as consisting of parallel layers of atoms, the interaction 
+energy of the atoms within each layer being large in comparison with the 
+coupling energy of adjacent layers. Similarly, the chain structures consist 
+of parallel chains of atoms that are relatively weakly coupled together. The 
+acoustic vibration spectrum of such crystals has not one but several Debye 
+temperatures with different orders of magnitude. The Γ3 law for the specific 
+heat then applies only at temperatures that are low compared with the lowest 
+Debye temperature; in the intermediate regions, different limiting laws 
+occur (I. M. Lifshitz, 1952). 
+Let us first consider layer structures. Such a lattice is most rigid with re­
+gard to vibrations of atoms in the plane of the layers, which we take as the 
+xy-plane; the rigidities for vibrations of one layer as a whole relative to the 
+others are relatively very small. These properties bring about a dependence 
+of the frequency on the wave vector (the dispersion relation) in three branches 
+of the acoustic wave spectrum, as shown by the following formulae (which 
+203 
+(67.8) 

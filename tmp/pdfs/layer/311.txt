@@ -1,0 +1,54 @@
+292 
+Solutions 
+phases. The regions above and below the lines are the regions of the two 
+different phases. 
+At the beginning of this section it has already been mentioned that a 
+system with two components may consist of three phases in contact. Near a 
+triple point the equilibrium curves appear as shown in Fig. 23. All three 
+phases have equal pressure and temperature in equilibrium. The points 
+A, B, C which determine their concentrations therefore lie on a straight 
+line parallel to the axis of abscissae. The point Λ, which gives the concen­
+tration of the first phase at the triple point, is the point of intersection of the 
+equilibrium curves 12 and 13 between the first and second, and first and 
+third, phases. Similarly, the points B and C are the intersections of the equi­
+librium curves 12 and 23 between the first and second, and second and third, 
+P.T 
+P.T 
+12 
+12 
+23 
+23 
+\ 
+\ π / 
+7cm 
+τ Δ \ 
+V 
+7cm 
+1 
+/ 
+B 
+7cm 
+13 
+13 
+13 
+FIG. 22 
+FIG. 23 
+phases (/?), and of the equilibrium curves 23 and 13 between the second and 
+third, and first and third, phases (C). The points A, B, C are of course, the 
+points of intersection of the plane P = constant or T = constant with three 
+lines on the equilibrium surface; we shall call the line corresponding to the 
+point B a line of triple points or a three-phase line. The regions I, II, HI rep­
+resent states of the separate phases, first, second and third. The region 
+between the two curves 13 below the line ABC is the region of separation into 
+the first and third phases, and those between the two curves 12 and the two 
+curves 23 (above the line ABC) are respectively the regions of separation into 
+the first and second, and second and third, phases. Region II must obviously 
+lie entirely above ABC (or entirely below ABC). At the points A, B and C the 
+curves 12, 13 and 23 intersect, in general, at certain angles, and do not join 
+smoothly. The directions of the curves 12, 13, 23 need not necessarily be as 
+shown in Fig. 23, of course. The only essential feature is that the curves 12 
+and 23 and the curves 13 must lie on opposite sides of the straight line ABC. 
+If any of these singular lines on the equilibrium surface is projected on the 
+/T-plane, the projection divides this plane into two parts. For a critical line, 
+the points projected on one part are those corresponding to the two different 
+phases and those corresponding to separation into these phases. The other 

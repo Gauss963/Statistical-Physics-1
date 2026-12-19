@@ -1,0 +1,35 @@
+10 
+Fundamental Principles of Statistical Physics 
+This movement of phase points may be formally regarded as a steady flow 
+of a "gas" in phase space of 2s dimensions, and the familiar equation of 
+continuity may be applied, which expresses the constancy of the total number 
+of "particles" (in this case, phase points) in the gas. The ordinary equation 
+of continuity is 
+8g/3/+div(gv)= 0, 
+where ρ is the density and v the velocity of the gas. For steady flow, we have 
+div (ρν) = 0. 
+For a space of 2s dimensions, this will become 
+/ « I OXi 
+In the present case the "coordinates" xt are the coordinates q and momema 
+/?, and the "velocities" vt = xl are the time derivatives q and/? given by the 
+equations of motion. Thus we have 
+,S[4
+(»
+)+I;H = 0-
+Expanding the derivatives gives 
+With the equations of motion in Hamilton's form: 
+ή= 
+dH/dpi, 
+pi = 
+-dH/dqi> 
+where H = H(p, q) is the Hamiltonian for the subsystem considered, we see 
+that 
+Sqt/dqi = d2H/dqidpt = 
+-dpi/dp^ 
+The second term in (3.1) is therefore identically zero. The first term is just 
+the total time derivative of the distribution function. Thus 
+We therefore reach the important conclusion that the distribution function 
+is constant along the phase trajectories of the subsystem. This is Liouville's 
+theorem. Since quasi-closed subsystems are under dicussion, the result is 
+valid only for not too long intervals of time, during which the subsystem 
+behaves as if closed, to a sufficient approximation. 

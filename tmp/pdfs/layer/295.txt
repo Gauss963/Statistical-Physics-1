@@ -1,0 +1,35 @@
+276 
+Solutions 
+Substituting δΦ from (91.2), we find 
+«K = - 7 - 0 1 1 ^ log Co. 
+(91.8) 
+In conclusion, it may be noted that formula (91.6) is in accordance with 
+Le Chatelier's principle. Let us suppose, for example, that QP is negative, 
+i.e. that heat is evolved on dissolution, and let us consider a saturated solu­
+tion. If this is cooled, then by Le Chatelier's principle the solubility must 
+increase so that more dissolution occurs. Heat is then evolved, i.e. the system 
+as it were counteracts the cooling which disturbs its equilibrium. The same 
+follows from (91.6), since in this case dc0/dT is negative. Similar arguments 
+show that formula (91.8) is also in accordance with Le Chatelier's principle. 
+PROBLEMS 
+PROBLEM 1. Find the maximum work that can be done in the formation of a 
+saturated solution. 
+SOLUTION. Before dissolution, the thermodynamic potential of the pure solvent 
+was Νμ0, and that of the pure solute ημ'0. The potential of the whole system was 
+Φχ = Νμ0+ημ'0. After dissolution, the thermodynamic potential Φ2 = Νμ0+ 
+nT log (n/eN)+nip. The maximum work is 
+= - Λ Γ log (η/βΝ)+η(μί-ψ) 
+= nT log (ec0lc); 
+this may also be derived by integration of (91.2). If a saturated solution is formed, 
+i.e. c = c0 and n = Nc= Nc0, then 
+*max= nT=Nc0T. 
+PROBLEM 2. Find the minimum work which must be done to raise the concentra­
+tion of a solution from cx to c2 by removing some of the solvent. 
+SOLUTION. Before the removal, the thermodynamic potential of the solution was 
+Φλ = Νμο+Ν^Τlog (cJel+Ncfl) (the number of solute molecules was Ncl9 
+where N was the original number of solvent molecules). In order to raise the con­
+centration of the solution to c2, we must remove from it N(l—c1lc2) solvent 
+molecules. The sum of the thermodynamic potentials of the remaining solution 
+and the solvent removed givesΦ2 = Νμ^+Ν^Ί'log (c2/*)+7Vqy. The minimum 
+work is 
+*min = # 2 - * l = NCXT log ( c ^ ) . 

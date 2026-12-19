@@ -1,0 +1,47 @@
+490 
+Phase Transitions of (he Second Kind and Critical Phenomena 
+The requirement of scale invariance enables us to derive in a uniform 
+way all the relations between the critical indices. To do so, we shall first give 
+a more formal statement of this requirement. 
+Let the scale of all spatial distances change by the same factor: r — r/w, 
+where u is some constant. Then the scale invariance consists in the assertion 
+that the scales of measurement of /, A and η may be changed in such a way 
+that all the relations in the theory remain unaltered. In other words, we can 
+choose the exponents Δν Ah, Δη (called the scaling dimensions) in the trans­
+formations 
+/ — tuA*y h — hu\ 
+η — r\uAn when 
+r — r/u 
+(149.3) 
+in such a way that the factor u does not appear in any of the relations. 
+The change in the spatial scale must, in particular, bring about a similar 
+change in the correlation radius of the fluctuations (rc -* rju)\ this ensures 
+that the asymptotic form of the correlation function ~ exp(—rfrc) is in­
+variant. According to the definitions (148.6) and (148.11), with h = 0 the 
+correlation radius rc = constantXi"~*, and with / = 0, rc = constantXA""*4. 
+Applying the transformation (149.3) and the condition that the coefficients 
+in these expressions should remain unchanged, we obtain 
+At = 1/v, 
+Ah = ϊ/μ. 
+(149.4) 
+Let us next consider the change in the thermodynamic potential due to an 
+infinitesimal change in the field A. According to (144.2), 
+d0 = -KT?dA 
+(with / = constant and, as always, P = constant). In the scale transfor­
+mation, the volume V — F/i/; with the condition that άΦ is unchanged, 
+i.e. that 
+Kw^-r/w^-dA^* = Kr^dA, 
+we find 
+Δη = ά-ΔΗ = ά-\Ιμ. 
+(149.5) 
+Thus the dimensions Δη ΔΗ a n d ^ are expressed in terms of the two critical 
+indices μ and v. The requirement of scale invariance of the other relations 
+leads to the expression of the other critical indices in terms of these two. 
+Let us specify the condition for invariance of the "equation of state" 
+of the system, i.e. the expression of the order parameter in terms of the 
+temperature and the field, η = r/(/, A). This means that we must have 
+r?(/wJ<, AwJ*) = uAw\{t, A). 
+The solution of this functional equation has the form 
+r?(/, A) = A V*/(//*4>4») 
+= A^-y(//A^. 
+(149.6) 

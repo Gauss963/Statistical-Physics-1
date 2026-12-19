@@ -1,0 +1,42 @@
+§ 162 
+Nucleation in Phase Transitions 
+533 
+«23 
+/k 
+« 
+O—K 
+3 
+ai2 
+>Jei 
+«13 
+FIG. 78 
+by the vanishing of the resultant of the three surface-tension forces, i.e. of 
+their vector sum: 
+αΐ2 + αι3 + α23 = 0. 
+(161.3) 
+Here it is evident that none of the quantities oci2, an, ot2s can be greater than 
+the sum or less than the difference of the other two. 
+§ 162. Nucleation in phase transitions 
+If a substance is in a metastable state, it will sooner or later enter another 
+state which is stable. For example, supercooled vapour in time condenses to 
+a liquid; a superheated liquid is converted into vapour. This change occurs 
+in the following manner. Owing to fluctuations, small quantities of a new 
+phase are formed in an originally homogeneous phase; for example, droplets 
+of liquid form in a vapour. If the vapour is the stable phase, these droplets are 
+always unstable and eventually disappear. If the vapour is supercooled, how­
+ever, then when the droplets formed in it are sufficiently large they are stable 
+and in time begin to grow and form a kind of centre of condensation for the 
+vapour. The droplets must be sufficiently large in order to compensate the 
+unfavourable energy change when a liquid-vapour interface is formed.1" 
+Thus there is a certain minimum or critical size necessary for a nucleus, 
+as it is called, of a new phase formed in a metastable phase, in order for it to 
+become a centre for formation of the new phase. Since one phase or the 
+other is stable for sizes less than and greater than the critical, the "critical 
+nucleus" is in unstable equilibrium with the metastable phase. In what 
+follows we shall discuss the probability that such nuclei occur. % The onset 
+t It should be borne in mind that this mechanism of formation of a new phase 
+can actually occur only in a sufficiently pure substance. In practice, the centres 
+of formation of the new phase are usually various kinds of "impurity" (dust 
+particles, ions, etc.). 
+t The calculation of the probability that nuclei of any size occur is given in 
+Problem 2, and illustrates the relationships described. 

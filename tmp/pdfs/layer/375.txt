@@ -1,0 +1,55 @@
+356 
+Fluctuations 
+Ί)/Λ 
+(117.4) 
+mean value is thus found to be 
+(ΔηιΑη2)= ^ 
+Σ' (lT«^K^(p-»')'('«-^ 
+We now change in the usual way from summation over p and p' to inte­
+gration over V a*pV d*p'l(2nhf\ the restriction p 5* p' then becomes unim­
+portant. The integral separates into two parts, of which the first is 
+ϊ]"^ 
+(2πΛ)· 
+The integration over ά3ρ'Ι{2πΚ)3 gives the delta function b\t2—ri), which 
+enables us to put Γ2—ri = 0 in the remaining integrand; this leaves 
+' _ 
+d3p 
+«(ri-rOZf Hpa (2nhf 
+= ΛΟ(Γ2-Γι). 
+This is just the first term in (116.3). The correlation function (the second 
+term in (116.3)) is therefore 
+Kr)- Ti ?|p^£^ 
+(117.5) 
+In a gas in equilibrium, the distribution of particles among quantum states 
+is given by the Fermi or Bose distribution formula: 
+J& = rTp= [e*'-«VT± l ] - 1 . 
+(117.6) 
+These numbers are independent of σ; the summation over σ in (117.5) there­
+fore gives simply a factor g — 2^ + 1 (where s is the spin of the particle). 
+Thus we have finally the following formula for the correlation function:1 
+(117.7) 
+g I f 
+^ρ·Γ/Λ 
+d3/7 
+v(r) = T — 
+— 
+or, after integration over the directions of p, 
+v(r) = τ 
+g 
+WnrW 
+f sin(p 
+J ^ 
+(pr/%dp 
+0/r ± 1 
+(117.8) 
+We may also state a formula for the mean squares of the Fourier compo­
+nents of the density fluctuations, which is easily obtained by substituting 
+v(r) from (117.7) in the general formula (116.13) and integrating over the 
+coordinates :t 
+<l^|2> μ (l=f Hp+Ak)-; d*p 
+{2nhf 
+(117.9) 
+t For a Bose gas, this formula applies only to temperatures above the Bose-
+Einstein condensation point (see Problem 4). 
+t The Fourier components Ank of the gas density fluctuations should not be 
+confused with the particle quantum state occupation numbers n^. 

@@ -1,0 +1,42 @@
+§ 49 
+Diatomic Gases. Vibrations of Atoms 
+143 
+As the temperature varies from Oto » , the ratio JCHI, varies from 0 to 3, 
+and χΌ% from 0 to \ (at T = 0 all the molecules are, of course, in the state 
+with the lowest value of K, namely K = 0, corresponding to pure para-Ha 
+and ortho-D2). 
+It must be borne in mind, however, that the probability of a change in the 
+total nuclear spin in a collision between molecules is very small. The mole­
+cules of orthohydrogen and parahydrogen consequently behave practically as 
+different modifications of hydrogen and are not* converted into each other. 
+In practice, therefore, we are concerned not with a gas in equilibrium but with 
+a non-equilibrium mixture of the ortho and para modifications, the relative 
+amounts of which have given constant values.* The free energy of such a 
+mixture is equal to the sum of the free energies of the two components. 
+In particular, for x = » (pure ortho-H2 or para-D2) we have 
+Frot = 
+-NT\og(guZu). 
+At low temperatures (h2/2IT ^> 1) only the first term in the sum need be 
+retained in ZM, so that Zu = 3e~*t/IT, and the free energy is 
+Ftol = 
+N&/I-NTlog{3gu). 
+This means that the gas will behave as if monatomic (crot = 0), the chemical 
+constant including an additional term log (3gu), and the energy a constant 
+term Nh2/I, corresponding to the rotational energy of all the molecules, with 
+K= 1. 
+§ 49. Diatomic gases. Vibrations of atoms 
+The vibrational part of the thermodynamic quantities for a gas becomes 
+important at considerably higher temperatures than the rotational part, 
+because the intervals in the vibrational structure of the terms are large com­
+pared with those in the rotational structured 
+We shall suppose, however, that the temperature is not large enough to 
+excite the very high vibrational levels. Then the vibrations are small, and 
+therefore harmonic, and the energy levels are given by the usual expression 
+Ηω[ν +-§-) as in (47.4). 
+The calculation of the vibrational partition function Zvib (47.4) is ele­
+mentary. Owing to the very rapid convergence of the series, the summation 
+t In the absence of suitable catalysts. 
++ For an ordinary gas which has been at room temperature for a considerable 
+time the ratios are xut = 3, XD, = -§·· 
+• As examples, the values of ήω/k for some diatomic gases are H2 6100°, Na 
+3340°, 0 2 2230°, NO 2690°, HC14140°. 

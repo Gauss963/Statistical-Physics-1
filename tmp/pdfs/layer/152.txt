@@ -1,0 +1,46 @@
+§45 
+Monatomic Ideal Gases 
+133 
+Turning now to the consideration of monatomic gases, we must first of all 
+make the following important comment. As the gas temperature increases, so 
+does the number of atoms in excited states, including the states of the 
+continuous spectrum, which correspond to ionisation of the atom. When the 
+temperature is not too high, the relative number of ionised atoms in the gas 
+is negligible, but the gas is almost completely ionised at temperatures T of 
+the order of the ionisation energy /ion, and not only for T » /ion (see § 104). 
+Thus a non-ionised gas can reasonably be considered only at temperatures 
+such that T « /ion.t 
+The atomic terms (neglecting their fine structure) are so situated that the 
+separation between the ground state and the first excited level is comparable 
+with the ionisation energy. At temperatures T «c /ion, the gas will therefore 
+be practically free not only of ionised atoms but also of excited atoms, and so 
+all the atoms may be regarded as being in the ground state. 
+Let us first consider the simplest case, that of atoms which in their ground 
+state have neither orbital angular momentum nor spin (L = S = 0), such as 
+the atoms of the inert gases. The ground state is not degenerate, and the 
+partition function reduces to a single term, Z = e"^T. 
+For monatomic 
+gases it is customary to put ε0 = 0, i.e. to measure the energy from the ground 
+state of the atom, so that Z = 1. Expanding the logarithm in (45.2) as a sum 
+of logarithms, we obtain for the free energy an expression of the type (43.1), 
+with constant specific heat 
+cO = I 
+(45.3) 
+and chemical constant 
+: = Ίlog Έ» 
+(45'4) 
+(O. Sackur and H. Tetrode, 1912). 
+This value of the specific heat is due entirely to the translational degrees of 
+freedom of the atom (|- for each degree of freedom); it will be remembered 
+that the translational motion of the gas particles is always quasi-classical. 
+The "electronic degrees of freedom" under these conditions (no excited 
+atoms in the gas) have, of course, no effect on the thermodynamic quanti­
+ties. t 
+t For different atoms the temperature I{on/k lies between 5X104 degrees (alkali 
+metal atoms) and 28 X104 degrees (helium). 
+ί The electronic part of the thermodynamic quantities, naturally, can never be 
+treated classically. In this connection we may note the fact (which in essence has 
+been tacitly assumed already) that in classical statistics the atoms must be regard­
+ed as particles without internal structure. The impossibility of applying to effects 
+within the atom a statistics based on classical mechanics is further shown by the 
+absurd result obtained on substituting the interaction energy between the electrons 

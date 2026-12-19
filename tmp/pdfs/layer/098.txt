@@ -1,0 +1,35 @@
+CHAPTER III 
+THE GIBBS DISTRIBUTION 
+§ 28. The Gibbs distribution 
+LET us now turn to the problem stated in Chapter I of finding the distribution 
+function for a subsystem, i.e. any macroscopic body which is a small part of 
+some large closed system. The most convenient and general method of 
+approaching the solution of this problem is based on the application of the 
+microcanonical distribution to the whole system. 
+Distinguishing the body in question from the rest of the closed system, we 
+may consider the system as consisting of these two parts. The rest of the 
+system will be called the "medium" in relation to the body. 
+The microcanonical distribution (6.6) can be written in the form 
+Aw = constantXo(£'-|-£/-£<0>)drdr/, 
+(28.1) 
+where E, <LT and E\ dT' relate to the body and the medium respectively, and 
+£(0) is the given value of the energy of the closed system, which must be equal 
+to the sum E+E' of the energies of the body and the medium. 
+Our object is to find the probability wn of a state of the whole system 
+such that the body concerned is in some definite quantum state (with energy 
+£"„), i.e. a microscopically defined state. The microscopic state of the medium 
+is of no interest, so that we shall suppose this to be in a macroscopically 
+defined state. Let ΔΓ' be the statistical weight of the macroscopic state of the 
+medium and let ΔΕ' be the range of values of the energy of the medium 
+corresponding to the range ΔΓ' of quantum states in the sense discussed in 
+§7. 
+The required probability wn can be found by taking άΓ = 1 in (28.1), 
+putting E = En and integrating with respect to Γ": 
+wn = c o n s t a n t x J ^ + F - ^ O d r . 
+Let Γ"(2Γ) be the total number of quantum states of the medium with energy 
+not exceeding E\ Since the integrand depends only on E\ we can change to 
+integration with respect to E\ putting άΓ' = (άΓ{Ε)ΙάΡ)άΕ. 
+The deriva­
+tive άΓ'ΙάΕ' is replaced (cf. § 7) by 
+d r / d F = * ^ / A E \ 
+79 

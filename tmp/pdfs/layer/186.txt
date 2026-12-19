@@ -1,0 +1,50 @@
+§ 57 
+A Degenerate Electron Gas 
+167 
+states (with fixed values of the momentum p and the spin component) is 
+__ 
+1 
+nV - 
+€(ε-μ)/Τ+ 
+I ' 
+(57.4) 
+and in the limit T -* 0 it becomes a step function, equal to unity for ε < μ 
+and zero for ε > μ (the continuous line in Fig. 6). Hence we see that the 
+{ 
+1 \ 
+1 
+! €? 
+\ 
+\ 
+j^ 
+1 
+Fio. 6 
+chemical potential of the gas for T = 0 is the same as the limiting energy of 
+the electrons: 
+μ = sF. 
+(57.5) 
+The total energy of the gas is obtained by multiplying the number of states 
+(57.1) byp2/2m and integrating over all momenta: 
+2mnW f Ρ*άρ = 
+Vfi 
+10mπ2Λ3 ' 
+or, substituting (57.2), 
+E = 
+_ 3(3π2)2^3 Λ2 
+(Νγ# 
+10 
+m (τ) »· 
+(57.6) 
+Finally, from the general relation (56.8), we find the equation of state of the 
+gas: 
+_ ( 3 a y h2 /NY» 
+m (i) 
+(57.7) 
+Thus the pressure of a Fermi gas at absolute zero is proportional to the \ 
+power of its density. 
+Formulae (57.6), (57.7) are approximately valid also at temperatures which 
+are sufficiently close to absolute zero (for a given gas density). The condition 
+for them to be applicable (for the gas to be "strongly degenerate") is clearly 
+that T should be small in comparison with the limiting energy eF: 
+T<z:(fi2/m)(N/VY<3. 
+(57.8) 

@@ -1,0 +1,44 @@
+32 
+Fundamental Principles of Statistical Physics 
+This assertion, of course, is not at all equivalent to the law of increase of 
+entropy, according to which the entropy never decreases (apart from en­
+tirely negligible fluctuations) in any closed systems which actually occur in 
+Nature. And it is precisely this general formulation of the law of increase 
+of entropy which is confirmed by all natural phenomena. It must be empha­
+sised that it is certainly not equivalent to the formulation given at the begin­
+ning of this section, as it might appear to be. In order to derive one formu­
+lation from the other, it would be necessary to use the concept of an observer 
+who artificially "creates" a closed system at some instant, so that the prob­
+lem of its previous behaviour does not arise. Such a dependence of the 
+laws of physics on the nature of an observer is quite inadmissible, of course. 
+It is doubtful whether the law of increase of entropy thus formulated could 
+be derived on the basis of classical mechanics. Moreover, because of the 
+invariance of the equations of classical mechanics under time reversal, one 
+could seek only to derive a monotonic variation of entropy. In order to ob­
+tain a law of monotonic increase, we should have to define the direction of 
+time as that in which the entropy increases. The problem would then arise 
+of proving that such a thermodynamic definition was identical with the 
+quantum-mechanical definition (see below). 
+In quantum mechanics, the situation is substantially changed. The funda­
+mental equation of quantum mechanics, namely Schrodinger's equation, is 
+itself symmetrical under time reversal, provided that the wave function Ψ is 
+also replaced by Ψ*. This means that, if at some instant / = /i the wave 
+function ψ = Ψ(ί{) is given, and if according to Schrodinger's equation 
+it should become Ψ(ί2) at some other instant ί2, then the change from Ψ(ί{) 
+to Ψ(ί2) is reversible; in other words, if Ψ = W*(t2) at the initial instant tu 
+then ψ = Ψ Vi) at /* 
+However, despite this symmetry, quantum mechanics does in fact involve 
+an important non-equivalence of the two directions of time. This appears 
+in connection with the interaction of a quantum object with a system which 
+with sufficient accuracy obeys the laws of classical mechanics, a process 
+of fundamental significance in quantum mechanics. If two interactions A and 
+B with a given quantum object occur in succession, then the statement that 
+the probability of any particular result of process B is determined by the 
+result of process A can be valid only if process A occurred earlier than pro­
+cess B; see also Quantum Mechanics, § 7. 
+Thus in quantum mechanics there is a physical non-equivalence of the 
+two directions of time, and theoretically the law of increase of entropy might 
+be its macroscopic expression. In that case, there must exist an inequality 
+involving the quantum constant ft which ensures the validity of this law and 
+is satisfied in the real world. Up to the present, however, no such relation 
+has been at all convincingly shown to exist. 

@@ -1,0 +1,46 @@
+154 
+Ideal Gases 
+the atom) are (x$w = (>^)oo = y(^)oo· The result is 
+i = - ^ ? « W . 
+(52-7) 
+i.e. the gas is diamagnetic and its susceptibility is independent of the temper­
+ature (P. Langevin, 1905).f 
+However, if the intrinsic magnetic moment of the atom is not zero, then 
+Ao 9^ 0 and (with the assumption made above about the temperature) the 
+first term in (52.6) is large compared with the second term. A calculation 
+according to the definition (52.4) gives 
+A 
+R*M 
+σ 
+i ■ JV+l)-I*L+l) + S(S+l) 
+where g is the Lando factor and Mj the projection of the total angular 
+momentum / of the atom (see Quantum Mechanics^ 113). The averaging in 
+(52.6) is equivalent to averaging over the values of Mj. Since 
+^ 5 = 97^7 
+Σ m = 
+iw+i)> 
+<£/ + 1 MJ= - / 
+3 
+we find 
+χ = ^ - ^ + υ· 
+(52.8) 
+Thus the gas is paramagnetic and its susceptibility follows Curie's law, 
+being inversely proportional to the temperature (P. Langevin, 1905).t 
+t Note that this diamagnetism, already mentioned in Quantum Mechanics, 
+§ 113, is a quantum effect. Although the quantum constant does not appear expli­
+citly in (52.7), it in fact determines the "size" of the atom. In classical statistics, 
+there are no macroscopic magnetic properties of matter, since in classical mecha­
+nics the Hamiltonian function of a system in a magnetic field differs from that in 
+the absence of the field only in that the particle momenta p are replaced by P— 
+eA(r)/ct where P are the generalised momenta and A(r) is the vector potential 
+of the field. In the partition function, the integration is over all momenta P (and 
+coordinates r). After a change of variables, with integration over p = P—eA/c 
+instead of over P, we find that the partition function does not involve the magnetic 
+field, and this therefore does not appear in any of the thermodynamic quantities. 
+•f Formula (52.8) can be applied not only to a gas, but also to a solid or a liquid 
+where the magnetic moments of the atoms can for any reason be regarded as 
+"free". This is true, for instance, of the magnetism of rare-earth elements in solid 
+salts and in solutions. The paramagnetism of these ions is due to the incomplete 
+4/shell. These relatively deep electrons are screened from the influence of neigh­
+bouring atoms by electrons further out, and the ions can therefore behave mag­
+netically like atoms of a rarefied gas. 

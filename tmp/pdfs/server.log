@@ -1,0 +1,32 @@
+0.00.001.147 I srv  llama_server: initializing ...
+0.00.678.240 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.695.322 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.698.710 I srv    load_model: loading model '/Users/gauss/.cache/huggingface/hub/models--datalab-to--surya-ocr-2-gguf/snapshots/9e84705eba309a1db6799078fb55566bade873c2/surya-2.gguf'
+0.00.885.292 W load: control-looking token:   1132 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.04.693.777 I cmn          init: llama threadpool init, n_threads = 4
+0.09.006.801 W load_hparams: Qwen-VL models require at minimum 1024 image tokens to function correctly on grounding tasks
+0.09.006.805 W load_hparams: if you encounter problems with accuracy, try adding --image-min-tokens 1024
+0.09.006.805 W load_hparams: more info: https://github.com/ggml-org/llama.cpp/issues/16842
+
+0.09.632.153 I srv    load_model: loaded multimodal model, '/Users/gauss/.cache/huggingface/hub/models--datalab-to--surya-ocr-2-gguf/snapshots/9e84705eba309a1db6799078fb55566bade873c2/surya-2-mmproj.gguf'
+0.09.698.419 I srv    load_model: initializing, n_slots = 6, n_ctx_slot = 8192, kv_unified = 'false'
+0.09.767.293 I srv  server_run_i: model loaded
+0.09.771.482 I srv  server_on_li: listening on http://127.0.0.1:58720
+0.15.232.451 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.15.236.565 I slot launch_slot_: id  0 | task 4 | processing task, is_child = 0
+0.15.236.572 I slot       select: id  1 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.15.236.618 I slot launch_slot_: id  1 | task 2 | processing task, is_child = 0
+0.15.236.623 I slot       select: id  2 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.15.236.657 I slot launch_slot_: id  2 | task 0 | processing task, is_child = 0
+0.15.236.658 I slot       select: id  3 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.15.236.687 I slot launch_slot_: id  3 | task 3 | processing task, is_child = 0
+0.15.236.689 I slot       select: id  4 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.15.236.717 I slot launch_slot_: id  4 | task 5 | processing task, is_child = 0
+0.15.236.718 I slot       select: id  5 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.15.236.744 I slot launch_slot_: id  5 | task 1 | processing task, is_child = 0
+0.37.693.815 I slot print_timing: id  0 | task 4 | prompt processing, n_tokens =   2078, progress = 1.00, t =  22.46 s / 92.54 tokens per second
+0.37.817.349 I slot print_timing: id  1 | task 2 | prompt processing, n_tokens =   2078, progress = 1.00, t =  22.45 s / 92.55 tokens per second
+0.37.834.146 I slot print_timing: id  2 | task 0 | prompt processing, n_tokens =   2078, progress = 1.00, t =  22.45 s / 92.55 tokens per second
+0.37.853.198 I slot print_timing: id  3 | task 3 | prompt processing, n_tokens =   2078, progress = 1.00, t =  22.45 s / 92.55 tokens per second
+0.37.864.496 I slot print_timing: id  4 | task 5 | prompt processing, n_tokens =   2078, progress = 1.00, t =  22.45 s / 92.55 tokens per second
+0.37.891.216 I slot print_timing: id  5 | task 1 | prompt processing, n_tokens =   2078, progress = 1.00, t =  22.45 s / 92.55 tokens per second

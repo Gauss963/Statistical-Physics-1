@@ -1,0 +1,48 @@
+§ 3J 
+The Free Energy in the Gibbs Distribution 
+91 
+The function A(r) is determined by the condition that for s = 0, i.e. q = q' — r, 
+the "diagonal elements" q(q, q) of the density matrix agree with (30.3). The final 
+result is 
+(>(*«>= ( ^ t a n h - j 
+exp{ 
+^ - t a n h - 
+^ - c a t h - J . 
+§ 31. The free energy in the Gibbs distribution 
+According to formula (7.9) the entropy of a body can be calculated as the 
+mean logarithm of its distribution function: 
+S = 
+-(\ogw„). 
+Substituting the Gibbs distribution (28.3) gives 
+S =-log 
+A+E/T, 
+whence log A = (E—TS)/T. But the mean energy E is just what is meant by 
+the term "energy" in thermodynamics; henceE—TS = Fand log A = F/T, 
+i.e. the normalisation constant of the distribution is directly related to the free 
+energy of the body. 
+Thus the Gibbs distribution may be written in the form 
+Wn = ^ - « τ , 
+(31.1) 
+and this is the form most frequently used. The same method gives in the clas­
+sical case, using (7.12), the expression 
+ρ = (2πΛ)-* eC*-**«>i/r. 
+(31#2) 
+The normalisation condition for the distribution (31.1) is 
+n 
+n 
+ΟΓ 
+F = -Tlog Ze-W. 
+(31.3) 
+n 
+This formula is fundamental in thermodynamic applications of the Gibbs 
+distribution. It affords, in principle, the possibility of calculating the thermo­
+dynamic functions for any body whose energy spectrum is known. 
+The sum in the logarithm in (31.3) is usually called the partition function 
+(or sum over states). It is just the trace of the operator exp (—βΙΤ\ where β 
+is the Hamiltonian of the body:f 
+Z = X e-W = tr exp (-Ά/Τ). 
+(31.4) 
+n 
+t In accordance with the general rules, exp (—ή/Τ) denotes an operator whose 
+eigenfunctions are the same as those of the operator Ά and whose eigenvalues are 
+e-E<JT. 

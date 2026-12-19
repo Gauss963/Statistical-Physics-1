@@ -1,0 +1,42 @@
+§129 
+The Bravais Lattice 
+403 
+the reflection plane leads to a new type of symmetry element, a glide-reflection 
+plane or glide plane. The lattice has a glide-reflection plane if it is unchanged 
+by a reflection in this plane, accompanied by a translation through a certain 
+distance d in a certain direction lying in this plane. 
+A twofold reflection in a glide-reflection plane amounts to a translation 
+through a distance 2d. It is therefore clear that a lattice can have only glide-
+reflection planes such that the translation distance d = \a> where a is the 
+smallest period of the lattice in the direction of the translation. 
+The combination of rotary-reflection axes with translations does not lead 
+to new types of symmetry element, since in this case any translation can be 
+resolved into two parts, one perpendicular to the axis and the other parallel 
+to it and therefore perpendicular to the reflection plane. Thus a rotary-
+reflection transformation followed by a translation is always equivalent to 
+another rotary-reflection transformation about an axis parallel to the first. 
+§ 129. The Bravais lattice 
+The translational periods of a lattice can be represented by vectors a whose 
+directions are those of the respective translations and whose magnitudes are 
+equal to the distances concerned. The lattice has an infinity of different lat­
+tice vectors. These vectors are not all independent, however: one can always 
+choose three basic lattice vectors (corresponding to the three dimensions of 
+space) which do not lie in one plane, and then any other lattice vector can 
+be represented as a sum of three vectors each an integral multiple of one of 
+the basic vectors. If the basic vectors are denoted by ai, a2, a3, an arbitrary 
+lattice vector a will be of the form 
+a = "iai-f n&2 + n&3, 
+(129.1) 
+where m, «2, "3 are any positive or negative integers or zero. 
+The choice of the basic lattice vectors is not unique. On the contrary, they 
+may be chosen in an infinity of ways. Let ai, a2, a3 be basic lattice vec­
+tors, and let us replace them by other vectors a^, ag, 83, defined by the formu­
+lae 
+a; = £a,*a* 
+(/, k = 1,2,3), 
+(129.2) 
+where the <xik are some integers. If the new periods a,' are also basic lattice vec­
+tors, then, in particular, the vectors a, must be expressible in terms of the a/ 
+as linear functions with integral coeificients; then any other lattice vector can 
+also be expressed in terms of the a,'. In other words, if we express the z{ in 
+terms of the a/ in accordance with (129.2), the resulting formulae must be of 

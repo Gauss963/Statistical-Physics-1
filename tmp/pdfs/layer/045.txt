@@ -1,0 +1,45 @@
+26 
+Fundwnental Principles of Statistical Physics 
+i.e. the entropy can be defined as minus the mean logarithm of the distribu­
+tion function of the subsystem. From the significance of the mean value, 
+S = -5>„logMV, 
+(7.10) 
+n 
+this expression can be written in a general operator form independent of the 
+choice of the set of wave functions with respect to which the statistical 
+matrix elements are defined :f 
+S = -tr(wlogw). 
+(7.11) 
+Similarly, in classical statistics, the definition of the entropy can be written 
+S = 
+-(log[(2nhyQ}) 
+= -jQlog[^hyQ]dpdq. 
+(7.12) 
+Let us now return to the closed system as a whole, and let ΔΓχ> ΔΓ2, ... 
+be the statistical weights of its various subsystems. If each of the subsystems 
+can be in one of ΔΓα quantum states, this gives 
+ΔΓ = γ\ΔΓα 
+(7.13) 
+a 
+as the number of different states of the whole system. This is called the statis­
+tical weight of the closed system, and its logarithm is the entropy S of the 
+system. Clearly 
+S = £S e, 
+(7.14) 
+a 
+i.e. the entropy thus defined is additive: the entropy of a composite system is 
+equal to the sum of the entropies of its parts. 
+For a clear understanding of the way in which entropy is defined, it is 
+important to bear in mind the following point. The entropy of a closed sys­
+tem (whose total energy we denote by Eo) in complete statistical equilibrium 
+can also be defined directly, without dividing the system into subsystems. 
+To do tHis, we imagine that the system considered is actually only a small 
+part of a fictitious very large system (called in this connection a thermostat or 
+heat bath). The thermostat is assumed to be in complete equilibrium, in such a 
+way that the mean energy of the system considered (which is now a non-
+closed subsystem of the thermostat) is equal to its actual energy Eo. Then we 
+can formally assign to the system a distribution function of the same form as 
+for any subsystem of it, and by means of this distribution determine its statis-
+t In accordance with the general rules, the operator log w must be understood 
+as an operator whose eigenvalues are equal to the logarithms of the eigenvalues of 
+the operator >v, and whose eigenfunctions are the same as those of ιν. 

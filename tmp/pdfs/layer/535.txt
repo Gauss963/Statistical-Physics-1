@@ -1,0 +1,32 @@
+516 
+Phase Transitions of the Second Kind and Critical Phenomena 
+h - -A, η _>. -rj. The first such term isf ~ τ?2Λ; its occurrence may be 
+formally regarded as resulting from the replacement of / in the effective 
+Hamiltonian by /+constantxA, so that 
+αη2ί -* AT72(i + constantXA). 
+This change in the effective Hamiltonian causes a similar change in the 
+thermodynamic potential expressed as a function of A and /: 
+Φ(Α, /) - Φ(Α, / + constantxA). 
+Near the curve of coexistence of phases, the function Φ(Α, t) is given by 
+(153.13); the required density is found by differentiating with respect to A. 
+The result is 
+[Κι/]Λ^±0=(-ΘΦ/ΘΑ)Λ-.±ο 
+oc Τ^ι(-0* + (2-α) constantXi-/)1-*. 
+The first term gives the known values (153.4) of the densities on the symmetri­
+cal coexistence curve; this term disappears in the sum 771+172, leaving 
+rji + ^ o c i - O 1 - · . 
+(153.16) 
+which gives the required form. In practice 1 —α > /?, so that the asymmetry 
+is in fact relatively slight: (ηι+ηύΐηι 
+-* 0 as t -* 0. The sum 171+772 is in 
+practice positive; this means that, when it is taken into account, the shape 
+of the coexistence curve is changed in the manner shown in Fig. 75. 
+Ί 
+I V ? 2 
+Fio. 75 
+t The inclusion in the effective Hamiltonian of a term ~ rft would not destroy 
+the symmetry, since such a term could be eliminated by simply applying a trans­
+formation η -+■ ?7+constant X /. In this connection it may be recalled (cf. the foot­
+note following (149.7)) that η in the effective Hamiltonian is only a continuum 
+integration variable, and therefore the transformation mentioned does not affect 
+the integral over states. 

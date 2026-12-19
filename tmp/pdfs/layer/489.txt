@@ -1,0 +1,58 @@
+470 
+Phase Transitions of the Second Kind and Critical Phenomena 
+From these we can form two fourth-order invariants: (φ\ +$$f and (φ{ +$)· 
+The expansion of Φ (145.7) therefore has the form 
+φ = * 0+^if+ *1iji+2Vrtyf+yS)· 
+(145.16) 
+Here two cases must be distinguished. Let 2? 2 < 0; then0 as a function of yi 
+and y2> wi^1 ^ e added condition γ\+γ\ = 1, has a minimum for γ1 = 1, 
+y2 = 0. The function δρ = ηφι has the symmetry of the class Oh with a face-
+centred Bravais lattice, whose cubic cell has a volume 8 times that of the 
+original cubic lattice cell. The unit cell contains 4 atoms; the cubic cell, 
+16 atoms. By placing like atoms at equivalent lattice sites we find that this 
+superlattice corresponds to a ternary alloy of composition ABC2 with atoms 
+in the following positions: 
+4A (000), 
+( 0 | | ) 
+& cyclic, 
+4B ( | H ) , 
+(00|) 
+& cyclic, 
+8C ( H i ) , 
+( H i ) , 
+( i f f ) 
+Acyclic, 
+( i f f ) 
+A cyclic; 
+here the coordinates of the atoms are given in units of the edge length of the 
+new cubic lattice cell, which is twice that of the original cell (see Fig. 65a); 
+"A cyclic" denotes cyclic interchange. If the B and C atoms are identical 
+we obtain an ordered lattice of composition AB3. 
+oA 
+• B 
+0 C 
+(a) 
+(b) 
+FIG. 65 
+Now let B2 >■ 0. Then Φ has a minimum at y? = y^ = γ, so that δρ = 
+η(φχ +φ2)/\/2 (or η(φι—φ2)/ V2, which leads to the same result).1 This func­
+tion has the symmetry of the class Oh with the same face-centred Bravais 
+lattice as in the preceding case but only two sets of equivalent points, which 
+can be occupied by atoms of two kinds A and B; 
+8A (000), 
+( f f f ) , 
+( | f f ) 
+Acyclic, 
+( 0 i | ) 
+& cyclic, 
+8B (Hi-), 
+( f f f ) , 
+( f f f ) 
+Acyclic, 
+(00|) 
+Acyclic 
+(see Fig. 65b). 
+t The fact that γχ and γ2 are in each case simply numbers is due to the presence 
+in Φ of only one term (which depends on γλ and γ2). When there are more fourth-
+order invariants, the sets of yi that minimise Φ may include some that depend 
+on P and T. 

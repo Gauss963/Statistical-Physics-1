@@ -1,0 +1,37 @@
+§ 96 
+Thermodynamic Inequalities for Solutions 
+287 
+total volume and quantity of solute in the whole solution we have bV -
+— 6V0, δη = —δη0. Substituting these, we obtain the final expression for 
+the work: 
+5tfmin = δΕ-Το 6S + Po δν-μΌ δη. 
+(96.1) 
+Thus the condition of equilibrium can be taken to be that for any small part 
+of the solution the inequality 
+δΕ-Το 6S+P0 δν-μΌ δη > 0 
+(96.2) 
+holds. Henceforward, as in § 21, we shall omit the suffix zero in expressions 
+which are coefficients of the deviations of quantities from their equilibrium 
+values; the values of these expressions in the equilibrium state will always be 
+meant. 
+We expand δΕ in powers of δ¥> OS and δη (regarding E as a function of Vr 
+S and ri). As far as the second-order terms this gives 
++2Tswsssy+2S;6s6"+2wir»iys"]-
+But BE/dV = - P , dE/dS = Γ, dE/dn = μ'. Thus the first-order terms can­
+cel on substitution in (96.2), leaving 
+25Rmia = * * <AS)» +|* («?+§£(*»)■ 
+It is known from the theory of quadratic forms that, for a form in three 
+variables (here OS, bV, δη) to be everywhere positive, its coefficients must 
+satisfy three conditions, which for the form (96.3) are 
+&E/dV* 
+d2E/dVdS 
+d2E/dVdn 
+B2E/dSdV dW/dS2 
+d2E/dSdn 
+d2E/dn dV d2E/dn dS d2E/dn2 
+d2E/dV* 
+d2E/dVdS 
+d2E/dSBV WE/dS* 
+0, 
+(96.4) 
+o, dw/ds2 > o. 

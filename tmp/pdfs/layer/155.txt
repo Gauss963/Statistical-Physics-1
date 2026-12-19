@@ -1,0 +1,48 @@
+136 
+Ideal Gases 
+the summation is taken over all possible values of / for the given L and S. 
+We obtain for the free energy 
+[
+eV I mT \3/2 
+1 
+-N{W) S^*""*]· 
+i*
+5·
+3) 
+This expression becomes considerably simpler in two limiting cases. Let 
+us assume that the temperature is so high that T is large in comparison with 
+all the fine-structure intervals: T^EJ. 
+Then we can put e~Bj/T ^ 1, 
+and Z becomes simply the total number of fine-structure components 
+(2S+ l)(2L-f 1). The expression for the free energy involves the constant 
+specific heat cv — ~ as before, and the quantity 
+CSL = log [(2S+ 1)(2L+1)] 
+(46.4) 
+is added to the chemical constant (45.4). 
+Similar expressions for the thermodynamic quantities (with a different £) 
+are obtained in the opposite limiting case where Tis small compared with the 
+fine-structure intervals.* In this case all terms may be neglected in the sum 
+(46.2) except the one with Sj = 0 (the lowest component of the fine structure, 
+i.e. the ground state of the atom). In consequence the quantity added to the 
+chemical constant (45.4) is 
+£ , = 1(^(27+1), 
+(46.5) 
+where / is the total angular momentum of the atom in the ground state. 
+Thus, when the ground term of the atom has fine structure, the specific 
+heat of the gas at sufficiently low and sufficiently high temperatures has the 
+same constant value, but in the intermediate range it depends on the tem­
+perature and passes through a maximum. It must be borne in mind, however, 
+that for gases concerned in practice (heavy-metal vapours, atomic oxygen, 
+etc.) only the range of high temperatures, where the specific heat becomes con­
+stant, is of importance. 
+So far we have ignored the possibility that the atom has a non-zero nuclear 
+spin i. The existence of such a spin causes the hyperfine splitting of atomic 
+levels. The intervals in this structure are, however, so small that they may be 
+neglected in comparison with T at all temperatures where the gas remains a 
+gas.i In calculating the partition function, the energy differences between the 
+t As examples, the quantities Ejjk for the components of the triplet ground state 
+of the oxygen atom are 230° and 320°; for those of the quintet ground state of 
+the iron atom they are between 600° and 1400°; and for the doublet ground state 
+of the chlorine atom 1300°. 
+* The temperatures corresponding to the hyperfine structure intervals of various 
+atoms range from 0.1° to 1.5°. 

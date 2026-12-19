@@ -1,0 +1,43 @@
+306 
+Chemical Reactions 
+possible value (for given P and T). Let Ni, N2> ... be the numbers of par­
+ticles of the various substances taking part in the reaction. Then the necessary 
+condition ΐοτΦ to be a minimum can be written as the vanishing of the total 
+derivative of Φ (for given P and T) with respect to one of the Ni9 say Nx: 
+ΘΦ 
+^Φ_άΝ2, 
+3Φ_άΝ3, 
+8ΛΤι + dN2 dN^+ 
+dN3 άΝλ
+ + ' ' ' ~ * 
+The changes in the numbers JV, during the reaction are related by the reaction 
+equation: it is clear that, if Nx changes by v19 each of the other N{ will change 
+by v{, so that dNt = (vJv^dN^ 
+dNi/dN1 = vjv^ The foregoing equation 
+may therefore be written 
+Finally, putting δΦ/dN, = μί and multiplying by vl5 we have 
+£vrfi, = 0. 
+(101.2) 
+This is the required condition for chemical equilibrium. In order to obtain 
+it, therefore, we must replace the symbols A, by the corresponding chemical 
+potentials μί in the equation of the chemical reaction. When several different 
+reactions can occur in the mixture, the equilibrium condition will be a set of 
+several equations such as (101.2), each obtained by the above method from 
+the equation of the corresponding reaction. 
+It may be noted that the condition (101.2) retains its form even when the 
+reacting substances are distributed in the form of solutes in two different 
+phases in contact. This follows from the fact that in equilibrium the chemical 
+potentials of each substance in either phase must be equal, in accordance 
+with the conditions for phase equilibrium. 
+§ 102. The law of mass action 
+Let us apply the general condition for chemical equilibrium, derived in 
+§ 101, to reactions taking place in a gas mixture, assuming that the gas may be 
+regarded as an ideal one. 
+The chemical potential of each gas in the mixture is (see § 93) 
+to=T\ogPt 
++ rAT)9 
+(102.1) 
+where Pi is the partial pressure of the /th gas in the mixture; Pt = ctP if P 
+is the total pressure of the mixture and ct = Nt/N is the concentration of the 
+gas in question, defined as the ratio of the number iV) of molecules of that gas 
+to the total number iV = ENt of molecules in the mixture. 

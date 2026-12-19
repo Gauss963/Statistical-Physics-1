@@ -1,0 +1,44 @@
+§32 
+Thermodynamic Perturbation Theory 
+95 
+§ 32. Thermodynamic perturbation theory 
+In the actual calculation of thermodynamic quantities there occur cases 
+where the energy E(p, q) of a body contains relatively small terms which may 
+be neglected to a first approximation. These may be, for instance, the poten­
+tial energy of the particles of the body in an external field. The conditions 
+under which such terms may be regarded as small are discussed below. 
+In these cases a kind of "perturbation theory" may be employed for the 
+calculation of the thermodynamic quantities (R. E. Peierls, 1932). We shall 
+first show how this is to be done when the classical Gibbs distribution is 
+applicable. 
+We write the energy E(p, q) in the form 
+E{p,q) = Eo(p,q) + V{p<q\ 
+(32.1) 
+where V represents the small terms. To calculate the free energy of the body, 
+we put 
+e-FIT 
+= 
+f 
+e-[E0{ptq)+V{ptq)]IT 
+ftp 
+~ fV*o/^i_^ + ^ d r ; 
+(32.2) 
+in the expansion in powers of V we shall always omit terms above the second 
+order, in order to calculate the corrections only to the first and second orders 
+of approximation. Taking logarithms and again expanding in series, we have 
+to the same accuracy 
++ _ 
+I Γ VelFo-E0(pt q)VT <jp 
+2T\j 
+where F0 denotes the "unperturbed" free energy, calculated for V = 0. 
+The resulting integrals are the mean values of the corresponding quanti­
+ties over the "unperturbed" Gibbs distribution. Taking the averaging in 
+this sense and noticing that V2—V2 = ((V— V)2)9 we have finally 
+F = Fo+V-^ 
+<(K- f7)2). 
+(32.3) 
+Thus the first-order correction to the free energy is just the mean value of 
+the energy perturbation V. The second-order correction is always negative, 
+and is determined by the mean square of the deviation of V from its mean 
+value. In particular, if the mean value V is zero, the perturbation reduces 
+the free energy. 

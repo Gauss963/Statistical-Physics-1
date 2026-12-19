@@ -1,0 +1,47 @@
+§117 
+Correlation of Density Fluctuations in a Degenerate Gas 
+355 
+the terms in the sum that have a = σ' are in fact non-zero. In the products 
+YWW*> ^ e normalised spin factors give unity, so that the wave functions 
+can be written simply as coordinate plane waves: 
+Λ = JL**·-*. 
+(117.2) 
+It is easily seen that the diagonal terms (p = p^ of the sum (117.1) give 
+just the mean density n: since the operator ά+βνσ is simply the number n^ 
+of particles in the corresponding quantum state, the sum of these terms is 
+1 V 
+- * _ -
+τ7 L· 'W — rr — n· 
+v 
+σ,Ρ 
+Y 
+We can therefore write 
+Ah = Α(τ)-ή 
+σ.Ρ.Ρ' 
+where the prime to the summation sign denotes that the diagonal terms are 
+to be omitted. Using this expression, we can easily calculate the required 
+mean value (ΔηχΔη*). 
+This mean value is calculated in two stages. First of all, the quantum aver-
+raging over the states of the particles is to be carried out. This amounts to 
+taking the corresponding diagonal matrix element of the quantity concerned. 
+Multiplying together the two operators (117.3), which belong to two differ­
+ent points ri and Γ2, we obtain a sum of terms containing various products of 
+the operators &^a and ά+ taken four at a time. But among these products 
+only those which contain two pairs of operators ά^ and &+0 with the same 
+sufl&xes have non-zero diagonal matrix elements, i.e. the relevant terms are 
+Σ ' 
+<^'α^Λαν;(Γΐ)^(Γΐ)νί'(»,2)νρ(Γ2)· 
+σ,Ρ.Ρ' 
+These terms form diagonal matrices with 
+&v'<At'o = 1 Τ>ν<Μ 
+ίρ^ίρσ = rtpa; 
+here and henceforward, the upper sign refers to the case of Fermi statistics 
+and the lower sign to that of Bose statistics. Substituting also the functions 
+ψ9 (117.2), we obtain 
+w Σ' (lT/va)/^^-^·^-'^. 
+Y 
+*.P.P' 
+This expression must now be averaged in the statistical sense, i.e. over the 
+equilibrium distribution of particles among the various quantum states. 
+Since particles in different quantum states behave independently of one 
+another, the numbers n^ and n^a are averaged independently. The required 

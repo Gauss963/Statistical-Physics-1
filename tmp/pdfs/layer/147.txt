@@ -1,0 +1,48 @@
+128 
+Ideal Gases 
+PROBLEM 9. The same as Problem 6, but for a cyclic process consisting of two 
+isobaric and two isothermal processes, the successive states being Pl9 7\; Pl9 T2; 
+?2· T2; P2, T1;Pl9T1. 
+SOLUTION. The work done on the gas in the isobaric processes is (see Problem 4) 
+Μ7\—T2) and N(T2-TX)9 and that in the isothermal processes is NT2 log(P2/P]) 
+and ΝΤλ log {ΡλΐΡ2). The sum of these is R = Ν(Τ2-Τλ) log (Ρ2ΙΡλ). 
+PROBLEM 10. The same as Problem 6, but for a cyclic process consisting of two 
+isobaric and two adiabatic processes, the successive states being Pl9 Sl9 7\; Pl9 
+&2 > * 2» ^2» -* 2» ·* 2* *^1 » * 1» *-*l» ^ 1 · 
+SOLUTION. The temperature in the second state is Τ2{Ρ2ΙΡι){χ"γΉΎ
+9 and in the 
+fourth state Τ1(ΡιΐΡ2)α-γ),γ; 
+these are obtained from 7\ and T2 by means of (43.7). 
+The quantity of heat gained by the gas in adiabatic processes is zero, and in the 
+isobaric processes it is (see Problem 4) 
+Ncp[T2{P2IP{p-rVr-Tl] 
+a n d 
+NcJTaPJPjP-Wr-Td. 
+Hence 
+Q = Νο,Τ&Ρ^Ρ^-ν^- 
+V+NCpUiPJP^-yVr-1]. 
+PROBLEM 11. The same as Problem 6, but for a cyclic process consisting of two 
+isochoric and two adiabatic processes, the successive states being Vl9 Sl9 7\; 
+* l » *~*2' ' 2 » *^2» * 2 » *2* " 1» * 1 · *^1» M · 
+SOLUTION. Using the result of Problem 2, we find 
+PROBLEM 12. Determine the maximum work that can be obtained by connecting 
+vessels containing two identical ideal gases at the same temperature T0 and with 
+equal numbers of particles N but having different volumes Vx and K2. 
+SOLUTION. The maximum work is done if the process occurs reversibly (i.e. 
+if the entropy remains constant), and is equal to the difference between the ener­
+gies before and after the process (§ 19). Before the connection of the vessels, the 
+entropy of the two gases is equal to the sum of their entropies, i.e. by (43.5) 
+S0 = 
+Nlog(^V1VjN9)+2NcvlogT0. 
+After the connection we have a gas consisting of 2N particles occupying a volume 
+Vi-l· V2 at some temperature T. Its entropy is 
+S = 2AMog [*(*! + V2)/2N]+2NcO log T. 
+Equating S0 and 5 gives the temperature T: 
+AVXV2 -|(y-i)/2 
+0L^i+^J 
+The energy of the two gases before and after the connection is E0 = 2NcvT0 and 
+E = 2Nc^T respectively. The maximum work is therefore 
+[
+/ 4V V xCv*"1)/2! 
+'"((Ρί+κ^) 
+Γ 

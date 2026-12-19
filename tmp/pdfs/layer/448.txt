@@ -1,0 +1,48 @@
+§ 136 Symmetry Properties of Normal Vibrations of a Crystal Lattice 
+429 
+the atoms in one unit cell, i.e. regard all translationally equivalent atonal as 
+one. Without repeating the whole discussion of the atomic vibrations in the 
+molecule for this case, we can formulate the following rule for finding the 
+characters of the vibrational representation of the lattice when k = 0. The 
+characters of a rotation C($) through an angle φ about an axis of symmetry, 
+or S(<f)) about a rotary-reflection axis, are 
+%vib(C) = vc%v(C), 
+χνπ,Ο?) = vs%v(S), 
+(136.3) 
+where 
+XV(Q= 
+l+2cos<£, 
+z„(S) = - l + 2 c o 8 4 
+are the characters of the representation given by the three components of a 
+(polar) vector; vc and vs are the numbers of atoms which remain fixed or 
+move to translationally equivalent places in the transformation.* The same 
+formulae give the characters for reflection in a plane (transformation S(0)) 
+and for inversion in a centre of symmetry (transformation S(n)). A rotation 
+about a screw axis or a reflection in a glide plane certainly brings all the 
+atoms into translationally non-equivalent positions, and for them we there­
+fore always have %vib = 0. 
+These rules may be illustrated by an example.§ The diamond lattice 
+belongs to the non-symmorphic space group θ\. It has a face-centred cubic 
+Bravais lattice with two like atoms in the unit cell at the vertices (000) and 
+at the points (-- γ -J-) on the spatial diagonals of the cubic cells J' Half the rota­
+tional elements of the group 0\ coincide with rotations and reflections in the 
+point group Td. These transformations leave both atoms fixed or move them 
+to translationally equivalent positions. The characters of the vibrational 
+representation for these elements are therefore χ^ = 2χ^. The remaining 
+t These are the occupied sites in any one Bravais lattice. 
+ί For a molecule, a subtraction is needed in the characters of the vibrational 
+representation in order to eliminate the coordinates that correspond to the displace­
+ment or rotation of the molecule as a whole. For a lattice, the number (six) of 
+these degrees of freedom is negligible compared with the total number of degrees 
+of freedom, and such a subtraction is not necessary. 
+* To avoid misunderstanding, we may note that the classification of the limit­
+ing frequencies of the optical branches of the vibrations by means of the crystal-
+lographic symmetry only of the lattice is not valid for ionic crystals. The long-
+wavelength optical vibrations of the ionic lattice are accompanied by the occurrence 
+of macroscopic polarisation of the crystal and an associated macroscopic electric 
+field, which in general modifies (and reduces) the symmetry of the vibrations. 
+'' The coordinates of the atoms are specified with respect to the edges of the cubic 
+cell and in units of the length of these edges. The volume of a face-centred cubic 
+cell is four times that of the unit cell. The basic lattice vectors go from the vertex 
+to the points (\ \ 0), (\ 0 y), (0 \ \)f which are the centres of the faces of the 
+cubic cell· 

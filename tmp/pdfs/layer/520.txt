@@ -1,0 +1,42 @@
+§151 
+A Two-dimensional Lattice 
+501 
+It is easy to see that the sum (151.5) can be extended to all possible* sets 
+of loops if, in computing the number of diagrams gr, each diagram is taken 
+with the sign (— 1)Λ, where n is the total number of self-intersections in the 
+loops of a given set, since when this is done all the extra terms in the sum 
+necessarily cancel. For example, the three diagrams in Fig. 71 have signs 
++, +, — respectively, so that two of them cancel, leaving a single contribu­
+tion to the sum, as they should. The new sum will also include diagrams with 
+"repeated bonds", of which the simplest example is shown in Fig. 72a. These 
+diagrams are not permissible, since some points have an odd number of 
+bonds meeting at them, namely three, but in fact they cancel from the sum, as 
+(a) □ 
+□ 
+(b) 
+FIG. 72 
+they should: when the loops corresponding to such a diagram are constructed 
+each bond in common can be traversed in two ways, without intersection (as 
+in Fig. 72b) and with self-intersection (Fig. 72c); the resulting sets of loops 
+appear in the sum with opposite signs, and so cancel. We can also avoid the 
+need to take into account explicitly the number of intersections by using the 
+geometrical result that the total angle of rotation of the tangent in going 
+round a closed plane loop is 2π(/+1), where / is a (positive or negative) 
+integer whose parity is the same as that of the number v of self-intersections 
+of the loop. Hence, if we assign a factor e*1* to each point of the loop (with 
+the angle of rotation there φ = 0, ±-|-π), the product of these factors after 
+going round the whole loop will be (—1)*+1, and for a set of s loops the 
+resultant factor is ( — 1 y+8
+9 where n = £ K 
+Thus the number of intersections need not be considered if each point on 
+the loop is taken with a factor e{i* and a further factor (— 1)* is taken for the 
+whole diagram (set of loops) in order to cancel the same factor in (— l)n+*. 
+Let fr denote the sum over single loops of length r (i.e. consisting of 
+r bonds), each loop having a factor e*** at each point on it. Then the sum 
+over all pairs of loops with total number of bonds r is 
+"9T 
+L, 
+Jrjft \ 
+2! Γΐ + Γ,-Γ 
+the factor 1/2! takes into account the fact that the same pair of loops is 
+obtained when the suffixes rx and r2 are interchanged, and similarly for groups 

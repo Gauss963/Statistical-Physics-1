@@ -1,0 +1,46 @@
+186 
+The Fermi and Bose Distributions 
+Thus, when the temperature rises, the position of the maximum of the distri­
+bution is displaced towards higher frequencies in proportion to T (the 
+displacement law)? 
+Let us calculate the thermodynamic quantities for black-body radiation. 
+For μ = 0, the free pnergy is the same as Ω (since F = Φ—PV = 
+Νμ+Ω). 
+According to formula (54.4), in which we put μ = 0 and change in the usual 
+way (by means of (63.3)) from summation to integration, we obtain 
+F = Τ-ζ^ 
+f ω2 log (1 - *-*"*") dco. 
+(63.10) 
+o 
+With the new variable of integration x = δω/Γ, integration by parts gives 
+T* 
+Γ x>dx 
+ZnWc*] e*-l * 
+o 
+The integral is equal to π4/15 (see the second footnote to § 58). Thus 
+F = 
+-V-n2T*/45(ficf 
+= -4aVT*/3c. 
+(63.11) 
+If T is measured in degrees, the coefficient a (called the Stefan-Boltzmann 
+constant) is 
+a = n2k*/60ti3c2 
+= 5.67Xl(r5g/sec3deg4. 
+(63.12) 
+The entropy is 
+S = -dF/dT = \6aVT*l3c, 
+(63.13) 
+and is proportional to the cube of the temperature. The total radiation energy 
+E= F+TS is 
+E = 4aVT*/c = - 3F. 
+(63.14) 
+This expression could, of course, be derived also by direct integration of the 
+distribution (63.5). Thus the total energy of black-body radiation is propor­
+tional to the fourth power of the temperature. This is Boltzmann's law. 
+For the specific heat of the radiation Cv we have 
+Cv = (dE/dT)v = \6aT*V/c. 
+(63.15) 
+t The wavelength distribution density άΕχ/άλ also has a maximum, but at a 
+different value of the corresponding ratio: 2rthclTXm = 4.965. Thus the maximum 
+Xm of the wavelength distribution is displaced in inverse proportion to the temper­
+ature. 

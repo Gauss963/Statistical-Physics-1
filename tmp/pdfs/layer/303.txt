@@ -1,0 +1,46 @@
+284 
+Solutions 
+Since the solution and the vapour are in equilibrium, the chemical poten­
+tials μι and μ2 in the solution and in the vapour are equal. If the numbers of 
+particles of the two substances in the solution are Nu and N2s, we can write 
+the expression (24.14) for the solution in the form 
+άΩ = -Nu 
+άμχ-Ν* άμ2-Ξ, dT-PdVs, 
+(95.1) 
+where Ss and Vs are the entropy and volume of the solution; the temperature 
+T and pressure P are the same for the solution and the vapour. 
+We shall assume that the vapour over the solution is so rarefied that it may 
+be regarded as an ideal gas; its pressure is small. Then we can neglect in (95.1) 
+the terms proportional to P9 viz. P dV and άΩ. Let us first consider all deriv­
+atives to be taken at constant temperature. Then (95.1) gives 
+Νχ,άμι+Ν*άμ2= 
+0. 
+(95.2) 
+For the gas phase we have 
+/ilf = TlogP 1 + Z i ( n 
+μ9κ= T log Pf + x^T)9 
+where P± and P2 are the partial pressures of the two components of the 
+vapour. Differentiating these expressions (with T constant), we find 
+άμχι = r d l o g P i , 
+άμ2§ = TdlogP 2. 
+Substitution in (95.2) gives 
+Nu d log Λ +NU d log P2 = 0. 
+(95.3) 
+The concentration ξ of the solution can be defined as the ratio of the num­
+ber of particles of the first component to the total number of particles: 
+£ = 
+NuKNlt+N*), 
+and we can similarly define the concentration x of the vapour. The partial 
+pressures P\ and P2 are equal to the total pressure P of the vapour multiplied 
+by the concentrations of the corresponding components, i.e. Pi = xP, 
+P2 = (l—x)P. Substituting these values in (95.3) and dividing this equation 
+by the total number of particles in the solution, N = Nls +N2s, we find 
+|dlogP;t + ( l - D d l o g / > ( l - ; c ) = 0 , 
+whence 
+d log P = (*-£) dx/x(l - * ) , 
+or 
+ξ = x-x(l 
+-x) 3 log P/dx. 
+(95.4) 
+This equation relates the solution and vapour concentrations to the depend­
+ence of the vapour pressure on the vapour concentration. 

@@ -1,0 +1,53 @@
+§70 
+Number Density of Vibrations 
+213 
+The surface element of the sphere is dfH = x2 do^, where doM is the element 
+of solid angle. The gradient of the function (70.3) is νκω(χ) = ±x. The 
+integral in (70.4) is therefore equal to 4πκ; expressing κ in terms of ω ~ ω 0 by 
+(70.3), we have finally 
+^ω) = ^7(Τ 7) ν | ω- ω°·
+ 
+(70·
+5) 
+Thus the vibration number density has a square-root singularity; the deriv­
+ative ag/άω becomes infinite as ω -* ω0. 
+It must be borne in mind, however, that in the general case (if ω — ω0 
+lies within and not on the edge of the frequency band) the constant-frequency 
+surfaces for values of ω close to ω0 may include other sheets in other parts of 
+the k-space cell, as well as the ellipsoids round k = k0. In the general case, 
+therefore, the expression (70.5) gives only the "singular" part of the vibration 
+number density, and it would be more correct to write 
+* > = « ^
+ 
+(7°-
+6) 
+on one side of ω = ω0 (ω < ω0 for a maximum, θ Γ ω > ω0 for a minimum), 
+and g(co) = g(co0) on the other side. 
+Note also that formula (70.5) does not, of course, relate to the neighbour­
+hood of the lower edge (ω = 0) of the acoustic vibration zone, where the 
+dispersion relation has the form (69.15). It is easily seen that in this case 
+g(co) = constantXco2. 
+(70.7) 
+Let us now consider the neighbourhood of a saddle-point. In this case 
+two of the quantities yu )>2, γζ in (70.2) are positive and one negative, or 
+vice versa. Instead of (70.3) we now have 
+ω - ω 0 = ±-§-(*J + *J-x5). 
+(70.8) 
+Let us take the specific case of the upper sign. Then the constant-frequency 
+surfaces for ω -< ω0 are hyperboloids of two sheets, and those for ω > ω0 are 
+hyperboloids of one sheet; the limiting surface ω = ω0 is a double cone 
+(Fig. 9, p. 214). 
+The integration in (70.4) is now conveniently performed in cylindrical 
+polar coordinates in «-space; κ±, κζ, φ9 where κ± = \/(κΙ+κΙ) 
+and φ is the 
+polar angle in the κ^-plane. The magnitude of the gradient is | ν*ω| = κ. 
+For ω < ω0 the integral is taken over the two sheets of the hyperboloid: 
+K 
+2πκ±κ 
+1 
+. f 
+2πκ±άκ± 
+^Vr2]' 
+(2nfVY 
+J ν[^+2(ω 0-ω)] ' 
+o 

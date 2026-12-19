@@ -1,0 +1,34 @@
+CHAPTER VI 
+SOLIDS 
+§ 64. Solids at low temperatures 
+SOLIDS form another suitable topic for the application of statistical methods 
+of calculating the thermodynamic quantities. A characteristic property of 
+solids is that the atoms in them execute only small vibrations about certain 
+equilibrium positions, the crystal lattice sites. The configuration of the lattice 
+sites which corresponds to thermal equilibrium of the body is preferred, i.e. 
+distinguished from all other possible distributions, and must therefore be 
+regular. In other words, a solid in thermal equilibrium must be crystalline. 
+According to classical mechanics, all the atoms are at rest at absolute 
+zero, and the potential energy of their interaction must be a minimum in 
+equilibrium. At sufficiently low temperatures, therefore, the atoms must 
+always execute only small vibrations, i.e. all bodies must be solid. In reality, 
+however, quantum effects may bring about exceptions to this rule. One such 
+is liquid helium, the only substance which remains liquid at absolute zero 
+(at pressures that are not too high); all other substances solidify well before 
+quantum effects become important.* 
+For a body to be solid its temperature must certainly be small in compari­
+son with the energy of interaction of the atoms (in practice, all solids melt 
+or decompose at higher temperatures). From this it results that the vibrations 
+of atoms in a solid about their equilibrium positions are always small. 
+As well as crystals, there exist in Nature also amorphous solids, in which 
+the atoms vibrate about randomly situated points. Such bodies are thermo-
+dynamically metastable, and must ultimately become crystalline. In practice, 
+however, the relaxation times are so long that amorphous bodies behave as if 
+stable for an almost unlimited time. All the following calculations apply 
+equally to both crystalline and amoprhous substances. The only difference is 
+that, since amorphous bodies are not in equilibrium, Nernst's theorem does 
+not apply to them, and as T — 0 their entropy tends to a non-zero value. 
+t Quantum effects become important when the de Broglie wavelength corre­
+sponding to the thermal motion of the atoms becomes comparable with the distan­
+ces between atoms. In liquid helium this occurs at 2-3°K. 
+191 

@@ -1,0 +1,50 @@
+432 
+The Symmetry of Crystals 
+i.e. the triply degenerate frequency splits into one doubly degenerate and 
+one non-degenerate frequency. A similar splitting occurs in a displacement 
+along an edge of the cubic cell, where the proper symmetry of the wave 
+vector is CAv: 
+E C2 
+3C4 
+2σ 
+2σ' 
+3 - 1 - 1 - 1 
+1 = E + B2. 
+In a displacement along a diagonal of a face of the cubic cell, the proper 
+symmetry of the vector k is lowered to C2o, and the frequency splitting is 
+complete: 
+E C2 
+a 
+a 
+3 
+1 
+- 1 
+1 = A! + A2 + B2. 
+For crystal lattices of non-symmorphic space groups, the procedure for 
+classifying the normal vibrations is more laborious, and we shall not pause 
+to discuss it here.* 
+§ 137. Structures periodic in one and two dimensions 
+A characteristic feature of solid crystals is that the density function ρ(χ, y, z) 
+is periodic in three dimensions and extends to unlimited distances. Let us 
+consider the possibility of the existence in Nature of bodies whose density 
+functions are periodic in only one or two dimensions (R. E. Peierls, 1934; 
+L. D. Landau, 1937). 
+For example, a body with ρ = q{x) could be regarded as consisting of par­
+allel planes regularly arranged and lying perpendicular to the x-axis, with 
+the atoms randomly distributed in each plane. When ρ = ρ(χ, y\ the atoms 
+would be randomly distributed along lines parallel to the z-axis, but these 
+lines themselves would be regularly arranged. 
+To discuss this question, let us consider the displacements undergone by 
+small parts of the body as a result of thermal fluctuations. It is clear that, if 
+such displacements increase without limit as the size of the body increases, 
+there will necessarily be a "smoothing-out" of the function ρ, in contradic­
+tion with hypothesis. In other words, only those structures can occur for 
+which the mean displacement remains finite when the dimensions of the body 
+become arbitrarily large. 
+Let us first confirm that this condition is satisfied in an ordinary crystal. 
+Let U(JC, y> z) denote the vector of the fluctuation displacement of a small 
+region with coordinates x, >% z and let u be represented as a Fourier series: 
+α = £ακ**·'; 
+(137.1) 
+t Examples of such groups are given in the book by Bir and Pikus quoted in 
+§134. 

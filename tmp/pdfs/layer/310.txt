@@ -1,0 +1,45 @@
+§97 
+Equilibrium Curves 
+291 
+Figure 20 shows that near the critical point there exist states in which two 
+phases are in equilibrium which have concentrations x and χ+δχ differing 
+by an arbitrarily small amount. For such phases the equilibrium condition 
+is μ(Ρ9 T, x) = μ(Ρ9 T, χ+δχ), where μ is the chemical potential of one of 
+the substances in the mixture. Hence we see (cf. § 83) that at the critical point 
+the condition 
+@A*/a*)p.r=0 
+(97.1) 
+must hold. 
+This condition is identical with (96.8), and hence the two definitions of 
+the critical point (here and in § 96) are equivalent. It may be noted that μ 
+in (97.1) signifies the chemical potential of either of the two substances in the 
+mixture; but the two conditions obtained by taking these two chemical 
+potentials in (97.1) are actually equivalent. This is easily seen by noting that 
+each of the chemical potentials is the derivative of Φ with respect to the 
+corresponding number of particles, and Φ is a first-order homogeneous func­
+tion in both numbers of particles. 
+The critical points clearly form a line on the equilibrium surface. 
+Near a point of equal concentration the equilibrium curves must have 
+the form shown in Fig. 21, or a similar form with a minimum at the point 
+K. The two curves touch at the maximum (or minimum). The region between 
+the two curves is that where separation into phases occurs. At the point K 
+the concentrations of the two phases in equilibrium become equal, but the 
+different phases continue to exist, since any path between the points which 
+coincide at K must pass through the region of separation into two phases. 
+Like critical points, points of equal concentration lie on a curve on the 
+equilibrium surface. 
+Let us now consider the properties of the equilibrium curves at low con­
+centrations (i.e. when one of the substances is present in the mixture in a 
+considerably smaller quantity than the other; x is close to zero or to unity). 
+It has been shown in § 89 that at low concentrations (weak solutions) the 
+difference between the phase equilibrium temperatures of solutions and of 
+the pure substance (at a given pressure) is proportional to the difference of 
+concentrations of the two phases. The same applies to the pressure difference 
+at a given temperature. Moreover, it has been shown in § 90 (also for low 
+concentrations) that the ratio of concentrations in the two phases depends 
+only on P and T, and so it may be regarded as constant in the neighbourhood 
+of x = 0. 
+From the above it follows that at low concentrations the equilibrium 
+curves have the form shown in Fig. 22, i.e. consist of two straight lines 
+intersecting on the ordinate axis (or a similar form with the straight lines 
+ascending). The region between the two lines is the region of separation into 

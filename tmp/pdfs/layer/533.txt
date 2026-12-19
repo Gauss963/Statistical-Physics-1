@@ -1,0 +1,45 @@
+514 
+Phase Transitions of the Second Kind and Critical Phenomena 
+A comparison of (153.8) and (153.9) shows that there is symmetry between 
+p and /, as there should be.f 
+Similarly, for a given non-zero value of f, the value η = 0 is not a singu­
+larity. Hence, for / > 0 and η -*- 0, the function (153.6) can be expanded in 
+integral powers of η> and the expansion can contain only odd powers, again 
+because of the symmetry of the effective Hamiltonian under a simultaneous 
+change of sign of η and h. From this it follows thatt 
+f(x) 
+oc JC#(CI;C-0 + C3X- 80+ ...) 
+for 
+x — oo ; 
+the factor x^ cancels the non-integral power ηδ, and the expansion variable 
+χ~β oc 7?. Thus the equation of state becomes 
+p-bt 
+oc tr[cw + ctft-W + . . . ] 
+for 
+/ » |ij|W, 
+(153.10) 
+where we have used the equation βδ = β + y, (148.14). The region where this 
+equation is valid is also shown diagrammatically in Fig. 74. The first term of 
+the expansion (153.10) corresponds to the relation η = χλ oc A/~y in the 
+theory of phase transitions in a weak field. 
+The behaviour of the derivatives of/? of various orders with respect to η 
+(with t constant) depends on the direction in the ry/-plane along which the 
+critical point is approached. If the approach is along the critical isotherm 
+(/ = 0), the function ρ(η) is given by (153.8). In practice, the value of δ lies 
+between 4 and 5. Hence not only (3/?/9^)r but the derivatives of several 
+higher orders tend to zero along the critical isotherm. 
+If the critical point is approached in any other direction (lying outside 
+the region of separation into two phases, i.e. along a radial line / = constant X 
+|η| with the constant positive), the inequality / » \η\1/β holds, since in 
+practice l/β > 1. The equation of state then gives 
+(3/>/9r0r oc tr - 0, 
+and the second derivative is 
+{&pW)t oc ηίτ-ν = tr-fy/f. 
+The factor η}^ «: 1, and ty"p — 0, since in practice γ > β. Thus the deriva­
+tive, (fPpldrfli also tends to zero. 
+t For / oc ηδ, the argument of /(*) in (153.6) is x oc t/^ 
+<*z 1, since in practice 
+βδ = β+γ > l. This proves that the case /:» pis in fact possible in the equation 
+of state (153.7). 
+* The case x -* —» is not realistic, since values of \η\νρ <*c |/| with f < 0 are 
+in the region of separation. 

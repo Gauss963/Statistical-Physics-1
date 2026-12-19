@@ -1,0 +1,40 @@
+§ 144 
+Effect of an External Field on a Phase Transition 
+457 
+We may note first of all that any field, however weak, has the result that 
+the parameter η becomes different from zero at every temperature. Thus 
+the field reduces the symmetry of the more symmetrical phase, and so the 
+difference between the two phases disappears. Accordingly, the discrete 
+phase transition point also disappears; the transition is "smoothed out". 
+In particular, instead of the sharp discontinuity of the specific heat, there is 
+an anomaly spread over a range of temperatures. The order of magnitude 
+of this range can be estimated from the condition rf\V ~ αίη2; taking η 
+from (143.6), we then find 
+/ ~ 
+h^B^V^ja. 
+For a quantitative investigation of the transition, we write the equilib­
+rium condition (d0/dtf)Th 
+= 0:f 
+2αίη + 4Βτ? = hV. 
+(144.4) 
+The dependence of η on the field h is different for temperatures above 
+and below Tc. It will be recalled that we agreed to take a > 0, so that the 
+temperatures t > 0 (3Γ > Tc) correspond to the symmetrical phase (η = 0 
+for h = 0) 
+2atTj + 4Bf?3 
+-2α|ί|ΐ2+4Βη3 
+t > 0 
+(a) 
+FIG. 63 
+(b) 
+Ί)' 
+IB' 
+/ 
+A' 
+t < 0 
+(a) 
+(b) 
+Fio.64 
+f We are everywhere considering transitions for a given value of the pressure; 
+the subscript P indicating that the pressure is constant in the differentiations is 
+omitted for brevity. 

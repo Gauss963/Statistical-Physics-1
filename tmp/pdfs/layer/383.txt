@@ -1,0 +1,42 @@
+364 
+Fluctuations 
+the relation (119.3) is again valid, but if only one of the two changes sign the 
+symmetry under time reversal implies that (xt(0 **(0) = ~ (*i(0 **(0)> i· s* 
+Together with (119.2), this gives φΛ(/) = - 
+φ^ί). 
+We shall now assume, as in § 118, that the fluctuations are quasi-stationary, 
+i. e. that the set of values of JCI, . . . , xn (outside the limits of their mean 
+fluctuations) determines a macroscopic state of partial equilibrium. As 
+complete equilibrium is approached, the xt vary with time; we assume that 
+the set of functions *,(/) completely describes this process, and that no other 
+deviations from equilibrium occur in it. Then the rates of change of the x§ 
+in any non-equilibrium state are functions of the values xu ..., xn in that 
+state: 
+Xi = Xi(xu .. ,**). 
+(119.5) 
+If the system is in a state fairly close to complete equilibrium, i.e. if the xf 
+may be regarded as small, the functions (119.5) may be expanded in powers 
+of the xt as far as the first order, i.e. as the linear sums 
+ii = -hkXk 
+(H9.6) 
+with constant coefficients Xik\ these expressions are the generalisation of 
+(118.5).* 
+From this we can go to the equations for the correlation functions in the 
+same way as in § 118. We define the mean values £,(/) of the quantities xt at a 
+time / > 0 for given values of all the JCI, x 2 , . . . at the earlier time t = 0; 
+these values themselves are, for brevity, omitted from the notation {,(/). 
+These quantities satisfy the same equations (119.6): 
+!/ = -*/*!*, 
+(Π9.7) 
+and do so for arbitrarily small values of f//) as well as for those which 
+are large compared with the mean fluctuations. The correlation functions 
+are obtained from the £,(f) by multiplying by xt = xjlfi) and averaging with 
+respect to the probabilities of the various values of xt\ φα(ή = (£.(/)*/). 
+This operation performed on equation (119.7) gives 
+A MO = - λΛφ«(9. 
+(' > 0) 
+(119.8) 
+the suffix / in these equations being a free suffix. 
+As already mentioned, equations (119.6) are just the linearised macro­
+scopic "equations of motion" of the non-equilibrium system, describing its 
+t As in § 111, summation from 1 to n over repeated Latin suffixes is implied. 

@@ -1,0 +1,15 @@
+224 
+Solids 
+States with negative temperature can be attained in practice in a paramag­
+netic system of nuclear moments in a crystal where the relaxation time H for 
+the interaction between nuclear spins is very small compared with the relaxa­
+tion time t\ for the spin-lattice interaction (E. M. Purcell and R. V. Pound, 
+1951). Let the crystal be magnetised in a strong magnetic field, and let the 
+direction of the field then be reversed so quickly that the spins "cannot fol­
+low it". The system is thus in a non-equilibrium state, with an energy which 
+is obviously higher than EH. During a time of the order of/2, the system reach­
+es an equilibrium state with the same energy. If the field is then adiabati-
+cally removed, the system remains in the equilibrium state, which will clearly 
+have a negative temperature. The subsequent exchange of energy between the 
+spin system and the lattice, whereby their temperatures are equalised, takes 
+place in a time of the order of t\. 

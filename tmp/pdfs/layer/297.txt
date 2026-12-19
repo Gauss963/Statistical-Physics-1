@@ -1,0 +1,36 @@
+278 
+Solutions 
+of the solvent, we can write the thermodynamic potential of the solution in 
+the form 
+Φ = Νμ0 + Σ "aT log (na/eN) + £ ηαψα 
+From this we can find, by the usual rules, any of the thermodynamic prop· 
+erties of the electrolyte solution. For example, to calculate the osmotic pres­
+sure we write chemical potential of the solvent as 
+As in § 88, we find from this the osmotic pressure (at an interface with the 
+pure solvent) 
+The heat function of the solution is 
++¥(£) v^^wfak?*) (92A) 
+From this we can find the heat of solution Q which is liberated when the 
+solution is diluted (at constant P and T) with a very large amount of solvent 
+(so that the concentration tends to zero). This quantity of heat is given by the 
+change in the heat function during the process. The terms linear in the num­
+ber of particles obviously give zero difference, and we find from (92.4) 
+Q = *^N(^\"T**- 
+( 
+l 
+\ 
+(92 5) 
+The only condition for the above formulae to be valid is that the concentra­
+tion should be sufficiently small. For the fact that the electrolyte is strong 
+means that the energy of attraction between ions of different kinds is always 
+less than T. Hence it follows that the interaction energy is certainly small 
+compared with T at distances large compared with molecular distances. But 
+the condition n <sc N for the solution to be weak means precisely that the 
+mean distance between ions is large in comparison with molecular dimen­
+sions. Thus this condition necessarily implies that the condition of weak 
+interaction 
+n/V « (εΓ/ζ2^2)3 
+(cf. (78.2)) is satisfied, and this is the basis of the approximations used in § 78. 
+(92.1) 
+(92.2) 
+(92.3) 

@@ -1,0 +1,41 @@
+§ 113 
+Fluctuations in an Ideal Gas 
+345 
+consists of three straight segments, and the work is 
+from formula (111.8) we then have 
+<κ*>=σ/^0*ι(/-^. 
+§ 113. Fluctuations in an ideal gas 
+The mean square fluctuation of the number of particles within some rela­
+tively small volume in an ordinary ideal gas is found by substituting V = 
+NT/P in formula (112.13). This gives the simple result 
+((AN)2) = N. 
+(113.1) 
+The relative fluctuation of the number of particles is therefore just the recip­
+rocal square root of the mean number of particles: 
+((AN)2)1*2 _ 
+1 
+N 
+~ 
+Λ/Ν' 
+In order to calculate the fluctuation of the number of particles in an ideal 
+Bose or Fermi gas, we must use formula (112.14), with the expression (56.5) 
+substituted for N as a function of μ, 7\ K, obtained by integrating the corre­
+sponding distribution function. We shall not pause to write out here the fairly 
+lengthy expressions which result, but simply note the following point. We 
+have seen that, in a Bose gas at temperatures T < T0 (see§ 62), the pressure 
+is independent of the volume, i.e. the compressibility becomes infinite. 
+According to formula (112.13) this would imply that the fluctuations of 
+number of particles also become infinite. This means that, in calculating 
+fluctuations in a Bose gas, the interaction between its particles cannot be 
+neglected at low temperatures, however weak this interaction may be. When 
+the interaction, which must exist in any actual gas, is taken into account, 
+the resulting fluctuations are finite. 
+Next, let us examine fluctuations in the distribution of the gas particles 
+over the various quantum states. We again consider the quantum states of 
+the particles (including different states of their translational motion); let nk 
+be their occupation numbers. 
+Let us consider an assembly of nk particles in the fcth quantum state. Since 
+this set of particles is statistically independent of the remaining particles in 
+the gas (cf. § 37), we can apply formula (112.14) to it : 
+((Ankf) = T ^ . 
+(113.2) 

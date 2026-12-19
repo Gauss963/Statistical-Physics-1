@@ -1,0 +1,37 @@
+CHAPTER IV 
+IDEAL GASES 
+§ 37. The Boltzmann distribution 
+ONE of the most important subjects of study in statistical physics is an 
+ideal gas. By this is meant a gas in which the interaction between the par­
+ticles (molecules) is so weak as to be negligible. Physically, this approxima­
+tion may be allowable either because the interaction of the particles is small 
+whatever the distances between them or because the gas is sufficiently rare­
+fied. In the latter case, which is the more important, the rarefaction of the gas 
+results in its molecules' being almost always at considerable distances apart, 
+such that the interaction forces are quite small. 
+The absence of interaction between the molecules enables the quantum-
+mechanics problem of determining the energy levels En of the gas as a whole 
+to be reduced to that of determining the energy levels of a single molecule. 
+These levels will be denoted by ek, the suffix k representing the set of quantum 
+numbers which define the state of the molecule. The energies En are then given 
+by the sums of the energies of the various molecules. 
+It must be remembered, however, that, even when there is no direct force 
+interaction, quantum mechanics gives a peculiar mutual effect of particles 
+that are in the same quantum state (called the exchange effect). For example, 
+if the particles obey Fermi statistics, this effect has the result that no more 
+than one particle can be in each quantum state at one time;1 a similar effect 
+but in a different form occurs for particles which obey Bose statistics. 
+Let nk be the number of particles in a gas which are in the fcth quantum 
+state; the numbers nk are called the occupation numbers of the various 
+quantum states. Let us consider the problem of calculating the mean values 
+n~k of these numbers, and take in particular the extremely important case 
+where for all k 
+^ « 1 . 
+(37.1) 
+t It should be emphasised that, when speaking of the quantum state of an indi­
+vidual particle, we shall always refer to states which are fully determined by a set 
+of values of all the quantum numbers (including the orientation of the angular 
+momentum of the particle, if any). These should not be confused with the quantum 
+energy levels; several different quantum states correspond to a given energy level 
+if the latter is degenerate. 
+Ill 

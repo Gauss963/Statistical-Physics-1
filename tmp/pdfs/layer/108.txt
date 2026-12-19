@@ -1,0 +1,34 @@
+§ 30 
+The Probability Distribution for an Oscillator 
+89 
+Here we have used the relations 
+between the momentum and coordinate matrix elements. Thus 
+-A 
+= ~fi~\ Σ ««-I,«V#iVii-i^"ejr- Σ in+i.nVnVi+i^'"s,/r|· 
+In the first sum we change the summation suffix from n to n + 1 and use the 
+relations 
+eM+i = εη+Λω9 
+qn+i,n = <7π,π+ι> 
+9-i,o = 0, 
+obtaining 
+In an exactly similar manner we can prove that 
+qqq = a(l +e-*-^) £ qn.n+iWnWn+ie-*»*7. 
+A comparison of the two equations gives 
+dρί 
+/2ω 
+Λω\ 
+^i = -(-Ftanh2rfe-
+whence 
+ρ9 = constantX exp | — q2 — tanh -~p|. 
+Determining the constant from the normalisation condition, we finally obtain 
+the formula 
+aw<={^unhzf) 
+exp{-«"* ^*2f) d* 
+(3a3> 
+(F. Bloch, 1932). Thus in the quantum case also the probabilities of various 
+values of the coordinate of an oscillator are distributed according to a law 
+of the form exp (—a^2), but the coefficient a differs from that in the classical 
+case. In the limit Λω <c T9 where the quantisation is unimportant, formula 
+(30.3) becomes (30.1), as we should expect. 
+In the opposite limiting case Ηω :» 7\ formula (30.3) becomes 
+dwq = 1/ -^r exp (-^2ω/Λ) dq, 

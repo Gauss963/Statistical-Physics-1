@@ -1,0 +1,50 @@
+§141 
+Fluctuations in Liquid Crystals 
+443 
+function depends not only on the magnitude of the vector r - τζ-ψχ but 
+also on its direction. 
+A magnetic field has a strong influence on the fluctuations of the director. 
+This is due to the presence, in the free energy density of a liquid crystal, of a 
+further term 
+^ . g n ^ - l ^ n - H ) 2 , 
+(141.2) 
+which depends on the vector n itself, not on its derivatives as in (140.2).f 
+If %a > 0, the equilibrium direction of n is the same as that of the field, but 
+if χα < 0 it is in the plane perpendicular to the field. We shall take the case 
+where χα > 0, so that n01| H. Then (η·Η)2 ^ //2(1 - v2); omitting the term 
+independent of v, we can write 
+/ 7m.gn= kxJPv*· 
+(141.3) 
+Taking Firom (140.2) and (141.3), and retaining only quantities of the 
+second order in i>, we get the following expression for the change in the 
+total free energy in a fluctuation: 
+AF, = \ j {^(div vf + a2(cur\x vf + a3(dv/dxY + χ,&ν2} dK, 
+(141.4) 
+with the .x-axis in the direction of no. It must be emphasised that, by using 
+the expression (140.2) for the energy of the deformed crystal, wc thereby 
+limit the treatment to fluctuations with wavelengths much longer than 
+molecular dimensions. 
+We now proceed as in§ 116, expressing the fluctuating quantity v(r) as a 
+Fourier series in the volume V: 
+v = ^vke*"9 
+y_k = vi. 
+(141.5) 
+After substitution of this series, the expression (141.4) forms a sum of 
+terms (dFt\> each of which depends only on the component vk with a partic­
+ular value of k. Taking the xy-plane to contain the direction of k (and of 
+H), we get 
+(AFt\ = iV{(a1kl + a^k2
+x + 
+XaH2)\vyk\2 
+Hazkl + a%kl + XaI1*)\vxk\*y 
+Hence (cf.§ 116) we find for the mean square fluctuations 
+<l»*l2> = Γ/Κ(α^+^2+χα^), ] 
+<|νΛ|2> = TIV(a2fe2
+y + a*kl + XaH*)9 I 
+(141.6) 
+< W A > = 0. 
+j 
+t In a uniaxial anisotropic medium, the magnetic susceptibility is a tensor 
+Xik = χοδ/Λ+ΧΛπ*, and the magnetisation of the substance gives rise to a free 
+energy term ^\χΛΗιΗ^ The quantity (141.2) is the part of this contribution that 
+depends on n. 

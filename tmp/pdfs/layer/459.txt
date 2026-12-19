@@ -1,0 +1,38 @@
+440 
+The Symmetry of Crystals 
+under a rotation through any angle about any axis but also under a reflection 
+in any plane, i.e. its symmetry group is the complete group of rotations about 
+a point, together with a centre of symmetry (group K^. If the substance has 
+two stereoisomeric forms, however, and the liquid contains different num­
+bers of molecules of the two isomers, it will not possess a centre of symmetry 
+and therefore will not allow reflections in planes. Its symmetry group is just 
+the complete group of rotations about a point (group K). 
+§ 140. Nematic and cholesteric liquid crystals 
+The orientational symmetry of nematic liquid crystals is uniaxial: at every 
+point in the liquid there is only one preferred direction of orientation of the 
+molecules, namely that of axial symmetry. The macroscopic state of such a 
+body can therefore be described by specifying one unit vector n(r) at each 
+point, having this preferred direction; it is called the director. In a complete 
+equilibrium state the body is homogeneous, i.e. n = constant Inhomogene-
+ous distributions n(r) describe various deformational states of the liquid 
+crystal. 
+In a macroscopic deformation, n(r) varies slowly through the body; the 
+characteristic dimensions of the deformation are large compared with molec­
+ular dimensions. The derivatives of n(r) with respect to the coordinates are 
+therefore small quantities of an order that increases with that of the deriva­
+tive. Representing the total free energy of the deformed liquid crystal (at a 
+given temperature) as an integral Ft = j FdV9 we can expand the free 
+energy density F in powers of the derivatives of n(r) (C. W. Oseen, 1933; 
+F. C. Frank, 1958). 
+The expansion of the scalar quantity F can contain only scalar combina­
+tions of the components of the vector n and its derivatives. There are only 
+two scalar combinations linear in the first derivatives: the true scalar div n 
+and the pseudoscalar n*curl n. The former, on integration over the volume, 
+becomes an integral over the surface of the body, and is therefore unimpor­
+tant in considering the bulk properties of the substance. 
+True scalars quadratic in the first derivatives can be found by taking the 
+rank-four tensor 
+8iift 8/1/ 
+and forming invariants from it by contraction with respect to pairs of 
+suffixes or multiplication by components of the vector n. It must be noted 
+here that n is a unit vector, so that 

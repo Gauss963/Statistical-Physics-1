@@ -1,0 +1,41 @@
+§ 95 
+Vapour Pressure over Concentrated Solutions 
+285 
+One further general relation can be obtained by considering the dependence 
+of quantities on temperature. The condition for equality of the chemical po­
+tentials of one component, say the first, in the vapour and in the solution is 
+μΐι = d<Ps/dNu. Dividing both sides by T and using the fact that the deriva­
+tive with respect to the number of particles is taken at constant temperature, 
+we write 
+T 
+dNls T ' 
+and then take the total derivative of each side with respect to temperature. 
+In doing so we may assume with sufficient accuracy that the thermodynamic 
+potential of the condensed phase (the solution) is independent of pressure. 
+Noting also that the partial derivative with respect to temperature is 
+dT T 
+T2 \ 
+dT) 
+T2' 
+we obtain the relation 
+dT 
+* dNls 
+Here wlg is the molecular heat function of the first substance as a gas; the 
+derivative dWJdNls gives the change in the heat function of the solution 
+when one molecule of that substance is added to it. The quantity on the 
+right of (95.5) is therefore the heat absorbed when one particle of the first 
+substance goes from the solution to the vapour. 
+For the first substance in the pure state, the relation (95.5) becomes the 
+ordinary Clapeyron-Clausius equation, 
+91ogPio 
+T2—^—= 
+wig-wu> 
+where P10 is the vapour pressure of the first substance in the pure state, and 
+wu its molecular heat function when liquid. Subtracting this equation term 
+by term from (95.5), we have finally 
+T2wlogyt=~gi- 
+{95·^ 
+where qx = dWJdNlM — wu denotes the molecular heat of dilution, i.e. the 
+quantity of heat absorbed when one particle from the liquid first substance 
+goes into the solution. A similar relation can, of course, be written down for 
+the second substance also. 

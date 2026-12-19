@@ -1,0 +1,47 @@
+42 
+Thermodynamic Quantities 
+The additivity of the energy and the entropy leads to the following im­
+portant result. If a body is in thermal equilibrium, we can say that, for a 
+given energy, the entropy depends only on the volume of the body, and not 
+on its shape; the same is true of the energy for a given entropy.1" For a 
+change in the shape of the body can be regarded as a rearrangement of its 
+individual parts, and so the entropy and energy, being additive, will remain 
+unchanged. Here, of course, it is assumed that the body is not in an external 
+field of force, so that the motion of the parts of the body in space does not 
+involve a change in their energy. 
+Thus the macroscopic state of a body at rest in equilibrium is entirely 
+determined by only two quantities, for example the volume and the energy. 
+All other thermodynamic quantities can be expressed as functions of these 
+two. Of course, because of this mutual dependence of the various thermody­
+namic quantities, any other pair could be regarded as the independent 
+variables. 
+Let us now calculate the force exerted by a body on the surface bounding 
+its volume. According to the formulae of mechanics, the force acting on a 
+surface element ds is 
+F^-dE(p,q\r)ldr, 
+where E(p, q\ r) is the energy of the body as a function of the coordinates 
+and momenta of its particles and of the radius vector of the surface element 
+considered, which here acts as an external parameter. Averaging this equa­
+tion and using formula (11.3), we obtain 
+8£(/>,g;r) 
+(dE\ 
+=JdE\ 
+W_ 
+ΘΓ 
+\dr)s 
+\ a W s 9 r ' 
+where V is the volume. Since the change in volume is ds-dr, we have δΚ/Br = 
+ds, the surface element, and so 
+F = -(6£/8K) 5ds. 
+Hence we see that the mean force on a surface element is normal to the ele­
+ment and proportional to its area {Pascal's law). The magnitude of the 
+force per unit area is 
+P = -(dE/dV)s. 
+(12.1) 
+This quantity is called the pressure. 
+t These statements are applicable in practice to liquids and gases but not to 
+solids. A change in shape (deformation) of a solid involves the doing of work, so 
+that the energy of the body is changed. This is because the deformed state of the 
+solid is, strictly speaking, an incomplete thermodynamic equilibrium (but the 
+relaxation time for the establishment of complete equilibrium is so long that in 
+many respects the deformed body behaves as if in equilibrium). 

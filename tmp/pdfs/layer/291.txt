@@ -1,0 +1,45 @@
+272 
+Solutions 
+Thus, when a gas dissolves, the concentration of the (weak) solution is pro­
+portional to the gas pressure (Henry's law)? 
+PROBLEMS 
+PROBLEM 1. Find the variation of concentration with height for a solution in a 
+gravitational field. 
+SOLUTION. We apply the equilibrium condition (85.3) in an external field, 
+writing it for the solute: riog c+\p(Pt T)+mgz = constant, since the potential 
+energy of a solute molecule in the gravitational field is mgz (z being the height, 
+and m the mass of the molecule). We differentiate this equation with respect to z, 
+noting that the temperature is constant by one of the conditions of equilibrium: 
+T dc 
+dw άΡ 
+Λ 
+Since the volume of the solution is 
+dp-NdF+ndP 
+(substituting for Φ the expression (87.1)), the quantity 9ψ/ο\Ρ may be called the vol­
+ume v' per molecule of solute. Hence 
+T dc 
+,dP 
+Λ 
+— T+mg+v ' — = 0. 
+c dz 
+άζ 
+In order to find Pasa function of z, we use the equilibrium condition for the 
+sol vent: * 
+vdP/dz+Mg = 0, 
+where v = ^μ^Ρ is the molecular volume and Λ/the mass of a solvent molecule. 
+Substituting άΡ/άζ in the previous condition, we find 
+— —- + mg—Mg — = 0. 
+c az 
+v 
+If the solution may be regarded as incompressible, i.e. v and v' are constants, 
+this gives 
+c=z 
+CQe-(gz/T){m-v'M/v)^ 
+where c0 is the concentration of the solution when z = 0, i.e. the usual barometric 
+formula corrected in accordance with Archimedes' principle. 
+t It is assumed that the molecules dissolve unchanged. If they dissociate (as in 
+the dissolution of hydrogen H^ in certain metals), the dependence of the concentra­
+tion on the pressure is different; see § 102, Problem 3. 
+t In this condition the term involving the concentration (—Tdc/dz) is small 
+and may be omitted; in the condition for the solute, it contained c in the denomi­
+nator and was therefore not small. 

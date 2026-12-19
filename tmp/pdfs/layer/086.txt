@@ -1,0 +1,47 @@
+§22 
+Le Chateliefs Principle 
+67 
+The inequality (22.5) or (22.6) forms the content of what is called Le 
+Chateliefs principle. 
+We shall regard the change Ax of the quantity x as a measure of the ex­
+ternal interaction acting on the body, and AX as a measure of the change in 
+properties of the body resulting from this interaction. The inequality (22.6) 
+shows that, when the internal equilibrium of the body is restored after the 
+external interaction which disturbed it, the value of AX is reduced. Thus 
+Le Chatelier's principle may be formulated as follows: an external interac­
+tion which disturbs the equilibrium brings about processes in the body which 
+tend to reduce the effects of this interaction. 
+The above may be illustrated by some examples. 
+First of all, it is convenient to modify somewhat the definition of the 
+quantities X and Y by using formula (20.8), according to which the change in 
+entropy of the system (medium -hbody) is — RmiJT0y where T0 is the temper­
+ature of the medium and Rmin the minimum work needed to bring the body 
+from a state of equilibrium with the medium to the state in question. We can 
+therefore write 
+γ 
+* u/vmin 
+1 0/vmin 
+. 
+. 
+For an infinitesimal change in the state of the body we have (see (20.4)) 
+dtfmin = 
+(T-TQ)dS-(P-P0)dV; 
+here and below all quantities without suffix relate to the body, and those 
+with suffix 0 to the medium. 
+Let x be the entropy S of the body. Then X = {T-T0)/T0. The equilibrium 
+condition X = 0 gives T = 7Ό, i.e. the temperatures of the body and the 
+medium are equal. The inequalities (22.5) and (22.6) become 
+(dT/dS)y > (dT/dS)Y=0 > 0, 
+(22.8) 
+\(AT)y\ > \{AT)Y=o\. 
+(22.9) 
+The significance of these inequalities is as follows. The change in x (the 
+entropy of the body) means that a quantity of heat is given to or taken from 
+the body. This destroys the equilibrium of the body itself and, in particular, 
+changes its temperature by (AT)y. The restoration of equilibrium in the 
+body has the result that the absolute value of the change in temperature 
+decreases, becoming (AT)Y=0, 
+i.e. it is as if the result of the interaction 
+which brings the body out of equilibrium were reduced. We can say that 
+heating or cooling a body brings about processes in it which tend to lower 
+or raise the temperature respectively. 

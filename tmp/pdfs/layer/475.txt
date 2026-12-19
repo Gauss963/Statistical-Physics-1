@@ -1,0 +1,46 @@
+456 
+Phase Transition of the Second Kind and Critical Phenomena 
+(continuity of entropy) along the curve of the transition temperature as a function 
+of the concentration c at constant pressure gives 
+Hence we have the required relation 
+NAq= 
+(dTc/dc)ACp. 
+We may note that in the derivation of this relation no assumption has been made 
+concerning the concentration of the solution. 
+§ 144. Effect of an external field on a phase transition 
+Let us now consider how the properties of a phase transition change when 
+the body is subjected to an external field whose action depends on the value 
+of the parameter η. Without specifying the physical nature of this field, 
+we may formulate in general terms the assumptions made about it. These 
+amount to asserting that the application of the field is described by the 
+appearance in the Hamiltonian of the body of a perturbing operator having 
+the form 
+flh = -fihV, 
+(144.1) 
+which is linear in the field "strength" h and in the operator ή of the quantity 
+η; F is the volume of the body.f If the thermodynamic potential is defined 
+as a function of P, T and A, the mean (equilibrium) value of η is given by 
+Vfj = - 9Φ(Λ 7\ λ)/θλ, 
+(144.2) 
+according to the theorem of differentiation with respect to a parameter; cf. 
+(11.4) and (15.11). 
+In order to ensure that this relation is satisfied in the Landau theory, we 
+must add to the expansion (143.5) a term —r\hV\ 
+Φ(Ρ, T, η) = Φ0(Λ Τ) + αίη* + Βη*-φν, 
+(144.3) 
+with the notation / = 
+T-Tc(P).t 
+ΐ For example, in a ferromagnet near its Curie point (the transition to the para­
+magnetic phase), the parameter η is the macroscopic magnetic moment per unit 
+volume, and the field h is the magnetic field; in a ferroelectric, η is the electric dipole 
+moment per unit volume of the body, and h the electric field. In other cases, the 
+field h need not have a direct physical significance, but its formal introduction 
+helps towards a fuller understanding of the properties of the phase transition. 
+* In the Landau theory, the equilibrium value οϊη(Ρ% T) is determined by mini-
+raising this expansion, i.e. by the condition ΘΦ(Ρ, Γ, η)Ι^ = 0. The relation (144.2) 
+is then, of course, satisfied: 
+9Φ 
+dh 
+/ΘΦ\ 
+/ΘΦ\ 9τ; 
+/ΘΦ\ 

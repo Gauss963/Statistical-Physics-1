@@ -1,0 +1,44 @@
+162 
+The Fermi and Bose Distributions 
+^. (Gj— \)\Gj>. it must be remembered, however, that, in going to the limit, 
+terms of order NflGj are neglected in the statistical weights, and these terms 
+are not in general small; but when the logarithm is taken these terms give a 
+correction to the entropy which is of the relatively small order NJGr 
+Finally, we shall give a formula for the entropy of a Bose gas in the impor­
+tant limiting case where the number of particles in each quantum state is 
+large (so that Nj » GJy n~j » 1). We know from quantum mechanics that this 
+case corresponds to the classical wave picture of the field. The statistical 
+weight (55.4) becomes 
+Arj = Nf>~lKGj-1)1 
+(55.7) 
+and the entropy is 
+S = %Gj\og(eNjlGj). 
+(55.8) 
+J 
+We shall make use of this formula in § 71. 
+§ 56. Fermi and Bose gases of elementary particles 
+Let us consider a gas consisting of elementary particles, or of particles 
+which under certain conditions may be regarded as elementary. As has 
+already been mentioned, the Fermi or Bose distribution need not be used for 
+ordinary atomic or molecular gases, since these gases are in practice always 
+described with sufficient accuracy by the Boltzmann distribution. 
+All the formulae derived in the present section are exactly similar in form 
+for both Fermi and Bose statistics, differing only as regards one sign. The 
+upper sign will always correspond to Fermi statistics and the lower sign to 
+Bose statistics. 
+The energy of an elementary particle is just the kinetic energy of its transla-
+tional motion, which is always quasi-classical. We therefore have 
+e=(pl+P2
+y+pi)/2m, 
+(56.1) 
+and in the distribution function we make the usual change to the distribution 
+in the phase space of the particle. Here it must be borne in mind that, for a 
+given value of the momentum, the state of the particle still depends on the 
+orientation of its spin. Hence the number of particles in a volume element 
+dpx dpy dpz dV in phase space is found by multiplying the distribution (53.2) 
+or (54.2) by 
+g dx = g dpx dpy dpz dV/(2nhf, 
+where g = 2s+1 (s being the spin of the particle), giving 
+*»-*!£±ι· 
+(
+56·2) 

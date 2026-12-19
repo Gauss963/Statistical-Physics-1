@@ -1,0 +1,44 @@
+496 
+Phase Transitions of the Second Kind and Critical Phenomena 
+As the critical point is approached along the line P = Pc, the specific 
+heat Cp varies as 11 | ~1/2 (cf. (150.6)), i.e. the index a = \ . The order parameter 
+in the unsymmetrical phase varies according to η ^ ( — A/3D)VA oc |/|1/4, 
+i.e. the index β — ~. The index v which determines the behaviour of the corre­
+lation radius then has the value *-, as at any transition point of the second 
+kind in the Landau theory; the vanishing of B does not affect the result in 
+the approximation used to derive (146.8). The values of the remaining indices 
+are derived from (148.13)-(148.17) as γ = 1, δ = 5, ε = μ = } , ς = 0. 
+We know already that the Landau theory, on which the results given here 
+are based, is inapplicable near a line of transitions of the second kind. It is 
+noteworthy, however, that the conditions for this theory to be valid are more 
+easily satisfied as the critical point is approached, as is seen from the inequal­
+ity (146.15), where B appears on the right. Of course, the vanishing of B 
+does not mean that there are no fluctuation corrections at the critical point, 
+but the index values given above are in accordance with the scale invariance 
+relation (149.2). It is therefore natural that the fluctuation theory leads only 
+to further logarithmic corrections (which, it may be recalled, are not shown 
+by the values of the indices). 
+Let us next consider (again in terms of the Landau theory) some proper­
+ties of points of intersection of lines of phase transition of the first and second 
+kinds. 
+The symmetry of the unsymmetrical phase in a phase transition of the 
+second kind is determined (as shown in § 145) by the minimisation of the 
+fourth-order terms in the expansion of Φ as functions of the coefficients 
+Yi — VilV- These terms also depend on P and T, however, and it may happen 
+that the unsymmetrical phase has different symmetries on different parts of 
+the line of transitions. In the simplest such case, we have an intersection 
+of a line of transitions of the second kind (AC in Fig. 67) with one of tran-
+A „ 
+y 
+/ 
+/ 
+/ 
+B / 
+π 
+c' 
+m 
+\ o 
+FIG. 67 
+sitions of the first kind (BD). The region I is the symmetrical phase; the sym­
+metry groups of phases II and III are sub-groups of that of phase I. They are 
+not, however, in general sub-groups of each other, and therefore the curve 

@@ -1,0 +1,42 @@
+226 
+Non-ideal Gases 
+Adding and subtracting unity in the integrand, we can rewrite formula 
+(74.2) as 
+F = F i d - r i o g { - l r f ... .[(e-'»T-l)dV1...dV„+\\. 
+(74.3) 
+W-i 
+For the subsequent calculations we make use of the following formal 
+device. Let us suppose that the gas is not only sufficiently rarefied but also 
+so small in quantity that not more than one pair of atoms may be assumed 
+to be colliding in the gas at any one time. This assumption does not affect 
+the generality of the resulting formulae, since we know from the additivity 
+of the free energy that it must have the form F = Nf(T, V/N) (see § 24), 
+and therefore the formulae deduced for a small quantity of gas are necessarily 
+valid for any quantity. 
+The interaction between atoms is very small except when the two atoms 
+concerned are very close together, i.e. are almost colliding. The integrand in 
+(74.3) is therefore appreciably different from zero only when some pair cf 
+atoms are very close together. According to the above assumption, not 
+more than one pair of atoms can satisfy this condition at any one time, and 
+this pair can be selected fromiV atoms in γΝ(Ν— 1) ways. Consequently, the 
+integral in (74.3) may be written 
+\N(N-1) 
+| ... J (*-"««*■- 1) <JFi ... dVN, 
+where Uu is the energy of interaction of the two atoms (it docs not matter 
+which two, as they are all identical); U12 depends only on the coordinates of 
+two atoms, and we can therefore integrate over the remaining coordinates, 
+obtaining VN~2. We can also, of course, write N2 instead of N(N— 1), since 
+N is very large; substituting the resulting expression (74.3) in place of the 
+integral, and using the fact that log (1 +JC) 9* x for x <sc 1, we have* 
+W 
+F = F « - ^ I I (e-u^T-l)dVidV29 
+where dKi aV2 is the product of differentials of the coordinates of the two 
+atoms. 
+But U12 is a function only of the distance between the two atoms, i.e. of 
+the differences of their coordinates. Thus, if the coordinates of the two 
+atoms are expressed in terms of the coordinates of their centre of mass and 
+their relative coordinates, U12 will depend only on the latter (the product of 
+t We shall see later that the first term in the argument of the logarithm in (74.3) 
+is proportional to N2/V. The expansion in question therefore depends on precisely 
+the assumption made above, that not only the density N/V but also the quantity 
+of the gas is small. 

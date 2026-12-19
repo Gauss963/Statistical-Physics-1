@@ -1,0 +1,49 @@
+§39 
+Molecular Collisions 
+117 
+A collision between molecules may be accompanied by various processes: 
+deflection (scattering) through a certain angle, dissociation into atoms, and 
+so on. The processes which occur in collisions are usually described by their 
+cross-sections. The cross-section for a particular process which occurs in col­
+lisions between a given particle and others is the ratio of the probability of 
+such a collision per unit time to the particle flux density (the latter being the 
+number of such particles per unit volume multiplied by their velocity). The 
+number of collisions (per unit time) between this and other particles which 
+are accompanied by a certain process with cross-section a is therefore 
+oo 
+Λ'~ [ β-™'2Ι*τσν'* άν'. 
+(39.5) 
+o 
+The total number of such collisions per unit time throughout the volume of 
+the gas is obviously v'NIl. 
+PROBLEMS 
+PROBLEM 1. Find the number of impacts of gas molecules on unit area of the 
+wall per unit time for which the angle between the direction of the velocity of the 
+molecule and the normal to the surface lies between Θ and θ+άθ. 
+SOLUTION. 
+N /2T\1/2 
+dve= — I — I 
+sin Θ cos θ άθ. 
+V \mnj 
+PROBLEM 2. Find the number of impacts of gas molecules on unit area of the 
+wall per unit time for which the absolute magnitude of the velocity lies between 
+vand v+dv. 
+SOLUTION. 
+N 
+I m \3/2 
+aV*=Vn\2*r) 
+e~mVl,2Tv*dv' 
+PROBLEM 3. Find the total kinetic energy Einc of the gas molecules striking 
+unit area of the wall per unit time. 
+SOLUTION. 
+PROBLEM 4. Find the number of collisions between one molecule and the rest 
+per unit time, assuming the molecules to be rigid spheres of radius r. 
+SOLUTION. The cross-section for collisions between molecules is then a = 
+jr(2r)2 = Anr2 (since a collision occurs whenever two molecules pass at a dis­
+tance less than 2r). Substitution in (39.5) gives 
+r=ldr"l/2™=l<*l/.iLp. 
+[/ m V 
+\ mT 
+, _ N π I m \ 
+V =V2 
+\πΤ) 

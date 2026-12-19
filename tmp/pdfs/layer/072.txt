@@ -1,0 +1,60 @@
+§ 16 
+Relations between the Derivatives of Thermodynamic Quantities 53 
+(dS/dT)v to different independent variables. A transformation of this type 
+is most simply effected by the use of Jacobians.* We write 
+Cv = T(dSjdT)y 
+= Td(S, V)/d(T, V) 
+,S(s,v)/d(T,p) 
+= T 3(Γ,Κ)/3(Γ,Ρ) 
+= 
+T(ds/BT)P(dv/i)P)T-(dSidP)T(dviBT)P 
+= CB-T 
+(ΘΚ/ΘΡ)Γ 
+(ds/dP)T(dv/dT)f 
+(8K/BP)r 
+Substituting (16.4), we obtain the required formula: 
+CP-CV = -T[(dVldT)Pfl(dV/dP)T. 
+(16.9) 
+Similarly, transforming Cp = T(dS/dT)P to the variables T, V, we can 
+derive the formula 
+cP-c0 
+= -T[(dP/dT)y]*i(dP/dV)T. 
+(I6.10) 
+The derivative (SP/dV)T is negative: in an isothermal expansion of a body, 
+its pressure always decreases. This will be rigorously proved in § 21. It 
+therefore follows from (16.10) that for all bodies 
+(16.11) 
+(I) 
+(Π) 
+(HI) 
+(IV) 
+c P>cv. 
+* The Jacobian 8(w, v)/d(x, y) is defined as the dete 
+8(w, v) 
+d(x,y)~ 
+du/dx 
+du/dy 
+dv/dx 
+dv/dy 
+It clearly has the following properties: 
+8(i>, u) _ 
+8(w, v) 
+8(x, y) "" 
+d(xty)' 
+d(uty) 
+/du\ 
+d(x,y) 
+\dx)y· 
+The following relations also hold: 
+8(w, v) 
+d(u v) 
+d(t9s) 
+d(x,y) 
+dO.s) 
+d(x,y)' 
+d^ 8(«, v) _ d(du/dt, v) 
+d(u, dv/dt) 
+d7 8U30~ 
+3(*,>) 
++ d(x,y) " 
+(V) 

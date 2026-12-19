@@ -1,0 +1,43 @@
+526 
+Surfaces 
+§ 158. Surface tension of solutions of strong electrolytes 
+The change in surface tension of a liquid when a strong electrolyte is dis­
+solved in it can be calculated in a general form for weak solutions (L. Onsager 
+and N. N. T. Samaras, 1934). 
+Let wa{x) denote the additional energy of an ion (of the oth kind) because 
+of the free surface at a distance x from the ion (wa(x) tending to zero as 
+x -* oo). The ion concentration near the surface differs from its value ca 
+within the solution by a factor e~wJT s 1—wJT. The contribution of the 
+surface to the total number of these ions in the liquid is therefore 
+oo 
+« « = - ^ 1 wadx, 
+(158.1) 
+where v is the molecular volume of the solvent. 
+To calculate the surface tension, we begin from the relation 
+3da = -^««d/x;, 
+(158.2) 
+a 
+where the summation is over all the kinds of ion in the solution. For weak 
+solutions (pm = T log ς,+yj, 
+§da = - ! T £ — dca. 
+(158.3) 
+a 
+Ca 
+Substitution of (158.1) gives 
+da = - X aca f wa dx. 
+(158.4) 
+o 
+It will be seen from the subsequent results that the main contribution to 
+the integral comes from distances x which are large compared with the 
+distances between molecules but small compared with the Debye length 1/κ. 
+The energy wa consists of two parts: 
+w-=wh^ez^·
+ 
+(158·
+5) 
+The first term arises from the "image force" on a charge eza in a medium 
+with dielectric constant ε at a distance JC from its surface. Since x «: 1/x, 
+the screening eflFect of the ion cloud round the charge does not alter this 
+energy. In the second term, φ(χ) denotes the change (owing to the presence 
+of the surface) in the field potential due to all the other ions in the solution. 
+This term is unimportant here, however, since it disappears on substituting 

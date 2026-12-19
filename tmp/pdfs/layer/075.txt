@@ -1,0 +1,35 @@
+56 
+Thermodynamic Quantities 
+determined only to within an arbitrary constant factor. This is as it should 
+be, of course: the choice of the units of measurement of the absolute temper­
+ature remains arbitrary, which is equivalent to the presence of an arbitrary 
+factor in the function T = Γ(τ). 
+§ 18. The Joule-Thomson process 
+Let us consider a process which consists in a gas (or liquid) at pressure Pi 
+being steadily transferred to a vessel where its pressure is P2. By "steadily" we 
+mean that the pressures Pi and P 2 remain constant throughout the process. 
+Such a process may be diagrammatically represented as a passage of the gas 
+through a porous partition (a in Fig. 2), the constancy of pressure on either 
+Ϊ 
+FIG. 2 
+side of the partition being maintained by pistons moving inward and out­
+ward in an appropriate manner. If the holes in the partition are sufficiently 
+small, the macroscopic flow velocity of the gas may be taken as zero. We 
+shall also assume that the gas is thermally isolated from the external medium. 
+This process is called a Joule-Thomson process. It must be emphasised 
+that it is an irreversible process, as may be seen simply from the presence 
+of the partition with very small holes, which creates a large amount of fric­
+tion and destroys the velocity of the gas. 
+Let a quantity of gas, occupying a volume V\ at pressure Pi, pass (ther­
+mally isolated) into the volume F2, the pressure becoming equal to P2. The 
+change in energy E2—E\ of this gas is equal to the work PiKi done on the 
+gas to move it out of the volume Vu minus the work P 2F 2 done by the gas 
+in occupying the volume V2 at pressure P2. Thus E2—E\ = P1V1—P2V2, or 
+that is, 
+£ι + ΡιΚι = £ 2 + Ρ 2^2, 
+wx = w2. 
+(18.1) 
+Thus the heat function of the gas is conserved in a Joule-Thomson process. 
+The change in temperature caused by a small change of pressure in a Joule-
+Thomson process is given by the derivative dT/dP taken with the heat 
+function constant. We may transform this derivative to independent vari-

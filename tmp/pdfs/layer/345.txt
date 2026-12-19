@@ -1,0 +1,48 @@
+326 
+Properties of Matter at Very High Density 
+rapidly than ρ473, and for such an equation of state no equilibrium is pos­
+sible.1, 
+Finally, this curve also has no meaning for large values of R (and small M): 
+as has already been mentioned (see the second footnote to this section), in 
+this range the equation of state used above becomes invalid. Here it should be 
+pointed out that there is an upper limit to the possible size of a "cold" body, 
+Θ 
+1.4 
+1.2 
+1.0 
+5 
+0.8 
+0.6 
+0.4 
+0.2 
+0 
+2 
+4 
+6 
+8 
+10 
+12 
+R 
+I08cm 
+FIG. 51 
+since on the curve in Fig. 51 large dimensions of the body correspond to small 
+masses and small densities, but when the density is sufficiently small the sub­
+stance will be in the ordinary "atomic" state and will be solid at the low tem­
+peratures here considered. The dimensions of a body consisting of such a 
+substance will obviously decrease as its mass decreases further, and not 
+increase as shown in Fig. 51. The true curve R = R(M) must therefore have 
+a maximum for some value of M. 
+The order of magnitude of the maximum radius can easily be determined 
+by noting that it must correspond to the density at which the interaction 
+between electrons and nuclei becomes important, i.e. for ρ ~ (mee2/h2)3 m'Z2 
+(see 106.1)). Combining this with equation (107.10), we obtain 
+*max ~ fPIGWemetn'ZW - KPmJm'ZV* km. 
+(107.18) 
+t If the chemical potential is proportional to a power of the density, μ oc qn 
+(and so P oc ρη+1), the internal energy of the body is proportional to VQ"+\ i.e. 
+to ΜΠ+1/Κ3Λ; the gravitational energy is again proportional to — Af2//?. It is easy 
+to see that for n < y the sum of two such expressions has an extremum as a func­
+tion of R, but this extremum is a maximum, not a minimum. 
+J 
+I 
+L 

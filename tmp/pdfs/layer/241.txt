@@ -1,0 +1,39 @@
+222 
+Solids 
+Let Em be the energy levels of the system of interacting moments. Then 
+we have for the required partition function 
+n 
+Here, as in § 32, a formal expansion in powers of the quantity EJT, which is 
+not in general small, will give (after taking logarithms) an expansion in terms 
+of a small quantity ~EJNT, where iVis the number of atoms. The total num­
+ber of levels in the spectrum under consideration is finite and equal to the 
+number of all possible combinations of orientations of the atomic moments; 
+for example, if all the moments are equal, this number is gN
+9 where g is the 
+number of possible orientations of an individual moment relative to the 
+lattice. Taking the average here as the ordinary arithmetic mean, we can 
+write Zmag as 
+Z^ = ^ ( l - I f t + ^£j). 
+Finally, taking logarithms and again expanding in series with the same accu­
+racy, we obtain for the free energy the expression 
+/r
+mae = -riogZ m e g 
+= -ATlog*+ft-^<(ft-;&) 2>. 
+(73.1) 
+Hence the entropy is 
+&». = Nlogg-^ 
+<(ft -ft) 1), 
+(73.2) 
+the energy 
+i W = ΕΜ-ψ((Εη-ΕΛ)*)9 
+(73.3) 
+and the specific heat 
+Cmag = ^<(ft-ft) 2>. 
+(73.4) 
+We shall regard the atomic magnetic moments fixed at the lattice sites and 
+interacting with one another as a single isolated system, ignoring its interac­
+tion with the lattice vibrations, which is usually very weak. Formulae (73.1)-
+(73.4) determine the thermodynamic quantities for this system at high tem­
+peratures. 
+The proof given in § 10 that the temperature is positive was based on the 
+condition for the system to be stable with respect to the occurrence of internal 

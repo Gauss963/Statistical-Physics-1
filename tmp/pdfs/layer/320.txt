@@ -1,0 +1,35 @@
+§100 
+Gases and Liquids 
+301 
+Finally, the point where a pure-substance line intersects a three-phase line 
+(Fig. 41g) must clearly be also a point of intersection between the three-phase 
+line and all three pure-substance phase equilibrium lines (corresponding to 
+equilibrium between each two of the three pure-substance phases). 
+§ 100. Gases and liquids 
+Let us now consider in more detail the equilibrium of liquid and gaseous 
+phases consisting of two components. 
+When the temperature is sufficiently high (T large in comparison with the 
+mean interaction energy of the molecules) all substances mix in any propor­
+tion. On the other hand, since a substance is a gas at such temperatures, wt 
+can say that all substances have unlimited miscibility in the gas phase 
+(although when there are critical lines the difference between the liquid and 
+the gas becomes to some extent arbitrary, and so likewise does the foregoing 
+formulation). 
+In the liquid state, some substances mix in any proportion, others only in 
+certain proportions (liquids of limited miscibility). 
+In the former case, when the two components mix in any proportion in 
+both phases, the phase diagrams contain no triple points, since the system 
+cannot consist of more than two phases (all liquid states are one phase, and 
+the same applies to gaseous states). Let us consider the projection of the 
+singular lines of the equilibrium surface on the PT-plane. There are two lines 
+of phase equilibrium for the pure substances (i.e. for concentrations x = 0 
+and x = 1 in both phases). One of these lines is itself in the ΡΓ-plane, and 
+the other is in a plane parallel to it, so that its projection has the same form 
+as the line itself. Each of these lines terminates at a point which is a critical 
+point for phases of the corresponding pure substance. A critical line begins 
+and ends at these points (at a point of intersection of a critical line and a pure-
+substance line, both terminate; see § 99). Thus the projection of these various 
+lines on the iT-plane has the form shown in Fig. 42; the notation is the same 
+as in §§ 97 and 99. The letters g and / have a similar significance to a, 6, c 
+FIG. 42 
+Fio. 43 

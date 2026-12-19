@@ -1,0 +1,44 @@
+394 
+Fluctuations 
+In this form, the equation in principle allows the function α"(ω) to be calcu­
+lated from the microscopic properties of the system. Its disadvantage is that 
+it gives directly only the imaginary part of α(ω), not the whole function. 
+A similar formula can be obtained that does not suffer from this disadvan­
+tage. To derive it, we make a direct quantum-mechanical calculation of the 
+mean value x in the perturbed system, with the perturbation operator (124.5).1" 
+Let ψΜ be the wave functions of the unperturbed system. Following the 
+general method (see Quantum Mechanics, § 40), we seek the wave functions 
+of the perturbed system in the first approximation as 
+Ψ. = Ψ?+Σ*»Μ> 
+(
+126·
+2) 
+m 
+where the coefficients amn satisfy the equations 
+In solving this, we must assume that the perturbation is "adiabatically" 
+applied until the time t from / = — «> (cf. Quantum Mechanics, § 43); this 
+means that we must put ω -+ ω=ρ/0 in the factors e±iait (where iO denotes 
+id with δ - +0). Then 
+dmn = -ST" Xmn?°W 
+— 
+jzr -f — 
+. 
+(126.3) 
+2Λ 
+[ ω ^ - ω - ζ θ 
+comn+co + i0\ 
+With the function Ψη thus found, we calculate the mean value x as the 
+corresponding diagonal matrix element of the operator Jc. In the same ap­
+proximation, 
+= = 2-1 XflmnXniHr 
+mm · QmnXmn& mm ) 
+m 
+-fcomplex conjugate. 
+Comparison of this result with the definition (123.9) shows that 
+*(*>) = χΣΐ*™Ι2 ίτ 
+" 
+γ7 + 
+I* _,_ J - 
+(126.4) 
+t This is more direct than using Kramers and Kronig's relations to find α'(ω), 
+and thence α(ω), froma"(io). 

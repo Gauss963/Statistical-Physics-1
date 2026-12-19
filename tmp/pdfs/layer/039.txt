@@ -1,0 +1,46 @@
+20 
+Fundamental Principles of Statistical Physics 
+Let us next determine the momentum probability distribution. The quan­
+tum states in which all the momenta have definite values correspond to free 
+motion of all the particles. We denote the wave functions of these states by 
+\pp(q\ the suffix p conventionally representing the set of values of all the mo­
+menta. As we know, the diagonal elements of the density matrix are the prob­
+abilities that the system is in the corresponding quantum states. Hence, 
+having determined the density matrix with respect to the set of functions ψρ, 
+we obtain the required momentum probability distribution from the for­
+mula* 
+dwp = wpp dp = dp-jipiwifpaq, 
+(5.9) 
+where dp = dpx dp2 ... dps. 
+It is interesting that both distributions (coordinate and momentum) can 
+be obtained by integrating the same function 
+i{q,p) = vMfopp{q)- 
+(5.10) 
+Integration of this expression with respect to q gives the momentum distri­
+bution (5.9). Integration with respect to p gives 
+dwq = dq j y)*p(q) wxpp(q) dp, 
+(5.11) 
+in agreement with the general definition (5.8). Note also that the function 
+(5.10) can be expressed in terms of the coordinate density matrix q(q, q') by 
+i(s*p) = wM Jei?,ff>u(?W. 
+(5.12) 
+It must be emphasised, however, that this does not at all imply that the 
+function I(q> p) may be regarded as a probability distribution for coordi­
+nates and momenta simultaneously; the expression (5.10) is in any case com­
+plex, quite apart from the fact that such a treatment would altogether 
+contradict the fundamental principles of quantum mechanics.! 
+t The functions yp(q) are plane waves in the configuration space of the system; 
+they are assumed normalised by the delta function of all the momenta. 
+* Since I(q9 p) has no direct physical significance, the definition of the function 
+with the properties stated is of course not unique. For example, the q and p 
+distributions can be obtained by the same method from the function 
+*wh. P)= j e(*+iE. *- H) v£(«+ii) w(«-ii) <&> 
+(5-10a> 
+— oo 
+where ξ denotes the set of auxiliary variables | l f ...,!,, and d£ = άξ1 ... d|, 
+(E. P. Wigner, 1932): since 
+J>;(*+|£) ψώ-τ£)Λρ = %+i£-*+U) = m. 
+the integral j lw dp = q(q9 q). The integral j Iw dq, after the change of variables 
+q+γζ -+ q> tf-yl — q\ is the same as j I dq. Unlike I(q, p), I^iq, p) is real (as can 
+be easily seen by using the fact that the matrix q(q, q') is Hermitian), but in general 
+it is not everywhere positive. 

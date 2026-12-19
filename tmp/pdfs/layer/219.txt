@@ -1,0 +1,34 @@
+200 
+Solids 
+Hence the energy E = 
+P-TdF/dTis 
+E = Νε0 + 3ΝνΤΏ(Θ/Τ) 
+and the specific heat is 
+C - 
+3Νν{Ό(Θ/Τ)-(ΘΙΤ)Ό'(Θ/Τ)}. 
+Figure 8 shows a graph ofC/3Nv as a function οΐΤ/Θ. 
+(66.7) 
+(66.8) 
+FIG. 8 
+Formulae (66.6)—(66.8) are the required interpolation formulae for the 
+thermodynamic quantities for a solid (P. Debye, 1912). 
+It is easy to see that in both limiting cases these formulae in fact give the 
+correct results. For T « : 0 (low temperatures) the argument Θ/Τ of the 
+Debye function is large. In a first approximation we can replace x by ~ in 
+the upper limit of the integral in the definition (66.5) of D(x); the resulting 
+definite integral is π4/15, and so1 
+D(x) a 7i*/5x* 
+(x » 1). 
+Substituting this in (66.8), we obtain 
+C = (12NVT*/5) (Τ/θγ, 
+(66.9) 
+which is the same as (64.9). At high temperatures (T ^> Θ) the argument of 
+the Debye function is small; for x <$c 1 we have D(x) ^ 1 to a first approx-
+f Replacing J by J - J , expanding (ex— l)"1 in the second integrand in pow-
+o 
+o 
+x 
+ers of e~z, and integrating term by term, we find that, for x y> 1, 
+D(x)=^-3e-x{\ 
++ 0(\lx)}. 
+The value given in the text is therefore correct to within exponentially small terms. 

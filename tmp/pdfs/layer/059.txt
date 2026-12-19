@@ -1,0 +1,50 @@
+40 
+Thermodynamic Quantities 
+slowly that at any instant the body may be regarded as being in a state of 
+equilibrium corresponding to the prevailing external conditions. That is, 
+the process must be slow in comparison with the processes leading to the 
+establishment of equilibrium in the body concerned.1 
+We may derive a formula to calculate by a purely thermodynamic method 
+various mean values. To do so, we assume that a body undergoes an adiabat-
+ic process, and determine the time derivative dE/dt of its energy. By defi­
+nition, the thermodynamic energy is 
+E = 
+E(p,q9X), 
+where E(p9 q; X) is the Hamiltonian of the body, depending on λ as a para­
+meter. We know from mechanics that the total time derivative of the 
+Hamiltonian is equal to its partial time derivative (see Mechanics^ 40): 
+dE(p9 q\ X) = dE(p9 q\ X) 
+d/ 
+dt 
+In the present case E(p9 q; X) depends explicitly on the time through λ(ή9 and 
+we can therefore write 
+dE(j>9 q; X) _ dE(p9q9X) 
+dA 
+dt 
+9A 
+dt ' 
+Since the operations of averaging over the statistical distribution and diifer-
+entiating with respect to time can clearly be interchanged, we have 
+dE _ dE(p9 q; X) _ dE(j>9 q; X) άλ . 
+dt ~ 
+dt 
+~ 
+dk 
+dt ' 
+KiiA) 
+the derivative άλ/dt is a given function of time, and can be taken outside the 
+averaging. 
+It is very important that, since the process is adiabatic, the mean value of 
+the derivative dE(p9 q\ λ)/9λ in (11.1) can be taken as the mean value over 
+t In practice this may be a very weak condition, so that the "slow" adiabatic 
+process may be quite a "fast" one. For example, in the expansion of a gas, say in 
+a cylinder with a piston moving outwards, the speed of the piston need be small 
+only compared with the velocity of sound in the gas, i.e. it may in practice be very 
+large. 
+In general textbooks on physics an adiabatic expansion (or compression) is often 
+defined as one which is "sufi&ciently rapid". This refers to a different aspect of the 
+problem: the process must occur so rapidly that the body cannot exchange heat 
+with the surrounding medium. Thus the condition in question is one which will 
+in practice ensure that the body is thermally isolated, and the condition of slowness 
+compared with processes leading to the establishment of equilibrium is tacitly 
+assumed satisfied. 

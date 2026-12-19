@@ -1,0 +1,46 @@
+§2 
+Statistical Independence 
+7 
+By statistical independence we mean that the state of one subsystem does not 
+affect the probabilities of various states of the other subsystems. 
+Let us consider any two subsystems, and let d/?(1) d#(1) and d/?(2) aq^ be 
+volume elements in their phase spaces. If we regard the two subsystems 
+together as one composite subsystem, then the statistical independence of the 
+subsystems signifies mathematically that the probability of the composite 
+subsystem's being in its phase volume element d/?(12) d^12) = dp(1) d^(1). 
+d/?(2) d^(2) can be written as the product of the probabilities for the two 
+subsystems to be respectively in dp(1)dqa) 
+and dp{2)dq(2\ 
+each of these 
+probabilities depending only on the coordinates and momenta of the sub­
+system concerned. Thus we can write 
+ρΐ2 d/><12> d^12> = ρι dp™ άφ». ρ2 dp<2> d?<2>, 
+or 
+ρΐ2 = ριρ* 
+(2.1) 
+where ρΐ2 is the statistical distribution of the composite subsystem, and 
+ρι, ρ2 the distribution functions of the separate subsystems. A similar relation 
+is valid for a group of several subsystems.* 
+The converse statement is clearly also true: if the probability distribution 
+for a compound system is a product of factors, each of which depends only 
+on quantities describing one part of the system, then the parts concerned 
+are statistically independent, and each factor is proportional to the proba­
+bility of the state of the corresponding part. 
+If/i and / 2 are two physical quantities relating to two different subsystems, 
+then from (2.1) and the definition (1.5) of mean values it follows immediately 
+that the mean value of the product/i/2 is equal to the product of the mean 
+values of the quantities/i and/2 separately: 
+fifi=fi-T* 
+(2.2) 
+Let us consider a quantity/relating to a macroscopic body or to a part 
+of it. In the course of time this quantity varies, fluctuating about its mean 
+value. We may define a quantity which represents the average range of this 
+fluctuation. The mean value of the difference Af — f—J is not suitable for 
+this purpose, since the quantity/varies from its mean value in both directions, 
+and the difference/—/, which is alternately positive and negative, has mean 
+value zero regardless of how often /undergoes considerable deviations from 
+its mean value. The required characteristic may conveniently be defined as 
+the mean square of this difference. Since ( 4 0 2 is always positive, its mean 
+value tends to zero only if (Af)2 itself tends to zero; that is, the mean value 
+t Provided, of course, that these subsystems together still form only a small part 
+of the whole closed system. 

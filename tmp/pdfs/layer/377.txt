@@ -1,0 +1,78 @@
+358 
+Fluctuations 
+SOLUTION. In the integral in (117.8) we put μ ss ερ = ppllm and transform 
+it as follows: 
+oo 
+oo 
+f p sin (pr/δ) dp _ _ 
+δ f cos (pr/fl) dp 
+0 
+0 
+Integration by parts is followed by a change to the variable x = pF(p—pF)lmT. 
+Since Γ is small, the integrand decreases rapidly with increasing \x\, and the 
+integral over x can therefore be extended from — oo to oo: 
+/
+. . 
+■
+·
+· 
+·
+ 
+" 
+—oo 
+in pFr/n 
+Γ 
+*+!)(<?-*+!) 
+-4, 
+sin pFr/* 
+f ^ 
+d*_ 
+(e»+l)(e-*+l) 
+where λ = mT\hpF. The resulting integral is transformed by the substitution 
+!/(**+!)= u into Euler's beta integral, giving 
+/ = # 9 f 
+yd 
+. pFrl 
+8r IsinhTrAr 
+# J" 
+For distances r » h\pF% averaging the rapidly varying squared cosine, we have 
+finally 
+Kr)=-wsmh Ur ■ 
+As Γ -* 0, this becomes (117.11). In the asymptotic region, where pFr\h is large 
+compared with eFIT as well as with unity, we find 
+3(mTf 
+I 
+2nmTr\ 
+*r) = — 
+PROBLEM 3. Determine the correlation function for a Bose gas at large distances 
+(r»ftly/(mT)) 
+for temperatures above the point T0 at which Bose-Einstein 
+condensation begins, but close to this point. 
+SOLUTION. Near the point 7o. the chemical potential \μ\ is small (see § 62, 
+Problem). The integral in (117.7), which we denote by /, is then determined by 
+small values of p: ε/Τ ~ pfi/mT ~ \μ \/T «: 1. Hence, expanding the integrand in 
+powers of ε and μ, we find1, 
+Γ 
+gfr"/* 
+d3p _ 
+mT 
+f 
+(2m|/i|)^l 
+" J ρ^+ΙμΙ ( 2 ^ " 2π/ί2Γ WP | 
+Γ 
+h 
+J' 
+t A Fourier transformation formula is used: 
+Ce-»r
+ 
+Λ 
+4π 
+Γ έ?Λ·Γ 
+d3* 
+e~"r 
+j 
+r 
+κ2**2 ' 
+J x2+k2 (2π? 
+4πτ * 
+This is most simply derived by noticing that the function φ = e~"rlr satisfies 

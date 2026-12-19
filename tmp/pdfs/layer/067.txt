@@ -1,0 +1,44 @@
+48 
+Thermodynamic Quantities 
+Similarly, we have for the specific heat Cp 
+Cp = (dJV/dT)P. 
+We see that at constant pressure the heat function has properties similar 
+to those of the energy at constant volume. 
+§ 15. The free energy and the thermodynamic potential 
+The work done on a body in an infinitesimal isothermal reversible change of 
+state can be written as a differential: 
+dR = dE-dQ = 
+dE-TdS 
+= 
+d(E-TS) 
+or 
+dR = dF, 
+(15.1) 
+where 
+F = E-TS 
+(15.2) 
+is another function of the state of the body, called the free energy. Thus the 
+work done on the body in a reversible isothermal process is equal to the 
+change in its free energy. 
+Let us find the differential of the free energy. Substituting dE — TdS— 
+P dV and dF = dE-TdS-S 
+d7\ we have 
+dF = - S d r - P d K . 
+(15.3) 
+Hence it is evident that 
+S = -(6F/97>, 
+P = -(8F/3F) r. 
+(15.4) 
+Using the relation E = F+ TS, we can express the energy in terms of the 
+free energy as 
+E= 
+F-T(dFldT)v 
+~"(wi)r· 
+(15·» 
+Formulae (12.1), (12.2), (14.4) and (15.4) show that, if we know any of the 
+quantities F, W and F as a function of the corresponding two variables and 
+take its partial derivatives, we can determine all the remaining thermody­
+namic quantities. For this reason F, W and Fare called thermodynamic poten­
+tials (by analogy with the mechanical potential) or characteristic functions'. 
+the energy E with respect to the variables S9 V; the heat function W with 
+respect to S, P; the free energy F with respect to V9 T. 

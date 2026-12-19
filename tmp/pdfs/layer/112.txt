@@ -1,0 +1,39 @@
+§ 31 
+The Free Energy in the Gibbs Distribution 
+93 
+factor. For example, let us consider a gas of N identical atoms. Then we can 
+integrate with respect to the coordinates of each atom separately, extending 
+the integration over the whole volume occupied by the gas; but the result 
+must be divided by the number of possible permutations of N atoms, which 
+is N\. In other words, the integral J' can be replaced by the integral over all 
+phase space, divided by N\: 
+r-«-iirJ 
+dT. 
+(31.7) 
+Similarly, it is convenient to extend the region of integration for a gas 
+consisting of N identical molecules: the integration with respect to the co­
+ordinates of each molecule as a whole (i.e. the coordinates of its centre of 
+mass) is carried out independently over the whole volume, whilst that with 
+respect to the coordinates of the atoms within the molecule is carried out 
+over the "volume" belonging to each molecule (i.e. over a small region in 
+which there is an appreciable probability of finding the atoms forming the 
+molecule). Then the integral must again be divided by Nl 
+PROBLEMS 
+PROBLEM 1. The potential energy of the interaction between the particles in a 
+body is a homogeneous function of degree n in their coordinates. Using similarity 
+arguments, determine the form of the free energy of such a body in classical sta­
+tistics. 
+SOLUTION. In the partition function 
+we replace each q by Xq and each p by λη/2ρ, where λ is an arbitrary constant. If at 
+the same time we replace T by λΤ, the integrand is unchanged, but the limits of 
+integration with respect to the coordinates are altered: the linear size of the region 
+of integration is multiplied by l/λ, and so the volume is multiplied by l/λ3. In 
+order to restore the limits of integration, we must therefore at the same time replace 
+V by 7?V, The result of these changes is to multiply the integral by λ3*(1+η/2> 
+because of the change of variables in άΓ (s = 3N coordinates and the same number 
+of momenta, TV being the number of particles in the body). Thus we conclude that 
+the substitutions V — 7?V% T — ATgive 
+The most general form of function Z(V, T) having this property is 
+Z= 
+TZN(x/2+V/i)f(VT"z/n)f 
+where/is an arbitrary function of one variable. 

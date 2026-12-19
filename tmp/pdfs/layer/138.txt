@@ -1,0 +1,51 @@
+§ 40 
+Ideal Gases Not in Equilibrium 
+119 
+Since the numbers Nj are large, we can use the approximate formula1 
+logNl ^Nlog(N/e\ 
+(40.3) 
+obtaining 
+S = £ty log (*?,/#,). 
+(40.4) 
+J 
+This formula gives the solution of the problem, determining the entropy of 
+an ideal gas in any macroscopic state defined by the set of numbers Nj. It may 
+be rewritten by using the mean numbers rtj of particles in each of the quantum 
+states in group./: ly = NJ/GJ. Then 
+S=IGJJTJ 
+log (e/n}). 
+(40.5) 
+If the motion of the particles is quasi-classical, then in this formula we can 
+change to the particle distribution in phase space. Let the phase space of 
+a particle be divided into regions Ap(J)Aq(J)
+9 each of which is small but 
+nevertheless contains a large number of particles. The numbers of quantum 
+states belonging to these regions are 
+Gj = Δρ(» AqW/(2nh)r = Ax^\ 
+(40.6) 
+where r is the number of degrees of freedom of the particle; the numbers of 
+particles in these states may be written as Nj = n(p, q) ζ1τω, where «(/?, q) is 
+the particle density distribution in phase space. We substitute these expres­
+sions in (40.5), and use the fact that the regions Ατω are small in size and 
+large in number to replace the summation over j by integration over the 
+whole phase space of the particle: 
+S= jn\og(e/n)dr. 
+(40.7) 
+In a state of equilibrium, the entropy must be a maximum (as applied to 
+the ideal gas, this statement is sometimes called Boltzmanris H theorem). We 
+shall show how this condition may be used to find the distribution function 
+for the gas particles in a state of statistical equilibrium. The problem is to 
+find n} such that the sum (40.5) has the maximum value possible under the 
+subsidiary conditions 
+YjN] = YjGjnj=N, 
+j 
+J 
+Σ eJNJ = Σ eJGJwJ = E* 
+j 
+J 
+t When N is large, the sum log N\ = log 1+log 2-f ... + log N may be approx­
+imately replaced by the integral 
+N 
+J logx-cLc, 
+o 
+which leads to (40.3). 

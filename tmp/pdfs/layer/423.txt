@@ -1,0 +1,40 @@
+404 
+The Symmetry of Crystals 
+the type 
+with the βΛ again integral. The determinant \βΙΙο\ is the reciprocal of the 
+determinant |α,*|, and since both are integers it follows that the equation 
+| α Λ | = ± 1 
+(129.3) 
+is a necessary and sufficient condition for the a,' to be basic lattice vectors. 
+Let us choose a lattice point and mark off from it three basic lattice vec­
+tors. The parallelepiped formed by the three vectors is called a unit cell of the 
+lattice. The whole lattice can then be regarded as a regular assembly of such 
+parallelepipeds. All the unit cells are, of course, identical in their properties; 
+they have the same shape and size, and each contains the same number of 
+atoms of each kind identically arranged. 
+It is evident that identical atoms will be found at every vertex of every unit 
+cell. All these vertices, therefore, are equivalent lattice points, and each can be 
+brought to the position of any other by translation through a lattice vector. 
+A set of all such equivalent points which can be brought into coincidence by a 
+translation forms what is called a Bravais lattice of the crystal. This clearly 
+does not include every point of the crystal lattice; indeed, in general it does 
+not even include all equivalent points, since the lattice may contain equiva­
+lent points which can be made to coincide only by transformations involving 
+rotations or reflections. 
+The Bravais lattice can be constructed by selecting any crystal lattice point 
+and performing all possible translations. By taking initially some other point 
+not in the first Bravais lattice we should obtain another Bravais lattice 
+displaced relative to the first. It is therefore clear that the crystal lattice in 
+general consists of several interpenetrating Bravais lattices, each correspond­
+ing to atoms of a particular type and position. All these lattices, regarded as 
+sets of points (i.e. purely geometrically), are completely identical. 
+Let us return now to the unit cells. Because the choice of the basic lattice 
+vectors is arbitrary, that of the unit cell is also not unique. The unit cell can 
+be constructed from any basic vectors. The resulting cells are, of course, of 
+varying shapes, but their volumes are all equal. This is most simply seen as 
+follows. It is clear from the above discussion that each unit cell contains one 
+point belonging to each of the Bravais lattices that can be constructed in the 
+crystal concerned. Consequently, the number of unit cells in a given volume 
+is always equal to the number of atoms of a particular type and position, i.e. 
+is independent of the choice of cell. The volume of each cell is therefore the 
+same, and equal to the total volume divided by the number of cells. 

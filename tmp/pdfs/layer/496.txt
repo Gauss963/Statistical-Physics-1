@@ -1,0 +1,45 @@
+§146 
+Fluctuations of the Order Parameter 
+477 
+selection rules for the possible changes of symmetry in transitions·.* As 
+regards the temperature dependence of the thermodynamic quantities, 
+however, there is necessarily a narrow range of temperatures near Te where 
+the Landau theory is inapplicable. The conclusions of this theory must there­
+fore refer only to states of the two phases outside that temperature range. 
+For example, the expressions derived in § 143 for the discontinuities of the 
+thermodynamic quantities are to be regarded as the differences of their 
+values at the two ends of the range. We shall call the immediate neighbour­
+hood of the point JTC, corresponding to the opposite of the inequality (146.15), 
+the fluctuation range; in it, the fluctuations play the dominant role. 
+In the above calculations, no account has been taken of the elastic proper­
+ties that distinguish a solid from a liquid,! or the deformation of a body in 
+consequence of ordering (which we shall call striction). Within the Landau 
+theory, these effects do not alter the conclusions reached in the preceding 
+sections. The combined action of the two effects may, however, considerably 
+alter the fluctuations of the order parameter, and therefore the nature of the 
+phase transition. The investigation of this problem demands an extensive 
+use of elasticity theory, and is therefore outside the scope of the present 
+volume. Here, we shall simply state some results. 
+The striction deformation may be either linear or quadratic in the order 
+parameter, depending on the symmetry of the crystal. These two cases show a 
+different influence of the elastic properties of the body on the phase transition. 
+For linear striction, let γ denote the order of magnitude of the propor­
+tionality coefficients between the components u^ of the deformation tensor 
+and the order parameter: Uiic~yr\. The influence of this effect on the fluctu­
+ations appears in the neighbourhood of the transition point for which 
+a/ ;S y2M, where λ is the order of magnitude of the elastic moduli of the 
+body. In many cases, striction is a weak effect, and in this sense γ is a small 
+quantity. Then the temperature range mentioned is narrow and lies within 
+the fluctuation range. 
+The long-wavelength fluctuations (k & ViyV^-g)) are then suppressed, and 
+the correlation radius does not increase beyond values rc ~ VQ^/y2). The 
+specific heat therefore has only a finite discontinuity at the transition point, as 
+in the Landau theory.· 
+t For transitions described by more than one order parameter, the establishment 
+of all the conditions for the Landau theory to be valid requires more detailed 
+analysis. 
+ί What is important here is not so much the actual anisotropy of these properties 
+but rather the fact that the deformations cannot be reduced to a single hydrostatic 
+compression. In this sense, the following discussion would also apply to an iso-
+tropic solid with a non-zero shear modulus. 
+8 See A. P. Levanyuk and A. A. Sobyanin, JETP Letters 11, 371, 1970. 

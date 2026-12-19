@@ -1,0 +1,36 @@
+532 
+Surfaces 
+| α Ι 3 
+3 
+FIG. 77 
+solid. Thus aia = ai2+a2a cos 0, whence 
+cos 0 = (a18-ai2)/a23. 
+(161.1) 
+If an >- ai2, i.e. the surface tension between the gas and the solid is greater 
+than that between the solid and the liquid, than cos 0 > 0 and the angle of 
+contact is acute, as in Fig. 77. If ocis < oci2, however, the angle of contact is 
+obtuse. 
+From the expression (161.1) we see that in any actual case of stable contact 
+the inequality 
+I «it—«nl ^αιι 
+(161.2) 
+must necessarily hold, since otherwise the condition of equilibrium would 
+lead to an imaginary value of the angle 0, which has no meaning. On the 
+other hand, if a 12, «n, aii are regarded as the values of the corresponding 
+coefficients for each pair of bodies by themselves, without the third one, then 
+it may well happen that the condition (161.2) is not satisfied. Actually, how­
+ever, it must be remembered that when three different substances are in 
+contact there may in general be an adsorbed film of each substance on the 
+interface between the other two, and this lowers the surface tension. The 
+resulting coefficients « will certainly satisfy the inequality (161.2), and such 
+adsorption will necessarily occur if the inequality would not be satisfied 
+without it 
+If the liquid completely wets the solid surface, then a macroscopically thick 
+liquid film, not an adsorbed film, is formed on the surface. The gas will 
+therefore be everywhere in contact with the same liquid substance, and the 
+surface tension between the solid and the gas is not involved at all. The con­
+dition of mechanical equilibrium gives simply cos 0 = 1, i.e. the angle of 
+contact is zero. 
+Similar arguments are valid for contact between three bodies of which 
+none is solid: a liquid drop (3 in Fig. 78) on the surface of another liquid (1) 
+adjoining a gas (2). In this case the angles of contact 0i and 02 are determined 

@@ -1,0 +1,43 @@
+§104 
+Ionisation Equilibrium 
+313 
+temperature dependence, we easily deduce that an increase in pressure fa­
+vours reactions in which the volume decreases (i.e. shifts the equilibrium in 
+the direction of such reactions), and a decrease in pressure favours reactions 
+which lead to an increase in volume, again in complete agreement with 
+Le Chatelier's principle. 
+§104. Ionisation equilibrium 
+At sufficiently high temperatures, collisions betwen gas particles may 
+cause their ionisation. The existence of such thermal ionisation leads to the 
+establishment of an equilibrium in which certain fractions of the total num­
+ber of gas particles are in various stages of ionisation. Let us consider ther­
+mal ionisation of a monatomic gas; this is the most interesting case, since 
+chemical compounds are usually completely dissociated before the onset 
+of thermal ionisation. 
+Thermodynamically, ionisation equilibrium is a particular case of chem­
+ical equilibrium corresponding to a series of simultaneously occurring 
+"ionisation reactions", which may be written 
+Ao = Ai + <?-, 
+Ai = A2 + e~, ..., 
+(104.1) 
+where the symbol A0 denotes the neutral atom, Ai, A 2,... the singly, doubly, 
+etc., ionised atoms and e~ the electron. For these reactions the application 
+of the law of mass action gives the set of equations 
+cn-ilcnc = PKpKT) 
+(n = 1, 2, ...), 
+(104.2) 
+where c0 is the concentration of neutral atoms, c±9 c^ ... the concentrations 
+of the various ions, and c the concentration of electrons (each defined as the 
+ratio of the number of particles of the kind in question to the total number 
+of particles, including electrons). To these equations we must add one which 
+expresses the electrical neutrality of the gas as a whole: 
+c = d + 2c2-f3c3+ ... . 
+(104.3) 
+Equations (104.2) and (104.3) determine the concentrations of the various 
+ions in ionisation equilibrium. 
+The equilibrium constants K™ can be calculated without difficulty. All 
+gases which take part in "reactions" (gases of neutral atoms, ions, or elec­
+trons) are monatomic and have constant specific heat cp = |-, and their 
+chemical constants are ζ = log [g(m/2nh2f% where m is the mass of a 
+particle of the gas considered, and g the statistical weight of its ground state; 
+for electrons, g = 2, while for atoms and ions g = (2L+1)(2S' + 1), where 

@@ -1,0 +1,46 @@
+§ 140 
+Nematic and Cholesteric Liquid Crystals 
+441 
+In this way we find the invariants 
+[(n.grad^, 
+— 
+— , 
+(divn)*, 
+^ ^ - . 
+The last two, however, differ only by a divergence: 
+drii dftk 
+drik 3fl, __ 3 / 
+3«* __ 
+3«/\ 
+3^7 3^7~ 3^7 3^7 ~ 3^7 V1 β**"** 3*T/' 
+so that their contributions to the total free energy differ only by an integral 
+over the surface of the body, which is of no interest here (J. L. Ericksen, 
+1962). The invariant1* 
+| | | | 
+= (n.curln)* + (divn)>, 
+and (n^curl n)2 may therefore be taken as the independent invariant. Lastly, 
+there is a pseudoscalar quadratic in the first derivatives: (n*curl n) div n.t 
+Scalars linear in the second derivatives are of the same order of smallness 
+as the above, but integration by parts reduces all of them to forms quadratic 
+in the first derivatives. 
+Thus we have the following expression for the free energy density of a 
+liquid crystal: 
+F = F0 -f fcn«curl n + \ai(div n)2 + ytf2(n«curl n)2 
+-f- ya3[(n«grad)n]2 + ai2(n«curl n) div n, 
+(140.1) 
+where b, au 02, 03 and αχ2 are (temperature-dependent) constants. 
+As already mentioned in § 139, the directions of n and — n are equivalent 
+in all known liquid crystals of these types; to meet this condition, we must 
+put ai2 = 0. Moreover, if the symmetry elements of the crystal include 
+planes, 6 = 0: since n«curl n is a pseudoscalar and the free energy is a true 
+scalar, the coefficient b must be a pseudoscalar; but a medium having planes 
+of symmetry cannot have pseudoscalar characteristics, since reflection in the 
+plane would give b = —b. Thus the free energy of a nematic liquid crystal is 
+F = F0 + iai(divn)2-i-ia2(ii.curln)2 + |a3[(n.grad)n]2. 
+(140.2) 
+All three coefficients al9 α*> a$ must be positive. Then n = constant corre­
+sponds to the equilibrium state. 
+t This is easily proved by expressing in components and taking the z-axis in the 
+direction of n at the relevant point in space (then dnzldxt = 0). 
+ί The product (n*grad)n*curl n = 0, since from grad n2 = 0 it follows that 
+(n»grad)n = —nxcurl D. 

@@ -1,0 +1,48 @@
+206 
+Solids 
+This follows since the most important range in the integral over x dx is that 
+where tryx* - Γ, for which hux ~ hu{Tlhy)112 - Τ(η2θ/Τ)1ί2 <κ T. We then 
+have 
+ί f log il-exp J - i v ( ^ ? + A 4)}l -2nxdxdk, 
+= constant ΧΓ 2/^, 
+and so for the specific heat 
+CocT2 
+for 
+^ « Γ ^ τ?Θ. 
+(68.6) 
+Lastly, when T <c rf0 we can show by the same method that the term in 
+xl can be omitted from (68.3), and we then return to the acoustic spectrum 
+(68.1) with ω linearly dependent on k and the specific heat given by Debye's 
+law 
+CocT3 
+for 
+Τ<ζζη*θ. 
+(68.7) 
+Crystals with a chain structure can be treated similarly; we shall take the 
+direction of the chains as the z-axis. In this case, the dispersion relations in 
+the three branches of the acoustic-wave spectrum are 
+< 2 = «?. 2*2 + *4% + 7**ί. 
+ω§ = u\x* + U\k2, 
+(68.8) 
+where now u±9 u2i uz <sc U^ If the interaction between the chains is neg­
+lected, the relations (68.8) become 
+the branch coz corresponds to longitudinal vibrations of the atoms in the 
+chains, and the branches ωχ and ω2 to bending waves in the chains, regarded 
+as elastic strings. If we assume u\ ~ u2 ~ uz and again use the small para­
+meter η ~ u/U and the Debye temperature Θ ~ hU/a, we can derive the 
+following limiting forms for the temperature dependence of the specific 
+heat: 
+C cc T1*2 
+for 
+τ?Θ « Γ « <9, 
+C oc T** for 
+ή*Θ «: Γ « 
+φ, 
+C oc Γ3 
+for 
+T <c ή>Θ. 
+(68.9) 
+* Here we again take the particular case of hexagonal symmetry, in this in­
+stance about the direction of the chains The velocities ult .... UA are expressed in 
+terms of the elastic moduli by the same formulae as in the first footnote to this 
+section, but λχχχχ, Xxyxy and λχχχχ are now small in comparison with λχχ„. 

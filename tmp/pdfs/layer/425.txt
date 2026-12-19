@@ -1,0 +1,32 @@
+406 
+The Symmetry of Crystals 
+1. The triclinic system. This system, the least symmetrical of all, corre­
+sponds to the point group Cr The points of a triclinic Bravais lattice lie at 
+the vertices of equal parallelepipeds with edges of arbitrary lengths and arbi­
+trary angles between edges. Such a parallelepiped is shown in Fig. 56. 
+The Bravais lattices are customarily denoted by special symbols; that of the 
+triclinic system is denoted by ΓΓ 
+2. The monoclinic system is next in degree of symmetry. Its symmetry ele­
+ments are a second-order axis and a plane of symmetry perpendicular to this 
+axis, forming the point group C2h. This is the symmetry of a right parallel­
+epiped with a base of any shape. The Bravais lattice for this system can be 
+constructed in two ways. In one, called the simple monoclinic Bravais lattice 
+(rm), the lattice points are at the vertices of right parallelepipeds with the ac 
+face an arbitrary parallelogram (Fig. 56). In the other, the base-centred lat­
+tice (Γ„), the lattice points are not only at the vertices but also at the centres 
+of opposite rectangular faces of the parallelepipeds. 
+vy-ww 
+r 
+rf 
+* 0 
+A \ 4 
+[*».. 
+n 
+y 
+5 
+\ V 
+r; 
+FIG. 56 
+N» If 
+MX 
+π* 

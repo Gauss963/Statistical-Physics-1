@@ -1,0 +1,41 @@
+298 
+Solutions 
+miscibility be a liquid, and that of limited miscibility be a solid. The region 
+above the curve ABC (Fig. 35) or ADC (Fig. 36) is the region of liquid states; 
+the regions bounded by the curves ADF and CEG (Fig. 35) or ABF and CEG 
+(Fig. 36) are the regions of homogeneous solid phases (solid solutions). At 
+the triple point (whose temperature is given by the line DBE) the liquid and 
+two solid solutions of different concentrations are in equilibrium. The point 
+B in Fig. 35 is called the eutectic point. A liquid mixture whose concentration 
+corresponds to this point freezes completely, without change of concentra­
+tion, whereas at other concentrations a solid mixture freezes out with a 
+concentration different from that of the liquid. The regions ADB and CBE 
+(Fig. 35) and ADB and CDE (Fig. 36) correspond to separation into a liquid 
+phase and one of the solid phases; the regions DEGF (Fig. 35) and BEGF 
+(Fig. 36) correspond to separation into two solid phases. 
+If, in a diagram such as Fig. 35, the components do not mix at all in the 
+solid state, the phase diagram takes the form shown in Fig. 37. In the 
+c ) 
+J 
+p = B = 
+) 
+J 
+^
+-
+■
+=
+7
+^ 
+= . — = r d 
+FIG. 37 
+Ro. 38 
+hatched regions above the line ABC, the mixed liquid phase is in equilibrium 
+with the solid phase of one of the pure substances, and below ABC we have 
+the two pure solid phases. When the temperature of the liquid mixture 
+decreases, one or the other of the pure substances freezes out according as 
+the concentration of the liquid lies to the right or the left of the eutectic 
+point. As the temperature decreases further, the composition of the liquid 
+varies along the curve DB or EB, and the liquid freezes completely at the 
+eutectic point B. 
+6. In the liquid state the two components mix in any proportion, but in the 
+solid state they do not mix at all, forming only a chemical compound of 

@@ -1,0 +1,44 @@
+§5 
+The Statistical Matrix 
+19 
+nature of its predictions applies entirely to quantum statistics also. The proof 
+given in § 2 that the relative fluctuations of additive physical quantities tend 
+to zero as the number of particles increases made no use of any specific prop­
+erties of classical mechanics, and so remains entirely valid in the quantum 
+case. We can therefore again assert that macroscopic quantities remain prac­
+tically equal to their mean values. 
+In classical statistics the distribution function ρ(/?, q) gives directly the 
+probability distribution of the various values of the coordinates and mo­
+menta of the particles of the body. In quantum statistics this is no longer 
+true; the quantities wn give only the probabilities of finding the body in a 
+particular quantum state, with no direct indication of the values of the co­
+ordinates and momenta of the particles. 
+From the very nature of quantum mechanics, the statistics based on it can 
+deal only with the determination of the probability distribution for the co­
+ordinates and momenta separately, not together, since the coordinates and 
+momenta of a particle cannot simultaneously have definite values. The re­
+quired probability distributions must reflect both the statistical uncertainty 
+and the uncertainty inherent in the quantum-mechanical description. To find 
+these distributions, we repeat the arguments given above. We first assume 
+that the body is in a pure quantum state with the wave function (5.1). The 
+probability distribution for the coordinates is given by the squared modulus 
+\w\2 = ΣΣ&,ηψϊψ,η> 
+n m 
+so that the probability that the coordinates have values in a given interval 
+dq = dqx dq2 ... dqs is dwq = | ψ |2 dq. For a mixed state, the products cncm 
+are replaced by the elements wmn of the statistical matrix, and |yl2 thus 
+becomes 
+n m 
+By the definition of the matrix elements, 
+m 
+and so 
+Σ Σ η»ιηψ1ψηι = Σ ψη^ψη · 
+n m 
+n 
+Thus we have the following formula for the coordinate probability distri­
+bution : 
+dw« = Σν£*νπ·<ΐ0. 
+(5.8) 
+n 
+In this expression the functions \pn may be any complete set of normalised 
+wave functions. 

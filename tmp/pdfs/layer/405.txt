@@ -1,0 +1,40 @@
+386 
+Fluctuations 
+where for brevity we have put ρΛ = e{F~EnVT, En denoting the energy levels 
+of the body and F its free energy. Since the summation is now over both 
+suffixes m and n, these can be interchanged. If this is done in the second term, 
+we obtain 
+(x2)«, = n X (ρΛ + qm) | xnm I2 δ(ω + ωηηι) 
+= n Σ ρ„(1 +e^-JT) \xnm\n(co+a>nm) 
+or, because of the delta function in the summand, 
+(x*)a = π(1 + *-**) £ Qn \xnm\H(co+conm). 
+m,n 
+In an exactly similar manner we obtain 
+a" = £(1 - * - « ) £ ρ„ \xnm|26(ω+ω^). 
+A comparison of these two expressions gives 
+(**)„ = *«" coth - ^ = 2fa" | I + - p n ^ r r } · 
+(124·9) 
+The mean square of the fluctuating quantity itself is given by the integral 
+oo 
+<JC2> = - f α"(ω) coth ^ 
+άω. 
+(124.10) 
+*J 
+2Γ 
+These important formulae constitute the fluctuation-dissipation theorem 
+(FDT), established by H. B. Callen and T. A. Welton (1951). They relate 
+the fluctuations of physical quantities to the dissipative properties of the 
+system when it is subject to an external interaction. It should be noted that 
+the factor in the braces in (124.9) is the mean energy (in units of Λω) of an 
+oscillator at temperature T\ the term \ corresponds to the zero-point oscil­
+lations. 
+As at the end of § 118 the results obtained above can be written in a differ­
+ent form by formally regarding the spontaneous fluctuations of the quantity 
+x as due to the action of some fictitious random forces. It is convenient to 
+write the formulae in terms of the Fourier components χω and fm as if JC 
+were a classical quantity. The relation between them is 
+*» = α(ω)/ω, 
+(124.11) 
+similarly to (123.3), and the mean square fluctuations can then be written 
+in the form 
+(^Λ·*) = α(ω)α(ωΟ (/«/«/>, 

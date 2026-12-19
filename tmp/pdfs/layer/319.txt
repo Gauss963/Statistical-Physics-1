@@ -1,0 +1,51 @@
+300 
+Solutions 
+§ 99. Intersection of singular curves on the equilibrium surface 
+The four kinds of line discussed in § 97 (critical lines, three-phase lines, 
+lines of equal concentration and pure-substance lines) all lie on the same 
+surface, the equilibrium surface. They will therefore in general intersect. 
+Some properties of the points of intersection of such lines are described 
+below. 
+It may be shown that no two critical lines can intersect, nor can two lines 
+of equal concentration. We shall not pause to prove these statements 
+here. 
+Let us now list (again without proof) the properties of the remaining points 
+of intersection. All these properties follow almost immediately from the gen­
+eral properties of equilibrium curves given in § 97. The diagrams will show 
+the projections of the intersecting lines on the ΡΓ-plane (see § 97); their form 
+is, of course, chosen arbitrarily. A dotted line everywhere denotes a critical 
+line; a continuous line, a line of phase equilibrium for a pure substance; 
+a broken line, a line of equal concentration; and a dot-and-dash line, a three-
+phase line. The letters have the same significance as in Figs. 24 to 27 
+(§ 97). 
+At a point of intersection between a critical line and a pure-substance line 
+(Fig. 41a) both lines terminate, and similarly for a critical line and a three-
+phase line (Fig. 41b). When a pure-substance line intersects a line of equal 
+concentration, only the latter terminates (Fig. 41c), the two curves touching 
+at the point of intersection. The same occurs when a line of equal concentra­
+tion meets a critical line (Fig. 41d) or a three-phase line (Fig. 41e). In each 
+case the line of equal concentration terminates at the point of intersection, 
+the two curves touching at this point. 
+^ ab 
+a - b \ 
+(a) 
+y/* 
+\ 
+a-d 
+— ^ a-d 
+o-b-dN S 
+^ΖΓ 
+a^b-d'\a-b-c-d 
+s'T 
+\ 
+N- 
+Ίί-b-c-d \ 
+-*\ a-c-d 
+(e) 
+(f) 
+\ 
+FIG. 41 
+The point of intersection of three-phase lines (Fig. 41f) is a quadruple 
+point, i.e. a point where four phases are in equilibrium. Four three-phase 
+lines meet at this point, corresponding to equilibrium between each three of 
+the four phases. 

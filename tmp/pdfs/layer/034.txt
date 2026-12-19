@@ -1,0 +1,45 @@
+§5 
+The Statistical Matrix 
+15 
+obtain a very large number of possible values of the energy of the system in 
+any appreciable finite part of the spectrum, and these values will therefore lie 
+very close together. 
+It may be shown (see (7.18)) that the number of levels in a given finite 
+range of the energy spectrum of a macroscopic body increases exponentially 
+with the number of particles in the body, and the separations between levels 
+are given by numbers of the form 10"~N (where TV is a number of the order of 
+the number of particles in the body), whatever the units, since a change in 
+the unit of energy has no effect on such a fantastically small number.1" 
+In consequence of the extremely high density of levels, a macroscopic body 
+in practice can never be in a strictly stationary state. First of all, it is clear 
+that the value of the energy of the system will always be "broadened" by 
+an amount of the order of the energy of interaction between the system and 
+the surrounding bodies. The latter is very large in comparison with the sepa­
+rations between levels, not only for quasi-closed subsystems but also for 
+systems which from any other aspect could be regarded as strictly closed. In 
+Nature, of course, there are no completely closed systems, whose interaction 
+with any other body is exactly zero; and whatever interaction does exist, 
+even if it is so small that it does not affect other properties of the system, will 
+still be very large in comparison with the infinitesimal intervals in the energy 
+spectrum. 
+In addition to this, there is another fundamental reason why a macroscopic 
+body in practice cannot be in a stationary state. It is known from quantum 
+mechanics that the state of a system described by a wave function is the 
+result of some process of interaction of the system with another system 
+which obeys classical mechanics to a sufficient approximation. In this re­
+spect the occurrence of a stationary state implies particular properties of 
+the system. Here we must distinguish between the energy E of the system 
+before the interaction and the energy E' of the state which results from the 
+interaction. The uncertainties ΔΕ and AE' in the quantities E and E' are 
+related to the duration At of the interaction process by the formula 
+\AE'-AE\ 
+^h\At\ 
+see Quantum Mechanics^ § 44. The two errors AE and AE' are in general of 
+the same order of magnitude, and analysis shows that we cannot make 
+ΐ It should be mentioned that this discussion is inapplicable to the initial part 
+of the energy spectrum; the separations between the first few energy levels of a 
+macroscopic body may even be independent of the size of the body. This point, 
+however, does not affect the subsequent conclusions: when referred to a single 
+particle, the separations between the first few levels for a macroscopic body are 
+negligibly small, and the high density of levels mentioned in the text is reached 
+for very small values of the energy relative to a single particle. 

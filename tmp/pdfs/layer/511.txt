@@ -1,0 +1,44 @@
+492 
+Phase Transitions of the Second Kind and Critical Phenomena 
+it is easily verified that they in fact follow from the relations derived pre­
+viously by a different method. 
+Next, let / be non-zero; then the thermodynamic quantities have no sin­
+gularity when A passes through zero, and so the function Φ(/, A) can be 
+expanded in integral powers of A. This means that for A — 0 and t ^ 0 
+the expansion of the function φ(χ) in powers of the small variable 1 /x = hMh/t 
+must have the form 
+φ(χ) oc xpd[\ + cix—lfi + czx-2p^ + ... ]; 
+the factor xvd compensates the non-integral power A^, and the expansion 
+variable χ~*,μ oc A. The expansion is, however, different for / > 0 and for 
+/ < 0. When / > 0, the potential Φ(/, A) contains only even powers of A, 
+since the derivative — 3Φ/3Α = Vr\ must be (in the symmetrical phase) an 
+odd function of A: 
+0 o c r 4 l + c 2 - ^ + 
+1, 
+/ ^ O , 
+A - 0 . 
+(149.9) 
+As A — 0, the specific heat must behave as /~e, and the order parameter 
+must be η = χΑ oc ht~~Y (corresponding to the weak-field case); it is easily 
+seen that the resulting relations are again equivalent to those already known. 
+If the temperature / < 0, then the expansion of Φ(/, A) as A — 0 contains all 
+integral powers of A: 
+φ ^ ( - ^ [ ΐ + ^ ^ ζ ^ + ^ 7 3 ^ + ·■■]· ' < 0' 
+h-° 
+(149.10) 
+(with, of course, different coefficients ci and c2).t It is easily verified that the 
+required form {—tf is obtained for the spontaneous (A-independent) order 
+parameter. 
+The transformation of the correlation radius has been discussed above. 
+We have still to consider the correlation function of the fluctuations of the 
+parameter η for t -* 0 and apply the conditions for scale invariance of the 
+expression 
+G(r) = constantXr-i^+i) 
+(/ = 0). 
+Here it must be assumed that the fluctuating quantities η(τ) at different 
+points in space are transformed independently in the same way as the mean 
+t If (149.10) relates, say, to fields A > 0, the formula for h ·< 0 is obtained from 
+it by the substitution h -·* — h. It may be recalled (see § 144) that for / < 0 the 
+states in fields of opposite sign refer to physically identical "phases" differing 
+in the sign of the order parameter (both spontaneous and field-induced); as h -* 0, 
+the two phases are in equilibrium with each other. 

@@ -1,0 +1,52 @@
+468 
+Phase Transitions of the Second Kind and Critical Phenomena 
+of 2,4 or 8, in a face-centred cubic lattice also by 16 or 32, and in a hexagonal 
+lattice by 3 or 6. 
+Transitions are, of course, also possible without change of Bravais lattice 
+(corresponding to irreducible representations with k = 0). The change in 
+symmetry then consists in a decrease in the number of rotational elements, 
+i.e. a change in the crystal class. 
+We may note the following general theorem. A phase transition of the 
+second kind can occur for any change in structure which halves the number 
+of symmetry transformations; such a change may occur either by a doubling 
+of the unit cell for a given crystal class or by a halving of the number of 
+rotations and reflections for a given unit cell. The proof is based on the fact 
+that, if the group Go has a sub-group G of half the order, then the irreducible 
+representations of Go always include a one-dimensional representation given 
+by a function which is invariant under all transformations of the sub-group G 
+and changes sign under all the remaining transformations of the group G0. 
+It is clear that in this case there are no odd-order invariants, and no quanti­
+ties of the type (145.11) can be formed from one function. 
+The following theorem also appears to be valid. Phase transitions of the 
+second kind cannot occur for changes in structure which reduce to one-third 
+the number of symmetry transformations, owing to the presence of third-
+order terms in the expansion of Φ. 
+Finally, to illustrate the practical applications of the general theory given 
+above, let us consider the occurrence of ordering in alloys which, in the dis­
+ordered state, have a body-centred cubic lattice with atoms at the vertices 
+and centres of cubic cells, as in Fig. 61b (§ 142).* The problem is to determine 
+the possible types of ordering (called super lattices in crystallography) which 
+can appear in such a lattice in a phase transition of the second kind. 
+For a body-centred cubic lattice, the reciprocal lattice is face-centred cubic, 
+If the edge of the body-centred cubic lattice cell is taken as the unit of length, 
+the edge length of the cubic cell in the reciprocal lattice is 2·2π, and in this 
+lattice the following vectors k have proper symmetry groups with a central 
+point: 
+(145.13) 
+(a) 
+(000) 
+Oh 
+(b) 
+\2 2 2/ 
+Oh 
+(c) 
+\* 4 *h 
+(-* - i -i) 
+rd 
+(d) (<Hi), 
+(1°*). 
+(Ho), 
+(o* -i). (-i<H), 
+(T - T 0 ) 
+D» 
+t Such a lattice belongs to the symmorphic space group 0\ 

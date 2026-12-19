@@ -1,0 +1,45 @@
+§75 
+Expansion in Powers of the Density 
+231 
+The factor 1/iV! is included and the integration is then taken simply over the 
+whole phase space of the system of N particles; cf. (31.7). 
+In the successive terms of the sum over Ny the energy EN(p, q) has the 
+following forms. For N = 0, of course, Eo(p, q) = 0. For N = 1, it is simply 
+the kinetic energy of one atom: 
+E1(p,q) = p*/2m. 
+For N = 2 it consists of the kinetic energy of the two atoms and the energy 
+of their interaction: 
+Similarly, 
+3 
+„2 
+Pi 
+E*p,q) = 
+gi%i+U1u, 
+where f/123 is the interaction energy of three atoms (which in general is not 
+equal to the sum C/12+1/13+^23), and so on. 
+We substitute these expressions in (75.2) and use the notation 
+€μΙΤ 
+t — 
+(Inhf 
+jV*/*»rdSp = /^L\3/%*/7\ 
+(75.3) 
+We shall see below that this is simply equal to PJT> where Pid is the pressure 
+of an ideal gas for given T and V. We obtain 
+Ω = -riog il +£V+(r 
+[[e-WAViaV* 
+K4JJ 
+m-
++ Jj\\\e~Uua,Tdv*dv*av* 
++ 
+Each of the C/12, f/123, ... is a function only of the distances between the 
+atoms; hence, by using the relative coordinates of the atoms (relative to the 
+first atom, say), we reduce the multiplicity of the integrals by one, with a 
+further factor V entering: 
+Ω = -PV = -riog jl -f |K + ^ 
+( V ^ d K a 
++ Y l | r ^ d r , d F , + 
+...| 
+Finally, we expand this expression in powers of I; the resulting series can be 
+written as 
+Ρ=ΤΥ^ξ\ 
+Π5Λ) 

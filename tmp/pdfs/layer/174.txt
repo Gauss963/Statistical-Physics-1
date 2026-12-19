@@ -1,0 +1,48 @@
+§52 
+Magnetism of Gases 
+155 
+If the orbital angular momentum and the spin of the atom are not zero» 
+but equal in magnitude (L = S ^ 0), and combine to give a total angular 
+momentum / = 0, then the diagonal matrix elements of the intrinsic mag­
+netic moment are zero, whereas the non-diagonal ones (for transitions 
+L, 5, / — L, Sy J± 1 within a multiplet) are not zero. Then A0 = 0, and the 
+second (diamagnetic) term in B0 (52.5) is small compared with the first term, 
+whose denominators contain the relatively small spacings of the ground-state 
+fine structure. Here B0 > 0: for the ground state in each term of the sum 
+over k\ both the numerator and the denominator are positive. Thus in this 
+case the gas is paramagnetic and its susceptibility is independent of the tem­
+perature: χ = BQ (J. H. Van Vleck, 1928).f 
+The magnetic susceptibility of molecular gases may be calculated similarly. 
+At ordinary temperatures the rotation of the molecules is classical. The 
+matrix elements of the magnetic moment may therefore be calculated first 
+for fixed nuclei, and the averaging over orientations of the molecule then 
+carried out as if it were a rigid classical magnetic dipole (see the following 
+Problems). + 
+PROBLEMS 
+PROBLEM 1. Determine the magnetic susceptibility of a monatomic gas when 
+the fine-structure spacing of the ground state of the atom is small in comparison 
+with T. 
+SOLUTION. In this case the averaging in (52.6) must be taken over all the com­
+ponents of the ground state multiplet of the atom, and the Boltzmann factors 
+exp (—eft/T) may be taken as equal for all components. Then 
+12 = 
+\(JMj\mz\JMj)\K 
+where the averaging is over all values of / and Mj (for given values of S and L). 
+The result of such an averaging, however, does not depend on whether it is carried 
+out before or after the angular momenta S and L are added to give J. It may there­
+fore be calculated as 
+J* = 
+\(MLMs\mz\MLMs)\2 
+with independent averaging over ML and Ms. Since 
+MSML = ~MsML = 0, 
+Mj = |S(S+1), 
+Ml = 
+\L(L+1), 
+we find 
+1*= 
+P>[4S(S+i)+L(L+\)). 
+* This case occurs for the Eu + + + ions in europium salts (see the previous foot­
+note). 
+* The magnetic moment arising from the motion of the nuclei is very small in 
+comparison with the electronic magnetic moment, and may therefore always be 
+neglected. 

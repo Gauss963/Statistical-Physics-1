@@ -1,0 +1,46 @@
+100 
+The Gibbs Distribution 
+the operator ft acting on all factors to its right, and expand the right-hand 
+side, using the explicit expression for the Hamiltonian of the body: 
+*-?£ +"—T* ,?iw + f f·
+ 
+(33·
+5) 
+where U = U(qly q2, ...» qs) is the potential energy of interaction between 
+all particles in the body. By means of (33.5) we obtain after a straightforward 
+calculation the following equation for /: 
+-r-E(p,q)I+Z—^Pi 
+— + 
+^ 
+8/ 
+„, 
+w. ,-, n2 /2i 
+8/ d2I" 
+where 
+Ε(ρ99)=^^ 
++ ϋ 
+(33*6) 
+is the usual classical expression for the energy of the body. 
+This equation is to be solved with the obvious condition that 7 = 1 when 
+β = 0. The substitution 
+/ = *-«Λ*)χ 
+(33.7) 
+gives 
+<φ~ϊ2ηι,[ 
+ft 
+dq, X+ 
+h 
+dq, 
+PX 8tf +P 
+Χ\Ζς,) 
+-^857aS- +8?J
+ 
+(33·
+8) 
+with the boundary condition χ = 1 for /? = 0. 
+In order to obtain an expansion in powers of Λ, we solve equation (33.8) 
+by successive approximations, putting 
+X= 1+*Χι + Λ2χ2+ .... 
+(33.9) 
+with %i = 0, %2 = 0, ... for β = 0. Substituting this expansion in equation 
+(33.8) and separating terms in different powers of #, we obtain the equations 

@@ -1,0 +1,46 @@
+§162 
+Nucleation in Phase Transitions 
+535 
+In the formation of vapour bubbles in a superheated liquid we can neglect 
+v in this formula in comparison with i/: 
+{
+16πα3 } 
+,**** 
+swfy 
+( ^ 
+In the formation of liquid droplets in a supercooled vapour we can neg­
+lect if in (162.5) in comparison with v9 and substitute v = TIP ^ T/P0. This 
+gives 
+H>ocexp|- 
+3Γ3(όΡ)20[> 
+(162.7) 
+The degree of metastability can be defined by the difference δΤ = T-T0 
+between the temperature T of the metastable phase (with which the nucleus 
+is in equilibrium) and the temperature T0 of equilibrium of the two phases 
+when the interface is plane, instead of by δΡ. According to the Clapeyron-
+Clausius formula, δΤ and δΡ are related by 
+where q is the molecular heat of the transition from the metastable phase to 
+the nucleus phase. Substituting δΡ in (162.5), we obtain for the probability 
+of formation of a nucleus 
+f 
+\6n«?v'*To\ 
+/1JMOX 
+W Q C e X p ( " 3gW)2 J' 
+( 
+} 
+If saturated vapour is in contact with a solid surface (the wall of a vessel) 
+which is completely wetted by the liquid, condensation of the vapour will 
+occur without nucleation, directly on this surface. The formation of a liquid 
+film on the solid surface in this case does not require work to be done to form 
+the interface, and so the existence of a metastable phase (supercooling of 
+the vapour) is impossible. 
+For the same reason, superheating of a solid with a free surface is in gen­
+eral impossible. This is because usually liquids completely wet the surface of 
+a solid phase of the same substance; consequently, the formation of a liquid 
+layer on the surface of a melting body does not require work to be done to 
+form a new surface. 
+The formation of nuclei within a crystal on melting can, however, occur if 
+the necessary conditions of heating are maintained: the body must be heated 
+internally and its surface kept at a temperature below the melting point. The 
+probability of formation of nuclei then depends on elastic deformations 
+accompanying the creation of liquid droplets within the solid. 

@@ -1,0 +1,47 @@
+§43 
+Ideal Gases with Constant Specific Heat 
+127 
+PROBLEM 4. Find the work done and quantity of heat gained in an isobaric 
+process, i.e. one which occurs at constant pressure. 
+SOLUTION. At constant pressure 
+R = -P(V2-V1)9 
+Q= W2-Wl9 
+whence 
+R = MTi-ra), 
+Q = AfcjOi-Ji). 
+PROBLEM 5. Find the work done on a gas and the quantity of heat which it gains 
+in compression from volume V1 to V2 in accordance with the equation PVn = a 
+(a polytropic process). 
+SOLUTION. The work is 
+y% 
+R = - | 
+PdV=-?—(V%-n-V}-n). 
+J 
+"-1 
+Vi 
+Since the sum of the quantity of heat gained and the work done is equal to the 
+total change in energy, we have Q = Ncv(T2—T{)—Rt and since T= PV/N = 
+(alWV1-», 
+PROBLEM 6. Find the work done on an ideal gas and the quantity of heat which 
+it gains on going through a cyclic process (i.e. one in which it returns to its initial 
+state at the end of the process), consisting of two isochoric and two isobaric pro­
+cesses: the gas goes from a state with pressure and volume Pl9 Vx to states Pl9 
+V2\ P2, V2\ P29 Vx;Pl9 Vx again. 
+SOLUTION. The change in energy in a cyclic process is zero, since the initial and 
+final states are the same. The work done and the quantity of heat gained in such 
+a process are therefore the same with opposite signs (R = —Q). In order to find 
+R in the present case, we note that in isochoric processes the work done is zero, 
+and for the two isobaric processes it is respectively — Pi(V2— Vx) and —P2{Y1— K2). 
+Thus^=(F2-F1)(i>2-i>1). 
+PROBLEM 7. The same as Problem 6, but for a cyclic process consisting of two 
+isochoric and two isothermal processes, the successive volumes and temperatures 
+of the gas being Vl9 T±; Vl9 T2; V%9 T2\ V2, Tx; Vl9 Τλ. 
+SOLUTION. 
+R= 
+iTi-TJNlagiVJVJ. 
+PROBLEM 8. The same as Problem 6, but for a cyclic process consisting of two 
+isothermal and two adiabatic processes, the successive entropies, temperatures 
+and pressures being Sl9 7\, Px; 5 l t T2; S2f T2, P2; 52, 7\; Sl9 Tl9 Plm 
+SOLUTION. 
+β = σ ί - 7 ι ) (52-50 
+= (Ta-Zi) Γ^log (PJP2)+Ncp log (TjTJ]. 

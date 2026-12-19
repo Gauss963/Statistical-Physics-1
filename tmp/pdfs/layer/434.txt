@@ -1,0 +1,46 @@
+§133 
+The Reciprocal Lattice 
+415 
+original Jattices correspond to face-centred reciprocal lattices, again with 
+vf
+f = (2^)8/^. Lastly, base-centred lattices have reciprocal lattices which are 
+also base-centred, with vh = (2π)34/ν6. 
+An equation of the form b«r = constant, where b is a given vector, repre­
+sents a plane perpendicular to the vector b and at a distance from the origin 
+equal to the constant divided by b. Let us take the origin at any of the 
+Bravais lattice points, and let b = pibi +/?2b2 +Pzbz be any vector of the 
+reciprocal lattice (pu P2, Pz being integers). Also writing r in the form a = 
+/ziai + 7i2a2 +/i3a3, we obtain the equation of a plane: 
+b*2LJ2n = n1pi + n2p2 + nzPz = m, 
+(133.7) 
+where m is a given constant. If this equation represents a plane containing 
+an infinity of Bravais lattice points (called a crystal plane), it must be satisfied 
+by a set of integers m, 12, nz- F°r this to be so, the constant m must clearly be 
+an integer also. For given pu P2, Pz, when the constant m takes various inte­
+gral values, equation (133.7) successively defines an infinity of crystal planes 
+which are all parallel. A particular family of parallel crystal planes thus de­
+fined corresponds to each reciprocal lattice vector. 
+The numbers p±9 /?2, Pz in (133.7) can always be taken as mutually prime, 
+i.e. as having no common divisor except unity. If there were such a divisor, 
+both sides of the equation could be divided by it, leaving an equation of the 
+same form. The numbers pu P2, Pz are called the Miller indices of the family 
+of crystal planes in question and are written as (pipipz). 
+The plane (133.7) intersects the coordinate axes (taken along the basic 
+lattice vectors ai, a2, *z) at the points majpu ma^p^ mazlpz- The ratio of 
+the intercepts (measured in units of au ^2, az respectively) is l/ρι: l/p2 * 1/ps, 
+i.e. they are in inverse proportion to the Miller indices. For instance, the 
+Miller indices of planes parallel to the coordinate planes (i.e. having inter­
+cepts in the ratio 00 : 00:1) are (100), (010), (001) for the three coordinate 
+planes respectively. Planes parallel to the diagonal plane of the basic paral­
+lelepiped of the lattice have indices (111), and so on. 
+It is easy to find the distance between two successive planes of the same 
+family. The distance of the"plane (133.7) from the origin is 2nm/b9 where b is 
+the length of the reciprocal lattice vector concerned. The distance of the next 
+plane from the origin is 2π(/Η + 1)/&, and the distance d between these two 
+planes is 
+d = 2n/b. 
+(133.8) 
+The following formula is useful in applications: 
+£^-'=i;Xo(r-a), 
+(133.9) 
+28 

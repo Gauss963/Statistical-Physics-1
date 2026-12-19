@@ -1,0 +1,52 @@
+§39 
+Molecular Collisions 
+115 
+PROBLEMS 
+PROBLEM 1. Find the density of gas in a cylinder of radius R and length / rotat­
+ing about its axis with angular velocity Ω, there being a total of N molecules in 
+the cylinder. 
+SOLUTION. It has been mentioned in § 34 that the rotation of a body as a whole 
+is equivalent to the presence of an external field with potential energy —i\mQlri 
+(where r is the distance from the axis of rotation). The gas density is therefore 
+nir) = 
+Aemi>iri'2T. 
+Normalisation gives 
+NmQ^emQt^T 
+Φ)'" 
+2nTl{emQt^T-\) 
+* 
+PROBLEM 2. Find the momentum distribution of particles for a relativistic 
+ideal gas. 
+SOLUTION. The energy of a relativistic particle is given in terms of its momen­
+tum by ε = c \/(/w2c2-h/>2), where c is the velocity of light. The normalised momen­
+tum distribution is 
+W 
+e x p l - c V ^ y + p 2 ) ^ } 
+dpxdpydpz 
+p 
+V 2(7,//wc2)2/i:1(mc2/r)+(r/mc2)^0(wc2/r) 
+4n(mc)* 
+' 
+where K0 and Κλ are Macdonald functions (Hankel functions of imaginary argu­
+ment). In the calculation of the normalisation integral the following formulae are 
+used: 
+oo 
+J e-zcosht 
+s m h 2 , d r = 
+A^zVz, 
+0 
+K'1(z) = 
+-K1(z)/z-K0(z). 
+§ 39. Molecular collisions 
+The molecules of a gas enclosed in a vessel collide with its walls as they 
+move. Let us calculate the mean number of impacts between the molecules 
+of a gas and a unit area of the wall per unit time. 
+We take an element of surface area of the vessel wall and define a co­
+ordinate system with the z-axis perpendicular to this element, which may 
+then be written as d;c d^. Of the molecules*in the gas, those which reach the 
+vessel wall in unit time, i.e. collide with it, are just those whose z coordinate 
+does not exceed the component v2 of their velocity along that axis (which, 
+of course, must also be directed towards the wall, not away from it). 
+The number dvy of collisions of molecules per unit time (and per unit area 
+of the wall surface), in which the velocity components are in given intervals 
+dvx, d^, dv2 is therefore obtained by multiplying the distribution (38.4) by 

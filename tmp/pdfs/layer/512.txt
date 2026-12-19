@@ -1,0 +1,57 @@
+§150 
+Isolated and Critical Points 
+493 
+value η. It is important that the distances r concerned are small compared 
+with the correlation radius, but large compared with interatomic distances. 
+Then the correlation function is transformed by G — Gw2^, and we have the 
+condition 
+J + 2 - — = ζ. 
+(149.11) 
+This also is a consequence of the relations already known. 
+Let us finally consider the numerical values of the critical indices. The 
+experimental results and numerical calculations indicate that (in three-
+dimensional space) the indices a and ζ are quite small: α ~ 0.1, ζ ~ 0.05. 
+The first line of the following table gives the values of the other indices 
+found by putting α = ζ = 0 (d = 3). The second line gives the values ob­
+tained by taking for a and ζ the values estimated by Wilson's method (§ 147) 
+for transitions described by an effective Hamiltonian (147.6) with a single 
+order parameter: 
+α
+β
+γ
+δ
+ε
+μ
+ν
+ζ 
+0 
+| 
+| 
+5 
+0 
+| 
+| 
+0 
+(149.12) 
+0.08 0.33 1.26 4.8 0.05 0.40 0.64 0.04 
+§ 150. Isolated and critical points of continuous transition 
+The curve of phase transitions of the second kind in the ΡΓ-plane separates 
+phases of different symmetry, and cannot, of course, simply terminate at 
+some point, but it may pass into a curve of phase transitions of the first kind. 
+A point at which this happens may be called a critical point of a transition of 
+the second kind; it is in some ways analogous to an ordinary critical point. 
+See the point K in Fig. 66; in this and subsequent diagrams, continuous and 
+broken lines represent curves of phase transition points of the first and second 
+kinds respectively.* 
+p 
+t 
+/ 
+/ 
+/ 
+K / 
+/ 
+/ 
+I 
+^ τ 
+Fio.66 
+t The term tricritical point is also used in the literature for a point such as K. 

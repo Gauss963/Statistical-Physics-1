@@ -1,0 +1,53 @@
+332 
+Properties of Matter at Very High Density 
+The limiting mass of a neutron sphere in equilibrium is found to be only 
+A/max = 0.76Θ, and this value is reached at a finite radius Rmin = 9.4 km. 
+Figure 52 shows a graph of the relation obtained between the mass M and 
+the radius R. Stable neutron spheres of larger mass or smaller radius cannot, 
+therefore, exist. It should be mentioned that the mass M here denotes the 
+product M = Nmny where N is the total number of particles (i.e. neutrons) 
+in the sphere. This quantity is not equal to the gravitational mass Mv of the 
+body, which determines the gravitational field created by it in the surround­
+ing space. Because of the "gravitational mass defect", in stable states we 
+always have MV<M 
+(in particular, for R = Rmin> Mv = 0.95Μ).* 
+Θ 
+0.8 
+Mmox 
+0.6 
+5 
+0.4 
+0.2 
+0 
+4 
+8 
+12 
+16 
+20 
+24 
+28 
+32 
+Rmin 
+R, 
+km 
+FIG. 52 
+The question arises of the behaviour of a spherical body of mass exceeding 
+-^max·It: *s clear a priori that such a body must tend to contract indefinitely. 
+The nature of this unrestrained gravitational collapse has been described in 
+Fields,® 102-104. 
+It should be noted that the possibility in principle of gravitational collapse, 
+which (for the model considered of a spherical body) is unavoidable for 
+M > Mmax, is not in fact restricted to large masses. A "collapsing" state 
+exists for any mass, but for M < Mmax it is separated by a very high energy 
+barrier from the static equilibrium state, t 
+t The point R = Rmin in Fig. 52 is in fact a maximum on the curve M = ΛΤ(Λ). 
+This curve continues beyond the maximum as an inward spiral which asymptot­
+ically approaches a centre. The parameter which increases monotonically along 
+the curve is the density at the centre of the sphere, which tends to infinity for a 
+sphere corresponding to the limiting point of the spiral (N. A. Dmitriev and S. A. 
+Kholin. 1963). However, no part of the curve for R < Rmin corresponds to a stable 
+state of the sphere. For an account of the investigation see N. A. Dmitriev and S. A. 
+Kholin, Voprosy kosmogonii 9, 254, 1963; B. K. Harrison, K. S. Thorne, 
+M. Wakano and J. A. Wheeler, Gravitation Theory and Gravitational Collapse,, 
+University of Chicago Press, Chicago, 1965. 
+t See Ya. B. Zel'dovich. Soviet Physics JETP 15, 446, 1962. 

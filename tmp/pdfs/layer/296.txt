@@ -1,0 +1,43 @@
+§92 
+Solutions of Strong Electrolytes 
+277 
+§ 92. Solutions of strong electrolytes 
+The method of expanding the thermodynamic quantities in powers of the 
+concentration used in the preceding sections is completely inapplicable in the 
+important case of solutions of strong electrolytes, that is, substances which 
+dissociate almost completely into ions when dissolved. The slow decrease of 
+the Coulomb interaction forces between ions with increasing distance leads to 
+terms proportional to a power of the concentration lower than the second 
+(namely, the -| power). 
+It is easy to see that the problem of determining the thermodynamic quan­
+tities of a weak solution of a strong electrolyte reduces to the problem of a 
+completely ionised gas discussed in § 78 (P. Debye and E. Huckel, 1923). 
+This result may be derived by starting from the fundamental statistical for­
+mula (31.5) for the free energy. The integration in the partition function will 
+be carried out in two stages, first integrating over the coordinates and mo­
+menta of the solvent molecules. Then the partition function becomes 
+where the integration is now taken only over the phase space of the electro­
+lyte particles, and F(p9 q) is the free energy of the solvent with the ions 
+"fixed" in it, the ion coordinates and momenta being regarded as parame­
+ters. We know from electrodynamics that the free energy of a system of 
+charges in a medium (of given volume and temperature) can be deduced from 
+the energy of the charges in empty space by dividing the products of each pair 
+of charges by the dielectric constant ε of the medium.* The second step in 
+calculating the free energy of the solution is therefore identical with the calcu­
+lations given in § 78. 
+Thus the required contribution of the strong electrolyte to the free energy 
+of the solution is given, according to (78.12), by 
+2e> [ π \w / v 
+Λ™ 
+3ε™ {TV) 
+\inaZa) 
+' 
+where the summation is over all the kinds of ion in the solution; in accord­
+ance with the notation used in this chapter, na denotes the total number of 
+ions of the ath kind (in the whole volume of the solution). The same expres­
+sion gives the contribution to the thermodynamic potential for given temper­
+ature and pressure. Putting V ^ Nv, where v(P, T) is the molecular volume 
+t This assumes that the distances between ions are large compared with mo­
+lecular dimensions, but we know from § 78 that in the approximation considered 
+the main contribution to the thermodynamic quantities comes in fact from these 
+distances. 

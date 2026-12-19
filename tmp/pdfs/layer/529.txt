@@ -1,0 +1,41 @@
+510 
+Phase Transit ions of the Second Kind and Critical Phenomena 
+over the volume it vanishes, since the total number of particles in the body 
+remains unchanged. The second term is1 
+m^=M%i^ 
+Together with this term, which vanishes at the critical point itself, we must 
+also include another term quadratic in Any due to the inhomogeneity of a 
+body with fluctuating density. Without repeating here the arguments given 
+in § 146, we can state at once that this term is quadratic in the first derivatives 
+of An with respect to the coordinates; in an isotropic medium, such a term 
+must be the square of the gradient. Thus we arrive at an expression of the 
+form* 
+"-ttMziw+'ffly
+ 
+(,52·
+π) 
+Now expressing An as a Fourier series (116.9), we can bring this to the 
+form (116.10), with the function 
+nc 
+and then, using (116.14), find the Fourier transform of the required correla­
+tion function: 
+v(k) = ±T[at + 6Bfj*+gnck*]-i; 
+(152.18) 
+since the denominator here is small, the term 1 in v(k) may be neglected. 
+This formula is entirely analogous to (146.8). The correlation function v(r) 
+in the coordinate representation therefore has the same form (146.11), with 
+the correlation radius 
+rt. = [gntJ(at + 6Bi\2)]1'2 
+(152.19) 
+In particular, re oc /""1/2 on the critical isochore (fj = 0). 
+t Since the free energy F is referred to a fixed (unit) volume of substance, not 
+to a fixed number of particles in it, (dF/dn)T = μ. The second derivative is 
+\dn 
+)T 
+\dn/T 
+n \ 9 n / r 
+since, for T = constant, άμ = v dP, where v = \/n is the molecular volume. 
+* The fact that AF( is expressed as an integral of a function of a point in the body 
+(not of two points as in the general expression (116.8)) results from the assumption 
+that An varies slowly; the long-wavelength components of the density fluctuations 
+are considered. 

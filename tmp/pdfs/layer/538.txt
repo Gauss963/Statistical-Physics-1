@@ -1,0 +1,47 @@
+§154 
+Surface Tension 
+519 
+πι(μ> T) and m = η2(μ9 T) are the numbers of particles per unit volume· in 
+each phase (the phases being regarded as unbounded). 
+These two equations determine the choice of the volumes V± and V2 (and 
+the numbers of particles Νχ = niVu N2 = n2V2), and hence also the volume 
+parts of all other thermodynamic quantities. We shall denote volume parts 
+by the suffix 0, and surface parts by the suffix s; by definition, Ns = 0. 
+From (154.3) we have, for constant T and μ (and therefore constant a), 
+άΩ = a dS; it is therefore evident that Qs = αδ, and so 
+β = Ωο+α8. 
+(154.4) 
+Since the entropy S = -(dQ/dT)^^ 
+the surface part of it isf 
+Ss = - dQJdT = - 8 da/dT. 
+(154.5) 
+Next, let us find the surface free energy; since F = Ω+Νμ and Ns = 0, 
+F, = αδ. 
+(154.6) 
+The surface energy is 
+Es = F,+rS, = (a-rda/dT)§. 
+(154.7) 
+The quantity of heat absorbed in a reversible isothermal change of surface 
+area from δι to S2 is 
+β = T(S*-Sal) 
+= -r(da/dT) Oh-fc). 
+(154.8) 
+The sum of the heat Q and the work Λ = <x($2—81) in this process is equal to 
+the change in energy Ea—Esl, as it should be. 
+The law of corresponding states (§ 84) can be qualitatively applied to the 
+surface tension between a liquid and its vapour. From this law we should 
+expect that the dimensionless ratio of a to a quantity with dimensions erg/cm2 
+formed from the critical temperature and critical pressure will be a universal 
+function of the reduced temperature T/Tc: 
+*l<TJW=fOriTli 
+(154.9) 
+at temperatures well below the critical value, this ratio is approximately 4. 
+At a critical point, the liquid and gas phases become identical, the inter­
+face between them ceases to exist, and the surface tension coefficient must be­
+come zero. Using the ideas of the fluctuation theory of the critical point» 
+we can express the manner of its tending to zero in terms of the critical 
+indices defined in § 148. 
+t The coefficient a is a function of only one independent variable; for such a 
+function the partial derivatives with respect to μ and T have no meaning. But, by 
+putting Nt = —(ΒΩίβμ)τ = 0, we have formally assumed that (θα/9μ)τ = 0; in 
+this case we clearly have da/dr= (θα/87%, and this has been used in (154.5). 

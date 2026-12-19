@@ -1,0 +1,37 @@
+338 
+Fluctuations 
+values 3ci and xl; since each of these is zero, so is (xiJt2>, and from (111.3) 
+this implies that β~~\2 = 0. It is easy to see that for a Gaussian distribution 
+the converse theorem is also valid: if (xxx2) = 0 (i.e. β~\2 = 0), the fluc­
+tuations of JCI and x2 are statistically independent. For the probability 
+distribution W12 of the quantities *i and X2 is obtained by integrating the 
+distribution (111.6) over all the other xt\ the result is an expression of the 
+form 
+w12 = constant Xexp{-y^ 1xf - ^ x x 2 - 
+γβ^} 
+(where the coefficients $ik are in general different from the corresponding 
+A*)· Applying formula (111 .9) to this distribution, we find that (χλχ2) = 
+β'~\ι· 
+If (xxx2) = 0, then β'"\2 = 0. But for a matrix of order two the vanishing 
+of the inverse matrix element β'~\2 implies that of the element β'12ϊ Thus 
+H>i2 separates into a product of two independent Gaussian distributions for 
+the quantities x\ and X2> which are therefore statistically independent. 
+PROBLEM 
+Determine the mean value (exp (a/*/)), where the OLt are constants and the xt 
+are fluctuating quantities subject to the Gaussian distribution (111.2). 
+SOLUTION. We have to calculate the integral 
+(exp (a,*,)) = A $ exp (a,*,-!/?,**,**) 6xx ... dxH. 
+By the transformation (111.3) the exponent in the integrand becomes 
+α/*/~τΑ**Λ = <x-iaikKk~"2xkx'k 
+= —uxk —KiOikf+YXieikWlk. 
+and the integration then gives 
+<exp (a,*,)) = exp (|α,α/0*αΛ). 
+According to (111.4), aik = **"*„,/?-£,/ and so aikalk = β"}{. Thus, using (111.9), we 
+have finally 
+(exp (a,*,)) = exp (Ια,α^*,**)). 
+§ 112. Fluctuations of the fundamental thermodynamic quantities 
+Let us now calculate the mean square fluctuations of the fundamental 
+thermodynamic quantities, pertaining to any small part of a body. This small 
+part must still, of course, contain a sufficient number of particles. At very 
+t For a matrix of order two we have 
+β~& = &2/(012-A Αί)· 

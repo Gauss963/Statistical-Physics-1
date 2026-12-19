@@ -1,0 +1,43 @@
+118 
+Ideal Gases 
+§ 40. Ideal gases not in equilibrium 
+The Boltzmann distribution can also be derived, in a quite different man­
+ner, directly from the condition of maximum entropy of the gas as a whole, 
+regarded as a closed system. This derivation is of considerable interest in 
+itself, since it is based on a method whereby the entropy of gas in any non-
+equilibrium macroscopic state may be calculated. 
+Any macroscopic state of an ideal gas may be described as follows. Let us 
+distribute all the quantum states of an individual particle of the gas among 
+groups each containing neighbouring states (which, in particular, have neigh­
+bouring energy values), both the number of states in each group and the 
+number of particles in these states being still very large. Let the groups of 
+states be numbered j = 1, 2, ..., and let Gy be the number of states in 
+group /, and Nj the number of particles in these states. Then the set of num­
+bers Nj will completely describe the macroscopic state of the gas. 
+The problem of calculating the entropy of the gas reduces to that of deter­
+mining the statistical weight ΔΓ of a given macroscopic state, i.e. the number 
+of microscopic ways in which this state can be realised. Regarding each 
+group of Nj particles as an independent system and denoting its statistical 
+weight by Arjy we can write 
+ΔΓ = Υ[ΔΓ;. 
+(40.1) 
+j 
+Thus the problem reduces to that of calculating the ΔΓ}. 
+In Boltzmann statistics the mean occupation numbers of all quantum states 
+are small in comparison with unity. This means that the numbers of particles 
+Nj must be small compared with the numbers of states G} (Nj <sc Gj), but of 
+course themselves still large. As has been explained in § 37, the smallness of 
+the mean occupation numbers enables us to suppose that all the particles are 
+entirely independently distributed among the various states. Placing each of 
+the Nj particles in one of the Gj states, we obtain altogether Gp possible 
+distributions, but among these the distributions which differ only by a per­
+mutation of particles are identical, since the particles themselves are identical. 
+The number of permutations of Nj particles is Nj\, and so the statistical 
+weight of the distribution of Nj particles among Gj states is 
+Arj = G?'/Nj\. 
+(40.2) 
+The entropy of the gas is calculated as the logarithm of the statistical 
+weight: 
+5 = logzir^riogzLTy. 
+Substitution of (40.2) gives 
+S = ^(Nj log Gj-\ogNj\). 

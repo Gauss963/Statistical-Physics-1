@@ -1,0 +1,44 @@
+270 
+Solutions 
+that at which the pure solvent freezes. On freezing, heat is liberated, i.e. q 
+is negative. Hence AT < 0 also; i.e. if the pure solvent freezes out, the addi­
+tion of solute lowers the freezing point. 
+The relation (89.6) also determines the change in the boiling point when 
+the solute is added, if the solute is not volatile; the two phases are then the 
+liquid solution and the solvent vapour, and AT is the difference between the 
+temperature at which the solvent boils off from the solution and that at which 
+the pure solvent boils. Since heat is absorbed in boiling, q > 0 and therefore 
+AT > 0, i.e. the boiling point is raised by the addition of the solute. 
+All these consequences of formula (89.6) are fully in accordance with Le 
+Chatelier's principle. For example, let a liquid solution be in equilibrium 
+with the solid solvent. If the concentration of the solution is increased, then 
+by Le Chatelier's principle the freezing point must be lowered so that part 
+of the solid solvent is added to the solution and the concentration is thereby 
+lowered. The system as it were counteracts its disturbance from the equi­
+librium state. Similarly, if the concentration of the liquid solution in equi­
+librium with the solvent vapour is increased, the boiling point must be raised 
+so that part of the vapour condenses into the solution and the concentra­
+tion is lowered. 
+Let us now consider another particular case of formula (89.4), choosing 
+the point P0, T0 so that T = T0. Then AP is the vertical distance between 
+the two curves, i.e. the difference between the pressure of the two solution 
+phases in equilibrium and that of the two pure solvent phases in equilibrium 
+(at the same temperature). Here AT = 0, and from (89.4) we have 
+AP^nd-cnVfr-vn). 
+(89.7) 
+Let us apply formula (89.7) to an equilibrium between liquid and gaseous 
+phases. Then the volume of one phase (the liquid) may be neglected in 
+comparison with that of the other, and (89.7) becomes 
+AP=T(*-cn)lv9 
+(89.8) 
+where v is the molecular volume of the gas phase (I). Noting that Ρυ = Γ, 
+and substituting to the same accuracy P 2* P0 (where Po is the saturated 
+vapour pressure over the pure solvent), we can write this formula as 
+AP=P0(ci-cn). 
+(89.9) 
+If the gas phase is the pure solvent vapour (cx = 0, cn = c), then (89.9) 
+becomes 
+AP/P0 = -c, 
+(89.10) 
+where c is the concentration of the solution. This formula gives the difference 
+between the saturated vapour pressure of the solvent over the solution (P) 

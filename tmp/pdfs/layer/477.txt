@@ -1,0 +1,37 @@
+458 
+Phase Transitions of the Second Kind and Critical Phenomena 
+For / >· 0, the left-hand side of equation (144.4) increases monotoni-
+cally with η (Fig. 63a). The equation therefore has for any given value of h 
+just one (real) root, which vanishes when A = 0. The function η(Α) is single-
+valued, and the sign οϊη is the same as that of A (Fig. 64a). 
+If / < 0, however, the left-hand side of (144.4) is not a monotonic func­
+tion of η (Fig. 63b), and so the equation has three different real roots over a 
+certain range of values of A, and 77(A) is no longer single-valued (Fig. 64b). 
+This range evidently has limits given by the condition 
+A(2fl/tj + 4Brf) = 2at+ \2Brf = 0, 
+and is — A, < A < A,, where 
+It is easy to see, however, that the whole section of the curve BB* on which 
+(3ry/8A)r < 0 corresponds to thermodynamically unstable states: differen­
+tiating equation (144.4) with respect to A, we find 
+hence we see that (32Φ/9?72)Γβ h < 0 when (3^/3A)r -< 0, i.e. Φ has a maxi­
+mum here, not a minimum. 
+In the sections AB and Λ'2Γ, the thermodynamic potential is a minimum, 
+but its value is greater than for the minima corresponding to the sections 
+A'D' and AD respectively, as is easily seen by direct calculation, although it 
+is also obvious a priori', since the field A appears in Φ as the terra —r\hV, it is 
+certainly more favourable thermodynamically for the sign of η to be the 
+same as that of A. Thus the sections AB and A'B' correspond to metastable 
+states of the body, and the true equilibrium form of the function 17(A) is 
+given by the continuous curve DAA'D' in Fig. 64b, all points of which 
+correspond to thermodynamically stable states. If at a given temperature 
+/ < 0 the field is varied, a phase transition of the first kind occurs when it 
+passes through A = 0: at this point phases with values of η - 
+±(a\t\/2B)lf2 
+opposite in sign are in equilibrium together. 
+The susceptibility is determined as the derivative 
+χ = (3τ7/3Α)Γ;Α_0. 
+(144.7) 
+Differentiation of (144.4) gives 
+9TJ/3A= K/(2ar+12ftf), 
+(144.5) 
+(144.6) 

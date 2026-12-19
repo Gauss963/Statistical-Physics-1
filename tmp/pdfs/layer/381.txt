@@ -1,0 +1,43 @@
+362 
+Fluctuations 
+For values of ζχ large compared with the mean fluctuation, it follows from 
+(118.5) that also 
+dUWt 
+= -U*(t), 
+i^O. 
+(118.7) 
+Taking into account the fact that ξχ(ί) is an averaged quantity, we must 
+expect that this equation is true even when ξχ is not large. Integrating (118,7) 
+we find, since ξχ(0) = x by definition, 
+£#) = «-*, 
+and finally, substituting in (118.6), we obtain a formula for the time corre­
+lation function: 
+This formula as it stands is, however, valid only for / > 0, since in its 
+derivation (equation (118.7)) we have assumed that the instant / is later 
+than / = 0. On the other hand, since φ(ί) is an even function, we can write 
+the final formula as 
+φ(ή = <*2>-*l'l = (l/jS>?-*l'l, 
+(118.8) 
+with (JC2) from (110.5), and it is then applicable for both positive and nega­
+tive t. This function has two different derivatives at / = 0, the reason being 
+that we are considering time intervals long compared with the time for the 
+establishment of partial equilibrium (equilibrium with a given value of x). 
+The consideration of short times, which is not possible within the "quasi-
+stationary" theory, would of course give άφ/dt = 0 for / = 0, as must be 
+true for any even function of / that has a continuous derivative. 
+The above theory can also be formulated in another way that may have 
+certain advantages. 
+The equation JC = — λχ for the quantity x itself (rather than its mean 
+value ξχ) is valid, as already mentioned, only when x is large compared with 
+the mean fluctuation of x. For arbitrary values of x9 we write 
+* = -λχ+>>, 
+(118.9) 
+thus defining a new quantity y. Although the magnitude of the oscillations 
+of y does not change with time, when x is large (in the sense already defined) 
+y is relatively small and may be neglected in equation (118.9). It is necessary 
+to regard the quantity y thus defined (called the random force) as the source 
+of the fluctuations of JC. The correlation function of the random force, 
+(y(0)y(t)\ must be specified in such a way as to lead to the correct result 
+(118.8) for <JC(0) *(/)>. To do so, we must put 
+(y(0)y(t)) = 2λ(χ*) 6(t) = (2λ/β) 0(f). 
+(118.10) 

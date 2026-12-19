@@ -1,0 +1,43 @@
+36 
+Thermodynamic Quantities 
+k\ its value is* 
+k = 1.38XlO-16erg/deg. 
+In all subsequent formulae the temperature will be assumed measured in 
+energy units. To convert to the temperature measured in degrees, in numer­
+ical calculations, we need only replace T by kT. The continual use of the 
+factor fc, whose only purpose is to indicate the conventional units of temper­
+ature measurement, would merely complicate the formulae. 
+If the temperature is in degrees, the factor k is usually included in the 
+definition of entropy: 
+S= k log ΑΓ, 
+(9.2) 
+instead of (7.7), in order to avoid the appearance of & in the general relations 
+of thermodynamics. Then formula (9.1) defining the temperature, and there­
+fore all the general thermodynamic relations derived subsequently in this 
+chapter, are unaffected by the change to degrees. 
+Thus the rule for conversion to degrees is to substitute in all formulae 
+T - kT9 
+S - S/k. 
+(9.3) 
+§ 10. Macroscopic motion 
+As distinct from the microscopic motion of molecules, the macroscopic 
+motion is that in which the various macroscopic parts of a body participate 
+as a whole. Let us consider the possibility of macroscopic motion in a state 
+of thermodynamic equilibrium. 
+Let the body be divided into a large number of small (but macroscopic) 
+parts, and let Ma, Ea and Pa denote the mass, energy and momentum of the 
+ath part. The entropy Sa of each part is a function of its internal energy, i.e. 
+the difference between its total energy Ea and the kinetic energy P2J2Ma of 
+its macroscopic motion.t The total entropy of the body can therefore be 
+written 
+S=ZSa(Ea~P*/2Ma). 
+(10.1) 
+a 
+t For reference, we may also give the conversion factor between degrees and 
+electron-volts: 
+l e V = 11,606 deg. 
+t The fact that the entropy of a body is a function only of its internal energy 
+follows at once from Galileo's relativity principle; the number of quantum states, 
+and therefore the statistical weight (whose logarithm is the entropy), must be the 
+same in all inertial frames of reference, and in particular that in which the body is 
+at rest. 

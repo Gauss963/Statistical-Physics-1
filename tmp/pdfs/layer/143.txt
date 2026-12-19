@@ -1,0 +1,37 @@
+124 
+Ideal Gases 
+The entropy is now 
+S=2Nlog?££—2Nx'(T). 
+The change in entropy is therefore 
+AS= N\og MA 
+PROBLEM 3. Find the energy of an ideal gas in a cylindrical vessel of radius R 
+and length / rotating about its axis with angular velocity Ω. 
+SOLUTION. According to § 34, the rotation is equivalent to the presence of an 
+external "centrifugal" field with potential energy u = —\mQ2r1 (r being the dis­
+tance of a particle from the axis of rotation). 
+When an external field is present, the integrand in (42.2) contains an extra factor 
+e~u/T, and so in the argument of the logarithm in (42.3) the volume V is replaced 
+by the integral J e~u/T dV. Thus 
+F= F0-NT\og \- j e-^dV, 
+* / ■ 
+where F0 is the free energy of the gas in the absence of the external field. 
+In the present case this formula for the free energy becomes (in a rotating coor­
+dinate system) 
+/ R 
+F'= F0-NTlog - ^ I j 
+e^^^^rdrdz 
+The angular momentum of the gas is 
+M = 
+-dF'/dQ 
+2NT 
+NmR2Q 
+- + -
+Q 
+^ X_e-mQtR*t2T ' 
+The energy in a system rotating with the body is 
+E'=F'-TdF'/dT= 
+E0-^_e_mOtRt/2r)+NT, 
+and in a fixed system of coordinates (see (26.5)) 
+B = Ε'+ΜΩ = 
+E0+2{i^lnT)-NT, 
+where E0 is the energy of the gas at rest. 

@@ -1,0 +1,49 @@
+202 
+Solids 
+dependence of the volume of the body on the temperature is given by V = 
+3Φ/3Ρ: 
+"-"<Ή£ί£(£)· 
+^ 
+The thermal expansion coefficient is 
+«Μ1/Κ)(6Κ,9Γ), = -
+^
+^
+(
+£
+)
+. 
+(67.3) 
+We see that at low temperatures a is proportional to the cube of the temper­
+ature. This result is already obvious from Nernst's theorem (§ 23) together 
+with the T* law for the specific heat. 
+Similarly, at high temperatures we can consider the second and third terms 
+in (65.6) as small corrections to the first term (we must always have T <*: ε0 
+if the body is solid), and obtain 
+φ = 4>0(P)-NcT log Γ+NcT log Λω(/>), 
+(67.4) 
+whence 
+V = V0 (P) + (NcT/ώ) dco/dP. 
+(67.5) 
+The thermal expansion coefficient is 
+a = (Nc/Voio) άώ/dP, 
+(67.6) 
+and is independent of the temperature. 
+When the pressure increases, the atoms in a solid come closer together, 
+and the amplitude of their vibrations (for a given energy) decreases, i.e. the 
+frequency increases. Thus dco/dP > 0, so that a > 0, and solids expand 
+when the temperature rises. Similar considerations show that the coefficient 
+a given by formula (67.3) is also positive. 
+Finally, we can make use of the law of corresponding states given at the 
+end of§ 66. The statement that the specific heat is a function only of the ratio 
+Τ/Θ is equivalent to saying that the thermodynamic potential, for example, is 
+of the form 
+φ = φ0(Ρ)+Θ/(Τ/Θ). 
+(67.7) 
+The volume is 
+F = 
+Vo(P)Hd0/dP)[f-(TI&)f% 
+and the thermal expansion coefficient is 
+α = -(T/Vo0*)(d&/dP)f". 
+Similarly, we find the heat function W = Φ-Γ8Φ/ΘΓ and the specific heat 
+C = dW/dT: 
+C = -(T/e)f". 

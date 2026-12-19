@@ -1,0 +1,43 @@
+84 
+The Gibbs Distribution 
+each of which gives the probability distribution for a single velocity compo­
+nent. 
+If the body consists of molecules (e.g. a polyatomic gas), then together with 
+the Maxwellian distribution for the individual atoms there is a similar distri­
+bution for the translational motion of each molecule as a whole: from the 
+kinetic energy of the molecule we can separate a term which gives the energy 
+of the translational motion, and so the required distribution separates in the 
+form (29.4), where m must now be taken as the total mass of the molecule, 
+and vx> Vy, vz as the velocity components of its centre of mass. It should be 
+emphasised that the Maxwellian distribution for the translational motion of 
+molecules can be valid quite independently of the nature of the motion of the 
+atoms within the molecule (and the rotation of the molecule), and in partic­
+ular when a quantised description of the latter is necessary .* 
+The expression (29.4) is written in terms of Cartesian coordinates in 
+"velocity space". If we change from Cartesian to spherical polar coordi­
+nates, the result is 
+(
+m \3/2 
+j 
+e-nwWTv2 s i n g dg άφ dv> 
+(29.6) 
+where v is the absolute magnitude of the velocity, and 0 and φ the polar angle 
+and aadmuthal angle which determine the direction of the velocity. Integra­
+tion with respect to angle gives the probability distribution for the absolute 
+magnitude of the velocity: 
+m \3/2 
+dwv = 4 π ( ^ ) 
+e-mvV2Tv2 dVt 
+(29.7) 
+It is sometimes convenient to use cylindrical coordinates in velocity 
+space. Then 
+dWj = ( ώ ) 
+e~m{vl+O'),2TVr dv, dv2 d<£, 
+(29.8) 
+where vx is the velocity component along the z-axis, vr the component per­
+pendicular to that axis, and φ the angle which gives the direction of this 
+component. 
+Let us calculate the mean kinetic energy of an atom. According to the defi­
+nition of the mean, and using (29.5), we find for any Cartesian velocity com-
+t The Maxwellian distribution clearly applies also to the Brownian motion of 
+particles suspended in a liquid. 

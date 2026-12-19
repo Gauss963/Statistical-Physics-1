@@ -1,0 +1,46 @@
+§122 
+Spectral Resolution of Fluctuations 
+373 
+a time-dependent operator x(t), and the spectral density (χ2)ω is defined by 
+2<*«>*u/ + xjx») = 2π(χ2)ω δ(ω+ω') 
+(122.8) 
+instead of (122.4). 
+The expression (118.8) was obtained for the correlation function of quasi-
+stationary fluctuations of a single quantity. An elementary integration gives 
+as its spectral resolution 
+(λ-2)ω = | Γ-ri- + y - M = w^m 
+· 
+022.9) 
+β [λ — ιω 
+λ + ιω\ 
+ρ(ω2 + λ2) 
+In accordance with the physical significance of the approximation, which 
+corresponds to quasi-stationary fluctuations, this expression is valid only for 
+frequencies small compared with the reciprocal of the time for partial 
+equilibrium to be established. 
+In terms of the random force y(t) defined at the end of § 118, the time 
+dependence of the fluctuating quantity x is described by the equation 
+x = — λχ f y. Multiplying by eiait and integrating with respect to / from — <» 
+to oo (the term xeitot being integrated by parts*), we obtain (λ—ίω)χω = ym. 
+Hence it is evident that we must put 
+( Λ , - (ω2 + λ2)(χ2)ω = 2λ/β. 
+(122.10) 
+This expression can also, of course, be obtained directly from (118.10). 
+The presence of δ(ή in (118.10) corresponds to the fact that (y\ 
+is inde­
+pendent of ω in (122.10). 
+The above formulae can be immediately generalised to the simultaneous 
+fluctuations of several thermodynamic variables. The corresponding corre­
+lation functions 4>ik(f) have been determined in § 119. The components of 
+their spectral resolution are 
+= ] (Xi(t)xk(0)y°»dt, 
+(122.11) 
+— oo 
+and instead of (122.4) we have 
+(xuoXkJ) = 2n{xiXk)0) δ(ω + ω'); 
+(122.12) 
+the order of the factors in (^,χ^ is significant. 
+t The terms in x(± c->) are to be omitted; they occur because, as mentioned 
+above, the integrals (122.1) are actually divergent. Formally, they are still unim­
+portant in the calculation of the average (^«jv), since they are finite wheno/ = — ω 
+and can be omitted in comparison with the principal (delta function) term. 

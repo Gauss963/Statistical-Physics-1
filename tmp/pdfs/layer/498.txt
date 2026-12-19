@@ -1,0 +1,47 @@
+§ 147 
+The Effective Hamiltonian 
+479 
+corresponds to a given distribution of the order parameter η(χ\ the function­
+al Ω[η(τ)] defined by (147.1) may be regarded as the potential corresponding 
+to that distribution. A continuous distribution r?(r) may here be conveniently 
+replaced by a discrete set of complex variables η^ = % +ιι£, the components 
+in the Fourier expansion (146.7). Then the definition of Ω[η] becomes 
+Ω[φ)] = -Tlog Ye«»'T fexp 
+XjJ *(*-%(/>. q\ Ν))%ύ-ύ(Ρ> 
+91 N)) άΓΝ, 
+(147.2) 
+where η^ρ, q\ N) are the quantities i7k as functions of the point p, q in phase 
+space. It is evident that, with this definition, 
+fl = - T l o g / β χ ρ ί - β Μ / Τ θ Π ί ^ » ^ ) · 
+047.3) 
+k 
+In§ 146 it has been shown that only fluctuations with small wave vectors k 
+are subject to an anomalous increase near the transition point; these fluctua­
+tions therefore govern the nature of the singularity of the thermodynamic 
+functions. At the same time, such quantitative characteristics of the substance 
+as the transition temperature Tc itself are determined mainly by the short-
+range atomic interactions, which correspond to the short-wavelength compo­
+nents ην. This physically obvious fact is represented in the integral over states 
+by the correspondence between large values of k and large phase volumes. 
+Let k0 (the cut-off parameter) be a value of k small compared with the 
+reciprocal of the characteristic atomic dimensions. The long-wavelength 
+part of the distribution η(τ) is given by the sum 
+V(?)= 
+Σ * ^ · Γ ' 
+047.4) 
+and the thermodynamic potential Ω[ή] corresponding to this distribution is 
+given by (147.2), where the product over k is to be extended only to values 
+k < k0. Accordingly, the relation between Ω[ή ] and Ω is given by (147.3) with 
+integration only over fjk with k < fc0.t 
+Near the transition point, the functional Ω[ή] can be expanded in powers 
+of the function 77(1·); since this function is a slowly varying one, we need take 
+in the expansion only the terms of lowest order in its derivatives. The expan­
+sion must also take into account the existence of the phase transition, since 
+t To simplify the treatment, we regard the physical quantity fj as classical. 
+This assumption is not important, since the long-wavelength variable fj is certainly 
+classical. For quantum systems, however, it is necessary to satisfy a condition of 
+the form fik0u «ac Γ, where u is the characteristic rate of propagation of oscillations 
+of the order parameter. 
+/ 
+hN(p, q)\ 
+32 

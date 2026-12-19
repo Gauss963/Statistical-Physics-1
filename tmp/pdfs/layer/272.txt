@@ -1,0 +1,40 @@
+§81 
+Conditions of Phase Equilibrium 
+253 
+If the common values of the pressure and temperature of the three phases are 
+again denoted by P and T, we have the conditions 
+μι(Ρ,Τ)= 
+Μ Λ Γ ) = 
+μ3(Ρ,Τ). 
+(81.3) 
+These give two equations in the two unknowns P and Γ, and their solutions 
+are specific pairs of values of P and T. The states in which three phases are 
+simultaneously present (called triple points) in the (P, T) diagram are repre­
+sented by isolated points which are the points of intersection of the equilib­
+rium curves of each pair of phases (Fig. 13, where regions I, II, HI are those 
+of the three homogeneous phases). The equilibrium of more than three pha­
+ses of the same substance is clearly impossible. 
+MA 
+f\ 
+2-
+ΙΙ-ΉΠ 
+FIG. 14 
+In the (Γ, V) diagram the neighbourhood of the triple point has the appear­
+ance shown in Fig. 14, where the hatched areas are those of equilibrium of 
+two phases; the specific volumes of the three phases in equilibrium at the 
+triple point (at the temperature Tu) are given by the abscissae of the points 
+1, 2, 3. 
+The change from one phase to another is accompanied by the evolution or 
+absorption of a certain quantity of heat, called the latent heat of transition 
+or simply the heat of transition. According to the conditions of equilibrium 
+such a transition occurs at constant pressure and temperature. But in a pro­
+cess occurring at constant pressure the quantity of heat absorbed by the body 
+is equal to the change in its heat function. The heat of transition q per mole­
+cule is therefore 
+q = w2-wu 
+(81.4) 
+where wi and M>2 are the heat functions per molecule of the two phases. The 
+quantity q is positive if heat is absorbed by the body in changing from the 
+first to the second phase, and negative if heat is evolved. 
+Since, for bodies consisting of a single substance, μ is the thermodynamic 
+potential per molecule, we can write μ = ε—Ts+Pv (where ε, J, v are the 

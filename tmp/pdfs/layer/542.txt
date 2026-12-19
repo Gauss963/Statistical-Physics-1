@@ -1,0 +1,50 @@
+§ 156 
+Surface Pressure 
+523 
+dius r) surrounded by the other phase. Then the pressure is constant within 
+each phase, and the total thermodynamic potential Ω of the system is 
+Ω = - P i K i - P 2 F 2 + a g , 
+(156.1) 
+the first two terms forming the volume part of the potential; the suffixes 1 
+and 2 refer to the two phases. 
+The pressures, of the two phases satisfy the equations μχ(Ρχ9 T) = μ2{Ρ2> T) 
+= μ, where μ is the common value of the two chemical potentials. Hence, 
+for constant μ and Γ, we must regard Pi and P2 as constant also, and 
+likewise the surface-tension coefficient a. Since V = K1+K2 is constant, we 
+find as the condition of mechanical equilibrium 
+Finally, substituting V\ = 4π/·3/3, § = 4nr2, we obtain the required formula: 
+P1-P2 = 2a/r. 
+(156.2) 
+For a plane interface (r — 00) the two pressures are equal, as we should 
+expect. 
+Formula (156.2) determines only the difference between the pressures in 
+the two phases. We shall now calculate each of them separately. 
+The pressures Pi and P2 satisfy the equation μι(Ρι, T) = μ2(Ρ2, T). The 
+common pressure P0 in the two phases when the interface is plane is deter­
+mined at the same temperature by the relation μι(Ρ0, T) = JL*2(PO, T). Sub­
+traction of these two equations gives 
+Α·ι(Ρι, Τ)-μι(Ρο, 
+T) = μ2(Ρ29 Τ)-μ2(Ρο, 
+T). 
+(156.3) 
+Assuming that the differences δΡχ = Pi—P0, bP2 = P2—P0 are relatively 
+small and expanding the two sides of equation (156.3) in terms of OPi and 
+OP2, we find 
+ν1δΡι= 
+ν2δΡ2, 
+(156.4) 
+where νχ and v2 are the molecular volumes (see (24.12)). Combining this with 
+formula (156.2) written in the form δΡχ—δΡ2 = 2a/r, we find the required 
+OPi and δΡ2 as 
+6 P l = ^ ^ ? _ , 
+d i , 2 = 2 ^ _ £ i _ . 
+(156.5) 
+r 
+v2 — vi 
+r 
+v2 — V\ 
+For a drop of liquid in a vapour, νχ«: v2\ regarding the vapour as an 
+ideal gas, we have v2 = T/P2 £* T/Po, and so 
+δΡι = 2a/r, 
+δΡ, = 2v/ocP0/KT, 
+(156.6) 

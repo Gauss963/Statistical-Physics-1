@@ -1,0 +1,43 @@
+§160 
+Wetting 
+529 
+§ 160. Wetting 
+Let us consider adsorption on the surface of a solid from a vapour at a 
+pressure close to the saturation value. The equilibrium concentration y is 
+determined by the condition that the chemical potential of the adsorbate μ' 
+is equal to that of the vapour μ9. Various cases can occur according to the 
+dependence of μ' on y. 
+Let us suppose that the quantity of adsorbate gradually increases and the 
+adsorbed layer becomes a liquid film of macroscopic thickness. The surface 
+concentration y then becomes a conventionally defined quantity propor­
+tional to the film thickness /: y = ρ///π, where m is the mass of a molecule 
+and ρ the density of the liquid. As the film thickness increases, the chemical 
+potential of the substance forming it tends to μζ, the chemical potential of the 
+liquid in bulk. We shall measure the value of μ' (for given P and T) from this 
+limiting value, i.e. write μ' +μι in place of μ'; thus, by definition, μ' -* 0 as 
+y -*- oo. 
+The chemical potential of the vapour can be written as μβ = μβΓ) + 
+!Γ log (P/i\>), where Po(T) is the saturated vapour pressure; here we have 
+used the fact that the saturated vapour is, by definition, in equilibrium with 
+the liquid, i.e. we must have μ9 = μ7 when P = P0.f The surface concentra­
+tion is determined by the condition μ' + μξ = μν or 
+μ'(γ) = ΤΙοΒ(Ρ/Ρο). 
+(160.1) 
+If this equation is satisfied by several values of y, the one which corre­
+sponds to a stable state is that for which the potential i2,is a minimum. Taking 
+the value per unit area of the surface, we obtain a quantity which may be 
+called (in the general case of any film thickness) the "effective surface-tension 
+coefficient" a at the solid-vapour boundary, and which takes into account 
+the presence of the layer between them. Integrating the relation (159.2), we 
+can write 
+oo 
+a(v) = I y-£- dy+α,,+α;,. 
+(160.2) 
+y 
+The constant is so chosen that as y -+ «> the function <x(y) becomes the sum 
+of the surface tensions at the "bulk"-phase (solid-liquid and liquid-gas) 
+interfaces. 
+It may also be recalled that a necessary condition for the thermodynamic 
+stability of a state is the inequality (159.1), which is valid for any y. 
+t The liquid itself is regarded as incompressible, i.e. we neglect the dependence 
+of its chemical potential on the pressure. 

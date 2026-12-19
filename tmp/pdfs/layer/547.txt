@@ -1,0 +1,39 @@
+528 
+Surfaces 
+which is entirely analogous to (96.7). From (157.1) we have 
+γ = -(θα/θμθΓ = -(θα/Θ^Γ^/δ/Οτ, 
+(159.2) 
+and (159.1) therefore implies that 
+(8a/9y)r < 0, 
+(159.3) 
+i.e. surface tension decreases as the surface concentration increases. 
+The minimum work which must be done to form the adsorbed film is equal 
+to the corresponding change in the thermodynamic potential Ω: 
+Rmin = 8(α-αο), 
+(159,4) 
+where ao is the surface tension on the surface before adsorption. Hence, using 
+(91.4), we find the heat of adsorption 
+The adsorbed film may be regarded as a kind of two-dimensional thermo­
+dynamic system, which may be either isotropic or anisotropic, despite the 
+isotropy of the two volume phases.1* The question arises of the possible types 
+of symmetry of the film. 
+At the end bf § 137, we have already mentioned that, although the exist­
+ence of a two-dimensional crystal lattice of arbitrarily great extent is impos­
+sible (since it is smoothed out by thermal fluctuations), a film may still show 
+solid-crystal properties if it is of relatively small size. But the smoothed-out 
+structure is still anisotropic, as noted at the end of § 138. Such an anisotropic 
+film can have only an axis of symmetry perpendicular to its plane, and 
+planes of symmetry passing through this axis. The only possible types of 
+symmetry for such systems are therefore the point groups Cn and Cm. 
+As with three-dimensional solids, different phases can exist in two-
+dimensional films. The equilibrium conditions for two phases in a film 
+require the equality of their surface tensions as well as their temperatures 
+and chemical potentials. The condition on the surface tensions corresponds 
+to the condition of equal pressures in three-dimensional phases, and simply 
+expresses the necessity for the forces exerted by each phase on the other to 
+balance. 
+ΐ Here we are considering adsorption on a liquid surface; adsorption on a solid 
+surface is of no interest from this point of view, since, as mentioned above, such 
+a surface is almost always inhomogeneous. 
+It may be noted that anisotropy of the interface between two isotropic phases 
+(liquid and vapour) of the same pure substance is also possible in principle. 

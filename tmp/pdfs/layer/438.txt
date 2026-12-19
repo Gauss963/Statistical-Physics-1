@@ -1,0 +1,45 @@
+§ 134 
+Irreducible Representations of Space Groups 
+419 
+as products 
+0ka=W«Vk, 
+(134.4) 
+where the ua are invariant under translations and the yk are linear combina­
+tions of the expressions e?kmr (with equivalent k) invariant with respect to the 
+transformations in the proper symmetry group of the vector k; in (134.4) 
+this vector takes all the values in its star. In translations the functions ua are 
+unchanged, but the functions ^k, and therefore the <£ke, are multiplied by ^k,a. 
+In rotations and reflections belonging to the group of k, the functions v>kare 
+unchanged but the functions wa are transformed into combinations of one 
+another. Thus the functions ua give one of the irreducible representations of 
+the point group, these being called in this connection small representations. 
+Finally, rotational elements which are not in the group of k transform 
+sets of functions (134.4) with non-equivalent k into combinations of one 
+another. The dimension of the representation of the space group thus con­
+structed is equal to the number of rays in the star of k multiplied by the 
+dimension of the small representation. 
+Thus the problem of finding all irreducible representations of symmorphic 
+space groups reduces entirely to the classification of the vectors k with re­
+spect to their proper symmetry and the known problem of discovering the 
+irreducible representations of finite point groups. 
+Let us now consider space groups which have screw axes or glide planes. 
+The presence of such elements of symmetry is still unimportant if the wave 
+vector k is such that it remains unchanged (i.e. is not transformed into an 
+equivalent vector) under all the transformations in its groups In this case the 
+corresponding irreducible representations are again given by functions of the 
+form (134.4), in which the ua form the basis of a representation of the point 
+group of the vector k. The only difference from the previous case will be 
+that under rotational transformations the functions yk = e*k*r in (134.4) will 
+not remain unchanged, but will be multiplied by e^'r. 
+Functions of the form (134.4) become inapplicable, however, if there are 
+several equivalent vectors k transformed into one another by transformations 
+in their proper symmetry group. In a rotational transformation with a 
+simultaneous translation τ, functions e,k*r with equivalent but different 
+values of k are multiplied by different factors (since 1>·τ/2π is not integral), 
+and therefore their linear combinations ψ^ will not be transformed into 
+combinations of one another. 
+In such cases it is no longer possible to consider the rotational elements and 
+the translations separately, but of the infinity of translations it is sufficient 
+to consider a finite number only. These cases arise for vectors k from a 
+t This always includes, in particular, the vector k = 0 and a vector in a general 
+position in which the unit element of its group is the identical transformation. 

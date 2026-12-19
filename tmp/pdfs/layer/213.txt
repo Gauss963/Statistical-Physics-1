@@ -1,0 +1,44 @@
+194 
+Solids 
+of these waves is linearly related to the absolute magnitude of the wave 
+vector k by ω = utk or ω = utk. 
+The number of vibrational modes in the spectrum of sound waves with 
+absolute magnitude of the wave vector lying in the interval d/c and with a 
+given polarisation is V>4nk2dk/(2ny9 where V is the volume of the body. 
+Putting for one of the three independent polarisations k = ω/ι/; and for the 
+other two k = co/ut, we find that the interval άω contains altogether 
+rjrco2da> / 1 
+2 \ 
+2π2 
+vibrations. 
+A mean velocity of sound ύ can be defined according to the formula 
+JL- — J_ 
+t? "~ ιή 
+uf ' 
+Then the expression (64.3) becomes 
+V*3aPda>l2jftP. 
+(64.4) 
+In this form it is applicable not only to isotropic bodies but also to crystals, 
+where ΰ = u(V/N) must be understood as the velocity of propagation of 
+sound in the crystal, averaged in a certain way. The determination of the 
+averaging procedure requires the solution of the problem (which belongs 
+to the theory of elasticity) of the propagation of sound in a crystal of given 
+symmetry.1 
+By means of (64.4) we can change from the summation in (64.1) to integra­
+tion, obtaining 
+oo 
+- f 
+0 
+F = Νεο + Τ 2 ^ 3 | log (1 -*-**">>* dco; 
+(64.5) 
+because of the rapid convergence of the integral when Tis small, the integra­
+tion can be taken from 0 to <». This expression (apart from the term Νεο) 
+differs from the formula (63.10) for the free energy of black-body radiation 
+only in that the velocity of light c is replaced by the velocity of sound ΰ and 
+a factor J- appears. This resemblance is not surprising, since the frequency 
+of sound vibrations is related to their wave number by the same type of linear 
+formula as is valid for photons. The integers va in the energy levels ΣναΛωα of 
+a system of sound oscillators may be regarded as occupation numbers of the 
+t In an anisotropic medium, there are in general three different branches of the 
+sound-wave spectrum, in each of which the velocity of propagation is dependent 
+on direction (see Elasticity, § 23). 

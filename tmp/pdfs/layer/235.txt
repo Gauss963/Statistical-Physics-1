@@ -1,0 +1,42 @@
+216 
+Solids 
+of the form /ib, because of the non-uniqueness of the quasi-momentum itself. 
+Thus the initial and final quasi-momenta p and p' in any phonon collision 
+process must be related byf 
+2ρ = Γρ' + /Λ. 
+(71.4) 
+Any number of identical phonons may be created simultaneously in the 
+lattice. That is, any number of phonons may be in each of the phonon quan­
+tum states (in the classical picture, this corresponds to arbitrary wave inten­
+sity). This means that the phonon gas obeys Bose statistics. Since, further­
+more, the total number of particles in this gas is not given and is itself 
+determined by the equilibrium conditions, its chemical potential is zero 
+(see § 63). The mean number of phonons in a given quantum state (with 
+quasi-momentum p and energy e) is therefore determined in thermal equi­
+librium by Planck's distribution function: 
+n;= l / i ^ ^ - l ) . 
+(71.5) 
+It may be noted that at high temperatures (T » ε) this expression becomes 
+Si = Τ/ε(ρ\ 
+(71.6) 
+i.e. the number of phonons in a given state is proportional to the tempera­
+ture. 
+The concept of phonons is a particular case of a more general one that is 
+fundamental in the theory of quantum energy spectra of all macroscopic 
+bodies. Any low excited state of a macroscopic body may be regarded in 
+quantum mechanics as an assembly of separate elementary excitations\ which 
+behave as quasi-particles moving in the volume occupied by the body. So 
+long as the number of elementary excitations is sufficiently small, they do not 
+"interact" with one another (i.e. their energies are additive), and so the 
+assembly of them may be regarded as an ideal gas of quasi-particles. It 
+should again be emphasised that the concept of elementary excitations arises 
+as a means of quantum description of the collective motion of the atoms in 
+the body, and they cannot in any way be identified with the individual atoms 
+or molecules. 
+For phonons, their interaction corresponds (in the classical picture) to 
+anharmonic vibrations of the atoms in the lattice. But, as already mentioned 
+in § 64, these vibrations in solids are in practice always small, and are there­
+fore "almost harmonic". The interaction of phonons in solids is therefore 
+always weak in practice. 
+t Processes in which the total quasi-momentum does not remain constant but 
+changes by #b are called Umklapp processes.^ 

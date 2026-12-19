@@ -1,0 +1,46 @@
+454 
+Phase Transitions of the Second Kind and Critical Phenomena 
+the solution η = 0 with A < 0 corresponds to a maximum of Φ, not a min­
+imum. It should be noted that the configuration of the two phases on the 
+temperature scale depends on the sign of a: for a > 0 and a < 0, the un­
+symmetrical phase corresponds to the temperatures T < Tc and T >TC 
+respectively. We shall assume below the particular case where the symmet­
+rical phase is at T > Tc, as happens in the great majority of cases, and 
+accordingly that a > 0. 
+Neglecting higher powers of ri% we find for the entropy 
+S = -ΘΦ/8Γ = S0-(dA/dT)^ 
+; 
+the term containing the temperature derivative of η is zero, because 
+9Φ/9?7 = 0. In the symmetrical phase, η — 0 and S = SV, in the unsym­
+metrical phase, 
+S = So + (a2/2B) (T- Tc). 
+(143.7) 
+At the transition point itself, this expression becomes .SO, and the entropy is 
+therefore continuous, as it should be. 
+Finally, let us determine the specific heats Cp = T(dS/dT)p of the two 
+phases at the transition point. For the unsymmetrical phase we have, differ­
+entiating (143.7), 
+Cp = Cp0 + a2Tc/2B. 
+(143.8) 
+For the symmetrical phase S = S0, and therefore Cp = C^. Thus the spe­
+cific heat is discontinuous at a phase transition point of the second kind. 
+Since B >■ 0, Cp > C^ at the transition point, i.e. the specific heat increases 
+in going from the symmetrical to the unsymmetrical phase, whatever their 
+respective positions on the temperature scale. 
+Other quantities besides Cp are discontinuous: Cr, the thermal expansion 
+coefficient, the compressibility, etc. There is no difficulty in deriving relations 
+between the discontinuities of all these quantities. First of all we note that 
+the volume and the entropy are continuous at the transition point, i.e. 
+their discontinuities AV and AS are zero: 
+AV = 0 , 
+AS = 0. 
+We differentiate these equations with respect to temperature along the curve 
+of transition points, i.e. assuming the pressure to be the function of tem­
+perature given by this curve. The result is 
+A(dV/dT)P + (dP/dT) A(dV/dP)T = 0, 
+(143.9) 
+ACp/T-(dP/dT)A(dV/dT)P 
+= 0, 
+(143.10) 
+since (dS/dP)T = —(dV/dT)P. These two equations relate the discontinuities 
+of the specific heat Cp, the thermal expansion coefficient and the compressi-

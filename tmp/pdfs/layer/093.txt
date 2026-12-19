@@ -1,0 +1,43 @@
+74 
+Thermodynamic Quantities 
+In a gravitational field the potential energy u of a molecule is a function 
+only of the coordinates x, y, z of its centre of gravity (and not of the ar­
+rangement of the atoms within the molecule). In this case the change in the 
+thermodynamic quantities for the body amounts to adding to its energy the 
+potential energy of the molecules in the field. In particular, the chemical 
+potential (the thermodynamic potential per molecule) has the form μ = μ0+ 
+u(x, y, z\ where μο(Ρ, T) is the chemical potential in the absence of the 
+field. Thus the condition of equilibrium in a gravitational field may be 
+written 
+μ0(Λ T) + u(x, y, z) = constant. 
+(25.2) 
+In particular, in a uniform gravitational field u = mgz (where m is the mass 
+of a molecule, g the acceleration due to gravity, and z the vertical coordinate). 
+Differentiating equation (25.2) with respect to the coordinate z at constant 
+temperature, we have vdP = —mg dz, where v = @μ0^Ρ)τ 
+is the specific 
+volume. For small changes in pressure, v may be regarded as constant. 
+Substituting the density ρ = m/v and integrating, we obtain 
+P = constant— ρ#ζ, 
+the customary formula for the hydrostatic pressure in an incompressible 
+fluid. 
+§ 26. Rotating bodies 
+In a state of thermal equilibrium, as we have seen in § 10, only a uniform 
+translational motion and a uniform rotation of a body as a whole are pos­
+sible. The uniform translational motion needs no special treatment, since by 
+Galileo's relativity principle it has no effect on the mechanical properties 
+of the body, nor therefore on its thermodynamic properties, and the thermo­
+dynamic quantities are unchanged except that the energy of the body is 
+increased by its kinetic energy. 
+Let us consider a body in uniform rotation round a fixed axis with angular 
+velocity Ω. Let E(p, q) be the energy of the body in a fixed coordinate system 
+and E'(p, q) the energy in a coordinate system rotating with the body. We 
+know from mechanics that these quantities are related by 
+£'(/>, q) = E(p, 9)-β.Μ(/>, ?), 
+(26.1) 
+where M(/?, q) is the angular momentum of the body.1 
+t See Mechanics, § 39. Although the derivation of formula (39.13) is based on 
+classical mechanics, in quantum theory exactly the same relations apply to the 
+operators of the corresponding quantities. Hence all the thermodynamic relations 
+derived below are independent of which mechanics describes the motion of the 
+particles in the body. 

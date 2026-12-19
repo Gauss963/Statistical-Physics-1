@@ -1,0 +1,44 @@
+320 
+Properties of Matter at Very High Density 
+Finally, at densities ρ » 6χ1015 g/cm3, the degenerate neutron gas be­
+comes extreme-relativistic, and the equation of state is 
+P 
+W 
+U
+l 
+= 1.2xlOV3bar. 
+(106.7) 
+4 
+\™n] 
+It should be remembered, however, that at densities of the order of that of 
+nuclear matter the specifically nuclear forces (strong interaction of nucleons) 
+become important. In this range of densities formula (106.7) can be only 
+qualitative. In the present state of our knowledge concerning strong inter­
+actions we can draw no definite conclusions concerning the state of matter 
+at densities considerably above the nuclear value. We shall merely mention 
+that in this range other particles besides neutrons may be expected to appear. 
+Since particles of each kind occupy a separate group of states, the conversion 
+of neutrons into other particles may be thermodynamically favoured because 
+of the decrease in the litniting energy of the Fermi distribution of neutrons. 
+§ 107. Equilibrium of bodies of large mass 
+Let us consider a body of very large mass, the parts of which are held 
+together by gravitational attraction. Actual bodies of large mass that are 
+known to us, namely the stars, continuously radiate energy and are certainly 
+not in thermal equilibrium. It is, however, of fundamental interest to discuss 
+an equilibrium body of large mass. We shall neglect the effect of temperature 
+on the equation of state, i.e. consider a body at absolute zero—a "cold" 
+body. Since in actual conditions the temperature of the outer surface is 
+considerably lower than the internal temperature, a discussion of a body 
+with a constant non-zero temperature is in any case devoid of physical 
+meaning. 
+We shall further assume that the body is not rotating; then it will be 
+spherical in equilibrium, and the density distribution will be symmetrical 
+about the centre. 
+The equilibrium distribution of density (and of the other thermodynamic 
+quantities) in the body will be determined by the following equations. The 
+Newtonian gravitational potential φ satisfies the differential equation Αφ = 
+4π(7ρ, where ρ is the density of the substance and G the Newtonian con­
+stant of gravitation. In the case of spherical symmetry, 
+Moreover, in thermal equilibrium the condition (25.2) must be satisfied. In 
+the gravitational field the potential energy of a particle of the body of mass 
+(107.1) 

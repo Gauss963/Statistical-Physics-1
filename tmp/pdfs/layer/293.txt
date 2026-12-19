@@ -1,0 +1,43 @@
+274 
+Solutions 
+§ 91. Evolution of heat and change of volume on dissolution 
+The process of dissolution is accompanied by the evolution or absorption 
+of heat. Let us now calculate the quantity of heat involved, and first deter­
+mine the maximum work which can be done as a result of the dissolution 
+process, 
+Let us suppose that the dissolution occurs at constant pressure and tem­
+perature. In this case the maximum work is determined by the change in the 
+thermodynamic potential. Let us calculate it for a process in which a small 
+number bn of solute molecules are dissolved in a solution already of concen­
+tration c. The change 6Φ in the total thermodynamic potential of the system 
+is equal to the sum of the changes in the potentials of the solution and the 
+pure solute. Since bn molecules of solute are added to the solution, the change 
+in its thermodynamic potential is 
+δΦ*οΐ = ^ τ 1 bn = μ bn, 
+on 
+where μ' is the chemical potential of the solute in the solution. The change in 
+the potential Φ'0 of the pure solute is 
+^Φή 
+b0'o = - ^ b n = 
+-ubn, 
+since the number of molecules of it decreases by bn, μ'0 being the chemical 
+potential of the pure solute. The total change in the thermodynamic potential 
+in this process is therefore 
+όΦ= bn(μ,-μό). 
+(91.1) 
+We now substitute μ' from (87.5): 
+bΦ = -Tbn log ^ΔΙΙ 
+, 
+(9i.2) 
+where 
+c0(P, T) = e^o-yVT 
+( 9 L 3 ) 
+is the solubility, i.e. the concentration of a saturated solution (that is, one 
+which is in equilibrium with the pure solute). This is clear from the fact 
+that in equilibrium Φ must have a minimum, i.e. we must have bΦ = 0. 
+Formula (91.3) can also be derived directly from the condition for equilibri­
+um between the solution and the pure solute, i.e. from the equality of the 
+chemical potentials of the pure solute and that in the solution. Note, 
+however, that c0 may be identified with the concentration of the saturated 
+solution only if Co is small, since all the formulae in the last few sections are 
+applicable only to small concentrations. 

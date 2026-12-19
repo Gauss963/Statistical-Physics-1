@@ -1,0 +1,44 @@
+§1 
+Statistical Distributions 
+3 
+by solving the mechanical problem for the entire closed system, i.e. by setting 
+up and solving all the differential equations of motion with given initial con­
+ditions, which, as already mentioned, is an impracticable task. Fortunately? 
+it is just this very complicated manner of variation of the state of subsystems 
+which, though rendering the methods of mechanics inapplicable, allows a 
+different approach to the solution of the problem. 
+A fundamental feature of this approach is the fact that, because of the 
+extreme complexity of the external interactions with the other parts of the 
+system, during a sufficiently long time the subsystem considered will be many 
+times in every possible state. This may be more precisely formulated as 
+follows. Let Ap Aq denote some small "volume" of the phase space of the 
+subsystem, corresponding to coordinates qt and momenta px lying in short 
+intervals Aqt and Apx. We can say that, in a sufficiently long time Γ, the 
+extremely intricate phase trajectory passes many times through each such 
+volume of phase space. Let At be the part of the total time Tduring which the 
+subsystem was in the given volume of phase space ApAq} When the total 
+time T increases indefinitely, the ratio At IT tends to some limit 
+w = lim At\T. 
+(1.1) 
+This quantity may clearly be regarded as the probability that, if the subsys­
+tem is observed at an arbitrary instant, it will be found in the given volume of 
+phase space ApAq. 
+On taking the limit of an infinitesimal phase volume* 
+dq dp = d?i dq2 ... dqs d/?i dp2 ... dps, 
+(1.2) 
+we can define the probability dw of states represented by points in this vol­
+ume element, i.e. the probability that the coordinates qt and momenta pt have 
+values in given infinitesimal intervals between qi9 pt and qt 4- dqiy pt + dpf. 
+This probability dw may be written 
+dw = ρ(/?ι, ..., /?„ qu ..., qs) dp dq, 
+(1.3) 
+where ρ(ρΐ9 ..., ps, ql9 ..., qs) is a function of all the coordinates and 
+momenta; we shall usually write for brevity ρ(ρ, q) or even ρ simply. The 
+function g, which represents the "density" of the probability distribution in 
+phase space, is called the statistical distribution function, or simply the 
+t For brevity, we shall usually say, as is customary, that the system "is in the 
+volume Ap Aq of phase space", meaning that the system is in states represented by 
+phase points in that volume. 
+ί In what follows we shall always use the conventional notation dp and dq to 
+denote the products of the differentials of all the momenta and all the coordinates 
+of the system respectively. 

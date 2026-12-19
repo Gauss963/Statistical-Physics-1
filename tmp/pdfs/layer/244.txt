@@ -1,0 +1,29 @@
+CHAPTER VII 
+NON-IDEAL GASES 
+§ 74. Deviations of gases from the ideal state 
+THE equation of state of an ideal gas can often be applied to actual gases with 
+sufficient accuracy. This approximation may, however, be inadequate, and it 
+is then necessary to take account of the deviations of an actual gas from the 
+ideal state which result from the interaction between its component mole­
+cules. 
+Here we shall do this on the assumption that the gas is still so rarefied that 
+triple, quadruple, etc., collisions between molecules may be neglected, and 
+their interaction may be assumed to occur only through binary collisions. 
+To simplify the formulae, let us first consider a monatomic actual gas. 
+The motion of its particles may be treated classically, so that its energy has 
+the form 
+where the first term is the kinetic energy of the N atoms of the gas, and U is 
+the energy of their mutual interaction. In a monatomic gas, U is a function 
+only of the distances between the atoms. The partition function J e~E(p*qVT άΓ 
+becomes the product of the integral over the momenta of the atoms and the 
+integral over their coordinates. The latter integral is 
+/ . . . J ^ - ^ d F L . - d K ^ , 
+where the integration over each dVa = dxa dya dza is taken over the whole 
+volume V occupied by the gas. For an ideal gas, U = 0, and this integral 
+would be simply VN. It is therefore clear that, on calculating the free energy 
+from the general formula (31.5), we obtain 
+F = F i d-riog - ^ f ... f e-WdVi... 
+dVNy 
+(74.2) 
+where Fid is the free energy of an ideal gas. 
+225 

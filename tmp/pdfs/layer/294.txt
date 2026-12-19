@@ -1,0 +1,38 @@
+§ 91 
+Evolution of Heat and Change of Volume on Dissolution 
+275 
+The expression obtained gives the required quantity of work: | δΦ\is the 
+maximum work which can be done by the dissolution of bn molecules, and is 
+also the minimum work which is needed to separate bn molecules of solute 
+from a solution of concentration c. 
+There is now no difficulty in calculating the heat bQp absorbed in dissolu­
+tion at constant pressure (if bQP < 0, this means that heat is evolved). The 
+quantity of heat absorbed in a process which occurs at constant pressure is 
+equal to the change in the heat function (§ 14). Since, on the other hand, 
+we have* 
+Substituting the expression (91.2) in this formula, we find the required quan­
+tity of heat: 
+bQP =T2bnd 
+log co/dT. 
+(91.5) 
+Thus the quantity of heat involved in the dissolution process is related to the 
+temperature dependence of the solubility. We see that bQp is simply propor­
+tional to bn\ this formula is therefore applicable also to the dissolution of any 
+finite quantity of substance (so long as the solution remains weak, of course). 
+The quantity of heat absorbed in the dissolution of n molecules is 
+QP=T2n aiog Co/dT. 
+(91.6) 
+We may also determine the change in volume on dissolution, i.e. the differ­
+ence between the volume of the solution and the sum of the volumes of the 
+pure solute and the solvent in which it is dissolved. Let us calculate this 
+change bV in the dissolution of bn molecules. The volume is the derivative 
+of the thermodynamic potential with respect to the pressure. The change in 
+volume is therefore equal to the derivative, with respect to pressure, of the 
+change in the thermodynamic potential: 
+6v=w 
+δφ· 
+(9L7) 
+t The corresponding formula for the quantity of heat in a process which occurs 
+at constant volume is 
+(91.4) 
+(91.4a) 

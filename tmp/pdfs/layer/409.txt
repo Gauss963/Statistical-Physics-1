@@ -1,0 +1,44 @@
+390 
+Fluctuations 
+which generalise the expression (122.8). A calculation of this mean value as 
+the diagonal (mi) matrix element, as in the derivation of (124.3), gives the 
+result 
+(XiXkX = π Σ { ( 4 m (Xk)mn K<° +<»nm) 
+m 
++ (**)«■ (*iU «(ω +ωΚΜ)}. 
+(125.5) 
+Let a periodic perturbation with 
+fit) = ytfo/e-'»' +/o>,e,0 
+025.6) 
+act on the system. The response is 
+Xi(f) = τ[«/*(ω)/ο^-^ +«&(ω)ι/8^1]. 
+(125.7) 
+Substituting these two equations in (125.3) and averaging over the period 
+of the perturbation, we obtain instead of (123.11) the following expression 
+for the energy dissipation: 
+Q = | Μ * Λ - « « ) / Ο < / & - 
+(125.8) 
+On the other hand, a calculation similar to the derivation of (124.7) gives 
+Q = ^ ω Yfoifok[(Xi)mn (Xk)nm β(<» + ωΛ/Μ) 
+- ( 4 « (Xk)mn Λ(ω +a>wn)], 
+and a comparison with (125.8) shows that 
+2τπ τ-, 
+a?*-»*/ = 
+τ - Σ [(*/)»■» fe)«m ό(ω+ωΛ^) 
+- (**)«» feU δ(ω + a>mn)]. 
+(125.9) 
+Finally, averaging (125.5) and (125.9) over the Gibbs distribution as in 
+§ 124, we find the following generalisation of the FDT (124.9): 
+(XiXk)» = |Λ(α&-αΛ) coth (Λω/2Γ). 
+(125.10) 
+As in formulae (124.11) and (124.12), we can express (125.10) in terms of 
+fictitious random forces whose action would give a result equivalent to 
+the spontaneous fluctuations of the xt. To do so, we write 
+Xito = &ikfka» 
+fiu> = &~ikXka> 
+(125.11) 
+and 
+(fifk)a> = *~i/a~Jbrt(*/*m)a>· 
+Substitution of (125.10) gives 
+(fifk)» = i'VKork-a-1*?) coth (Λω/2Γ). 
+(125.12) 

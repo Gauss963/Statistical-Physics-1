@@ -1,0 +1,40 @@
+438 
+The Symmetry of Crystals 
+the bar over A(l denotes averaging over the directions of the vector k in the 
+plane. 
+The required correlation function is now obtained by substituting (138.6) in 
+(138.3) and (138.4) and summing over b; the asymptotic law of decrease of 
+this function with increasing distance r is given by the least rapidly decreasing 
+term in the sum: 
+(ρ("·ι)ρ(Γ2)>-ρ2 oc -^— cos b-r, 
+(138.7) 
+ab = b,biAii/2ny 
+where b is to be taken as the reciprocal lattice basic vector for which ab has 
+its least value. 
+Thus, in a two-dimensional lattice, the correlation function does tend to 
+zero asr-*<x (unlike a three-dimensional lattice, where it tends to a finite 
+limit), but only according to a power law, and more slowly at low temper­
+atures^ Note that the correlation function (138.7) depends on the direction 
+of r, and the system therefore remains anisotropic. 
+Similar but slightly more laborious calculations give a law of the same type 
+for the correlation function in a three-dimensional system with density function 
+ρ(χ). For comparison, it may be recalled that in an ordinary liquid the correla­
+tion function decreases much more rapidly, in fact exponentially (see § 1J6). 
+§ 139. Symmetry with respect to orientation of molecules 
+The condition ρ = constant is necessary but certainly not sufficient for a 
+body to be isotropic. This is clear from the following example. Let us imagine 
+a body consisting of elongated molecules, all positions in space of a molecule 
+as a whole (i.e. of its centre of mass) being equally probable, but the axes of 
+the molecules being predominantly oriented in one direction. Such a body is 
+obviously anisotropic, despite the fact that ρ = constant for each atom pres­
+ent in the molecule. 
+The property whose symmetry is here under consideration may be formu­
+lated in terms of a mutual correlation between the positions of the different 
+atoms. Let ρι2 dF 2 be the probability of finding an atom 2 in the volume 
+element dV2 for a given position of atom 1 (atoms of different types usually 
+being involved); ρΐ2 is a function of the coordinates ri and r2 of the two 
+atoms, and the symmetry properties of this function determine the symmetry 
+of the body (in which ρ = constant). 
+t A correlation function of ihis form was found by T. M. Rice (1965) for a two-
+dimensional superconductor, and by B. Jancovici (1967) and V. L. Berezinskii 
+(1971) for a two-dimensional lattice. 

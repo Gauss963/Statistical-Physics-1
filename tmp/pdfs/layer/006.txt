@@ -1,0 +1,86 @@
+CONTENTS 
+Pre fact to the third Russian edition 
+xiii 
+From the prefaces to previous Russian editions 
+xv 
+Notation 
+xvii 
+J. THE FUNDAMENTAL PRINCIPLES OF STATISTICAL PHYSICS 
+S 
+1. Statistical distributions 
+1 
+S 
+2. Statistical independence 
+6 
+§ 
+3. Liouville's theorem 
+9 
+§ 
+4. The significance of energy 
+11 
+§ 
+5. The statistical matrix 
+14 
+§ 
+6. Statistical distributions in quantum statistics 
+21 
+$ 
+7. Entropy 
+23 
+§ 
+8. The law of increase of entropy 
+29 
+II. THERMODYNAMIC QUANTITIES 
+§ 
+9. Temperature 
+34 
+§ 10. Macroscopic motion 
+36 
+§ 11. Adiabatic processes 
+38 
+§ 12. Pressure 
+41 
+§ 13. Work and quantity of heat 
+44 
+§ 14. The heat function 
+47 
+$ IS. The free energy and the thermodynamic potential 
+48 
+} 16. Relations between the derivatives of thermodynamic quantities 
+51 
+§ 17. The thermodynamic scale of temperature 
+55 
+§ 18. The Joule-Thomson process 
+56 
+§ 19. Maximum work 
+57 
+§ 20. Maximum work done by a body in an external medium 
+59 
+§ 21. Thermodynamic inequalities 
+63 
+§ 22. Le Chatelier's principle 
+65 
+§ 23. Nernst's theorem 
+68 
+§ 24. The dependence of the thermodynamic quantities on the number of particles 
+70 
+§ 25. Equilibrium of a body in an external 
+field 
+73 
+§ 26. Rotating bodies 
+74 
+§ 27. Thermodynamic relations in the relativistic region 
+76 
+III. THE GIBBS DISTRIBUTION 
+$ 28. The Gibbs distribution 
+79 
+§ 29. The Maxwellian distribution 
+82 
+§ 30. The probability distribution for an oscillator 
+87 
+§ 31. The free energy in the Gibbs distribution 
+91 
+§ 32. Thermodynamic perturbation theory 
+95 
+§ 33. Expansion in powers of h 
+98 

@@ -1,0 +1,44 @@
+282 
+Solutions 
+(where N = Ni +iV2), which correspond to the "entropy of mixing" dis­
+cussed in § 93 for the case of a mixture of gases. 
+Similar terms appear in the thermodynamic potential of the mixture, which 
+may be written 
+Φ = Ν{Γ log {Nxm + Ntf log (Ν2/Ν)+Νιμοι+Ν2μο2. 
+(94.1) 
+Here μ0ι and μ02 are the chemical potentials of the pure isotopes, which 
+differ only by a constant times the temperature: 
+Poi - μο2 = - f T log (mi/m2), 
+(94.2) 
+where mi and m% are the atomic masses of the two isotopes. This difference 
+arises from the integration over the atomic momenta in the partition func­
+tion; for gases, (94.2) is simply the difference between the chemical constants 
+multiplied by T. 
+The difference (94.2) is the same for all phases of a given substance. The 
+equation of phase equilibrium (the condition that the chemical potentials of 
+the phases are equal) is therefore the same for every isotope. In particular, we 
+can say that in the classical approximation the saturated vapour pressures of 
+the various isotopes are equal. 
+The situation is no longer so simple when the substance cannot be de­
+scribed by means of classical statistics. In quantum theory, the difference be­
+tween isotopes becomes considerably more profound, because of the differ­
+ences in the vibrational and rotational levels, nuclear spins, etc. 
+It is important to note, however, that, even when the first correction terms 
+(of order Λ2; see § 33) in the thermodynamic quantities are taken into account, 
+the thermodynamic potential of the mixture may be written in the form (94.1), 
+since the terms in question form a sum, with each term containing the mass 
+of only one atom (see formula (33.15) for the free energy). These terms may 
+therefore be grouped so as to include them in the chemical potentials μ0ι and 
+μο2, and hence formula (94.1) (but not, of course, (94.2)) remains valid. 
+It should be pointed out that the thermodynamic potential (94.1) is for­
+mally identical with that of a mixture of any two gases (§ 93). Mixtures having 
+this property are called ideal mixtures. Thus mixtures of isotopes are ideal 
+mixtures up to and including terms of order Λ2. In this sense, mixtures of iso­
+topes form an exceptional case, since condensed (solid or liquid) mixtures of 
+different substances which are not isotopes can be ideal mixtures only to 
+a very rough approximation. 
+Within the limits of validity of formula (94.1) we can draw certain conclu­
+sions about the vapour pressure of the isotopes over the condensed mixture. 
+The chemical potentials of the two components of the mixture are 
+μι = riogci + μοι, 
+μ2 = !TlogC2 + /i02 

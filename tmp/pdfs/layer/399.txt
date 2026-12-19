@@ -1,0 +1,34 @@
+380 
+Fluctuations 
+integration in (123.4) therefore extends from 0 to <*> rather than from 
+— oo tO °° . 
+It is evident also from the definition (123.4) that 
+α(-ω*) = α*(ω). 
+(123.12) 
+This generalises the relation (123.6) for real ω. In particular, for purely 
+imaginary ω we have α(/ω") = α*(/ω"), i.e. the function α(ω) is real on the 
+imaginary axis. 
+We shall prove the following theorem. The function α(ω) does not take real 
+values at any finite point in the upper half-plane except on the imaginary 
+axis, where it decreases monotonically from a positive value ao > 0 at 
+ω = /0 to zero at ω = / «>. Hence, in particular, it will follow that the func­
+tion α(ω) has no zeros in the upper half-plane. 
+To prove the theorem1 we use a theorem from the theory of functions of a 
+complex variable, according to which the integral 
+>ni\ 
+da(co) 
+άω 
+2ni I dco 
+α(ω)—a 
+(123.13) 
+taken round some closed contour C, is equal to the difference between the 
+number of zeros and the number of poles of the function α(ω)—a in the region 
+bounded by the contour. Let a be a real number and let C be taken as a 
+contour consisting of the real axis and an infinite semicircle in the upper 
+half-plane (Fig. 53). Let us first suppose that a0 is finite. Since in the upper 
++ 00 
+FIG. 53 
+half-plane the function α(ω) has no pole, the same is true of α(ω)—a, and the 
+integral in question gives simply the number of zeros of the difference a—a, 
+i.e. the number of points at which α(ω) takes the real value a. 
+The proof given here is due to N. N. Metaan. 

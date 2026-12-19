@@ -1,0 +1,41 @@
+44 
+Thermodynamic Quantities 
+it is seen that dS/dV = PIT, and so Ρι/Γι = P2/T2. Since the temperatures 
+T\ and Γ2 are the same in equilibrium, we therefore find that the pressures 
+are equal, Pi = P*. 
+It must be remembered that, when thermal equilibrium is established, the 
+equality of pressures (i.e. mechanical equilibrium) is reached much more 
+rapidly than that of temperatures, and so cases are often met with in which 
+the pressure is constant throughout a body but the temperature is not. The 
+reason is that the non-constancy of pressure is due to the presence of uncom-
+pensated forces; these bring about macroscopic motion so as to equalise 
+the pressure much more rapidly than the equalisation of temperature, which 
+does not involve macroscopic motion. 
+It is easy to see that the pressure must be positive in any equilibrium state: 
+when P > 0 we have (dS/dV)E > 0, and the entropy could increase only by 
+an expansion of the body, which is prevented by the surrounding bodies. 
+If P -< 0, however, then we should have (dS/dV)E < 0, and the body would 
+spontaneously contract so as to increase its entropy. 
+There is, however, an important difference between the requirements of 
+positive temperature and positive pressure. Bodies of negative temperature 
+would be completely unstable and cannot exist in Nature. States (non-
+equilibrium) of negative pressure can exist in Nature with restricted stability. 
+The reason is that the spontaneous contraction of the body involves "de­
+taching" it from the walls of the vessel or the formation of cavities within 
+it, that is, the formation of a new surface, and this leads to the possibility 
+of the existence of negative pressures in what are called metastable states? 
+§ 13. Work and quantity of heat 
+The external forces applied to a body can do work on it, which is deter­
+mined, according to the general rules of mechanics, by the products of these 
+forces and the displacements which they cause. This work may serve to 
+bring the body into a state of macroscopic motion (or in general to change 
+its kinetic energy), or to move the body in an external field (for instance, to 
+raise it against gravity). We shall, however, be mainly interested in cases 
+where the volume of a body is changed as a result of work done on it (i.e. 
+the external forces compress the body but leave it at rest as a whole). 
+We shall everywhere regard as positive an amount of work R done on a 
+given body by external forces. Negative work (R < 0) will correspondingly 
+mean that the body itself does work (equal to \R\) on some external objects 
+(for example, in expanding). 
+t These are defined in§ 21. Negative pressures are further discussed in the foot­
+note following (83.1). 

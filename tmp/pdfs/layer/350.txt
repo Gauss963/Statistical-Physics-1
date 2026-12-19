@@ -1,0 +1,49 @@
+§109 
+Equilibrium of a Neutron Sphere 
+331 
+from the electron-nucleus state to the neutron state requires an expenditure 
+of energy MA/mn to counterbalance the binding energy of the nuclei. In the 
+process, energy is released because of the contraction of the body; according 
+to formula (108.10), this gain of energy is 
+3GM2 / 1 
+1 \ 
+7 
+\R„ 
+Rcy 
+where Rn is the radius of the body in the neutron state, given by formula 
+(109.2), and Re its radius in the electron-nucleus state, given by (107.10). 
+Since Re ^> Rn, the quantity \/Re may be neglected, and we obtain the follow­
+ing sufficient condition for complete stability of the neutron state of the 
+body (omitting the suffix in R„): 
+3GMmn/7R>/l. 
+(109.3) 
+Comparing this condition with (109.1) and using (109.2), we see that the 
+lower limit of mass determined by the inequality (109.3) is greater by a factor 
+(7/3)3/4 = 1.89 than that given by (109.2). Numerically, the limit of metasta-
+bility of the neutron state is therefore at a mass M ^ | 0 
+(and radius 
+R^ 
+22km).f 
+Let us now consider the upper limit of the range of mass values for which 
+a neutron body can be in equilibrium. If we were to use the results of § 107 
+(formula (107.17), with mn in place of m\ the value obtained for this limit 
+would be 6 Θ. In reality, however, these results are not applicable here, for 
+the following reason. In a relativistic neutron gas, the kinetic energy of the 
+particles is of the order of, or greater than, the rest energy, and the gravi­
+tational potential φ ~ c2.t In consequence it is no longer valid to use the 
+Newtonian gravitational theory, and the calculations must be based on the 
+general theory of relativity; and, as we shall see later, we find that the extreme 
+relativistic case is no longer reached. The calculations must therefore make 
+use of the exact equation of state of a degenerate Fermi gas; see § 61, Prob­
+lem 3. 
+The calculations are effected by numerical integration of the equations of 
+a spherically symmetric static gravitational field, and the results are as fol­
+lows.* 
+t The mean density of the body is then 1.4 X1013 g/cm3, and so the neutron gas 
+may in fact still be regarded as non-relativistic, and the formulae used here are 
+still valid. 
+t In the relativistic electron gas, the kinetic energy of the particles is comparable 
+with the rest energy of the electrons, but is still small in comparison with the rest 
+energy of the nuclei, which contribute most of the mass of the substance. 
+* The details of the calculations are given in the original paper by J. R. Oppen-
+heimer and G. M. Volkoff, Physical Review 55, 374, 1939, 

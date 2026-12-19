@@ -1,0 +1,43 @@
+50 
+Thermodynamic Quantities 
+which expresses the mean value of the derivative of the Hamiltonian with 
+respect to any parameter as the derivative of the free energy with respect to 
+that parameter (and similar relations involving the derivatives of Φ and W). 
+The following point may be noted. If the values of the parameters λ/ 
+change slightly, the quantities E, F, W and Φ will also undergo small changes. 
+It is evident that these changes will be equal if each is considered for the 
+appropriate pair of constant quantities: 
+(OE)St v = (6F)T,V = (6W)StP = (δΦ)Γ,Ρ. 
+(15.12) 
+This statement, which we call the theorem of small increments, will be 
+used several times below. 
+The free energy and the thermodynamic potential have an important 
+property which determines the direction in which they change in various 
+irreversible processes. From the inequality (13.7), substituting dQIdt from 
+(13.3), we obtain 
+Let us assume that the process is isothermal and occurs at constant volume 
+(T = constant, V = constant). Then this inequality may be written 
+d{E-TS) 
+dF 
+dt 
+dt 
+0. 
+(15.14) 
+Thus irreversible processes occurring at constant temperature and constant 
+volume are accompanied by a decrease in the free energy of the body. 
+Similarly, for P = constant and T = constant the inequality (15.13) be­
+comes 
+άΦ/dt < 0; 
+(15.15) 
+that is, irreversible processes occurring at constant temperature and constant 
+pressure are accompanied by a decrease in the thermodynamic potential.1" 
+Correspondingly, in a state of thermal equilibrium the free energy and the 
+thermodynamic potential have minimum values, the former with respect to 
+all changes of state with T and V constant, and the latter with respect to 
+changes of state with T and P constant. 
+PROBLEM 
+How can the mean kinetic energy of the particles in a body be calculated if the 
+formula for its free energy is known? 
+t It should be remembered that in both cases the processes in question are those 
+(such as chemical reactions) for which the body is not in equilibrium, so that its 
+state is not uniquely defined by the temperature and the volume (or pressure). 

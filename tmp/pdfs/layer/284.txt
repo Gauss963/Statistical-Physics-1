@@ -1,0 +1,41 @@
+§87 
+Weak Solutions 
+265 
+temperature and pressure of the phases. In order to distinguish the chemical 
+potentials belonging to different phases and components we shall write them 
+with a roman index for the phase and an arabic suffix for the component. 
+Then the phase equilibrium conditions may be written 
+f4= /4f = ··· = i4> 
+Each of these potentials is a function of n + l independent variables: P, Γ, 
+and Λ—1 concentrations of different components in the phase concerned 
+(each phase contains n independent numbers of particles of different kinds, 
+giving n— 1 independent ratios). 
+The conditions (86.1) form a set of w(r— 1) equations. The number of un­
+knowns is 2 +r(w— 1). If these equations have solutions, the number of equa­
+tions must certainly not be greater than the number of unknowns, i.e. 
+n{r-\)*i2 + r{n-\\ or 
+r-*n +2. 
+(86.2) 
+In other words, in a system consisting of n independent components, not 
+more than n -f 2 phases can be in equilibrium simultaneously. This is called 
+Gibbs* phase rule. We have seen a particular case of it in § 81: when there is 
+one component, the number of phases that exist in contact at one time 
+cannot exceed three. 
+If the number r of coexisting phases is less than n + 2, n+2—r of the vari­
+ables in equations (86.1) can obviously take arbitrary values. That is, we can 
+arbitrarily vary any n+2—r variables without destroying the equilibrium; 
+the other variables must, of course, be varied in a definite manner. The num­
+ber of variables which can be arbitrarily varied without destroying the equi­
+librium is called the number of thermodynamic degrees of freedom of the sys­
+tem. Tf this is denoted by/, the phase rule may be written 
+/ = n + 2 - r , 
+(86.3) 
+where / cannot, of course, be less than zero. If the number of phases has its 
+maximum possible value n+ 2, then/ = 0, i.e. all the variables in equations 
+(86.1) have definite values, and none of them can be varied without destroy­
+ing the equilibrium and causing one of the phases to disappear. 
+§ 87. Weak solutions 
+We shall now consider (in §§ 87-91) the thermodynamic properties of weak 
+solutions, i.e. those in which the number of molecules of the dissolved sub­
+stances (the solutes) is much less than the number of solvent molecules. Let 
+(86.1) 

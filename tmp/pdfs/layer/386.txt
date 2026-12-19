@@ -1,0 +1,45 @@
+§ 120 
+The Symmetry of the Kinetic Coefficients 
+367 
+The following two comments should, however, be made regarding this 
+result. The proof depends on the symmetry of the equations of motion with 
+respect to time, and the formulation of this symmetry is somewhat altered 
+for fluctuations in a uniformly rotating body and for bodies in an external 
+magnetic field: in these cases the symmetry under time reversal holds only 
+if the sign of the angular velocity of rotation Ω or of the magnetic field H 
+is simultaneously changed. Thus in these cases the kinetic coefficients dep­
+end on Ω or H as parameter, and we have the relations 
+ΥιΑΩ) = Ykt-O), 
+y*(H) = y*,(-H). 
+(120.11) 
+Moreover, it has been assumed in the derivation that the quantities x( 
+and xk are unaffected by time reversal. The relation (120.9), and therefore 
+the result (120.7), remain valid if both quantities change sign under time 
+reversal (are both proportional to the velocities of some macroscopic mo­
+tions). But if one of xt and xk changes sign and the other remains unchanged, 
+the derivation must start from (119.4) instead of (119.3), and the principle 
+of the symmetry of the kinetic coefficients is formulated as 
+Yik = -Yki. 
+(120.12) 
+Exactly similar results are valid for the kinetic coefficients ίΛ which appear 
+in the relaxation equations when these are put in the form thermodynami-
+cally conjugate to equations (120.5): 
+it = -tikXk, 
+dk = 0ΛλΛ. 
+(120.13) 
+The coefficients ζΛ have symmetry properties similar to those of the yik. 
+This can be seen by a corresponding derivation, but is in any case evident 
+because of the reciprocal relation between the quantities xt and Xt; see the 
+second footnote to § 111. 
+If all the quantities xl9 ..., xn behave in the same way under time reversal, 
+so that the matrix of the ylk is entirely symmetrical, the rates xt can be repre­
+sented as derivatives 
+*, = -8//8ΛΓ„ f=hikXiXk, 
+(120.14) 
+of a quadratic function of the Xt with coefficients γ^. 
+The importance of the function/is due to the fact that it determines the 
+rate of change of the entropy of the system: 
+S = (dS/dxdxi = -XiXt = Xi df/dXt, 
+and, since/is a quadratic function of the Xi9 Euler's theorem gives 
+5 = 2/ 
+(120.15) 

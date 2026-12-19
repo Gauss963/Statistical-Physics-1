@@ -1,0 +1,46 @@
+§ 35 
+The Gibbs Distribution for a Variable Number of Particles 
+107 
+The distribution function now depends not only on the energy of the quan­
+tum state but also on the number N of particles in the body, and the energy 
+levels EnN are of course themselves different for different N (as indicated by 
+the suffix N). The probability that the body contains N particles and is in the 
+/7th state will be denoted by w^. 
+The form of this function can be determined in exactly the same way as the 
+function wn in § 28. The only difference is that the entropy of the medium is 
+now a function not only of its energy E' but also of the number N' of particles 
+in it: S' = S'{E\ ΛΤ). Writing E* = E^-EnN 
+and N' = N{0)-N 
+(where N is 
+the number of particles in the body, and N(0) the given total number of par­
+ticles in the entire closed system, which is large compared with TV), we have in 
+accordance with (28.2) 
+wnN = constantXexp{S'(£<0>-£n*,AW>-AO}; 
+the quantity ΔΕ' is regarded as constant, as in § 28. 
+Next, we expand S' in powers ofEnN and N9 again taking only the linear 
+terms. Equation (24.5), in the form 
+shows that (dS/dE)yN 
+= 1/Γ, (dS/dN)EV 
+= -μ/Τ. 
+Hence 
+S\E«»-En„,W»-N) 
+- S\EV\W»)-^ 
++ ^ 
+, 
+the chemical potential μ (and the temperature) being the same for the body 
+and the medium, from the conditions of equilibrium. 
+Thus we obtain for the distribution function the expression 
+w„N= Α^Ν-ΕηΝ)ΐτ, 
+(35.1) 
+The normalisation constant A can be expressed in terms of the thermody-
+namic quantities in the same way as in § 31. The entropy of the body is 
+S = -<log wflN) = -log ^-—f- 
++ γ , 
+and so 
+T\ogA = 
+E-TS-nN. 
+But E—TS = F, and the difference F— μΝ is the thermodynamic potential Ω. 
+Thus riog A = JQ, and (35.1) may be rewritten as 
+wnN = 
+eW+«N-E*"VT. 
+(35.2) 

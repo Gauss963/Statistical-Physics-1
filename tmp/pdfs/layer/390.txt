@@ -1,0 +1,42 @@
+§ 122 
+Spectral Resolution of Fluctuations 
+371 
+Using the Lagrangian L = K— i/, we can write these equations of motion as 
+dt[d&) 
+8 β , ~ 
+8β,· 
+( 1 2 L 8 ) 
+which diflFers from the usual form of Lagrange's equations by the presence 
+of the derivative of the dissipative function on the right. 
+The existence of friction causes a decrease in the total mechanical energy 
+K+U of the moving bodies. In accordance with the general results of § 120, 
+the rate of decrease is determined by the dissipative function. This will be 
+proved afresh here, since there is some difference in the notation used in the 
+present section. We have 
+i<*+"-1&(nTA+weH<KA+w)· 
+or, substituting (121.7) and using the fact that the dissipative function is 
+quadratic, 
+4-<*+^--?a-i£--* 
+<
+121·*> 
+as it should be. 
+Finally, we may mention that, when there is an external magnetic field, 
+the equations of motion again take the form (121.5), but (121.4) is replaced 
+by 
+y/*(H) = r ^ - H ) . 
+As a result, there is no dissipative function whose derivatives determine the 
+frictional forces. The equations of motion therefore cannot be written in 
+the form (121.7). 
+§ 122. Spectral resolution of fluctuations 
+The spectral resolution of a fluctuating quantity x(t) is defined by the usual 
+Fourier expansion formulae: 
+*.=· J x(ty°*dU 
+(122.1) 
+and conversely 
+- I 
+*(!)= | *»'-'"'-£· 
+(
+122·
+2) 
+It should be noted that the integral (122.1) in fact diverges, since x(t) does 
+not tend to zero as 11\ -*■ <*. This is unimportant, however, as regards the 

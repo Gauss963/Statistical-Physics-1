@@ -1,0 +1,41 @@
+§ 66 
+Debye's Interpolation Formula 
+199 
+At high temperatures it is important that all the 3Nv vibrations are excited. 
+To construct the required interpolation formula, therefore, it is reasonable to 
+start from a model in which the law (64.4) (which in reality is valid only at 
+low frequencies) governs the frequency distribution over the whole vibration 
+spectrum, the spectrum beginning at ω = 0 and terminating at some finite 
+frequency ωΜ determined by the condition that the total number of vibra­
+tions is equal to the correct value 3Nv: 
+whence 
+cDm = ύ(6π2Νν/ν)1*. 
+(66.1) 
+Thus the frequency distribution in this model is given by the formula 
+9Ννω2 άω/ω% (ω <* com) 
+(66.2) 
+for the number of vibrations with frequencies in the interval dco (here u has 
+been expressed in terms of a>m). 
+Changing from the sum in (64.1) to an integral, we now have 
+9Nv C 
+F = Νε0 + Γ· ^ - 
+ω2 log (1 - e~***) dco. 
+9Nv r 
+«S.J 
+The Debye temperature or characteristic temperature Θ of the body is defined 
+by 
+Θ = h<um 
+(66.3) 
+(and is, of course, dependent on the density of the body). Then 
+BIT 
+F = ΛΓε0 + 9ΝνΤ(Τ/Θ)* J z2 log (1 - e-') dz. 
+(66A) 
+o 
+Integrating by parts and using the Debye function 
+3 f z*dz 
+^ ^ j - ^ T ' 
+(665) 
+o 
+we can rewrite this formula as 
+F = Ne0+NvT[3 log (1 - e-e*7*) - D(&/T)]. 
+(66.6) 

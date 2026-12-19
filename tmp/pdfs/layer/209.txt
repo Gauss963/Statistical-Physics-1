@@ -1,0 +1,23 @@
+190 
+The Fermi and Bose Distributions 
+direction, e(a>, n, r). Since the radiation frequency is also constant during pro­
+pagation, we have the following important result: in every solid-angle element 
+where radiation is propagated (from a given point in space) the radiation 
+density e(o)9 n, r) is equal to the density within the emitting black body, i.e. 
+to the black-body radiation density β0(ω). Whereas, however, for equilibrium 
+radiation the density exists for all directions, here it exists only for a certain 
+interval of directions. 
+Defining the temperature of non-equilibrium radiation by (63.26), we can 
+express the result differently by saying that the temperature Τωη is equal to 
+the temperature T of the emitting black body for all directions in which radia­
+tion is being propagated (at any given point in space). If the radiation temper­
+ature is defined from the density averaged over all directions, however, it is 
+of course less than the temperature of the black body. 
+All these consequences of Liouville's theorem remain fully valid when 
+reflecting mirrors and refracting lenses are present, provided, of course, that 
+the conditions for geometrical optics to be applicable are still satisfied. By 
+means of lenses or mirrors the radiation can be focused, i.e. the range of 
+directions from which rays reach a given point in space can be enlarged. This 
+may increase the mean radiation temperature at the point considered, but the 
+foregoing discussion shows that there is no means of raising it above the tem­
+perature of the black body which emitted the radiation. 

@@ -1,0 +1,44 @@
+§28 
+The Gibbs Distribution 
+81 
+In classical statistics an expression exactly corresponding to (28.3) is 
+obtained for the distribution function in phase space: 
+0(p9q) = Ae-**W9 
+(28.6) 
+where E(p, q) is the energy of the body as a function of its coordinates and 
+momenta.1 The normalisation constant A is given by the condition 
+J ρ dp Aq = A Je-K*Wdpdq=\. 
+(28.7) 
+In practice, cases are frequently encountered where it is not the entire 
+microscopic motion of the particles which is quasi-classical, but only the 
+motion corresponding to some of the degrees of freedom, whereas the motion 
+with respect to the remaining degrees of freedom is quantised (for example, 
+the translational motion of the molecules may be quasi-classical while the 
+motion of the atoms within the molecules is quantised). Then the energy 
+levels of the body may be written as functions of the quasi-classical co­
+ordinates and momenta: En = En(p, q\ where n denotes the set of quantum 
+numbers defining the "quantised part" of the motion, for which/? and q are 
+parameters. The Gibbs distribution formula then becomes 
+dwn(p, q) = Ae-*****1, dpcl dqcl, 
+(28.8) 
+where dp^dqcl is the product of differentials of the "quasi-classical" co­
+ordinates and momenta. 
+Finally, the following comment is necessary concerning the group of prob­
+lems which may be solved by means of the Gibbs distribution. We have spo­
+ken of the latter throughout as the statistical distribution for a subsystem, as 
+in fact it is. It is very important to note, however, that this same distribution 
+can quite succesfully be used also to determine the fundamental statistical 
+"properties of bodies forming closed systems, since such properties of a body 
+as the values of the thermodynamic quantities or the probability distributions 
+for the coordinates and velocities of its individual particles are clearly inde­
+pendent of whether we regard the body as a closed system or as being placed 
+in an imaginary thermostat (§ 7). But in the latter case the body becomes a 
+"subsystem" and the Gibbs distribution is immediately applicable to it. The 
+difference between bodies forming closed and non-closed systems when the 
+Gibbs distribution is used appears essentially only in the treatment of the 
+fairly unimportant problem of fluctuations in the total energy of the body. 
+The Gibbs distribution gives for the mean fluctuation of this quantity a non-
+t To avoid misunderstanding, let us mention once more that the wn (or ρ) are 
+monotonic functions of energy and need not have maxima for E= E. It is the 
+distribution function with respect to energy, obtained by multiplying wn by 
+άΓ(Ε)/άΕ, wich has a sharp maximum at£ = E. 

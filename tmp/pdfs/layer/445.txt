@@ -1,0 +1,37 @@
+426 
+The Symmetry of Crystals 
+the star of the wave vector for which P is an element of the symmetry group. 
+Applying this formula to the element 
+(Plr + a ^ C P ^ T + P r + a+Pa) 
+= (P|r) 2(£|a + Pa), 
+we have 
+X[(P\r + *T) = ^ Λ , Κ Ρ Ι τ ^ - Λ + ' - * * ) , 
+with the substitution kf-Pa = &·Ρ~% in the exponent. These characters 
+are to be summed over all translations and all rotational elements (Ρ|τ). 
+The sum 
+E e x p f M k f + P-*,)} 
+a 
+is zero except when ^+Ρ~% 
+= 0 or b. Lastly, because all rays in the star 
+are of equal significance, in the sum over / which is finally to be calculated 
+all the terms are the same. 
+We thus obtain the Herring criterion: 
+i - Γχ,[(Ρ | τ)2] = + 1 (a), 0 (b), - 1 (c), 
+(135.5) 
+where %k are the characters of the small representation and the summation is 
+over those rotational elements (P|r) of the space group which convert k 
+into a vector equivalent to — k: Pk = — k +b;* nk is the number of rotational 
+elements in the proper symmetry of the wave vector. 
+In particular, if the space group contains no rotational elements having 
+the specified property, the sum (135.5) has no terms, and case (b) occurs, 
+in accordance with our previous discussion of the case where the stars of k 
+and — k are not the same. 
+In the example of the group Si discussed above, the elements (5410) 
+and (S\ | 0) have the desired property; their squares are the element (C2| 0). 
+The sum (135.5) is therefore 
+τίΛΚΛ 10)2] + *k[(S? 10)2]} = xk[(C210)]; 
+it is 1 for the small representation A and — 1 for the small representation B> 
+for which we thus have cases (a) and (c), again in accordance with previous 
+results. 
+t Here (P | r)2 does not alter the vector k (or converts it into an equivalent vector), 
+and is therefore certainly part of the proper symmetry group of the vector k. 

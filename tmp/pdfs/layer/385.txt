@@ -1,0 +1,46 @@
+366 
+Fluctuations 
+If we express the quantities xt in terms of the Xi from (120.3) and substi­
+tute in (120.1), we obtain the relaxation equations in the form 
+Xi = -YikXk, 
+(120.5) 
+where 
+rat = λαβΛ 
+(120.6) 
+are new constants called kinetic coefficients. We shall now prove the principle 
+Of the symmetry of the kinetic coefficients or Onsager*s principle (L. Onsager, 
+1931), according to which 
+y/* = y«. 
+(120.7) 
+The proof is based on the fact mentioned in § 119 that similar equations 
+(120.1) and (120.5) are satisfied by the quantities that describe fluctuations 
+in an equilibrium system. We define mean values !,(/) of the fluctuating 
+quantities xi9 and mean values Et(t) of the Xi9 at a time /, for given values 
+of xi, JC2> . . . at / = 0; then 
+ii = - y « A . 
+(/ =- 0) 
+(120.8) 
+We now make use of the symmetry of the fluctuations (in an equilibrium 
+system) under time reversal, expressed by the relation (119.3), which may be 
+written 
+<*/(') **(0)> = <*,(0) **(/)>, 
+(120.9) 
+or, with the £,(/)> 
+<«')**> = <*&(')>, 
+(120.10) 
+where the averaging is with respect to the probabilities of the various values 
+of all the xt at / = 0. We differentiate this equation with respect to / and 
+substitute the derivatives £, from (120.8): 
+yu(Si(t)xk) 
+= ytc^XiEit)). 
+When t = 0, the.?, are evidently equal to Xt(0); hence, putting / = 0 in the 
+above equation, we get 
+7it{XiXk) = 7ki(XiXi), 
+where the two factors in the averaged products are taken at the same instant. 
+From (111.8), such mean values (Xfa) = dlk, and we arrive at the required 
+result (120.7).f 
+t Here it would be incorrect to use instead of (120.9) the relation (119.2), which 
+gives (*/(0) **(/)) = (*/(—0*fc(0)). It can be shown that differentiating this equa­
+tion with respect to / and then putting t = 0 gives (with the use of (120.9)) (xtxk) = 0. 
+In reality, however, the functions (j>ik(t) (like φ(ί) in § 118) have in this approx­
+imation two different derivatives at / = 0, according as t —+Q or / -►— 0. 

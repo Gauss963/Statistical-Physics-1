@@ -1,0 +1,56 @@
+424 
+The Symmetry of Crystals 
+a point group having two one-dimensional representations with the following 
+characters: 
+E 
+C2 
+A 
+1 
+1 
+B 
+1 - 1 
+Taking the first of these as the small representation, we get a two-dimensional 
+representation of the whole space group, whose basis can be taken as the 
+complex conjugate functions βχρ(±2πίκζ); this representation is therefore 
+real. When B is the small representation, we have a two-dimensional repre­
+sentation of the whole group, with base functions 
+exp (Inixz) cos 2πχ, 
+exp (—2πικζ) sin 2πχ. 
+The characters of the rotational elements of the group in this representation 
+are 
+(£|0) 
+(S4|0) 
+(C2|0) 
+(S*|0) 
+2 
+0
+-
+2
+0 
+and those of the translations are 
+(^|ax) 
+(£|a 2) 
+(£|a 3) 
+2 
+2 
+2 cos 2πχ 
+All these characters are real, but the representation is nevertheless complex: 
+its base functions cannot be brought into a real form. The physically irre­
+ducible representation is found by adding to these functions their complex 
+conjugates, and in this case therefore by combining two complex-conjugate 
+but equivalent (with the same characters) representations.* 
+In the example considered, the symmetry under time reversal doubles the 
+dimension of the physically irreducible representation for values of the wave 
+vector on a straight line (the axis of symmetry) in k-space. There are also 
+cases where this doubling occurs for values of k occupying a whole plane in 
+k-space, this plane being perpendicular to a second-order screw axis. 
+Let us consider, for example, the non-symmorphic space group C2, which 
+belongs to the crystal class C2 and has a simple monoclinic Bravais lattice. 
+The second-order axis, which we take as the z-axis, is here a screw axis, 
+with a translation through half a lattice vector: (C2|y^s). In this group, 
+we take the star of two wave vectors: 
+k = ( * , A , i ) , 
+(-*, - λ , | ) , 
+(135.2) 
+t This kind of situation did not arise in point groups, for which all the irredu­
+cible representations with real characters are real. 

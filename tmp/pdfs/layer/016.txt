@@ -1,0 +1,37 @@
+FROM THE PREFACES TO PREVIOUS 
+RUSSIAN EDITIONS 
+IT IS a fairly widespread delusion among physicists that statistical physics 
+is the least well-founded branch of theoretical physics. Reference is generally 
+made to the point that some of its conclusions are not subject to rigorous 
+mathematical proof; and it is overlooked that every other branch of theo­
+retical physics contains just as many non-rigorous proofs, although 
+these are not regarded as indicating an inadequate foundation for such 
+branches. 
+Yet the work of Gibbs transformed the statistical physics of Clausius, 
+Maxwell and Boltzmann into a logically connected and orderly system. 
+Gibbs provided a general method, which is applicable in principle to all 
+problems that can be posed in statistical physics, but which unfortunately 
+has not been adequately taken up. The fundamental inadequacy of the 
+majority of existing books on statistical physics is precisely that their authors, 
+instead of taking this general method as a basis, give it only incident­
+ally. 
+Statistical physics and thermodynamics together form a unit. All the 
+concepts and quantities of thermodynamics follow most naturally, simply 
+and rigorously from the concepts of statistical physics. Although the 
+general statements of thermodynamics can be formulated non-statistically, 
+their application to specific cases always requires the use of statistical 
+physics. 
+We have tried in this book to give a systematic account of statistical 
+physics and thermodynamics together, based on the Gibbs method. All 
+specific problems are statistically analysed by general methods. In the proofs, 
+our aim has been not mathematical rigour, which is not readily attainable 
+in theoretical physics, but chiefly to emphasise the interrelation of different 
+physical statements. 
+In the discussion of the foundations of classical statistical physics, we 
+consider from the start the statistical distribution for small parts (sub­
+systems) of systems, not for entire closed systems. This is in accordance with 
+the fundamental problems and aims of physical statistics, and allows a com­
+plete avoidance of the problem of the ergodic and similar hypotheses, which 
+in fact is not important as regards these aims. 
+An ideal gas is regarded as a particular case from the standpoint of general 
+XV 

@@ -1,0 +1,44 @@
+368 
+Fluctuations 
+As equilibrium is approached, the entropy increases to a maximum. The 
+quadratic form/must therefore be positive-definite, and this imposes certain 
+conditions on the coefficients yik. The function / may also be expressed in 
+terms of the JC„ and its derivatives then give the rates tt: 
+X> = -8//8*f. 
+/ = ·Κ«**Λ- 
+(120.16) 
+Here, of course, we have as before $ = — x^ = 2/. 
+For a system consisting of a body in an external medium we can trans­
+form (120.15) by using the fact that the change in entropy of a closed system 
+in a deviation from equilibrium is — Rnnn/T09 where Rmin is the minimum work 
+needed to bring the system from the equilibrium state into the one considered 
+(see (20.8)).f Putting also R^ = AE-T0 AS+P0 AV (where E, S and V 
+relate to the body, and Γ0, Po are the temperature and pressure of the me­
+dium), we obtain 
+£-To$+P0V 
+= -2/To. 
+(120.17) 
+In particular, if the deviation from equilibrium occurs with the temperature 
+and pressure of the body constant and equal to T0 and Po, 
+<t>=-2fT, 
+(120.18) 
+and at constant temperature and volume 
+f = -2fT. 
+(120.19) 
+§ 121. The dissipative function 
+The macroscopic motion of bodies surrounded by an external medium is in 
+general accompanied by irreversible frictional processes, which ultimately 
+bring the motion to a stop. The kinetic energy of the bodies is thereby con­
+verted into heat and is said to be dissipated. 
+A purely mechanical treatment of such a motion is clearly impossible: 
+since the energy of macroscopic motion is converted into the energy of ther­
+mal motion of the molecules of the body and the medium, such a treatment 
+would require the setting up of the equations of motion for ^11 these mole­
+cules. The problem of setting up equations of motion in the medium which 
+contain only the "macroscopic" coordinates of the bodies is therefore a 
+problem of statistical physics. 
+t Owing to this relation between the change of the entropy and Ra^, the X% 
+can also be defined as 
+Xi = 0/7o) 3/W8*,, 
+(120.2a) 
+which is sometimes more convenient taan (120.2); cf. (22.7). 

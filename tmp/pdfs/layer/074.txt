@@ -1,0 +1,45 @@
+§17 
+The Thermodynamic Scale of Temperature 
+55 
+Using formulae (16.9) and (16.10), we can derive from (16.14) the relations 
+§ 17. The thermodynamic scale of temperature 
+We shall show how a thermodynamic scale of temperature may be construct­
+ed, at least in principle, using for this purpose an arbitrary body whose 
+equation of state is not assumed known a priori. The problem is thus to 
+establish by means of this body the relation T = Τ(τ) between the absolute 
+scale of temperature T and some purely arbitrary scale r defined by an 
+arbitrarily calibrated "thermometer". 
+To do this, we start from the following relation (in which all quantities 
+refer to the body in question): 
+(dQ/dP)T = T(dS/dP)T = 
+-T(dV/dT)P, 
+where (16.4) has been used. Since r and T are in one-to-one relation, it does 
+not matter whether the derivative is written for constant T or constant r. 
+The derivative (dV/dT)P may be written as 
+(dV\ 
+__ /dV\ 
+at 
+\dT)p-[dr)pdT' 
+Then 
+[dP)T 
+[dr)pdT> 
+or 
+d l o g r _ 
+(dVldt)P 
+άχ 
+~ 
+(Ββ/8/V 
+K 
+} 
+The right-hand side involves quantities which can be measured directly as 
+functions of the arbitrary temperature r: (dQ/dP\ is the quantity of heat 
+which must be supplied to the body in order to maintain its temperature 
+constant during expansion, and the derivative (dV/dr)P is determined by 
+the change in volume of the body on heating. Thus formula (17.1) gives the 
+solution of the problem and can be used to determine the required relation 
+T = Γ(τ). 
+Here it must be remembered that the integration of (17.1) determines 
+log T only to within an additive constant. The temperature T is therefore 
+(17.1) 
+(16.15) 
+(16.16) 

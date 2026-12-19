@@ -1,0 +1,54 @@
+508 
+Phase Transitions of the Second Kind and Critical Phenomena 
+In these variables, the conditions (152.1) and (152.4) become 
+(a/>/9t?)r = 0, 
+(δ2/>/θ*?2), = 0, 
+(63/?/9*?3)r ^ 0 
+at 
+/ = 0. 
+(152.6) 
+Taking only the first terms in the expansion in powers of small t and % we 
+write the dependence of pressure on temperature and density in the form 
+p = bt + 2ato\ + 4Br? 
+(152.7) 
+with constant a, b and B. There are no terms in η and η2 in this expansion, 
+from the first two conditions (152.6), and from the third condition B > 0. 
+When / > 0, all states of a homogeneous body are stable (there is nowhere a 
+separation into phases), and we must have ($ρβη\ 
+> 0 for all η, whence 
+a > 0. The terms in ίη2 and thj may be omitted, since they are certainly small 
+in comparison with that in ίη\ the term in tr\ itself must be retained, since it 
+contributes to the derivative 
+(3/>/8i?), = 2αί^\2Βη2 
+(152.8) 
+needed below. 
+The expression (152.7) determines the isotherms of a homogeneous sub­
+stance near the critical point (Fig. 73). These have a form similar to the van der 
+Waals isotherms (Fig. 19, § 84). When / < 0, they have a minimum and a 
+P 
+_
+^ 
+V 
+η 
+1/ 
+/ D 
+B 
+FIG. 73 
+maximum, and a horizontal section (AD on the bottom isotherm) corre­
+sponding to the condition (84.2) gives the equilibrium transition from liquid 
+to gas. Taking V in this condition to be the molecular volume 
+v = 
+1 
+1 
+V 
+n 
+nc 
+Yrc 
+(152.9) 
+we can write the condition as 
+D 
+η, 
+\ηάρ= 
+ί η(Ά 
+άη = 0. 
+(152.10) 

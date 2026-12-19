@@ -1,0 +1,45 @@
+130 
+Ideal Gases 
+We shall see later when and to what extent the results obtained are applicable 
+to actual gases. 
+A molecule is a configuration of atoms executing small oscillations about 
+certain equilibrium positions which correspond to minimum potential energy 
+of their interaction. The potential energy is then of the form 
+rTib 
+w = £0+ Σ 
+aikqiqk, 
+/.fc-=l 
+where ε0 is the potential energy of interaction of the atoms when they are 
+all in their equilibrium positions; the second term is a quadratic function of 
+the coordinates which give the deviations of the atoms from their equilibrium 
+positions. The number ryih of coordinates in this function is the number of 
+vibrational degrees of freedom of the molecule. 
+This number can be determined from the number n of atoms in the mole­
+cule. A molecule containing n atoms has a total of 3n degrees of freedom. 
+Three of these correspond to the translational motion of the molecule as a 
+whole, and three to its rotation as a whole. If all the atoms are collinear (and 
+in particular for a diatomic molecule) there are only two rotational degrees 
+of freedom. Thus a non-linear molecule of n atoms has 3/i—6 vibrational 
+degrees of freedom, and a linear one has 3n—5. For n = 1 there are, of 
+course, no vibrational degrees of freedom, since all three degrees of freedom 
+of an atom correspond to translational motion. 
+The total energy ε of the molecule is the sum of the potential and kinetic 
+energies. The latter is a quadratic function of all the momenta, and these are 
+equal in number to the full 3n degrees of freedom of the molecule. The energy 
+ε is therefore of the form ε = e0+fu(p9q), where fu(p, q) is a quadratic 
+function of the momenta and coordinates; the total number of variables in 
+this function is / = 6n—6 (for a non-linear molecule) or 6n—5 (for a linear 
+molecule); in a monatomic gas, / = 3, since the coordinates do not appear 
+at all in the expression for the energy. 
+Substituting this expression for the energy in (41.5) we have 
+F = -NTlog 
+e-te»Wdr. 
+In order to find the dependence on temperature of the integral in this formula 
+we substitute p= p' y/T^ q = q' y/Tiox all the / variables on which the func­
+tion/nip, q) depends. Since this function is quadratic,/n(p, q) = Tfu(p\ 
+q\ 
+and T cancels in the exponent of the integrand. The transformation of the 
+differentials of these variables in dr gives a factor Tl/2> which can be taken 
+outside the integral. The integration over the vibrational coordinates q is 
+taken over the range of values corresponding to vibrations in which the 
+atoms remain within the molecule. However, since the integrand diminishes 

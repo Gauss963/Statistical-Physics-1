@@ -1,0 +1,54 @@
+230 
+Non-ideal Gases 
+PROBLEMS 
+PROBLEM 1. Determine B(T) for a gas whose particles repel one another accord­
+ing to U12 = α/r" (/i > 3). 
+SOLUTION. In (74.5) we put uV = 4π^ dr and integrate by parts with respect 
+to r from 0 to « ; the substitution ac/Tr" = x then reduces the integral to a gamma 
+function: 
+V3/n 
+«»-τ® Ή)· 
+PROBLEM 2. The fugacity of a gas is the pressure P* which it would have for given 
+values of the temperature and chemical potential if so rarefied that it could be 
+regarded as an ideal gas. Determine the fugacity of a gas with the thermodynamic 
+potential (74.7). 
+SOLUTION. The chemical potential of the gas is (with μιά given by (42.6)) 
+μ = μίά+ΒΡ = Τ\ο%Ρ+χ{Τ)+ΒΡ. 
+Equating this to Jlog Ρ*+χ(Γ) by the definition of the fugacity, we have to the 
+same accuracy as that of (74.7) 
+«· 
+J. 
+BP\ 
+NT/ 
+2NB\ 
+ρ'=ρ{ι+Ύ) = - F ( ' + - F ) · 
+§ 75. Expansion in powers of the density 
+The equation of state (74.6) derived in § 74 consists essentially of the first 
+two terms in an expansion of the pressure in powers of l/V: 
+ST / 
+NB{T) 
+NKJCr) 
+\ 
+V \ 
++ 
+V 
++ 
+V* 
++ 
+'")' 
+(75.1) 
+The first term in the expansion corresponds to an ideal gas. The second term 
+is obtaining by taking into account the interaction between pairs of mole­
+cules, and the subsequent terms must involve the interactions between 
+groups of three, four, etc., molecules.1 
+The coefficients B, C, ... in the expansion (75.1) are called the second, 
+third, etc., virial coefficients. To determine these quantities, it is convenientto 
+begin by calculating the potential Ω, not the free energy. Let us again consid­
+er a monatomic gas, and start from the general formula (35.5), which for a 
+gas consisting of identical particles becomes 
+e-QiT = y 2 _ eMN/T Γ €-Ε*Ρ. 
+qVT ά Γ „ . 
+(75.2) 
+t The dimensionless small parameter with respect to which the expansion is 
+made is actually the ratio NvJV of the "volume" v0 of one molecule to the gas 
+volume per molecule VjN, 

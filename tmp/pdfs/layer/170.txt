@@ -1,0 +1,71 @@
+§51 
+Polyatomic Gases 
+151 
+successively contribute to the specific heat. In consequence the specific heat 
+of polyatomic gases may often be regarded as approximately constant over 
+fairly wide intervals of temperature. 
+We may mention the possibility of a curious change from vibration to 
+rotation, an instance of which is afforded by the ethane molecule C2He. This 
+molecule consists of two CH3 groups at a certain distance apart and oriented 
+in a certain way to each other. One of the normal vibrations of the molecule is 
+a "torsional" vibration, in which one of the CH3 groups is twisted relative to 
+the other. As the energy of the vibrations increases, their amplitude increases 
+and ultimately, at sufficiently high temperatures, the vibration becomes a free 
+rotation. The contribution of this degree of freedom to the specific heat, 
+which is approximately 1 when the vibrations are fully excited, therefore 
+begins to decrease as the temperature increases further, approaching asymp­
+totically the value \ typical of a rotation. 
+Finally, it may be mentioned that, if the molecule has a non-zero spin S 
+(for example, the molecules NO2 and CIO2), the chemical constant includes 
+a term 
+Cs = log (25+1). 
+(51.10) 
+PROBLEM 
+Determine the rotational partition function for methane at low temperatures. 
+SOLUTION. AS already mentioned in the first footnote to this section, a quantum 
+calculation of Zrot for methane is required at sufficiently low temperatures. 
+The CH4 molecule is a tetrahedron of the spherical-top type, and so its rotational 
+levels are h2J(J+1)/2/, where / is the common value of the three principal mo­
+ments of inertia, and / the rotational quantum number. Since the spin 1 of the 
+H nucleus is \, and that of the C
+12 nucleus is zero, the total nuclear spin of the 
+CH4 molecule may be 0, 1 or 2, the corresponding nuclear statistical weights being 
+1, 3 or 5; see Quantum Mechanics, § 105, Problem 5. For any given value of J 
+there are definite numbers of states corresponding to values of the total nuclear 
+spin. The following table gives these numbers for the first five values of /. 
+Nuclear spin 
+0 
+7 = 0 
+— 
+1 
+— 
+2 
+2 
+3 
+— 
+4 
+2 
+The value of the sum Zrot which is obtained by taking into account the total 
+degree of degeneracy with respect to orientations of the rotational angular mo­
+mentum and nuclear spin must be divided by 16 if the entropy is to be measured 
+from the value log (2/+1)4 = log 16 (cf. the first footnote to § 48). The result is 
+5 
+9 
+25 
+77 
+117 
+Z r o t = i 6 + T e
+ e~
+htirr+Te 
+*-
+3 Λ Ι / / Γ+^ *-
+βΛν/7,+ ^ «-«»»/"■+ . . . . 
+1 
+2 
+1 
+1 
+1 
+2 
+1 
+2 
+1 

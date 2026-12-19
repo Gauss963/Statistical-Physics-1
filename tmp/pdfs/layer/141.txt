@@ -1,0 +1,40 @@
+122 
+Ideal Gases 
+the integration over V (dV = dxdy dz) is over the whole volume of the gas. 
+For the free energy we obtain 
+The sum in (42.3) cannot, of course, be calculated in a general form 
+without any assumptions as to the properties of the molecules, but an impor­
+tant fact is that it depends only on the temperature. The dependence of the 
+free energy on the volume is therefore entirely determined by formula (42.3), 
+and so we can derive from it various important general results concerning 
+the properties of an ideal gas (which is not in an external field). 
+Separating in (42.3) the term containing the volume, we may write this for­
+mula as 
+F = -NT log (eV/N)+Nf(T), 
+(42.4) 
+where f(T) is some function of the temperature. Hence the pressure of the gas 
+is P =-dF/dV 
+= NT/V, or 
+PV = NT 
+(42.5) 
+Thus we have the familiar equation of state of an ideal gas (Clapeyron's 
+equation). If the temperature is measured in degrees, then* 
+PV = NkT. 
+(42.5a) 
+Knowing F, we can find the other thermodynamic quantities also. For 
+example, the thermodynamic potential is 
+φ = - NTlog (eVIN)+Nf(T)+PV. 
+Substituting V = NT/P according to (42.5) (since Φ must be expressed as a 
+function of P and T) and using a new function of temperature χ(Τ) = f(T) 
+-TlogT, 
+we obtain 
+0 = NTlog Ρ+Νχ(Τ). 
+(42.6) 
+The entropy is defined as 
+S = -dF/dT = Nlog {eVIN)-Nf\T\ 
+(42.7) 
+or, as a function of P and Γ, 
+S = -6Φ/ΘΓ = -N log Ρ-ΝΪ(Τ). 
+(42.8) 
+t For a gram-molecule of gas (N= 6.023X1023= Avogadro's number), the 
+product R = Nk is called the gas constant: R = 8.314X107 erg/deg. 

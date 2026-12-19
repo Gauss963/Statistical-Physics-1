@@ -1,0 +1,49 @@
+§ 149 
+Scale Invariance 
+491 
+Similar arguments can be applied to the thermodynamic potential Φ(/, A), 
+or more precisely to its singular part, which we shall use0 below to denote. 
+Being additive, the total thermodynamic potential of the body is proportional 
+to its volume. Hence the requirement of its invariance under the scale trans­
+formation may be written 
+-^0(tu\ 
+hu*>) = -^-Φί/κ1", Aw1"') = Φ(/, A), 
+from which 
+Φ(/, A) = A^(//A^)· 
+(149.7) 
+The functions / and φ in (149.6) and (149.7) are of course related, since 
+— 9Φ/9Λ = η V. These expressions have been written for A > 0; in view of the 
+symmetry of the effective Hamiltonian under the changes A -* — A, η -► — r\y 
+the formulae for A < 0 are obtained from those given above by making these 
+same changes.1 
+Similar arguments can be based on (149.7). As already mentioned in 
+connection with (148.18), for a given non-zero A the thermodynamic func­
+tions have no singularity with respect to / and must therefore have expan­
+sions in integral powers of this variable. This means that, when A j* 0 and 
+/ — 0, the function φ{χ)Ίη (149.7) is expanded in integral powers of the small 
+variable x = t/hM,p. The first terms in this expansion are 
+Φ ( Λ Α ) ο α Λ ^ 1 + * 1 ^ + Γ 2 ^ + 
+. . . j , 
+(149.8) 
+where c\ and c% are constant coefficients. Now, applying the condition that 
+the order parameter and the specific heat, calculated as 
+l_d<^ 
+92Φ 
+η~ 
+v 
+dh 9 
+Cp~ 
+Tc~dfi' 
+should have the forms η oc hVd and Cp oc A"· as t — 0 (these correspond to 
+the strong-field case), we get two relations between the critical indices: 
+(μδ-1)δ= 1, 
+μβ-δ) 
+= ε; 
+ΚΗ-
+t It may be mentioned once more, however, that in the effective Hamiltonian η 
+appears as a variable over which the continuum integration is taken in the integral 
+over states. In the thermodynamic formulae, η is the equilibrium value of the order 
+parameter, which is given by the derivative ΘΦ/9Λ (or 9Ω/9Α) of the thermody­
+namic potential determined from the integral over states. The symmetry of the 
+effective Hamiltonian leads, of course, to an analogous symmetry in the thermo­
+dynamic relations. 

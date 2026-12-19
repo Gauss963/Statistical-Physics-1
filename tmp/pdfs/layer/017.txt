@@ -1,0 +1,10 @@
+xvi 
+From the prefaces to previous Russian editions 
+methods, and we have therefore not described the Boltzmann method as 
+such. This method cannot be independently justified; in particular, the use 
+of a priori probabilities is difficult to justify. The Boltzmann expression for 
+the entropy of an ideal gas is derived from the general formulae of the Gibbs 
+method. 
+L. D. LANDAU 
+1937-9 
+E. M. LIFSHITZ 

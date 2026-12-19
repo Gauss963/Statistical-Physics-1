@@ -1,0 +1,43 @@
+§ 76 
+Van der Wools' Formula 
+235 
+Thus the specific heat Cv = (dE/dT)v of a van der Waals gas is equal to that 
+of an ideal gas; it depends only on the temperature and, in particular, may be 
+constant. The specific heat Cp is easily seen (cf. Problem 1) to depend not 
+only on the temperature but also on the volume, and so cannot be constant 
+The second term in (76.9) corresponds to the energy of interaction of the 
+gas molecules; it is, of course, negative, since on average the forces between 
+molecules are attractive. 
+PROBLEMS 
+PROBLEM 1. Find Cp—Cv for a non-ideal gas described by van der Waals* for­
+mula. 
+SOLUTION. Using formula (16.10) and van der Waals' equation, we find 
+p 
+v 
+\-2Na{V-NbflTV* ' 
+PROBLEM 2. Find the equation of an adiabatic process for a van der Waals gas 
+of constant specific heat Cv. 
+SOLUTION. Substituting in (76.8) 5id = N log V+Ncv log T (omitting unimpor­
+tant constants) and putting 5 = constant, we obtain the relation (V—Nb)Tc· = 
+constant. This differs from the corresponding equation for an ideal gas in that 
+V is replaced by V—Nb. 
+PROBLEM 3. For a gas of the same kind as in Problem 2, find the change in 
+temperature on expansion into a vacuum from volume Vx to V2. 
+SOLUTION. In an expansion into a vacuum, the energy of the gas remains con­
+stant. Thus formula (76.9), with E^ = NCVT, gives 
+T* Tl-cO(v2 
+Vly 
+PROBLEM 4. For a van der Waals gas find the temperature dependence of the 
+inversion point for the Joule-Thomson effect. 
+SOLUTION. The inversion point is determined by the equation (dT/dV)P = T/V 
+(see (74.9)). Substitution of T from (76.7) leads to an equation which has to be 
+solved simultaneously with (76.7). Algebraic calculation gives the following depend­
+ence of the inversion point on pressure: 
+rin¥=^(2±Vd-3fcii>/«))i. 
+For any given pressure P < a/362 there are two inversion points, between which 
+the derivative (ΘΓ/ΘΡ)^ is positive, while outside this temperature interval it is 
+negative. When P > a/362 there are no inversion points and (dTldP)w < 0 every-
+where.t 
+t The upper inversion point as P -+ 0 (Γίην = 2a/b) corresponds to the case 
+considered at the end of § 74. The lower inversion point for small P may not occur 
+in a gas owing to its condensation into a liquid. 

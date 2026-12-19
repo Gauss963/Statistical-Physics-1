@@ -1,0 +1,39 @@
+132 
+Ideal Gases 
+Determining A from the normalisation condition, we find 
+dw. = 
+L— e-'W-1 de. 
+(44.3) 
+T"W(\l) 
+PROBLEM 
+Find the specific heat of an ideal gas in the extreme relativistic case, where the 
+energy of a particle is related to its momentum by ε = cp, c being the velocity 
+of light. 
+SOLUTION. According to (41.5) we have 
+oo 
+F= -NTlog 
+* M I 
+e-cP/T.4np2dp 
+o 
+or, after carrying out the integration, 
+F =-NT 
+log (AVT*/N)t 
+where A is a constant. The specific heat is therefore cv = 3, which is twice the value 
+for a non-relativistic monatomic gas. 
+§ 45. Monatomic ideal gases 
+The complete calculation of the free energy (and therefore of the other 
+thermodynamic quantities) for an ideal gas requires a calculation of the 
+specific form of the partition function in the logarithm in (42.3), 
+Z = 
+Ye-°Wr. 
+Here e'k are the energy levels of the atom or molecule (the kinetic energy of 
+the translational motion of the particle being excluded). If the summation is 
+taken only over all the different energy levels, it must be remembered that a 
+level may be degenerate, and in this case the corresponding term must appear 
+in the sum over all states as many times as the degree of degeneracy. Let this 
+be gk. The degree of degeneracy of the level is often called in this connection 
+its statistical weight. Omitting for brevity the prime in ε^, we can write the 
+partition function concerned in the form 
+Z = £ f t * - * / r · 
+(45.1) 
+The free enercy of the gas is 

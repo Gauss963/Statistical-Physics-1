@@ -1,0 +1,39 @@
+§65 
+Solids at High Temperatures 
+197 
+neighbourhood of that site. It is clear that all the points in the region of 
+integration thus defined will correspond to physically different microstates, 
+and no additional factor is needed in the integral.1 
+We substitute in (65.9) the energy expressed in terms of the coordinates 
+and momenta of the normal modes: 
+a 
+and write dV in the form 
+Then the integral becomes a product of 3Nv integrals, all of the form 
+f 
+J exp {-(pi+colql)l2T} άρΛ dqa = 2πΤ\ω%, 
+— oo 
+—oo 
+leading to formula (65.1); because of the rapid convergence of the integral, 
+the integration over qu may be extended from — oo to <*>. 
+At sufficiently high temperatures (provided that the solid does not melt or 
+decompose) the eflFects of anharmonic vibrations of the atoms may become 
+appreciable. The nature of these effects as regards the thermodynamic quanti­
+ties for the body may be investigated as follows; cf. the similar calculations 
+for gases in § 49. Taking into account the terms following the quadratic terms 
+in the expansion of the potential energy of the vibrations in powers of qa, 
+we have 
+E{P> q) = /2U>, 4) +Mq) +f*(q) + ..., 
+where/2(/>, q) denotes the harmonic expression (65.10) (a quadratic form in 
+qa andpj, &ndf3(q),fA(q), ... are forms homogeneous in all the coordinates 
+qay of degree three, four, etc. Substituting in the partition function in (65.9) 
+qa = q'a. VT9 pa = p'a VT, we obtain 
+Z = j'e-^iW 
+άΓ 
+= T*»' J' exp {-f2(p\ q>)-^TMq')-Th{q')- 
+...} dl\ 
+We see that, when the integrand is expanded in powers of the temperature, 
+all odd powers of ^/T are multiplied by odd functions of the coordinates, 
+which give zero on integration over the coordinates. Hence Z is a series 
+Z = Zo + TZ\ +T2Z2 -f ... which contains only integral powers of the 
+t Whereas it was for a gas, where the integration over the coordinates of each 
+particle was taken over the whole volume (cf. the end of§ 31). 

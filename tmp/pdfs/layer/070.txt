@@ -1,0 +1,45 @@
+§16 
+Relations between the Derivatives of Thermodynamic Quantities 
+51 
+SOLUTION. The Hamiltonian function (or, in the quantum case, the Hamilto-
+nian operator) may be written in the form E(p, q) = U(q)+K(p), where U(q) is the 
+potential energy of interaction of the particles in the body, and K(p) their kinetic 
+energy. The latter is a quadratic function of the momenta, inversely proportional 
+to the particle mass m (for a body consisting of identical particles). Regarding m as 
+a parameter, we can therefore write 
+dE(p, q;m) 
+1 
+Then, applying formula (15.11), we obtain the mean kinetic energy K = K(p): 
+K = —m(dF/dm)Tt v. 
+§ 16. Relations between the derivatives of thermodynamic quantities 
+In practice the most convenient, and the most widely used, pairs of ther­
+modynamic variables are 7\ V and T, P. It is therefore necessary to transform 
+various derivatives of the thermodynamic quantities with respect to one 
+another to different variables, both dependent and independent. 
+If V and T are used as independent variables, the results of the transforma­
+tion can be conveniently expressed in terms of the pressure P and the specific 
+heat Cv (as functions of V and T). The equation which relates the pressure, 
+volume and temperature is called the equation of state for a given body. 
+Thus the purpose of the formulae in this case is to make it possible to calcu­
+late various derivatives of thermodynamic quantities from the equation of 
+state and the specific heat Cv. 
+Similarly, when P and T are taken as the basic variables the results of the 
+transformation should be expressed in terms of V and Cp (as functions of 
+PandT). 
+Here it must be remembered that the dependence of Cv on V or of Cp on P 
+(but not on the temperature) can itself be determined from the equation of 
+state. It is easily seen that the derivative (dCJdV)T can be transformed so that 
+it is defined in terms of the function P(V, T). Using the fact that S = 
+-(8F/cVTV,wehave 
+(dCv\ 
+d2S 
+\dv)T 
+dVdT 
+and since (dFldV)T = — P, we have the required formula 
+= - Γ 63F 
+-T 
+dT2 (£),· 
+(dCJdV)T 
+= 
+T(d2P/dT2)y. 
+(16.1) 

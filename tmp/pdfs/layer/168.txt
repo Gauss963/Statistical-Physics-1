@@ -1,0 +1,43 @@
+§51 
+Polyatomic Gases 
+149 
+of freedom and three principal moments of inertia Iu /2, /s, which are in 
+general diflFerent; its kinetic energy of rotation is therefore 
+Mi 
+M2 M? 
+where £, η, ζ are coordinates in a rotating system whose axes coincide with 
+the principal axes of inertia of the molecule; for the present we disregard 
+the special case of molecules consisting of collinear atoms. This expression is 
+to be substituted in the partition function 
+Zrot = JV-«^d T r o l, 
+<51·3) 
+where 
+]_ 
+(27thf 
+drrot = r^ZExk ^Μξ άΜη άΜζ όφξ άφη άφζ, 
+and the prime denotes, as usual, that the integration is to be taken only over 
+the physically different orientations of the molecule. 
+If the molecule has axes of symmetry, rotations about these axes leave the 
+molecule unchanged, and amount to an interchange of identical atoms. It is 
+clear that the number of physically indistinguishable orientations of the mole­
+cule is equal to the number of possible diflFerent rotations about the axes of 
+symmetry, including a rotation through 360° (the identical transformation). 
+Denoting this number* by σ, we can take the integration in (51.3) simply over 
+all orientations and divide by o. 
+In the product άφξ άφη άφζ of three infinitesimal angles of rotation, 
+άφξ άφη may be regarded as an element doc of solid angle for directions of the 
+C-axis. The integration over οζ is independent of that over rotations άφζ 
+about the £-axis, and gives 4π. The integration over φζ gives a further 2π. 
+Integrating also over Mv Μφ Μζ from - «> to » , we finally have 
+o_,2 
+Zrot = ^ ^ 3 (2nTT*(hhI3y<* = 
+QTr*{«hUJf*lotP. 
+Hence the free energy is 
+F=~^NT]Q,T-NTlog^1^. 
+(51.4) 
+Thus we have for the rotational specific heat, in accordance with § 44, 
+<W = !> 
+(51.5) 
+t For instance, in H20 (an isosceles triangle) o = 2, in NH3 (an equilateral tri­
+angular pyramid) σ = 3, in CH4 (a tetrahedron) a = 12, and in CeHe (a regular 
+hexagon) a — 12. 

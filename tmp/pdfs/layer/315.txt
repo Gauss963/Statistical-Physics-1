@@ -1,0 +1,39 @@
+296 
+Solutions 
+has a lower concentration than the liquid. The concentration of the remain­
+ing liquid is obviously increased, and its boiling point accordingly rises. 
+On further heating, the point which represents the state of the liquid phase 
+will move upwards along the lower curve, and the point which represents the 
+vapour leaving the liquid will move upwards along the upper curve. Boiling 
+ceases at various temperatures, depending on the way in which the process 
+takes place. If boiling occurs in a closed vessel, so that all the vapour gener­
+ated remains permanently in contact with the liquid, the liquid will obvi­
+ously boil away completely at a temperature where the concentration of the 
+vapour is equal to the original concentration of the liquid (the point D). 
+In this case, therefore, boiling begins and ends at temperatures given by 
+the intersection of the vertical line AD with the lower and upper curves of 
+τ 
+I 
+I x 
+F I G . 32 
+the cigar. If the vapour boiling off is steadily removed (boiling in an open 
+vessel), then only the vapour just evolved will be in equilibrium with the liquid 
+at any given time. In this case, it is evident that boiling will cease at the boiling 
+point G of the pure substance, where the liquid and vapour compositions 
+are the same. The condensation of vapour into liquid occurs in a similar 
+manner. 
+The situation is exactly analogous when the two phases are a liquid (above 
+the cigar) and a solid (below the cigar). 
+2. The two components mix in any proportion in both phases (as in case 
+1), but there is a point of equal concentration. The phase diagram then has 
+the form shown in Fig. 32 (or a similar form with a minimum). At the point 
+of equal concentration, the two curves touch, and both have a maximum or 
+a minimum. 
+The transition from one phase to another occurs in the same way as 
+described for case 1, except that the process can terminate (if one phase is 
+steadily removed, as for example by boiling a liquid in an open vessel) not 
+only at the pure-substance point but also at the point of equal concentration. 
+At the composition corresponding to this point, the entire process occurs 
+at a single temperature.* 
+t A mixture corresponding to the point of equal concentration is also said to be 
+azeotropic. 

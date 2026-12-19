@@ -1,0 +1,40 @@
+§105 
+Equilibrium with Respect to Pair Production 
+315 
+§ 105. Equilibrium with respect to pair production 
+At extremely high temperatures, comparable with the rest energy1 mc2 of 
+the electron, collisions of particles in matter may be accompanied by the 
+formation of electron-positron pairs. The number of particles itself then 
+ceases to be a given quantity, and depends on the conditions of thermal 
+equilibrium. 
+Pair production (and the reverse process, annihilation) can be regarded 
+thermodynamically as a "chemical reaction" e+ +e~ — y9 where the sym­
+bols e+ and e~ denote a positron and an electron, and y denotes one or 
+more photons. The chemical potential of the photon gas is zero (§ 63). 
+The condition of equilibrium for pair production is therefore 
+μ - + μ + = 0, 
+(105.1) 
+where μ~~ and μ+ are the chemical potentials of the electron and positron 
+gases. It should be emphasised that μ here denotes the relativistic expression 
+for the chemical potential, including the rest energy of the particles (cf. 
+§ 27), which plays an important part in pair production. 
+Even at temperatures T ~ mc\ the number of pairs formed per unit 
+volume is very large in comparison with the atomic electron density (see 
+the next footnote). We can therefore suppose with suflEicient accuracy that 
+the number of electrons is equal to the number of positrons. Then μ~ = μ+, 
+and the condition (105.1) gives μ~ = μ+ = 0, i.e. in equilibrium the chemi­
+cal potentials of the electrons and positrons must be zero. 
+Electrons and positrons obey Fermi statistics; their number is therefore 
+obtained by integrating the distribution (56.3) with μ — 0: 
+^-^-wi^r· 
+<
+105·
+2» 
+where ε is determined from the relativistic expression ε = c \/(p2 +m2c2). 
+For T<zmc2
+9 
+this number is exponentially small (oc e~mci/T). 
+In the 
+opposite case (T » mc2) we can put ε = cp, and formula (105.2) gives 
+n2\fic) J e* + l 
+t The energy m<?= 0.51X106 eV, so that the temperature m<?lk = 6X10' 

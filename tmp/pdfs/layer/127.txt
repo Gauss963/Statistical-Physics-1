@@ -1,0 +1,41 @@
+108 
+The Gibbs Distribution 
+This is the final formula for the Gibbs distribution for a variable number of 
+particles.1" 
+The normalisation condition for the distribution (35.2) requires that the 
+result of summing the wnN first over all quantum states (for a given N) and 
+then over all values of N should be equal to unity: 
+£Σ"nN = ^ / r £ le**Ye-w\ 
+= 1. 
+Hence we obtain the following expression for the thermodynamic potential Ω: 
+Ω = - T log Y \e^'T X e - w r j . 
+(35.3) 
+This formula together with (31.3) can be used to calculate the thermodynamic 
+quantities for specific bodies. Formula (31.3) gives the free energy of the body 
+as a function of 7\ N and K, and (35.3) gives the potential Ω as a function of 
+7\ μ and V. 
+In classical statistics the probability distribution has the form 
+dwN= 
+g j v d f M ^ , 
+where 
+ρΝ = {2πΚ)~* όα+μΝ-Β^. *)]/r 
+(354) 
+The variable N is written as a subscript to the distribution function, and the 
+same letter is written as a superscript to the element of phase volume in order 
+to emphasise that a different phase space (of 2s dimensions) corresponds to 
+each value of N. The formula for Ω correspondingly becomes 
+Ω = -T log | £ e^TJ" e-*** ^ΛτΛ. 
+(35.5) 
+Finally, we may say a few words concerning the relation between the Gibbs 
+distribution (35.2) for a variable number of particles derived here and the 
+previous distribution (31.1). First of all, it is clear that, for the determination 
+of all the statistical properties of the body except the fluctuations of the total 
+number of particles in it, these two distributions are entirely equivalent. On 
+neglecting the fluctuations of the number iV, we obtain Ω -f μΝ = F, and the 
+distribution (35.2) is identical with (31.1). 
+The relation between the distributions (31.1) and (35.2) is to a certain 
+extent analogous to that between the microcanonical and canonical distri­
+butions. The description of a subsystem by means of the microcanonical 
+distribution is equivalent to neglecting the fluctuations of its total energy; the 
+canonical distribution in its usual form (31.1) takes into account these fluc-
+t This distribution is sometimes called the grand canonical ensemble. 

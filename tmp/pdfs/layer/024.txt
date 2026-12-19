@@ -1,0 +1,44 @@
+§1 
+Statistical Distributions 
+5 
+would involve following the variation of the quantity with time, establishing 
+the function / = /(/), and determining the required mean value as 
+τ 
+/= fo^ i|7(0 d/. 
+0 
+The foregoing discussion shows that the deductions and predictions con­
+cerning the behaviour of macroscopic bodies which are made possible by 
+statistical physics are probabilistic. In this respect statistical physics differs 
+from (classical) mechanics, the deductions of which are entirely deterministic. 
+It should be emphasised, however, that the probabilistic nature of the results 
+of classical statistics is not an inherent property of the objects considered, 
+but simply arises from the fact that these results are derived from much less 
+information than would be necessary for a complete mechanical description 
+(the initial values of the coordinates and momenta are not needed). 
+In practice, however, when statistical physics is applied to macroscopic 
+bodies, its probabilistic nature is not usually apparent. The reason is that, 
+if any macroscopic body (in external conditions independent of time) is 
+observed over a sufficiently long period of time, it is found that all physical 
+quantities describing the body are practically constant (and equal to their 
+mean values) and undergo appreciable changes relatively very rarely; we 
+mean, of course, macroscopic quantities describing the body as a whole or 
+macroscopic parts of it, but not individual particles."* This result, which is 
+fundamental to statistical physics, follows from very general considerations 
+(to be discussed in § 2) and becomes more and more nearly valid as the body 
+considered becomes more complex and larger. In terms of the statistical 
+distribution, we can say that, if by means of the function ρ(ρ, q) we construct 
+the probability distribution function for various values of the quantity 
+/(/>, q\ this function will have an extremely sharp maximum for/ = /, and 
+will be appreciably different from zero only in the immediate vicinity of this 
+point. 
+Thus, by enabling us to calculate the mean values of quantities describing 
+macroscopic bodies, statistical physics enables us to make predictions which 
+are valid to very high accuracy for by far the greater part of any time interval 
+which is long enough for the effect of the initial state of the body to be entire­
+ly eliminated. In this sense the predictions of statistical physics become 
+t We may give an example to illustrate the very high degree of accuracy with 
+which this is true. If we consider a region in a gas which contains, say, only 1/100 
+gram-molecule, we find that the mean relative variation of the energy of this quan­
+tity of matter from its mean value is only ** 10"u. The probability of finding 
+(in a single observation) a relative deviation of the order of 10~~e, say, is given by a 
+fantastically small number, ~ ιο-3χ101β 

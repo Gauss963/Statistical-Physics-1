@@ -1,0 +1,38 @@
+§73 
+Negative Temperatures 
+221 
+It is seen from (72.13) that, when acting on functions of the occupation 
+numbers, the operators £ke and £ke are phonon annihilation and creation 
+operators. The rule (72.14) corresponds to Bose statistics, as it should. 
+Together with the quantities cke, the displacement vectorst also become 
+operators (in second quantisation): 
+From this, the anharmonic terms in the Hamiltonian (terms of the third 
+and higher powers in the displacements) can be expressed in terms of prod­
+ucts of various numbers of phonon creation and annihilation operators. 
+These terms represent the perturbation that leads to various phonon-
+scattering processes, with changes of the phonon occupation numbers. 
+§ 73. Negative temperatures 
+Let us now consider some peculiar effects related to the properties of para­
+magnetic dielectrics. In such substances the atoms have angular momenta, 
+and therefore magnetic moments, which are more or less freely oriented. The 
+interaction of these moments (magnetic or exchange interaction, depending 
+on their distance apart) brings about a new "magnetic" spectrum which is 
+superposed on the ordinary dielectric spectrum. 
+This new spectrum lies entirely within a finite interval of energy, of the 
+order of magnitude of the energy of interaction of the magnetic moments of 
+all the atoms of the body, lying at fixed distances apart at the crystal lattice 
+sites; he amount of this energy per atom may be from tenths of a degree to 
+hundreds of degrees. In this respect the magnetic energy spectrum is com­
+pletely different from the ordinary spectra, which, owing to the presence 
+of the kinetic energy of the particles, extend to arbitrarily high energy 
+values.* 
+Because of this property we can consider an interval of temperatures large 
+compared with the maximum possible interval of energy values per atom. 
+The free energy Fmag pertaining to the magnetic part of the spectrum is cal­
+culated in exactly the same way as in § 32. 
+t It is easily seen from the definitions (72.8) and (72.12) that the quantities rke 
+differ from the aka only by a factor. 
+t The electronic (including the magnetic) spectra of various categories of sol­
+ids will be studied in Part 2. In this section we are considering only the purely 
+thermodynamic consequences of the above-mentioned general property of the 
+magnetic spectrum. 

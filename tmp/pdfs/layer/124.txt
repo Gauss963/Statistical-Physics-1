@@ -1,0 +1,48 @@
+§ 34 
+The Gibbs Distribution for Rotating Bodies 
+105 
+where £"(/>, q) is the energy of the body in this system, as a function of the 
+coordinates and momenta of its particles, and F' the free energy in the same 
+system (which, of course, is not the same as the free energy of the body when 
+at rest). The energy E'(p, q) is related to the energy E(p, q) in a fixed system 
+by 
+£'(/>, q) = E(j>9 q)-Q.M{p, 
+q\ 
+(34.2) 
+where Ω is the angular velocity of rotation and M(/?, q) the angular momen­
+tum of the body (see § 26). Substituting (34.2) in (34.1), we find the Gibbs 
+distribution for a rotating body in the form* 
+ρ = (2nh)~s e^'-*** «>+Α·Μ<Ρ. Q)VT . 
+(34 3) 
+In classical statistics the Gibbs distribution for a rotating body can also 
+be represented in another form. To obtain this, we use the following expres­
+sion for the energy of the body in the rotating coordinate system: 
+E = E\rm/2-\Em(QXff + U, 
+(34.4) 
+where the v' are the velocities of the particles relative to the rotating system, 
+and the r their radius vectors (see Mechanics, § 39). Denoting by 
+E0(y\ r) = Σ \mv'2 + U 
+(34.5) 
+the part of the energy which is independent of # , we obtain the Gibbs distri­
+bution in thefo/m 
+ρ = (2πΛ)-*βχρ l~ \F-EtJ(/9 r)-f Ii7m(i2Xr)' 
+The function ρ determines the probability corresponding to the element 
+of phase space dxx dy^ dzl . . . dp'lx dp'ly dplz ..., where p' = 
+ms'+ηιΩχτ 
+(see Mechanics, § 39). Since, in obtaining the differentials of the momenta, 
+we must regard the coordinates as constant, dp' = m df\ and the probabil­
+ity distribution expressed in terms of the coordinates and velocities of the 
+particle is 
+dw = Cexp Ιψ-γ 
+[ W , r)-i;im(!?Xr)2 
+XdXi ayx άζλ . . . άν'1χ dv'^dv'lz . . . , 
+(34.6) 
+where C denotes for brevity the factor (2π/ζ)~* together with the product of 
+the particle masses which appears when we go from the momentum differen­
+tials to the velocity differentials. 
+t The distribution (34.3), like the ordinary Gibbs distribution, is fully in agree­
+ment with the result (4.2) derived in § 4 from Liouville's theorem: the logarithm 
+of the distribution function is a linear function of the energy and angular momen­
+tum of the body. 
+] 
+] 

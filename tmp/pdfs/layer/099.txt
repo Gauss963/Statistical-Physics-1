@@ -1,0 +1,43 @@
+80 
+The Gibbs Distribution 
+where S"(£") is the entropy of the medium as a function of its energy; ΔΕ' is, 
+of course, also a function of E\ Thus we have 
+M>, = constantX f - ^ b{E'+En-E<V)AE'. 
+Owing to the presence of the delta function, the result of the integration is 
+simply to replace £' by Ε™-ΕΗ: 
+w„ = constantX ί-τ^ | 
+. 
+(28.2) 
+\ A h 
+/£*-#·>-£. 
+We now use the fact that, since the body is small, its energy En is small in 
+comparison with Ei0\ The quantity ΔΕ' undergoes only a very small relative 
+change when E' varies slightly, and so in ΔΕ' we can simply put E' = 2s(0); 
+it then becomes a constant independent of En. In the exponential factor e?9 
+we must expand S'(E{0) ~EH) in powers of EH as far as the linear term: 
+S'(E™-En) = sr(EV>)-EHdSr(EW)ldE<®. 
+The derivative of the entropy S" with respect to energy is just 1/Γ, where T 
+is the temperature of the system; the temperatures of the body and the medi­
+um are the same, since the system is assumed to be in equilibrium. 
+Thus we have finally for wn the expression 
+wn = Ae-W, 
+(28.3) 
+where A is a normalisation constant independent of En. This is one of the 
+most important formulae in statistical physics. It gives the statistical distribu­
+tion of any macroscopic body which is a comparatively small part of a large 
+closed system. The distribution (28.3) is called the Gibbs distribution or canon­
+ical distribution; it was discovered by J. W. Gibbs for classical statistics in 
+1901. 
+The normalisation constant A is given by the condition Ewn = 1, whence 
+1 
+Σ ί ^ Γ . 
+(28.4) 
+«Λ 
+n 
+The mean value of any physical quantity / pertaining to the body can be 
+calculated by means of the Gibbs distribution, using the formula 
+n 
+= Zfn*e-EJTlle-EJT- 
+(28-5) 
+n 
+j n 

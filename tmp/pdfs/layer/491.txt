@@ -1,0 +1,43 @@
+472 
+Phase Transitions of the Second Kind and Critical Phenomena 
+The minimum work needed to bring the system out of equilibrium for 
+given constant values of the pressure and temperature is equal to the change 
+A0t in the thermodynamic potential.* The fluctuation probability for con­
+stant P and T is therefore 
+woe exp(-A<Pt/T). 
+(146.1) 
+In this section the equilibrium value of η will be denoted by fj. For a small 
+departure from equilibrium, 
+ΔΦ< = 
+\{η-τ!ΤφΦ,Ι&/)Ρ,τ. 
+By means of (144.6) we can express the derivative 620r/9r/2 in terms of the 
+susceptibility of the substance in a weak field, according to the definition 
+(144.7). Then the fluctuation probability (at temperatures near the transition 
+point Tc) is 
+wocexp[-(ij-fl)»F/2jtrcl· 
+Hence the mean square fluctuation is 
+W) 
+= TcX/V. 
+(146.2) 
+This expression can also be derived directly from the fluctuation-dissi­
+pation theorem. To do so, we need only note that, if the field A is identified 
+with the external interaction/(with frequency ω = 0) which appears in the 
+formulation of the theorem (§ 124), then the corresponding quantity x is 
+ΑηΥ, and the generalised susceptibility a(0) is the product %V. Formula 
+(146.2) follows from (124.14). 
+According to (144.8), the mean square (146.2) increases as l/t when T — Tc. 
+For a fuller elucidation of the nature and significance of this divergence, 
+let us determine the spatial correlation function of the fluctuations of the 
+order parameter. We shall be concerned with long-wavelength fluctuations in 
+which the fluctuating quantity varies slowly through the body; it is these 
+fluctuations which, as we shall see later, increase anomalously near the tran­
+sition point. 
+For an inhomogeneous body (such as it becomes when the inhomogeneous 
+fluctuations are taken into account), the thermodynamic potential would 
+have to be expressed as the integral Φ, = | Φ dV of the potential density, 
+a function of the coordinates of a point in the body. However, in the de­
+scription of the thermodynamic state by the potential Φ, the number N of 
+particles in the body is given, not its volume (which depends on P and T). 
+t In this section the thermodynamic potential (Φ, and later Ω) for the body as a 
+whole is denoted by the sufl&x /; letters without suffixes are used for the potential 
+values per unit volume. 

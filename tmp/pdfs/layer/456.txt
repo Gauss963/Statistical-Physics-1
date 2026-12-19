@@ -1,0 +1,45 @@
+3 138 
+The Correlation Function in Two-dimensional Systems 
+437 
+in (138.1) and the result is averaged, the terms containing the products 
+Qt>Qv with b' 5* - b disappear, as will be shown below. The product with 
+b' = - b gives a contribution to (138.1) 
+| α,Ι* exp t/b.(r!-r2)] <exp [-/b.(oi-u2)]>; 
+(138.3) 
+for brevity, we write u(ri) = uA, u(r2) = «2. 
+The probability distribution for the fluctuations of the displacement 
+vector is given by formula (137.2), in which AFt is a quadratic functional 
+of u(r). If the values of u(r) for diflFerent (discrete) points in space are regarded 
+as different fluctuating quantities xa(a = 1,2, ...), this means that the prob­
+ability distribution for them is Gaussian. We can then use in the averaging 
+in (138.3) the formula 
+(exp (ocaxa)) = exp (\aaxb(xaxb)) 
+(see§ 111, Problem), obtaining 
+<exp [-zb.(»i-«2)]> = exp (-i^iX,/), 
+(138.4) 
+where 
+Xu(r) = <(«/i-W/2)(«/i-w/2)> 
+= 
+2<Mlt//>-<I//it//2>-<l//2W/i> 
+(r = Γι—r2). It remains to substitute Ui and u2 as the expansions (137.1). 
+Noting that the mean values (u^u^) are zero when k' τ* — k, and are given 
+by (137.11) when k' = -k, we find 
+*M = Τ\ψ~ 
+- 2 ( l - o o . k . r ) ^ . 
+(138.5) 
+The integral converges for small /c, since the factor l-cosk«r oc k2 when 
+k — 0.f For large k, the integral diverges logarithmically. This divergence 
+is actually due only to the fact that the approximations used are invalid for 
+large k: when k J£ ktsm^ hckmax ^ T (where c is the velocity of sound; 
+see § 110), the fluctuations cease to be classical. (At low temperatures this 
+condition is violated sooner than k <s: 1/a, where a is the lattice constant.) 
+Noting also that for large k the term containing the rapidly oscillating factor 
+cos k«r in the integrand may be omitted, we find 
+χα(τ)= - ^ l o g f c ^ r ; 
+(138.6) 
+71 
+t If we look into the origin of this factor, we see that it arises from the fact 
+that b7 = — b in (138.3). It is easy to see that when b' ?* —b there will not be 
+cancellation in the integrand and the integral will diverge. Since these integrals 
+occur in the exponent (cf. (138.4)), their divergence means that the corresponding 
+contributions to the correlation function are zero. 

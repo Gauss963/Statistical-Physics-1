@@ -1,0 +1,46 @@
+§145 
+Change in Symmetry 
+465 
+We have seen in § 134 that these representations can be classified ndt only 
+by a discrete parameter (such as the number of the small representation) 
+but also by the parameter k, which takes a continuous series of values. The 
+coefficients A(n) in the expansion (145.3) must therefore depend not only on 
+the discrete number n but also on the continuous variable k. 
+Let a phase transition correspond to the vanishing (as a function of P and 
+T) of the coefficient ^Cn)(k) with a given number n and a given k = k0. In 
+order that the transition should actually occur, it is necessary that A(H) as a 
+function of k should have a minimum for k = ko (and therefore for all vec­
+tors of the star of k0), i.e. the expansion of Ain\k) in powers of k—k0 about 
+ko should contain no linear terms. Otherwise, some coefficients 
+A^\k) 
+necessarily vanish before A{n\k0) and a transition of the type in question 
+cannot occur. A convenient formulation of this condition can be obtained 
+on the basis of the following arguments. 
+The value of ko determines the translational symmetry of the functions φ§9 
+and therefore that of the function δρ (145.8), i.e. it determines the periodici­
+ty of the lattice of the new phase. This structure must be stable in compari­
+son with those which correspond to values of k close to ko· But a structure 
+with k = k0 +x (where x is small) differs from that with k = k0 by a spatial 
+"modulation" in the periodicity of the latter, that is, by the appearance of 
+non-uniformity over distances (~ l/x) which are large compared with the 
+periods (cell dimensions) of the lattice. Such non-uniformity can be macro-
+scopically described by regarding the parameters r\{ as slowly varying func­
+tions of the coordinates (whereas the functions φι oscillate over interatomic 
+distances). Thus we obtain the requirement that the state of the crystal 
+should be stable with respect to loss of macroscopic homogeneity.1 
+When the quantities η{ are not constant in space, the thermodynamic po­
+tential per unit volume of the crystal will depend not only on the η( but also 
+on their derivatives with respect to the coordinates (in the first approxima­
+tion, on the first derivatives). Accordingly Φ (for unit volume) must be 
+expanded in powers of the r\% and of their gradients Vfy near the transition 
+point. If the thermodynamic potential (of the whole crystal) is to be a mini­
+mum for constant fy, it is necessary that the first-order terms in the gradients 
+in this expansion should vanish identically. (The terms quadratic in the 
+t It must be emphasised, however, that these arguments assume transitions in 
+which the symmetry of the less symmetrical phase is the same along the whole 
+line of transition points, i.e. the value of ko is independent of temperature. As well 
+as this class of phase transitions (which alone is covered by the discussion in this 
+section), there can also be transitions in which ko is dependent on temperature 
+and so the periodicity of the less symmetrical phase varies along the line of tran­
+sition points. Such transitions will be considered elsewhere (see Electrodynamics) 
+in connection with magnetic phase transitions. 

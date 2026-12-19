@@ -1,0 +1,38 @@
+120 
+Ideal Gases 
+which express the constancy of the total number of particles N and of the 
+total energy E of the gas. Following the usual method of Lagrange's undeter­
+mined multipliers, we have to equate to zero the derivatives 
+d(S+«N+fiE)ldWj = 0, 
+(40.8) 
+where a and β are constants. Effecting the differentiation, we find 
+GX-log^+a +/fey)= 0, 
+whence log uj = a+βερ or 
+Wj = e*+t'i. 
+This is just the Boltzmann distribution, the constants a and β being given in 
+terms of T and μ by a = μ/Τ9 β = - \ΙΤΪ 
+§ 41. The free energy of an ideal Boltzmann gas 
+We may use the general formula (31.3) 
+F = - T l o g ^ ^ £ ; / r 
+(41.1) 
+Λ 
+to calculate the free energy of an ideal gas which obeys Boltzmann statistics. 
+Writing the energy 2ζ, as a sum of energies sk, we can reduce the summation 
+over all states of a gas to summation over all states of an individual molecule. 
+Each state of the gas is defined by a set of N values of ek (where N is the num­
+ber of molecules in the gas), which in the Boltzmann case may be regarded 
+as all different (there being not more than one molecule in each molecular 
+state). Writing e~EJT as a product of factors e"Bk/T for each molecule and 
+summing independently over all states of each molecule, we should obtain 
+<?-<*/7j . 
+(41.2) 
+The set of possible values of ek is the same for each molecule of the gas, and 
+so the sums ϋ~**/Γ are also the same. 
+The following point must be borne in mind, however. Each set of indiffer­
+ent values ek which differs only in the distribution of the identical gas mole­
+cules over the levels ek corresponds to the same quantum state of the gas. 
+But in the partition function in formula (41.1) each state must be included 
+t These values of a and β could have been foreseen: equations (40.8) can be 
+written as a relation between differentials, dS-ha άΝ+β dE = 0, which must be the 
+same as the differential of the internal energy at constant volume, dE= TdS+μ άΝ. 
+? 

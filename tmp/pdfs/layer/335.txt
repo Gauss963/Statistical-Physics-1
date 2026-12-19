@@ -1,0 +1,21 @@
+316 
+Chemical Reactions 
+The integral in this formula can be expressed in terms of the ζ function (see 
+the second footnote to § 58), givingt 
+N+ = N~ = - ^ (-j-Y V = 0.m(T/ficf 
+V. 
+(105.3) 
+The energy of the positron and electron gases is similarly 
+*+ = E- - -^ ffif J £ £ = WVT*/12WcY. (105.4) 
+0 
+This quantity is j of the energy of black-body radiation in the same volume. 
+PROBLEM 
+Determine the equilibrium density of electrons and positrons for T «: mcL. 
+SOLUTION. Using the expression (46.1a) for the chemical potential (to which 
+mc2 must be added), we obtain 
+n+n~ = 4(mTI2jifP)ze-*mct'T, 
+where n~ = N~/V and n+ = N+/V are the electron and positron densities. If HQ 
+is the initial electron density (in the absence of pair production), then ri~ = n+ -f/to, 
+and we find 
+t For T ~ mc2 the volume per pair formed is ~ (Λ/zwc)3. This volume is very small 
+in comparison with the atomic volume (the cube of the Bohr radius, (ff/me^). 

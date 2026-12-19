@@ -1,0 +1,36 @@
+398 
+Fluctuations 
+Finally, integrating over the whole length of the molecule, we find the total 
+change in its free energy due to a slight curvature: 
+AFt= lS(alQl + a2Ql)dl, 
+(127.2) 
+where / is a coordinate along the thread. It is clear that a\ and a± are neces­
+sarily positive. 
+Let ta and tb be unit vectors along the tangents at two points a and b on the 
+thread separated by a section of length /, and let 0 = 0(/) denote the angle 
+between these tangents, i.e. te»t6 = cos 0. 
+Let us first consider a curvature so slight that the angle 0 is small even for 
+distant points. We draw two planes through the vector ta and the two princi­
+pal axes of the tensor aik in the normal plane (at the point a). For small 0, 
+the square of this angle may be written 
+02 = 
+02 + 025 
+( 1 2 7.3) 
+where θ1 and 02 are the angles of rotation of the vector tb relative to ta in 
+these two planes. The components of the curvature vector are related to the 
+functions 0i(/) and 02(/) by ρι = d0i(/)/d/, ρ2 = d02(/)/d/, and the change in 
+the free energy due to the curvature of the molecule may be written 
+In calculating the probability of a fluctuation with given values of 0i(/) = 0i 
+and 02(/) = 02 for a particular /, we must consider the most complete equilib­
+rium possible for given 0i and 02 (see the first footnote to § 111). That is, we 
+must determine the minimum possible value of the free energy for given 0i 
+and 02. An integral of the form 
+fa)'* 
+0 
+for given values of the function 0i(/) at both limits (0i(O) = 0,0i(/) = 0X) has 
+a minimum value if 0i(/) varies linearly. Then 
+' 
+2/ + 2/ ' 
+the fluctuation probability w oc e~*FJT (see (116.7)), and so we obtain for 
+the mean squares of the two angles 
+(ΘΙ) = ΙΤ/α1, φ%) = 1Τ/α2. 

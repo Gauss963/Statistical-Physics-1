@@ -1,0 +1,41 @@
+§76 
+Van der Wools' Formula 
+233 
+a qualitative description of the behaviour of the gas in the intermediate 
+range also. 
+To derive such a formula, let us examine in more detail the deviations from 
+the ideal state at high temperatures. As in the preceding sections, we shall 
+first consider a monatomic gas; by the same arguments as used previously, 
+all the resulting formulae will be equally applicable to polyatomic gases. 
+The type of interaction between gas atoms described in§ 74 (Fig. 11) en­
+ables us to determine the form of the leading terms in the expansion of B(T) 
+in inverse powers of the temperature; here we shall assume that the ratio 
+UtJTis small: 
+£/0/Γ« 1. 
+(76.1) 
+Since Ui2 depends only on the distance r between the atoms, we write in 
+the integral (74.5) dV = 4nr2 dr. Dividing the range of integration with re­
+spect to r into two parts, we write 
+B(T) = 2π /° (1 -e-virfy* dr+ 2π J (1 -*-"«/*>* dr. 
+For values of r between 0 and 2r0, the potential energy Un is in general 
+very large. In the first integral we can therefore neglect the term e~Ult,T in 
+comparison with unity. Then this integral is equal to the positive quantity 
+b — 16π/ο/3; if r0 for a monatomic gas is regarded as the radius of the 
+atom, then b is four times its volume. In the second integral, we have every­
+where \Ui%\IT^ U0/T<K 1. The integrand can therefore be expanded in 
+powers of U12IT as far as the first non-vanishing term. The second integral 
+then becomes 
+- * J | 17*1 , « * = -*. 
+where a is a positive constant. 
+Thus we find 
+B(T)= b-a/T, 
+(76.2) 
+and substitution of this in (74.4) and (74.7) gives for the free energy of the 
+gas 
+F = Fu+NHTb-aW, 
+(76.3) 
+and for the tbermodynamic potential 
+φ = 0id +NP(b-a/T). 
+(76.4) 
+The desired interpolation formula can be obtained from (76.3), which 
+itself does not satisfy the necessary conditions, since it does not take account 

@@ -1,0 +1,43 @@
+210 
+Solids 
+separate, i.e. they may intersect. The possible types of such intersections 
+depend considerably on the specific symmetry of the crystal lattice. The 
+study of this topic involves the application of group theory (see § 136). 
+Among the 3v branches of the vibration spectrum, there must be some 
+which for wavelengths large compared with the lattice constant correspond 
+to ordinary elastic (i.e. sound) waves in the crystal. It is known (see Elasticity, 
+§ 23) that waves of three types with different dispersion relations can be 
+propagated in a crystal regarded as a continuous medium, and for all three 
+types ω is a homogeneous function of the first order in the components of the 
+vector k, and vanishes when k = 0. Thus the 3v branches of the function 
+<*)(k) must include three for which the dispersion relation when k is small 
+has the form 
+ω = kf(k/k). 
+(69.15) 
+These three types are called acoustic waves; they are characterised by the 
+fact that (when k is small) the lattice vibrates as a whole, as a continuous 
+medium. In the limit as k -* 0, these vibrations become a simple parallel 
+displacement of the entire lattice. 
+In complex lattices containing more than one atom per cell, there are a 
+further 3(v— 1) types of wave. In these branches of the spectrum, the fre­
+quency does not vanish when k = 0, but tends to a constant limit as k -* 0. 
+These vibrations of the lattice are called optical vibrations. In this case the 
+atoms in each unit cell are in relative motion, and in the limit k = 0 the 
+centre of mass of the cell remains fixed.f 
+The 3v—3 limiting frequencies (at k = 0) of the optical vibrations need 
+not be all different. When the crystal has certain symmetry properties, the 
+limiting frequencies of some of the optical branches of the spectrum 
+may coincide or be degenerate (see§ 136). 
+The function co(k) with a non-degenerate limiting frequency can be expand­
+ed (near k = 0) in powers of the components of the vector k. Since the 
+function <o(k) is even, this expansion can contain only even powers of ki9 
+and its leading terms are therefore 
+ω = ω0 + \Yikkikk, 
+(69.16) 
+where ω0 is the limiting frequency and the γΛ are constants. 
+t This last fact can be formally deduced directly from the equations of motion 
+(69.7), (69.8). For k = 0, these become 
+Σ A'k(^rk 
+= "V»2*n · 
+Summing both sides over s, we have zero on the left, by (69.5), and so we must 
+also have Emjta = 0 if the equations are consistent when k = 0. 

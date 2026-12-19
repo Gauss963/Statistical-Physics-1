@@ -1,0 +1,52 @@
+§ 112 
+Fluctuations of the Fundamental Thermodynamic Quantities 
+339 
+low temperatures, however, this condition may be weaker than (110.2), 
+which ensures that quantum fluctuations are absent, as assumed; in this 
+case the minimum permissible dimensions of the parts of the body will be 
+determined by the latter condition.1 To avoid misunderstanding, it should 
+be emphasised that the degree of importance of quantum fluctuations has no 
+bearing on the influence of quantum effects on the thermodynamic quanti­
+ties (or equation of state) of the substance: the fluctuations may be classical 
+while at the same time the equation of state is given by the formulae of quan­
+tum mechanics. 
+For quantities such as energy and volume, which have a purely mechanical 
+significance as well as a thermodynamic one, the concept of fluctuations is 
+self-explanatory, but it needs more precise treatment for quantities such as 
+entropy and temperature, whose definition necessarily involves considering 
+the body over finite intervals of time. For example, let S(E, V) be the equi­
+librium entropy of the body as a function of its (mean) energy and (mean) 
+volume. By the fluctuation of entropy we shall mean the change in the func­
+tion S(E, K), formally regarded as a function of the exact (fluctuating) values 
+of the energy and volume. 
+As we have seen in the preceding sections, the probability w of a fluctua­
+tion is proportional to e5', where St is the total entropy of a closed system, 
+i.e. of the body as a whole. We can equally well say that w is proportional 
+to e*St
+9 where ASt is the change in entropy in the fluctuation. According to 
+(20.8) we have ASt = — Rrsun/T0J where ΚΏύη is the minimum work needed 
+to carry out reversibly the given change in the thermodynamic quantities 
+in the small part considered (relative to which the remainder of the body 
+acts as a medium). Thus 
+w oc e~
+Rtab*
+/T°. 
+(112.1) 
+Here we substitute for Rmin the expression 
+Rmin = 
+AE-ToAS+PoAV, 
+where AE, AS,AV are the changes in the energy, entropy and volume of the 
+small part of the body in the fluctuation, and To, Po the temperature and pres­
+sure of the medium, i.e. the equilibrium (mean) values of the temperature 
+and pressure of the body. In what follows we shall omit the suffix zero from 
+all quantities which are the coefficients of fluctuations; the equilibrium 
+values will always be meant. Thus we have 
+/ 
+AE-TAS+PAVX 
+/ 1 1 Λ^ 
+w oc exp / 
+- 
+\. 
+(112.2) 
+T For example, for pressure fluctuations the condition r » fi/T with r ~ aje 
+(see the third footnote to § 110) gives a » he IT. 

@@ -1,0 +1,51 @@
+§ 152 
+Van der Waals Theory of the Critical Point 
+507 
+In deriving the thermodynamic inequalities in § 21, we started from the condi­
+tion (21.1), which led to the inequality (21.2), which is satisfied if the 
+conditions (21.3), (21.4) hold. The case (152.1) of interest here corresponds 
+to the particular case of the extremum conditions with the equality 
+sign in (21.4): 
+d2E d2E I d2E 
+dS2 dV2 
+\dVdS 
+/ d*E γ 
+[dVdSJ 
+(152.2) 
+The quadratic form in (21.2) may now be either positive or zero, depending 
+on the values of bS and <5K, and so the question whether E—TQS+PQV 
+has a 
+minimum requires further investigation. 
+We must obviously examine the case where in fact the equality sign occurs 
+in (21.2): 
+fS^2+2 w b s 6v+wt{δν)2 = α 
+( 1 5 2 ·
+3 ) 
+Using (152.2), this equation may be written 
+w(So5+woF)2=8w[aSi=(Cjr)(or)2=0· 
+Thus the equation (152.3) implies that we must consider deviations from 
+equilibrium at constant temperature (bT = 0). 
+At constant 
+temperature the original 
+inequality (21.1) 
+becomes 
+bF+P bV > 0. Expanding bF in powers of bV and making use of the 
+assumption that dW/dV2 = -(dP/dV)T 
+= 0, we find 
+ι(ρ)Γ'ρ+4ΐ(Ηη',,<α 
+If this inequality holds for all <5F, we must havet 
+($*P/dV*)T = 0, (Θ3Ρ/9Κ3)Γ < 0. 
+(152.4) 
+Let us now consider the equation of state of a substance near the critical 
+point. Instead of the variables T and K, it will be more convenient to use 
+the variables T and /i, where n is the number of particles per unit volume. 
+We shall also use the notation 
+/ = Γ - Γ 0 
+p = P-Pcy 
+η = n-nc. 
+(152.5) 
+t It may be noted that the case of equality in (21.3) is impossible in this discus­
+sion, since the condition (21.4) would then be violated. The simultaneous van­
+ishing ofthe two expressions (21.3)and (21.4) is also impossible: if we add a further 
+condition to the vanishing of (9/73 V)T and (d2P/d V*)Tt there result three equations 
+in two unknowns, which in general have no common solution. 

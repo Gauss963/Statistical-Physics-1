@@ -1,0 +1,42 @@
+§ 47 
+Diatomic Gases with Molecules of Unlike Atoms 
+137 
+hyperfine multiplet components may be entirely neglected, and the splitting 
+need be taken into account only as increasing the degree of degeneracy of 
+each level (and therefore the sum Z) by a factor 2/+1. Accordingly, the free 
+energy contains an additional "nuclear" term 
+Fnuc = -NTlog(2i+1). 
+(46.6) 
+This term does not affect the specific heat of the gas (the corresponding 
+energy Enuc = 0) and simply changes the entropy by Snuc = Nlog (2/+1), 
+and the chemical constant by £nuc = log (2/+ 1). 
+Because the interaction between the nuclear spin and the electron shells is 
+extremely weak, the "nuclear" part of the thermodynamic quantities usually 
+plays no part in the various thermal processes and does not appear in the 
+equations. We shall therefore omit these terms, as is usually done; in other 
+words, we shall measure the entropy not from zero but from the value Snuc 
+due to the nuclear spins. 
+§ 47. Diatomic gases with molecules of unlike atoms. Rotation of molecules 
+Turning now to the calculation of the thermodynamic quantities for a 
+diatomic gas, we may point out first of all that, just as monatomic gases can 
+reasonably be considered only for temperatures T which are small compared 
+with the ionisation energy, a diatomic gas can be regarded as such only if T 
+is small compared with the dissociation energy of the molecule.1" This in turn 
+means that only the lowest electronic state of the molecule need be retained 
+in the partition function. 
+Let us begin with the most important case, where the gas molecule in the 
+lowest electronic state has neither spin nor orbital angular momentum about 
+the axis (S = 0, A = 0); such an electronic term has, of course, no fine struc­
+ture. We must also distinguish molecules composed of unlike atoms (includ­
+ing different isotopes of the same element) from those composed of like 
+atoms, since the latter case has certain specific properties. In the present sec­
+tion we shall assume that the molecule consists of unlike atoms. 
+The energy level of a diatomic molecule is, to a certain approximation, the 
+sum of three independent parts: the electron energy (which includes also the 
+energy of the Coulomb interaction of the nuclei in their equilibrium position 
+and will be measured from the sum of the energies of the separated atoms), 
+the rotational energy, and the vibrational energy of the nuclei within the 
+molecule. For a singlet electronic state, these levels may be written (see 
+t As examples, the temperatures I^k 
+for some diatomic molecules are H2 
+52,000°, N2 113,000°, 02 59,000°, Cl2 29,000°, NO 61,000°, CO 98,000°. 

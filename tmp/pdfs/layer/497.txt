@@ -1,0 +1,36 @@
+478 
+Phase Transitions of the Second Kind and Critical Phenomena 
+Quadratic striction leads to different results.* This effect likewise suppresses 
+the fluctuations, but to a smaller extent. Whereas the specific heat would 
+become infinite at the transition point without allowance for striction (see 
+§ 148), the quadratic striction leads instead to a small discontinuity of the 
+entropy, i.e. the phase transition is of the first kind and close to the second 
+kind; the specific heat remains finite, although it has anomalously high 
+values.t 
+PROBLEM 
+Determine the correlation radius of the fluctuations of the order parameter in 
+an external field h at T = Tc. 
+SOLUTION. The equilibrium value fj is given by (144.9) and the thermodynamic 
+potential density is 
+3^,1/3^2/3 
+For the correlation function we again obtain (146.11), with the correlation radius 
+re = 21/β^/3^2^βΛ1^. 
+§ 147. The effective Hamiltonian 
+Before going on to describe the properties of the phase transition outside 
+the range of applicability of the Landau theory (i.e. in the immediate neigh­
+bourhood of the transition point) we shall show how the statistical problem 
+of investigating these properties could be formulated.5 
+According to (35.3), the thermodynamic potential Ω is given by the parti­
+tion function 
+Ω = -riog ^e^^je-^p^drN9 
+(147.1) 
+where the integration is taken over the whole phase space of a system of N 
+particles. If the integration is taken only over the part of phase space that 
+t This case occurs, in particular, for transitions from the paramagnetic to the 
+ferromagnetic state, where the order parameter is the magnetisation vector of the 
+crystal. A linear dependence of the deformation on the magnetisation is excluded 
+by the requirement of symmetry under time reversal (which leaves the deformation 
+unchanged but changes the sign of the magnetic moment). 
+t See A. I. Larkin and S. A. Pikin, Soviet Physics JETP 29, 891, 1969. 
+* This formulation of the problem for phase transitions of the second kind is 
+due to L. D. Landau (1958). 

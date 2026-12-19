@@ -1,0 +1,45 @@
+384 
+Fluctuations 
+Integration of this with respect to ω gives 
+J α(/ω) dco = j α"(ω) dω. 
+(123.20) 
+o 
+o 
+§ 124. The fluctuation-dissipation theorem 
+Let us now proceed to calculations which are designed to relate the fluctua­
+tions of a quantity x to the generalised susceptibility defined in§ 123. 
+Let a body to which the quantity x refers be in a particular (nth) stationary 
+state. The mean value (122.8) is calculated as the corresponding diagonal 
+matrix element 
+~2\XtoX<iof "r Xa/X<o)nn : = "2" 2-i lv*»/««l \X*o')mm τ \Xa/)nm [Xcojmnjy 
+(ΐΖτ¥·ί) 
+m 
+where the summation is over the whole spectrum of energy levels; since the 
+operator χω is complex, the two terms in the brackets are not equal. 
+The time dependence of the operator x(t) means that its matrix elements 
+must be calculated by means of the time-dependent wave functions. We 
+therefore have 
+oo 
+(*«.)„« = J *.«e**"+·* d/ = 2nx„m δ(ωηη,+ω), 
+(124.2) 
+where x^ is the ordinary time-independent matrix element of the operator jc, 
+expressed in terms of the coordinates of the particles of the body, and 
+6)OT = (En—Em)/h is the frequency of the transition between the states n 
+and m. Thus 
+\(ΧωΧω' 
++ Χω'Χω)η„ = 
+2 π 2 £ 
+| Xnm \2 [<5(0)rtm + 0>) 0(Cumn + <*>') 
+m 
++ 6((t>nm +ω0 δ(ωΜΗ+ω)]9 
+where we have used the fact that x^ = x*n, since x is real. The products of 
+delta functions in the brackets can clearly be written as 
+δ(ωΠ#η +ω) ό(ω +ω7) + ό(ωmΛ -j-ω) δ(ω Η-ω'). 
+A comparison with (122.8) then gives 
+(x2X = πΣΐ^Ι 2[ί(ω+ω Λ Λ) + έ(ω+ω/ΜΛ)]. 
+(124.3) 
+m 
+The following comment may be made concerning the way in which this 
+expression is written. Although the energy levels of a macroscopic body are, 
+strictly speaking, discrete, they are so close together that in practice they 
+form a continuous spectrum. Formula (124.3) may be written without the 

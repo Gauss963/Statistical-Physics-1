@@ -1,0 +1,50 @@
+164 
+The Fermi and Bose Distributions 
+Since Ω = - PV, we have therefore 
+PV = \E. 
+(56.8) 
+This result is exact, and so must hold good in the limiting case of a Boltz-
+mann gas also; and in fact, on substituting the Boltzmann value E - 3NT/2, 
+we obtain Clapeyron's equation. 
+From formula (56.6), substituting ε/Τ = z, we obtain 
+Q = -PV = νΤΜ/(μ/Τ\ 
+(56.9) 
+where/is a function of a single variable, i.e. Ω/V is a homogeneous function 
+of order y in μ and T? Hence 
+/dQ\ 
+Λ 
+N 
+1 /ΒΩ\ 
+S^_ 
+2_/^Ω\ 
+, 
+N 
+1 /80 1 
+V~~~v 
+are homogeneous functions of order J- in μ and Γ, and their ratio S/N is a 
+homogeneous function of order zero, i.e. S/N = φ(μ/Τ). Hence we see that 
+in an adiabatic process (S = constant) the ratio μ/Τ remains constant, and 
+since N/VTZf2 is also a function of μΙΤ only we have 
+Kjs/2 = constant. 
+(56.10) 
+Then (56.9) shows that 
+PV*/3= constant, 
+(56.11) 
+and also T5/2/P = constant. These equations are the same as that of the 
+Poisson adiabatic (43.9) for an ordinary monatomic gas, but it must be 
+emphasised that the exponents in (56.10), (56.11) are here unrelated to the 
+ratio of specific heats, since the relations cp/cv = γ and cp-cv = 1 are 
+not valid. 
+Formula (56.6), in the form 
+Γ z3' 
+J *-μ 
+p ~ — u w — 
+?=^Τϊ' 
+(:>6Λ2) 
+together with (56.5) determines the equation of state of the gas (in parametric 
+form, with parameter μ\ i.e. the relation between P, V and T. In the limking 
+case of a Boltzmann gas {εμ,τ «c 1) these formulae give Clapeyron's equa-
+f If the energy is calculated from (56.9) as 
+E= Νμ + TS-PV = 
+-μΰΩΐΰμ-ΤΰΩ$Τ+Ω, 
+we again obtain (56.8). 

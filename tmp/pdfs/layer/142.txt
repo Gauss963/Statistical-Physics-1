@@ -1,0 +1,52 @@
+§42 
+The Equation of State of an Ideal Gas 
+123 
+Finally, the energy is 
+E = F+TS = Nf(T)-NTf\T). 
+(42.9) 
+We see that the energy is a function only of the temperature of the gas (and 
+the same is true of the heat function W = E+PV = E+NT). This is evident 
+a priori: since the molecules of an ideal gas are assumed not to interact, the 
+change in their mean distance apart when the total volume of the gas varies 
+cannot affect its energy. 
+As well asE and W9 the specific heats Cv = (dE/dT)y and Cp = (dW/dT)F 
+are functions only of the temperature. In what follows it will be convenient to 
+use the specific heats per molecule, denoted by lower-case letter c: 
+Cv = Ncr» 
+Cp=Ncp. 
+(42.10) 
+Since for an ideal gas W—E = NT, the difference cp—cv has a fixed value :f 
+cp-cv= 
+1. 
+(42.11) 
+PROBLEMS 
+PROBLEM 1. Find the work done on an ideal gas in an isothermal change of 
+volume from Vx to V2 (or of pressure from Px to P2). 
+SOLUTION. The required work R is equal to the change in the free energy of the 
+gas, and from (42.4) we have 
+R = F2-Fj = TVJlog (VJV2) = 
+NTlogiPjPJ. 
+The quantity of heat absorbed in this process is 
+Q = nSz-SJ 
+= NTlog (VzlVJ. 
+The latter result also follows directly from the fact that R+Q is the change of 
+energy and is equal to zero for an isothermal process in an ideal gas. 
+PROBLEM 2. Two vessels contain two identical ideal gases at the same tempera­
+ture T and with equal numbers of particles N but at different pressures P1 and P2. 
+The vessels are then connected. Find the change in entropy. 
+SOLUTION. Before the vessels are connected, the entropy of the two gases is 
+equal to the sum of their entropies, S0 = — TV log (Ρ1Ρ2)—2Νχ'(Τ). After the con­
+nection, the temperature of the gases remains the same (as follows from the con­
+servation of energy for the two gases). The pressure is given by the relation 
+1 = 
+V± + V2 = 1 / I 
+1\ 
+P 
+2NT 
+2 \PX 
+P2) 
+t Since the specific heat is the derivative of the energy (quantity of heat) with 
+respect to temperature, C must be replaced by C/k in the formulae when ordinary 
+units (degrees) are used. For example, formula (42.11) in ordinary units becomes 
+cp-cv= 
+k. 

@@ -1,0 +1,58 @@
+482 
+Phase Transitions of the Second Kind and Critical Phenomena 
+approached, these integrals diverge, but it is not possible to distinguish 
+among them any set of "most strongly" divergent ones over which a summa­
+tion could be carried out.1 
+In the above formulation of the problem, it is assumed that the nature 
+of the singularity is independent of any higher-order terms in the expansion 
+of the effective Hamiltonian in powers οΐη. There are good reasons for sup­
+posing that this is in fact so, since such terms lead to integrals that diverge 
+less strongly than those resulting from the term ~ if. 
+PROBLEM 
+Find the first fluctuation correction to the specific heat in the range where the 
+Landau theory is valid (A. P. Levanyuk, 1963). 
+SOLUTION. The calculation will be given for the symmetrical phase in the absence 
+of a field. In the first approximation, the effective Hamiltonian is (147.7). A cal­
+culation of the integral over states from (147.5) gives 
+Ω-Ω0 = -Τ€ 
+Σ log 
+πΤ 
+kttk, 
+(fti+gk*) 
+Tev\ 
+tag—^ 
+^ r -
+■f 
+the integration is over half of k-space, since 7?k and η_ν are not independent. 
+Being the small correction in the potential Ω, this expression also gives the correc­
+tion to the potential Φ. A twofold differentiation of this expression with respect 
+to / gives the correction to the specific heat: 
+7?Ka2 f 
+tfdfc 
+T*V*** 1 
+CP~CP0 
+= —ΪΖΪ- 
+/.., , -7,2x2 = 
+AZ-M 
+* ~Τ: ' 
+W 
+J <«'+ 
+0 
+p 
+*° 
+4π2 J (pLt+glt*p 
+\toig** 
+y/t' 
+0 
+If this correction is to be small compared with the specific heat discontinuity 
+(143.8), we again obtain the condition (146.15) for the Landau theory to be ap­
+plicable, in the form 
+α | / | » 7 ? * / 3 2 * ν . 
+(2) 
+The large numerical factor in the denominator on the right-hand side should 
+be noted. 
+* Such a distinguishing is possible in the formal problem of a phase transition 
+in four-dimensional space (in which case the integrals diverge logarithmically as 
+t -* 0). This is the basis of a method proposed by K. G. Wilson (1971) for estimat­
+ing the critical indices, which are calculated for the case of a space of 4—ε dimen­
+sions (where ε is small), the result then being extrapolated to ε = 1. 

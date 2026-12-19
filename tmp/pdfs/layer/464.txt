@@ -1,0 +1,38 @@
+§141 
+Fluctuations in Liquid Crystals 
+445 
+liquid crystals, the divergence of the fluctuations would occur only for such 
+huge dimensions that the whole question is a purely academic one. 
+We may add a few words about fluctuations in smectic liquid crystals 
+consisting of regularly arranged plane layers. As already mentioned in 
+§ 139, such a structure is smoothed out by thermal fluctuations, and can 
+therefore occur only in restricted volumes. It is interesting to note, however, 
+that these fluctuations are suppressed by a magnetic field. The origin of this 
+effect is as follows. 
+In each layer, the molecules are oriented in an ordered manner, with a 
+preferred direction given by the director n; let this be normal to the surface 
+of the layer. When fluctuations occur, the surface of the layers is deformed 
+and the director is rotated. Let a be the displacement vector of points in a 
+layer, and v again the change in the director (n = no+v). In long-wavelength 
+deformations, the layer may be regarded as a geometrical surface, and the 
+small quantities v and u are then related by v = — grad (α·ηο) (the change of 
+direction of the normal to the surface); for their Fourier components we have 
+vk = — wOviio), where κ is the component of k in the plane of the layer. 
+In the presence of the magnetic field, the change in direction of the director 
+makes an additional contribution (141.3), proportional to v2, in AFr This 
+in turn has the result that the integral (137.9) which gives the mean square 
+of the fluctuational displacement acquires a further term ~ x2 in the denomi­
+nator of the integrand (together with a term in κ4), and in consequence the 
+integral no longer diverges. 
+Lastly, let us consider fluctuations in two-dimensional liquid-crystal 
+systems (films). In such a system, the orientation of the molecules is 
+specified by a director n lying in the plane of the film. If we consider 
+its fluctuations (with wave vectors k in the plane of the film), we get an 
+expression analogous to (141.6): in the absence of a field, (i£) oc 1/φ(ΛΛ, ky\ 
+where ψ(Λ,, ky) is a quadratic function of the components of k. But to 
+find the total fluctuation (v2) this expression must now be integrated over 
+d2k oc k dk9 and the integral diverges logarithmically. Thus the thermal 
+fluctuations smooth out such a two-dimensional liquid-crystal structure. 
+As with a two-dimensional solid crystal (§ 137), however, the logarithmic 
+divergence does not exclude the existence of such a structure in regions of 
+finite size. 

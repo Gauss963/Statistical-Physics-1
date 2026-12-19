@@ -1,0 +1,46 @@
+§150 
+Isolated and Critical Points 
+495 
+For states actually on the curve of transitions of the second kind, we find, 
+substituting A = 0 in (150.3) (or (150.5) in (150.6)), 
+CM = 7^4/2*. 
+(150.7) 
+The quantity B is zero at the critical point and is proportional to Γ— Ta 
+(or P—Pa) near that point. 
+Let us now determine the specific heat of the unsymmetrical phase, on a 
+line of transitions of the first kind but again near the critical point. At points 
+on this line, two different phases (symmetrical and unsymmetrical) are in 
+equilibrium with each other. The value of the parameter η in the unsymmet­
+rical phase is determined by the condition of equilibrium Φ(η) = Φθ9 and at 
+the same time we must have ΘΦ/θη = 0. Substitution of Φ in (150.1) gives 
+the equations 
+Α+Βη2 + Όη* = 0, 
+A + 2Brf + 3Drf = 0, 
+whence 
+η* = -B/2D, 
+(150.8) 
+and substitution of this value in the equation Φ(η) = Φο then gives 
+AAD = 52. 
+(150.9) 
+This is the equation of the line of transitions of the first kind. 
+The specific heat of the unsymmetrical phase on this line is found by simply 
+substituting (150.9) in (150.3): 
+C? = T*all\B\. 
+(150.10) 
+Comparison with (150.7) shows that the specific heat on the line of transi­
+tions of the first kind is twice as great as on the line of transitions of the 
+second kind at the same distance from the critical point. The heat of tran­
+sition from the unsymmetrical to the symmetrical phase is 
+q = TcriSo-S) 
+= (ar/2Z))cr|5|. 
+(150.11) 
+We can also show that the curve of transitions of the first kind passes 
+smoothly into the curve of transitions of the second kind at the critical point. 
+On the first curve, the derivative dT/dP is determined by the condition 
+2DdA + 2AdD-BdB 
+= 0, 
+obtained by differentiating (150.9). The equation of the curve of transitions 
+of the second kind is A = 0, so that dT/dP is determined by the condition 
+<L4 = 0. At the critical point, A = 0 and B = 0, so that the two conditions 
+coincide and dT/dP has no discontinuity. Similarly, it can be shown that the 
+second derivative d^/dP2 does have a discontinuity. 

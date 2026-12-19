@@ -1,0 +1,56 @@
+§63 
+Black-body Radiation 
+183 
+where N0(T) is given by (62.1). Expanding the integrand and using the fact that μ 
+is small near the point T = T0, and therefore the important part of the integral 
+arises from the region where ε is small, we find that the integral is equal to 
+Γ " Ι ^ η > = -^""· 
+<" 
+Substituting this value and then expressing μ in terms of TV—N0, we have 
+_ 2π2& 
+/N0-N 
+g2^ 
+\ TV ) ' 
+To the same accuracy we can write 
+whence 
+dE 
+3 diJ 
+3 
+3 
+ομ 
+2 ομ 
+2 
+2 
+3 
+*, 
+ir 
+3
+π ^ 
+χ, 
+/ ^ 0 - ^ \
+2 
+E- Ε^-^Νφ 
+= E0 
+2-or 
+~o 
+^ Ν»[-τν-) 
+where £0 = E0(T) denotes the energy for μ = 0, i.e. the function (62.5). The sec­
+ond derivative of the second term with respect to temperature will clearly give 
+the required discontinuity. The result of the calculation is 
+The value of the derivative (dCO/dT)y for T= T0-0 is, from (62.5), -+-2.89Λ7Γ0, 
+and for T = To+0 it is therefore 
+-0J7N/T0. 
+§ 63. Black-body radiation 
+The most important application of Bose statistics relates to electromagnetic 
+radiation which is in thermal equilibrium—called black-body radiation. Such 
+radiation may be regarded as a gas consisting of photons. The linearity 
+of the equations of electrodynamics expresses the fact that photons do not 
+interact with one another (the principle of superposition for the electro­
+magnetic field), so that the photon gas is an ideal gas. Because the angular 
+momentum of the photons is integral, this gas obeys Bose statistics. 
+If the radiation is not in a vacuum but in a material medium, the condition 
+for an ideal photon gas requires also that the interaction between radiation 
+and matter should be small. This condition is satisfied in gases throughout 
+the radiation spectrum except for frequencies in the neighbourhood of ab­
+sorption lines of the material, but at high densities of matter it may be vio­
+lated except at very high temperatures. 

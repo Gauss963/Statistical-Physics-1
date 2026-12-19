@@ -1,0 +1,48 @@
+§ 106 
+The Equation of State of Matter at High Density 
+319 
+the body; such a process must lead to a steady cooling of the body. Thus 
+thermal equilibrium can be meaningfully considered in these conditions 
+only if the temperature of the substance is taken as zero. The chemical poten­
+tial of the neutrinos will not then appear in the equation of equilibrium. The 
+chemical potential of the nuclei is mainly governed by their internal energy, 
+which we denote by — εΑΖ (the term "binding energy" usually refers to the 
+positive quantity εΑΖ). Finally, let μ€(η€) denote the chemical potential of the 
+electron gas as a function of the number density ne of particles in it. Then 
+the condition of chemical equilibrium takes the form — εΑΖ+μ€(ηβ) = 
+-*U,z-i> or, putting εΛΖ-εΑ.ζ-ι 
+= Δ> 
+μ,{η€) = Δ. 
+Using formula (61.2) for the chemical potential of an extreme relativistic 
+degenerate gas, we thus find 
+ne = A*/3n2(chf. 
+(106.4) 
+The equilibrium condition therefore gives a constant value of the electron 
+density. This means that, as the density of the substance gradually increases, 
+the nuclear reaction in question begins to occur when the electron density 
+reaches the value (106.4). As the substance is further compressed, more and 
+more nuclei will each capture an electron, so that the total number of elec­
+trons will decrease but their density will remain constant. Together with the 
+electron density the pressure of the substance will also remain constant, 
+being again determined mainly by the pressure of the electron gas: substitu­
+tion of (106.4) in (106.3) gives 
+P = A*/12n2(hcf. 
+(106.5) 
+This will continue until each nucleus has captured an electron. 
+At still higher densities and pressures the nuclei will capture further 
+electrons, the nuclear charge being thus reduced further. Ultimately the nu­
+clei will contain so many neutrons that they become unstable and break up. 
+At a density ρ ~ 3X1011 g/cm3 (and pressure P ~ 1024 bar) the neutrons 
+begin to be more numerous than the electrons, and when ρ ~ 1012 g/cma 
+the pressure due to the neutrons begins to predominate (F. Hund, 1936). 
+This is the beginning of a density region in which matter may be regarded 
+as essentially a degenerate neutron Fermi gas with a small number of elec­
+trons and various nuclei, whose concentrations are given by the equilibrium 
+conditions for the corresponding nuclear reactions. The equation of state 
+of matter in this range is 
+P = Οζ^ 
+-ξ=- ρ6'3 = 5.5X 103 ρ** bar, 
+(106.6) 
+5 
+m;/3 
+where mn is the neutron mass. 

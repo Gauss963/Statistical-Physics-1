@@ -1,0 +1,41 @@
+374 
+Fluctuations 
+A change in the sign of the time is equivalent to the change ω -- — ω in 
+the spectral resolution, which in turn implies taking the complex conjugate 
+of (χ,·χΛ)ω. The equation <t>ik(t) = <f>kl( — f) (119.2) therefore shows that 
+M , = (***/)-«, = (***/)£. 
+(122.13) 
+The symmetry of the fluctuations under time reversal, expressed by equation 
+(119.3) or (119.4), is written in terms of the spectral resolution as 
+{XiXkU* = ± (*/**)-« = ± (xiXk)Z, 
+(122.14) 
+where the -f and — signs respectively relate to cases where xs and xk behave 
+similarly or differently undertime reversal; in the former case, therefore, 
+(xtxk)a> *s real an(* symmetrical in the suffixes i and k9 while in the latter case 
+it is imaginary and antisymmetrical. 
+The equations (119.8) are satisfied by the correlation functions of quasi-
+stationary fluctuations. They are easily solved by means of the spectral 
+resolution. 
+Since the equations (119.8) refer only to times / > 0, we shall apply to 
+them a "one-sided" Fourier transformation, multiplying by ei(ut and inte­
+grating with respect to / from 0 to oo. The term έω'φα(ί) is integrated by parts; 
+since φί7(«>) = 0, we have 
+- φ /z(0) - faixixif** = - Xikixkxif^, 
+with the notation 
+(*Λ)ί,+) = ]φ&ν"&. 
+(122.15) 
+o 
+The value of φα(0) is determined by the "initial condition" (119.9); hence 
+(λΛ-ιωό/Λ)(χΑχ/)1+) = β~α, 
+or 
+(Ctk-icofii/dixkxd™ = *//, 
+where the coefficients Xlk have been replaced by the kinetic coefficients 
+ζίΗ = βαχ^ (see (120.13)), which are more convenient because of their sym­
+metry. The solution of these algebraic equations is 
+(W« + ) = (C-fctfrlf, 
+where the index — 1 denotes the inverse matrix. 
+On the other hand, the desired components of the spectral resolution 
+(122.11) are expressed in terms of the components of the "one-sided" 
+expansion (122.15) by 
+(XiXkX = (XiXk)i+) + (xkxd?* ; 
+(122.16) 

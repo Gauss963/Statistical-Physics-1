@@ -1,0 +1,51 @@
+§148 
+Critical Indices 
+485 
+The law (148.7) is valid also for non-zero |/| <sc Tc, but only for distances 
+The exponents in (148.4)—(148.7) are called critical indices or critical 
+exponents. It must be emphasised that the degree of accuracy of the subsequent 
+derivation of relations between the critical indices does not allow the 
+distinguishing of logarithmic factors superimposed on power laws. In this 
+sense, for example, a zero exponent may mean either that the quantity tends 
+to a constant limit or that it increases logarithmically. 
+A further group of indices are used to describe the properties of a body 
+in the fluctuation range when an external field A is present. Here we must 
+distinguish the ranges of fields that are "weak" and "strong" in the sense 
+described at the end of § 144: A «c A, or A » A„ where A, is the field value 
+for which the field-induced parameter ηίηά ~ %h becomes of the same order 
+as the characteristic value of the spontaneous-order parameter η§ρ(/). The 
+region of weak fields has an exponent y giving the variation of the suscep­
+tibility: 
+χ oc |/|-v, 
+y > 0 . 
+(148.8) 
+The indices defined above may also be assigned to this region: the laws 
+(148.4)-(148.6) derived for zero field relate, of course, also to the limiting 
+case of weak fields. 
+For the opposite case of strong fields, we define critical indices which give 
+the field dependence of the thermodynamic quantities and the correlation 
+radius: 
+C pocA-, 
+(148.9) 
+η oc W* 
+(6 > 0), 
+(148.10) 
+rcach~« 
+(μ>0); 
+(148.11) 
+we take for definiteness the case A > O.t 
+The universality of the limiting laws for the behaviour of a substance in the 
+fluctuation range near a phase transition point of the second kind, in the 
+sense discussed in § 147, implies a similar universality of the critical indices. 
+Thus we must expect their values to be the same for all transitions with a 
+change of symmetry described by only one order parameter. 
+The critical indices are connected by various exact relations. Some of 
+these follow almost immediately from the definitions of the indices, and we 
+shall first derive these. 
+It has been shown in § 144 that the application of an external field A smooths 
+out the phase transition over a certain temperature range. The magnitude 
+f The Landau theory corresponds to the following values of the critical indices: 
+a = 0, β = j , y = 1. 0 = 3 , 
+e = 0, μ = h 
+v = Y> 
+C = 0. 

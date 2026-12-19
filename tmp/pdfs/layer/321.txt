@@ -1,0 +1,36 @@
+302 
+Solutions 
+in the diagrams in §§ 97 and 99: g denotes gas, and / liquid. The regions g 
+and /contain projections of gaseous and liquid states respectively; the region 
+g-l includes these and also states where separation into liquid and gas 
+occurs; above the critical line, the difference between liquid and gas does not 
+exist. 
+If there is also a line of equal concentration, the projection on the PT-
+plane is as shown in Fig. 43. The projection of the line of equal concentra­
+tion lies either above the line from the origin OtoB (as in Fig. 43), or below 
+OC, but not between them. Only A9 B, C are points of intersection of lines. 
+The point D does not correspond to a true intersection of the pure-substance 
+line with the critical line; these intersect only in projection. The letters h and 
+h in the diagram denote liquid phases of different concentrations. Above the 
+line of equal concentration there is only one liquid phase.1" 
+All these properties of the projections of the singular lines on the PT-plane 
+become obvious if we consider the phase diagrams corresponding to the 
+cross-sections of the equilibrium surface by various planes of constant tem­
+perature (or pressure). For example, the cross-sections corresponding to 
+pressures below that at B and to pressures between those of A and B in 
+Fig. 42 give phase diagrams as shown in Figs. 31 and 33 respectively. Figure 
+44 shows cross-sections for various successive temperature ranges in Fig. 43 
+(TA> TB, Tc being the temperatures corresponding to the points A, B, C): 
+τ<τΛ 
+τΑ<τ<τρ 
+FIG. 44 
+T B < T < T C 
+P<PC 
+■\J 
+PC<P<R 
+FIG. 45 
+V[ 
+P A < P < P R 
+t Not being concerned with solid phases, we shall conventionally show lines 
+in all the (/\ T) diagrams as starting from the origin, as if solidification did not 
+occur. 

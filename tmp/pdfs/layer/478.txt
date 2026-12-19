@@ -1,0 +1,47 @@
+§145 
+Change in Symmetry 
+459 
+and substitution (as h - 0) of η2 = 0 for / > 0 and η2 = -at/2B for / < 0 
+leads to the result 
+% = Κ/2Λ/ 
+for 
+/ ^ 0, 
+χ = K/-4a/ 
+for 
+/ < 0. 
+(144.8) 
+The infinite value of χ as t — 0 is a natural consequence of the fact (already 
+mentioned at the end of § 143) that the minimum of Φ(η) becomes steadily 
+flatter as the transition point is approached. Because of this, even a slight 
+perturbation has a great effect on the equilibrium value of η. 
+The quantity 
+A, - 
+(a\t\)^/VB^ 
+gives the value of the field at which the field-induced parameter η{ηά ~ χΛ 
+becomes of the same order of magnitude as the characteristic value of the 
+spontaneous (zero-field) %p ~ (a\t\/B)1/2. Fields h<zzhi are "weak" in the 
+sense that they do not affect the thermodynamic quantities of the body in 
+the first approximation. Fields h » hi are "strong" fields for which the 
+thermodynamic quantities have values determined by the field in the first 
+approximation; evidently, when / = 0, any field is strong in this sense. 
+In strong fields, the order parameter is 
+η = (hV/4By*. 
+(144.9) 
+it is also easily verified that in this limit the specific heat Cp is independent 
+of" the field. 
+§ 145. Change in symmetry in a phase transition of the second kind 
+In the theory given in the preceding sections we have considered a phase 
+transition of the second kind with some definite change in symmetry of the 
+body, assuming a priori that such a transition is possible. Such a theory, 
+however, does not say whether a given change of symmetry can in fact occur 
+by a transition of the second kind. The theory developed in the present 
+section is designed to answer this question; it starts from a different state­
+ment of the problem, whereby a certain symmetry of the body at the tran­
+sition point itself is specified, and we ask what symmetry is possible on 
+either side of this point. 
+For definiteness, we shall speak of phase transitions involving a change in 
+structure of the crystal lattice, i.e. a change in the symmetry of the config­
+uration of atoms in it. Let Q(x,y9z)be the density function (defined in § 128), 
+which gives the probability distribution of various positions of the atoms 
+in the crystal. The symmetry of the crystal lattice is the set or group of all 
+transformations of the coordinates under which the function ρ(χ9 y> z) is 

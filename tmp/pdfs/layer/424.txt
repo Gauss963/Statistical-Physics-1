@@ -1,0 +1,42 @@
+§130 
+Crystal Systems 
+405 
+§ 130. Crystal systems 
+Let us now consider the possible types of symmetry of the Bravais lattices. 
+First, we shall prove a general theorem concerning the symmetry of crystal 
+lattices with respect to rotations. Let us see which axes of symmetry the 
+lattice can have. Let A (Fig. 55) be a point of a Bravais lattice, lying on an 
+axis of symmetry perpendicular to the plane of the diagram. If B is another 
+point separated from A by one of the possible translations, a similar axis of 
+symmetry must pass through B. 
+B' 
+A' 
+\ ' φ 
+*Λν 
+A 
+o 
+B 
+FIG. 55 
+Let us now perform a rotation through an angle φ = 2π/η about the axis 
+through Ay where n is the order of the axis. Then the point B and the axis 
+through it will move to B\ Similarly, a rotation about B carries A into A\ 
+From their construction, the points A' and B' belong to the same Bravais 
+lattice, and so can be made to coincide by a translation. The distance A'W 
+must therefore also be a translational period of the lattice. If a is the shortest 
+period in the direction concerned, the distance A'B' must therefore be equal 
+to pa with p integral. It is seen from the figure that this gives 
+a + 2a sin (φ —\π) = a—2a cos φ 
+or cos φ = -|-(1 -p). 
+Since |cos$| «^ 1, p can be 3, 2, 1 or 0. These values correspond to 
+φ = 2n\n with n — 2, 3, 4 or 6. Thus the crystal lattice can have axes of 
+symmetry only of order 2, 3, 4 and 6. 
+Let us now examine the possible types of symmetry of the Bravais lattice 
+under rotations and reflections. These types of symmetry are called crystal 
+systems, and each corresponds to a certain set of axes and planes of symmetry, 
+i.e. is a point group. 
+It is easy to see that every point of a Bravais lattice is a centre of symmetry 
+thereof. For to each atom in a Bravais lattice there corresponds another atom 
+collinear with that atom and with the lattice point considered, and such that 
+the two atoms are equidistant from this lattice point. If the centre of sym­
+metry is the only symmetry element of the Bravais lattice (apart from trans­
+lations), we have 

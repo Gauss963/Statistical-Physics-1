@@ -1,0 +1,43 @@
+§ 46 
+The Effect of the Electronic Angular Momentum 
+135 
+substances becomes arbitrarily small, so that a fixed finite quantity of matter 
+in a fixed finite volume cannot remain gaseous as T -*■ 0. 
+If we consider a model of a gas, possible in principle, which consists of 
+mutually repulsive particles, then, although such a gas will never condense, at 
+sufficiently low temperatures Boltzmann statistics ceases to be valid, and the 
+application of Fermi or Bose statistics leads, as we shall see later, to expres­
+sions which are in agr^ement with Nernst's theorem. 
+§ 46. Monatomic gases. The effect of the electronic angular momentum 
+If only one of the angular momenta L and S is non-zero in the ground 
+state of the atom, then this state again has no fine structure. In practice the 
+absence of fine structure of the ground state is always due to a zero orbital 
+angular momentum; the spin S is sometimes not zero (for example, atoms in 
+the vapour of alkali metals). 
+A level with spin Sis (2*S,-H)-fold degenerate. The only difference as com­
+pared with the case discussed in § 45 is that the partition function Z is now 
+2S + 1 instead of 1, and so the chemical constant (45.4) is increased by the 
+quantity1 
+Cs= log (25+1). 
+(46.1) 
+If the ground term of an atom has a fine structure, it must be remembered 
+that the intervals in this structure may generally be comparable with 7\ and 
+so all the components of the fine structure of the ground state must be taken 
+into account in the partition function. 
+The fine-structure components differ in the value of the total angular 
+momentum of the atom (with given orbital angular momentum L and spin S). 
+Let these levels, measured from the lowest of them, be denoted by eJt Each 
+level with a given / is (27+ l)-fold degenerate with respect to orientations of 
+the total angular momentum.* The partition function therefore becomes 
+Z=Y(2J+l)e-^T; 
+(46.2) 
+t We may write out for reference the formula for the chemical potential of a 
+monatomic ideal gas with statistical weight (degree of degeneracy) of the ground 
+state g: 
+*=Τ^\^{-ΪΓ) 
+J = r l o gbM ]■ 
+(46*la> 
+This applies also to a Boltzmann gas of elementary particles; for instance, in an 
+electron gas g = 2. 
+* We assume that Russell-Saunders coupling is valid in the atom; see Quantum 
+Mechanics, § 72. 

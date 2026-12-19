@@ -1,0 +1,42 @@
+166 
+The Fermi and Bose Distributions 
+In Bose statistics, on the other hand, the value of the gas pressure changes 
+in the opposite direction, becoming less than the classical value; we may say 
+that here there is an effective attraction between the particles. 
+§ 57. A degenerate electron gas 
+The study of the properties of a Fermi gas at sufficiently low temperatures 
+is of fundamental significance. As we shall see below, the temperatures con­
+cerned may in practice be very high in other respects. 
+In what follows we shall discuss an electron gas, with a view to the most 
+important applications of Fermi statistics, and accordingly put g = 2 (the 
+spinal). 
+Let us first consider an electron gas at a temperature of absolute zero (a 
+completely degenerate Fermi gas). In such a gas, the electrons will be distrib­
+uted among the the various quantum states so that the total energy of the gas 
+has its least possible value. Since no more than one electron can be in each 
+quantum state, the electrons occupy all states with energies from the least 
+value (zero) to some greatest value which depends on the number of electrons 
+in the gas. 
+With the twofold (g = 2) spin degeneracy of the levels, the number of 
+quantum states of an electron moving in a volume V with absolute magnitude 
+of momentum in the interval from p to p +dp is 
+4np*dp-V 
+= vl*P_ 
+, 
+The electrons occupy all states with momenta from zero to a limit p = pF, 
+called the radius of the Fermi sphere in momentum space. The total number 
+of electrons in these states is 
+V 
+' 
+y r_^- 
+vpi 
+f P*dp 
+whence the limiting momentum is given by 
+PF = (3π2)1'3 (N/Vy3 h, 
+(57.2) 
+and the limiting energy by 
+eF = ρρ/2/η 
+= (3πψ3 (Λ2/2/Η) (N/V)2'3. 
+(57.3) 
+This energy has a simple thermodynamic significance. In accordance with 
+(he foregoing discussion, the Fermi distribution function over quantum 

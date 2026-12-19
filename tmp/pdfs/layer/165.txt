@@ -1,0 +1,44 @@
+146 
+Ideal Gases 
+Let us consider a molecule as a mechanical system of two particles inter­
+acting in accordance with the law U(r) in a coordinate system in which their 
+centre of mass is at rest. The energy (Hamiltonian) which gives a precise 
+classical description of the rotation and vibrations of the system is the sum 
+of the kinetic energy (the energy of a particle with the reduced mass rri) and 
+the potential energy U{r). The partition function, after integration over the 
+momenta, reduces to an integral over the coordinates: f e~~U(r)/TdV9 and 
+after integration over the angles (in spherical polar coordinates) there 
+remains the integral 
+oo 
+j e-U(r)/Tr2 
+άη 
+0 
+The approximation corresponding to independent harmonic vibrations and 
+rotation of the molecule is obtained by putting U(r) = ί/0 + \γη'ω\τ—r0)2 
+and, in the integration, replacing the slowly varying factor r2 by /Q, where r0 
+is the equilibrium distance between the particles: C/o = U(r0). In order to 
+take into account the anharmonicity of the vibrations and their interaction 
+with the rotation we now write 
+U(r) = ί/0 + ^ω2/·2(|2-α|3+/3|*), 
+(49.11) 
+where ξ — r/r0— 1, and a and β are constants,* and then expand the whole 
+integrand in powers of |, separating the factor exp{—(U0+\m 'ω2Γ2ξ2)/Γ}. 
+In the expansion, only those terms need be retained which after integration 
+give the highest and next highest powers of the temperature; the integration 
+over f is taken from — oo to oo. The zero-order term in the expansion gives 
+the usual value of the partition function, and the remaining terms give the 
+required correction. Omitting the calculations, we shall state the final result 
+for the correction to the free energy: 
+F.nh = -W2L· 
+[1+3Λ-Ίβ 
++ ΎΛ%\ 
+(49·,2) 
+Thus the anharmonicity of the vibrations and their interaction with the rota­
+tion give a correction to the free energy which is proportional to the square of 
+the temperature. Accordingly the specific heat has a further term proportion­
+al to the first power of the temperature. 
+§ SO. Diatomic gases. The effect of the electronic angular momentum 
+Some types of molecule, though not many, have a non-zero orbital angular 
+momentum or spin in their electronic ground state. 
+t These constants can be expressed in terms of the spectroscopic constants of 
+the molecule; see Quantum Mechanics, § 82. 

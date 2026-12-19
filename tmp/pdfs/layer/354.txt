@@ -1,0 +1,43 @@
+§ 111 
+The Gaussian Distribution for More than One Variable 
+335 
+Such a distribution is called a Gaussian distribution. It has a maximum when 
+x = 0 and decreases rapidly and symmetrically as | JC| increases on either side 
+of the maximum. 
+The mean square fluctuation is 
+<x2> = 
+f x*w{x) dx = -1 - 
+(110.5) 
+β 
+Thus we can write the Gaussian distribution in the form 
+V(2*<*2» 
+*(*) d* = , ,r>L^ 
+exP ( " 2^>") **' 
+(110e6) 
+As we should expect, the smaller (x2)9 the sharper is the maximum of w(x). 
+Knowing the mean square (x2), we can find the corresponding quantity 
+for any function φ(χ). Since x is small, we have1 
+{{Δφγ) = [(άφ/άχ)*\χ„0 (x*). 
+(110.7) 
+§ 111. The Gaussian distribution for more than one variable 
+In § 110 we have discussed the probability of a deviation of any one thermo-
+dynamic quantity from its mean value, disregarding the values of other 
+quantities.! In a similar manner we can determine the probability of a si­
+multaneous deviation of several thermodynamic quantities from their mean 
+values. Let these deviations be denoted by xv x2> ..., xn. 
+We define the entropy S(xv ..., xn) as a function of the quantities xl9 
+*2> · · ·» xn an<3 write the probability distribution in the form w dxx ... dxH, 
+with w given by (110.1). Let S be expanded in powers of the xt\ as far as the 
+second-order terms, the difference S—S0 is a negative-definite quadratic 
+form: 
+S — SQ = — y Υ fifkXiXk 
+/,* = ! 
+(clearly fiik = fikt). In the rest of this section we shall omit the summation 
+sign, and summation from 1 to n over all repeated suffixes will be implied. 
+Thus we write 
+S-So = -ifiikX*k· 
+(Π1.1) 
+t It is, of course, implied that the function φ(χ) does not vary greatly for values 
+of x ~ (x2)1^2, and that the derivative άφ/άχ is not zero at x = 0. 
+i This means that the function S(x) used in § 110 was the greatest possible value 
+of the entropy for the given non-equilibrium value of x. 

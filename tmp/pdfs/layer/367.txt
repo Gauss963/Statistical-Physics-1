@@ -1,0 +1,44 @@
+348 
+Fluctuations 
+Finally, using the well-known formula 
+lim fl-£V 
+Λ-*~\ 
+nj 
+- _ 
+Λ — X 
+e~ 
+we replace (1 -ft/N0)No 
+with N0 large by e~N and obtain the required proba­
+bility distribution in the form* 
+This is called Poissori's formula. It is easily seen to satisfy the normalisation 
+condition 
+^
+o
+^ 
+= 1. 
+From this distribution we can calculate the mean square fluctuation of the 
+number of particles: 
+Hence we find as before 
+((AN)2) = (N2)-^2 
+= ff9 
+(114.4) 
+and the mean square fluctuation of the number of particles is equal to/7 for 
+any value of ΛΓ, and not only for large values. 
+We may note that formula (114.3) can also be derived directly from the 
+Gibbs distribution. According to the latter, the distribution of iVgas parti­
+cles, considered simultaneously, among various quantum states is given by 
+the expression exp {(Ω +μΝ—Σε/()]Τ}> where Esk is the sum of the energies 
+of the individual particles. To derive the required probability wN we must 
+sum this expression over all particle states belonging to a given volume V. If 
+we sum over the states of each particle independently, the result must be 
+divided by Nl (cf. § 41), giving 
+eQIT i 
+\N 
+gD/T / 
+\N 
+""-m-i^-ή -m-(?*)· 
+t For small fluctuations (| N—N | «: N with N large), this formula naturally 
+becomes (114.1). This is easily seen by using Stirling's asymptotic expression for the 
+factorial of a large number Nt N\ = <\Ζ(2πΝ)·ΝΝβ~Ν, and expanding log wH in 
+powers of N—N. 
+(114.3) 

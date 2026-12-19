@@ -1,0 +1,41 @@
+§ 107 
+Equilibrium of Bodies of Large Mass 
+321 
+rri is m'$, and so we have 
+μ + ηχ'φ = constant, 
+(107.2) 
+where for brevity the suffix zero is omitted from the chemical potential of 
+the substance in the absence of the field. Expressing φ in terms of μ by 
+means of (107.2) and substituting in (107.1), we have 
+As the mass of the gravitating body increases, so of course does its mean 
+density, as the following calculations will confirm. When the total mass M 
+of the body is sufficiently large, therefore, we can, as shown in§ 106, regard 
+the substance as a degenerate electron Fermi gas, initially non-relativistic 
+and then at still greater masses relativistic. 
+The chemical potential of a non-relativistic degenerate electron gas is 
+related to the density ρ of the body by 
+2 
+mem2/3 
+see formula (57.3), with ρ = m'N/V {rri is the mass per electron and me the 
+electron mass). Expressing q in terms of μ and substituting in (107.3), we 
+have1 
+ϋ("£)~"-. -^S^· <-» 
+t It is easy to see that, for an electrically neutral gas consisting of electrons and 
+atomic nuclei, the equilibrium condition can be written in the form (107.2) witih 
+the electron chemical potential as μ and the mass per electron as rri. For the deri­
+vation of this equilibrium condition (§ 25) involves considering the transport of an 
+infinitesimal amount of substance from one place to another. In a gas consisting 
+of both positively and negatively charged particles, such transport must be regard­
+ed as that of a certain quantity of neutral matter (i.e. electrons and nuclei togeth­
+er). The separation of the positive and negative charges is energetically very un­
+favourable, because'of the resulting very large electric fields. We therefore obtain 
+the equilibrium condition in the form 
+/ W + ^ d + i ^ n u c + ^ e l ^ = 0 
+(with Z electrons per nucleus). Owing to the large mass of the nuclei (compared 
+with that of the electrons) their chemical potential is very small compared withfid. 
+Neglecting /inuc and dividing the equation by Z, we obtain 
+μα+ηΐφ = 0. 
+As in § 106, it will be assumed in the numerical estimates that rri is twice the 
+nucleon mass (rri = 2m n). 
+(107.3) 
+(107.4) 

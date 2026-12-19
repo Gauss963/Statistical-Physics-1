@@ -1,0 +1,37 @@
+214 
+Solids 
+ω>ωη 
+FIG. 9 
+the upper limit K (whose value does not affect the form of the resulting 
+singularity) may be taken as any value of x large compared with \/(ωο—ω), 
+but also so small that the expression (70.8) still gives the form of the constant-
+frequency surface. The result is 
+* ( ω ) =2^[*- ν { 2 ( ω°- ω ) }1· 
+For ω > ωο, we similarly find 
+2 
+C 
+2πκ, άκ, 
+K 
+g(co) = {lnf^/γ 
+C 
+2πκ± άκ± 
+J 
+ν [ κ 2 χ _ 2 ( ω _ ( ω0)] 
+2π2 Vy ' 
+*_Lmin 
+where κ^ min = 2(ω—ω0). Thus the vibration number density near the saddle-
+point is 
+/ x 
+( gioxd-V^o-Ml/nP^ilY) 
+for 
+ω < ω0, 
+#(ω) = { , 
+Ν 
+I g(<»o) 
+for 
+ω > ωο· 
+(70.9) 
+Here again #(ω) has a square-root singularity. 
+For a saddle-point with the lower sign in (70.8), the result is similar with 
+the regions ω ·< ωο and ω > ω<> interchanged (square-root singularity for 
+ω >· ω0). 

@@ -1,0 +1,45 @@
+§89 
+Solvent Phases in Contact 
+269 
+If the two solvent phases contained no solute, the condition for their equi­
+librium would be 
+/zJ(P0, T0) = μ?(Ρ0, Γ0), 
+(89.2) 
+the temperature and pressure of both phases being denoted by T0 and P0. 
+Thus, whereas in the equilibrium of pure solvent phases the relation be­
+tween pressure and temperature is given by equation (89.2), when any sub­
+stance is dissolved in these phases the relation is given by equation (89.1). 
+For weak solutions the two equations are not greatly different. 
+Let us now expand μ&Ρ, T) and μ?(Ρ, Γ) in equation (89.1) in powers of 
+P—Po = zlP and T—T0 = AT, where P0andT0 are the pressure and temper­
+ature at some point on the equilibrium curve of the pure solvept phases 
+close to a given point P, T on the equilibrium curve of the solution phases. 
+Retaining in the expansion only the first-order terms in ΔΡ and AT, and 
+using (89.2), we have from (89.1) 
+But — Θμ0/3Γ and θ/χ0/3Ρ are just the entropy s and the volume v of the 
+pure solvent (per molecule). Adding the suffix denoting the phase, we have 
+- f a - *n) AT+{vY- vu) AP = 
+fa-ciOT. 
+(89.3) 
+According to formula (81.5), we have (sn—sl)T = q, where q is the latent 
+heat of transition of the solvent from phase I to phase II. Thus (89.3) may 
+be written 
+(q/T) AT+fr-vu) 
+AP = (ci-cu)r. 
+(89.4) 
+Let us examine two particular cases of this formula. We first choose the 
+point Po, To such that Po = P. Then AT will be the horizontal distance be­
+tween the two curves, i.e. the change in the temperature of transition be­
+tween the two phases when the solute is added, or the difference between the 
+transition temperature T (at pressure P) when both phases are solutions 
+and the transition temperature T0 (at the same pressure) for the pure sol­
+vent. Since AP = 0 here, (89.4) gives 
+AT = TXd-ad/q. 
+(89.5) 
+If one of the phases (I, say) is the pure solvent (cn = 0, cv = c), then 
+AT = T2c/q. 
+(89.6) 
+This formula determines, in particular, the change in the freezing point when 
+the solute is added, if the solute is insoluble in the solid phase; the two phases 
+are then the liquid solution and the solid solvent, and AT is the difference 
+between the temperature at which the solvent freezes out of the solution and 

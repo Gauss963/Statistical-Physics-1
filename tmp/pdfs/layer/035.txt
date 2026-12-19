@@ -1,0 +1,44 @@
+16 
+Fundamental Principles of Statistical Physics 
+AE' «: AE. We can therefore say that ΔΕ' ~ hi At. In order that the state 
+may be regarded as stationary, the uncertainty AE' must certainly be small 
+in comparison with the separations between adjoining levels. Since the latter 
+are extremely small, we see that, in order to bring the macroscopic body into 
+a particular stationary state, an extremely long time At ~ h/AE' would be 
+necessary. In other words, we again conclude that strictly stationary states 
+of a macroscopic body cannot exist. 
+To describe the state of a macroscopic body by a wave function at all is 
+impracticable, since the available data concerning the state of such a body are 
+far short of the complete set of data necessary to establish its wave function. 
+Here the position is somewhat similar to that which occurs in classical statis­
+tics, where the impossibility of taking account of the initial conditions for 
+every particle in a body makes impossible an exact mechanical description of 
+its behaviour; the analogy is imperfect, however, since the impossibility of a 
+complete quantum-mechanical description and the lack of a wave function 
+describing a macroscopic body may, as we have seen, possess a much more 
+profound significance. 
+The quantum-mechanical description based on an incomplete set of data 
+concerning the system is effected by means of what is called a density matrix; 
+see Quantum Mechanics, § 14. A knowledge of this matrix enables us to 
+calculate the mean value of any quantity describing the system, and also the 
+probabilities of various values of such quantities. The incompleteness of the 
+description lies in the fact that the results of various kinds of measurement 
+which can be predicted with a certain probability from a knowledge of the 
+density matrix might be predictable with greater or even complete certainty 
+from a complete set of data for the system, from which its wave function 
+could be derived. 
+We shall not pause to write out here the formulae of quantum mechanics 
+relating to the density matrix in the coordinate representation, since this 
+representation is seldom used in statistical physics, but we shall show how the 
+density matrix may be obtained directly in the energy representation, which is 
+necessary for statistical applications. 
+Let us consider some subsystem, and define its "stationary states" as the 
+states obtained when all interactions of the subsystem with the surrounding 
+parts of a closed system are entirely neglected. Let yn{q) be the normalised 
+wave functions of these states (without the time factor), q conventionally 
+denoting the set of all coordinates of the subsystem, and the suffix n the set 
+of all quantum numbers which distinguish the various stationary states; the 
+energies of these states will be denoted by En. 
+Let us assume that at some instant the subsystem is in a completely de­
+scribed state with wave function \p. The latter may be expanded in terms 
+of the functions y)n(q)9 which form a complete set; we write the ex-

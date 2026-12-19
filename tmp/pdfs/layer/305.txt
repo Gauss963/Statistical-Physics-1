@@ -1,0 +1,42 @@
+286 
+Solutions 
+§ 96. Thermodynamic inequalities for solutions 
+It has been shown in § 21 that a body can exist only in states for which 
+certain conditions called thermodynamic inequalities are satisfied. These con­
+ditions were derived, however, for bodies consisting of identical particles. We 
+shall now give a corresponding analysis for solutions, taking only the case of 
+a mixture of two substances. 
+In § 21 the condition of equilibrium used was not the condition of maxi­
+mum entropy of a closed system as a whole but the equivalent condition 
+which requires that the minimum work needed to bring any small part of the 
+system from the equilibrium state to any neighbouring state should be posi­
+tive. 
+We now use a similar procedure, considering some small part of the solu­
+tion, which contains N solvent and n solute particles, say. In the equilibrium 
+state the temperature, pressure and concentration in this small part are equal 
+to their values in the rest of the solution (which acts as an external medium). 
+Let us determine the minimum work needed to bring the temperature, pres­
+sure and number of solute particles in the small part considered (containing a 
+fixed number N of solvent particles) to values which differ by small but 
+finite amounts όΓ, δΡ and δη from their equilibrium values. 
+The minimum work will be done if the process occurs reversibly. The 
+work done by an external source is then equal to the change in the energy of 
+the system, i.e. 
+ORmin=6E+dE0; 
+quantities without suffix refer to the small part considered, and those with 
+suffix zero refer to the remainder of the system. We express 6E0 in terms of 
+the changes in the independent variables: 
+dRmin = dE+T06So-P0dVo 
++ μ'οδη0, 
+where μ'0 is the chemical potential of the solute in the medium; the number 
+of solvent particles is unchanged in the process considered, and so the 
+corresponding term for the solvent may be omitted.1" From the reversibility of 
+the process it follows that 6S0 = — dS, and from the conservation of the 
+t The differential of the energy of the medium (at constant N) is 
+dE0 = 
+Τ0άΞ0-Ρ0άν0+μ^άη0. 
+Since the quantities TQ, P0, μ'0 may be regarded as constant, integration of this 
+relation leads to a similar relation between the finite variations of the quantities 
+•MO» *So» M)» ^o· 
+The quantity μ'0 should not be confused with the chemical potential of the pure 
+solute. 

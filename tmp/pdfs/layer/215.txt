@@ -1,0 +1,46 @@
+196 
+Solids 
+Then the free energy of the solid is given by 
+F = Ne'Q-3NvTlog T+3NvT log hco. 
+(65.3) 
+The mean frequency ω, like w, is a function of the density, ώ(ν/Ν). 
+From (65.3) we find the energy of the body, E = 
+F-TdF/dT: 
+E = Ne'Q+3NvT. 
+(65.4) 
+The case of high temperatures corresponds to the classical treatment of 
+the vibrations of the atoms; it is therefore clear why formula (65.4) accords 
+exactly with the law of equipartition (§ 44): apart from the constant Νε0, an 
+energy T corresponds to each of the 3Nv vibrational degrees of freedom. 
+For the specific heat we have 
+C = Nc= 3Nv, 
+(65.5) 
+where c — 3v is the specific heat per cell. We again write the specific heat 
+as C simply, since in solids the difference between Cp and Cw is always negli­
+gible (see the end of § 67). 
+Thus at sufficiently high temperatures the specific heat of a solid is constant 
+and depends only on the number of atoms in the body. In particular, the 
+specific heat per atom must be the same for different elements with a 
+simple crystal lattice (v = 1) and equal to 3; this is Dulong and Petit9s law. 
+At ordinary temperatures this law is well satisfied for many elements. 
+Formula (65.5) is valid at high temperatures for a number of simple com­
+pounds also, but for more complex compounds it gives a limiting value 
+of the specific heat which in general is not reached before the substance 
+melts or decomposers. 
+Substituting (65.5) in (65.3) and (65.4), we can write the free energy and 
+energy of a solid as 
+F = Ne'Q-NcTlog T+NcTlog ϋω, 
+(65.6) 
+E = Ne'Q+NcT. 
+(65.7) 
+The entropy S = 
+-dF/dTis 
+S = Nc log T-Nc log (hco/e). 
+(65.8) 
+Formula (65.1) can also, of course, be derived directly from classical 
+statistics, using the general formula (31.5) 
+F = - T log J" e-E<* «>"■ d/ \ 
+(65.9) 
+For a solid, the integration over the coordinates in this integral is carried out 
+as follows. Each atom is regarded as being situated near a particular lattice 
+site, and the integration over its coordinates is taken only over a small 

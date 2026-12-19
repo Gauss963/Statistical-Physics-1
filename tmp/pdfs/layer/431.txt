@@ -1,0 +1,89 @@
+412 
+The Symmetry of Crystals 
+separated by lattice vectors, the simultaneous presence of translational sym­
+metry and the axes (or planes) of symmetry results in the existence of other 
+axes (or planes) which cannot be made to coincide with the former by a trans­
+lation through any lattice vector. For example, the presence of a plane of 
+symmetry involves not only planes parallel to it at distances equal to the lat­
+tice vector but also planes of symmetry which bisect each lattice vector: it 
+is easily seen that reflection in any plane followed by translation through a 
+distance d in a direction perpendicular to the plane is equivalent to reflection 
+in a plane parallel to the first and at a distance \d from it. 
+The possible space groups can be divided among the crystal classes, each 
+space group being assigned to the class where the set of axes and planes of 
+symmetry is the same as in the space group when no distinction is made in the 
+latter between simple and screw axes and between simple and glide planes. 
+Altogether 230 different space groups1 are possible; they were first found by 
+E. S. Fedorov (1895). The space groups are distributed among classes as 
+shown in Table 1. 
+Table 1 
+Class 
+Number of groups 
+Class 
+Number o 
+Cy 
+1 
+s> 
+2 
+c, 
+1 
+Czv 
+6 
+c, 
+4 
+D3 
+7 
+c2 
+3 
+D*4 
+6 
+Cu 
+6 
+C» 
+1 
+C%v 
+22 
+c, 
+6 
+D* 
+9 
+c* 
+2 
+Dv> 
+28 
+J>3* 
+4 
+s, 
+2 
+Q, 
+4 
+ct 
+6 
+D* 
+6 
+c« 
+6 
+Dth 
+4 
+v* 
+12 
+T 
+5 
+c* 
+12 
+Th 
+7 
+»* 
+10 
+Td 
+6 
+D» 
+20 
+o 
+8 
+c3 
+4 
+ok 
+10 
+" Including eleven pairs that are the same except for the direction of rotation 
+about their screw axes. 

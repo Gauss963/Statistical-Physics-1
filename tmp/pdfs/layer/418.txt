@@ -1,0 +1,51 @@
+§127 
+Fluctuations in the Curvature of Long Molecules 
+399 
+The mean square of the angle 0(/) under consideration is 
+<
+02> = /r(i
++i)· 
+<
+127·
+5> 
+In this approximation it is, as we should expect, proportional to the length of 
+the section of the molecule between the two points. 
+Curvature with large values of the angles 0(/) may now be treated as fol­
+lows. The angles between the tangents ta, t6, tc at three points a, i, c on the 
+thread are related by the trigonometrical formula 
+cos 0ac — cos 6ab cos 0fcr-sin 6ab sin Qbc cos φ, 
+where φ is the angle between the planes (te, tb) and (t6, tc). Averaging this for­
+mula and bearing in mind that, in the approximation considered, the fluctua­
+tions of curvature of the sections ab and be of the 
+molecule (for a given direc­
+tion of the tangent tb at the middle point) are statistically independent, we 
+obtain 
+(cos 6ac) = (cos Qab cos 6bc) 
+= (cosflaaXcosfl^); 
+the term containing cos φ gives zero on averaging. 
+This relation shows that the mean value (cos 6(1)) 
+must be a multiplicative 
+function of the length / of the section of the molecule between two given 
+points. But for small 0(/) we must have, according to (127.5), 
+<cos0(/)>- 1—K02)= 
+1-lT/a, 
+with the notation 2/a = \/ai + ]/a2. The function which satisfies both these 
+conditions is 
+<cos0> = e~lT'a, 
+(127.6) 
+and this is the required formula. For large distances /, the mean value 
+(cos 0) ^ 0, in accordance with the statistical independence of the 
+directions 
+of sufficiently distant parts of the molecule. 
+By means of formula (127.6) it is easy to determine the mean square of the 
+distance R (measured in a straight line) between the two ends of the molecule. 
+If t(/) is a unit vector along the tangent at an arbitrary point in the molecule, 
+the radius vector between its ends is 
+R = J t(/) d/, 
+υ 
+where L is the total length of the 
+molecule. Writing the square of this integral 
+as a double integral and averaging, we obtain 
+(R2) = j Jt(/i).t(/2)d/id/2 = J Je-rl*-4lfrd/id/!. 
+0 0 
+0 0 

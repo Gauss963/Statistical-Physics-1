@@ -1,0 +1,52 @@
+434 
+The Symmetry of Crystals 
+where the Au depend only on the direction of the vector k (n = k//c). The 
+mean values (WJKJ) are found from (137.6) by summation over k; changing 
+in the usual manner from this to integration, we get, for example, the mean 
+square displacement vector 
+^ ; 
+J k* 
+(2π)3 
+1
+M 
+The integral converges at the lower limit (k — 0) linearly in k.r Thus the 
+mean square of the fluctuation displacement is, as it should be, a finite 
+quantity independent of the size of the body. 
+Next, let us consider a body with density function ρ = ρ(*). Since q = 
+constant along the y~ and z-axes in such a body, no displacement along 
+these axes can "smooth out" the density function, and such displacements 
+are consequently of no interest here. We need therefore consider only a 
+displacement ux. Moreover, it is easy to see that the first derivatives dujdy, 
+dujdz cannot appear in the expansion of the free energy, since, if the body is 
+rigidly rotated about the y- or z-axis, these derivatives change, whereas the 
+free energy must obviously remain constant. Thus in the expansion ofF—F 
+we have to consider the following terms quadratic in the displacement: 
+(dux\2 
+dux /d2ux 
+d2ux\ 
+/d2ux 
+d2ux\2 
+[ dx ) ' 
+3* [ dy2 + dz2 y 
+\ dy2 + 9z2 ) ; 
+the derivatives with respect to y and z appear symmetrically, owing to the 
+complete symmetry in the ^z-plane. Substitution in (137.3) leads to terms of 
+the types 
+\uxk\2kl 
+[u^kjfi, 
+\uxk\*x*9 
+where x2 = fc*+/£ Although the two latter expressions include powers of 
+the wave vector components higher than the first expression, they may be 
+of the same order of magnitude, since nothing is known a priori concerning the 
+relative magnitude of kx and κ. 
+Thus the change in the free energy will be of the form 
+*F* = \ v \ I *Λ I2 Φ&" **)' 
+(137·8) 
+where φ is a quadratic function of the variables kx and κ2. Instead of (137.7), 
+we now have 
+m = τ f 
+1 
+_*L = JL f «sM 
+il379) 
+T The integrand as written is valid only when k is not too large. 
+(137.7) 

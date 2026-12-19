@@ -1,0 +1,44 @@
+8 
+Fundamental Principles of Statistical Physics 
+is small only when the probability of considerable deviations of / from 
+/ is small. The quantity ((Af)2)m 
+is called the root-mean-square (r.m.s.) 
+fluctuation of the quantity/. Multiplying out the square (/—J)2 shows that 
+<W> =p-(f)\ 
+(2-3) 
+i.e. the r.m.s. fluctuation is determined by the difference between the mean 
+square of the quantity and the square of its mean. 
+The ratio ((Af)2)1/2/f is called ther relative fluctuation of the quantity/ The 
+smaller this ratio is, the more negligible is the proportion of time during 
+which the body is in states where the deviation of/from its mean value is a 
+considerable fraction of the mean value. 
+We shall show that the relative fluctuations of physical quantities decrease 
+rapidly when the size of the bodies (that is, the number of particles) to which 
+they relate increases. To prove this, we first note that the majority of quan­
+tities of physical interest are additive. This property is a consequence of the 
+fact that the various parts of a body are quasi-closed systems, and signifies 
+that the value of such a quantity for the whole body is the sum of its values 
+for the various (macroscopic) parts of the body. For example, since the 
+internal energies of these parts are, as shown above, large compared with 
+their interaction energies, it is suflBiciently accurate to assume that the energy 
+of the whole body is equal to the sum of the energies of its parts. 
+Let / be such an additive quantity. We imagine the body concerned to 
+be divided into a large number N of approximately equal small parts. Then 
+N 
+/ = 1 
+where the quantities/ relate to the individual parts of the body. 
+It is clear that, as the size of the body increases,/increases approximately 
+in proportion to TV. Let us also determine the r.m.s. fluctuation of/ We have 
+<(4/)
+2> = ((?^)
+2)· 
+Because of the statistical independence of the different parts of the body, the 
+mean values of the products AftAfk are 
+Af^fk = AfrAfk=0 
+V*k), 
+since each Afi = 0. Hence 
+<(4/?> = Σ <(4/))
+2>· 
+(2.4) 
+It follows that, as N increases, the mean square ((Af)2) also increases in pro­
+portion to N. The relative fluctuation is therefore inversely proportional 

@@ -1,0 +1,46 @@
+§ 48 
+Diatomic Gases with Molecules of Like Atoms 
+141 
+1.2 
+1.0 
+0.8 
+2 0.6 
+U 
+0.4 
+0.2 
+0 
+0.2 
+0.4 
+0.6 
+0.8 
+1.0 
+1.2 
+1.4 
+2TI 
+FIG. 4 
+§ 48. Diatomic gases with molecules of like atoms. Rotation of molecules 
+Diatomic molecules consisting of like atoms have certain specific proper· 
+ties which necessitate changes in some of the formulae derived in § 47. 
+First of all, let us consider the limiting case of high temperatures, where 
+a classical treatment is possible. Since the two nuclei are identical, two oppo­
+site positions of the axis of the molecule (differing only in that the two nuclei 
+are interchanged) now correspond to the same physical state of the molecule. 
+The classical partition function (47.9) must therefore be halved, and so the 
+chemical constant becomes 
+irot = log (//#*); 
+(48.1) 
+accordingly the factor 2 disappears from the argument of the logarithm in the 
+sum Ctr+trot (47.12). 
+More important changes are needed at temperatures where the quantum 
+treatment has to be used. Since in practice the entire problem is of interest 
+only in its application to the two isotopes of hydrogen (H2 and D2), we shall 
+consider these gases in what follows. The requirement of quantum-mechani­
+cal symmetry in the nuclei (see Quantum Mechanics, § 86) results in the 
+electronic state λΣ+ (the ground term of the hydrogen molecule) having 
+rotational levels of different nuclear spin degeneracy for even and odd values 
+of K: levels with even and odd K respectively occur only for even and odd 
+total spin of the two nuclei, and have relative degrees of degeneracy gg = 
+i/(2i+1), gu = (i + l)/(2i +1) for a half-integral spin i of the nuclei, and gg = 
+(i+l)/(2i +1), gu = i/(2i +1) for integral /. For hydrogen there is an accepted 
+terminology whereby the molecules in states of greater nuclear statistical 
+weight are called orthohydrogen molecules, and those in states of smaller 

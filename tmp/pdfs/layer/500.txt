@@ -1,0 +1,46 @@
+§147 
+The Effective Hamiltonian 
+481 
+simultaneous transformations r -* Ar, and η — λη for the continuum integra­
+tion variable, we change b but not g9 and the critical indices are therefore also 
+independent of b. A change in the coefficient a is unimportant, since it is 
+cancelled by a corresponding change in the scale of /, which cannot affect 
+the exponent· 
+Thus we should expect that the critical indices are the same for all systems 
+with an effective Hamiltonian of the form (147.6). They may differ, however, 
+if the symmetry of the system is such that (with one order parameter, as 
+before) the term quadratic in the derivatives in the effective Hamiltionian 
+has the more general form (146.4). 
+Continuing this line of argument, we may expect that in more general 
+cases also, when the change of symmetry in the transition is described by 
+more than one order parameter, the critical indices depend only on the struc­
+ture of the effective Hamiltonian, not on the specific values of the coefficients 
+in it. Here the "structure" of the Hamiltonian includes the numbei and 
+form of the fourth-order invariants (and the signs and inequalities relating 
+to their coefficients) and the form of the terms quadratic in the derivatives 
+of the order parameters. The questions then arising, however, have as yet 
+hardly been studied at all. 
+Lastly, we may add a few remarks on the calculation of the successive 
+terms in the expansion of the partition function (147.5), (147.6) in powers of 
+b. Let A = 0 and / > 0, so that fj = 0; when b = 0, the effective Hamiltonian 
+fl»=K 
+Σ (a'***2)!'*!2; 
+047.7) 
+it separates into a sum of terms each depending only on one of the r;k. The 
+integral over states is easily calculated (see Problem). Further terms in the 
+expansion (corresponding to the inclusion of the "interaction" between 
+fluctuations with different k) are products of different rjk averaged over the 
+Gaussian distribution [oc exp(—Hf$/Tc)]. 
+For such integrals a theorem is 
+valid whereby the mean value of the product of several η^ is equal to the sum 
+of the products of pairs of mean values of factors chosen in all possible 
+ways from those concerned. Each such mean value is a correlation function 
+of fluctuations (in the k representation), and hence the calculation of the 
+successive terms in the expansion in powers of b amounts to that of various 
+integrals of products of correlation functions.1" As the transition point is 
+t The theorem stated plays a role here analogous to that of Wick's theorem in 
+quantum electrodynamics, and the separate terms of the series may be transformed 
+by graphs analogous to Feynman diagrams. An account of the resulting "diagram 
+technique" for calculating the partition function is given by A. Z. Patashinskil 
+and V. L. Pokrovskii, Fluctuation Theory of Phase Transitions, Pergamon Press, 
+Oxford, 1979 

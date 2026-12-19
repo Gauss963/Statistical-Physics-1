@@ -1,0 +1,40 @@
+38 
+Thermodynamic Quantities 
+In what follows we shall usually consider bodies at rest, and the energy 
+E will accordingly be the internal energy of the body. 
+So far we have made use only of the necessary condition for a maximum 
+of entropy as a function of the momenta, but not of the sufficient condition 
+to be imposed on the second derivatives. It is easy to see that the latter 
+condition leads to the very important result that the temperature must be 
+positive: T > 0.f To deduce this, it is not in fact necessary to calculate the 
+second derivatives; instead, we can argue as follows. 
+Let us consider a body forming a closed system, at rest as a whole. If the 
+temperature were negative, the entropy would increase with decreasing argu­
+ment. Since the entropy tends to increase, the body would spontaneously 
+seek to break up into dispersing parts (with total momentum ΣΡα = 0), 
+so that the argument of each Sa in the sum (10.1) should take its least possible 
+value. In other words, bodies in equilibrium could not exist with T < 0. 
+The following point should be noted, however. Although the temperature 
+of a body or any part of it can never be negative, there may exist partial 
+equilibria in which the temperature corresponding to a particular group of 
+degrees of freedom of the body is negative. This is further discussed in 
+§73. 
+§11. Adiabatic processes 
+Among the various kinds of external interactions to which a body is subject, 
+those which consist in a change in the external conditions form a special 
+group. By "external conditions" we mean in a wide sense various external 
+fields. In practice the external conditions are most often determined by the 
+fact that the body must have a prescribed volume. In one sense this case may 
+also be regarded as a particular type of external field, since the walls which 
+limit the volume are equivalent in effect to a potential barrier which prevents 
+the molecules in the body from escaping. 
+If the body is subject to no interactions other than changes in external 
+conditions, it is said to be thermally isolated. It must be emphasised that, 
+although a thermally isolated body does not interact directly with any other 
+bodies, it is not in general a closed system, and its energy may vary with 
+time. 
+In a purely mechanical way, a thermally isolated body differs from a closed 
+system only in that its Hamiltonian (the energy) depends explicitly on the 
+time: E = E(p, q, /), because of the variable external field. If the body also 
+interacted directly with other bodies, it would have no Hamiltonian of its 
+ΐ The temperature 7 = 0 (absolute zero) corresponds to — 273.15°C. 

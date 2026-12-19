@@ -1,0 +1,35 @@
+§33 
+Expansion in Powers ofh 
+101 
+The first equation gives χί9 and then the second equation gives χ2. A simple 
+calculation leads to the results 
++ 6 Ρ ^m^dqi) 
+4 P γ m, 9<tf * 
+The required partition function (33.4) is 
+Z = J" (1 + **! + *»&)*-«*«> d r . 
+(33.11) 
+The term of the first order in ft in this integral is easily seen to be zero, since 
+the integrand Xie~fiEiP'q) in that term is an odd function of the momenta 
+(E(p, q) being quadratic in the momenta and χι, by (33.10), linear), and so 
+the result on integrating with respect to momenta is zero. Thus we can write 
+(33.11) as 
+where χ2 is the value of χ·> averaged over the classical Gibbs distribution: 
+%2 
+fe-WP'^dr 
+Substituting this expression for the partition function in formula (31.3), we 
+have for the free energy 
+F= 
+Fcl-j\og(l+hYJ, 
+or, to the same accuracy, 
+F=Fci-ft2X2^ 
+(33.12) 
+Here Fcl is the free energy in classical statistics (formula (31.5)). 
+Thus the next term after the classical expression in the expansion of the 
+free energy is of the second order in h. This is not accidental: in equation 
+(33.8), solved here by the method of successive approximations, the quantum 
+constant appears only as /ft, and so the resulting expansion is one in powers 
+of /ft; but the free energy, being a real quantity, can contain only powers of 
+/ft which are real. Thus this expansion of the free energy (ignoring exchange 
+effects) is an expansion in even powers of ft. 
+It remains to calculate the mean value χ^. We have seen in § 29 that in 
+classical statistics the probability distributions for the coordinates and 

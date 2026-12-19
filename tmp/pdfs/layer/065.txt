@@ -1,0 +1,45 @@
+46 
+Thermodynamic Quantities 
+Comparison with (13.3) shows that 
+d<2/d/= TdS/dt. 
+(13.4) 
+The work dR and the quantity of heat dQ gained by the body in an infini­
+tesimal change of state are not the total differentials of any quantities.1 Only 
+the sum dQ + dJR, i.e. the change in energy d£, is a total differential. We can 
+therefore speak of the energy E in a given state, but not, for example, of the 
+quantity of heat which a body possesses in a given state. In other words, the 
+energy of the body cannot be divided into thermal and mechanical parts; this 
+is possible only when considering the change in energy. The change in energy 
+when a body goes from one state to another can be divided into the quantity 
+of heat gained or lost by the body and the work done on it or by it. This 
+division is not uniquely determined by the initial and final states of the body, 
+but depends also on the nature of the process itself. That is, the work and the 
+quantity of heat are functions of the process undergone by the body and 
+not only of its initial and final states. This is seen particularly when the body 
+undergoes a cyclic process, starting and finishing in the same state. The 
+change in energy is then zero, but the body may gain or lose a quantity of 
+heat or work. Mathematically this corresponds to the fact that the integral 
+of the total differential dE around a closed circuit is zero, but the integral 
+of dQ or dR, which are not total differentials, is not zero. 
+The quantity of heat which must be gained in order to raise the tempera­
+ture of the body by one unit is called its specific heat. This clearly depends 
+on the conditions under which the heating takes place. A distinction is usu­
+ally made between the specific heat at constant volume Cv and that at con­
+stant pressure Cp. Clearly 
+Cv = T(dS/dT)v, 
+(13.5) 
+Cp = T(dS/dT)P. 
+(13.6) 
+Let us consider cases where formula (13.4) for the quantity of heat is in­
+applicable, but at the same time it is possible to establish certain inequalities 
+for this quantity. There exist processes in which the body is not in thermal 
+equilibrium although the temperature (and pressure) are constant throughout 
+the body; for example, chemical reactions in a homogeneous mixture of 
+reactants. Owing to the irreversible process (the chemical reaction) occurring 
+in the body, its entropy increases independently of the heat gained, and so 
+we can Say that the inequality 
+dQ/dt^TdS/dt 
+(13.7) 
+holds. 
+t In this sense the notation dR and dQ is not quite precise, and we therefore 
+avoid it as far as possible. 

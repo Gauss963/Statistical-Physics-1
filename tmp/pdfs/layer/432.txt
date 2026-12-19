@@ -1,0 +1,44 @@
+§133 
+The Reciprocal Lattice 
+413 
+We shall not pause here to enumerate the symmetry elements of all the 
+space groups, which would be a very lengthy process. They may be found in 
+manuals of crystallography.1" 
+The space groups that contain no screw axes and glide planes are said to be 
+symmorphic; there are 73 of these. The remaining 157 space groups contain 
+such symmetry elements. The crystal lattices that belong to non-symmorphic 
+space groups must certainly contain at least two identical atoms in each unit 
+cell: since a rotation about a screw axis or a reflection in a glide plane 
+involves a translation through a fraction of a basic lattice vector, the Bravais 
+lattice points are not carried into one another by such transformations, 
+and the crystal lattice must therefore consist of at least two interpenetrating 
+Bravais lattices occupied by identical atoms. 
+§ 133. The reciprocal lattice 
+All physical quantities which describe the properties of a crystal lattice have 
+the same periodicity as the lattice itself. Such quantities are, for example, 
+the charge density due to the electrons in the atoms in the lattice, the proba­
+bility of finding an atom at a particular point in the lattice, and so on. 
+Let the function U(r) be any such quantity. Its periodicity implies that 
+C/(r-h«iai + «2a2 + «3a3) = U(r) 
+(133.1) 
+for any integral τΐχ, /z2, «3 (ai, a2, a3 being the basic vectors of the lattice). 
+Let us expand the periodic function U(r) as a triple Fourier series, which 
+may be written 
+C / = Z ^ / b - r , 
+(133.2) 
+b 
+where the summation is over all possible values of the vector b. These are 
+determined from the requirement that the function U, when put in the form 
+of the series (133.2), satisfies the periodicity condition (133.1). This means that 
+the exponential factors must be left unchanged when r is replaced by r +a, a 
+being any lattice vector. For this to be so it is necessary that the scalar pro­
+duct a«b should always be an integral multiple of Ire. Taking a successively 
+as the basic vectors ai, a2, a3, we must therefore have ai»b = 2π/?ι, a2«b = 
+2π/?2, a3«b = 2πρ3, where piy p2, pz are positive or negative integers or zero. 
+The solution of these three equations has the form 
+b = /?ibi +/?2b2 +p 3b 3, 
+(133.3) 
+t A full account of the space groups is given, for example, by G.Yu. Lyubarskil, 
+The Application of Group Theory in Physics, Pergamon, Oxford, 1960, and in the 
+International Tables for X~Ray Crystallography, Vol. I, Kynoch Press, Birming­
+ham, 1952. The latter also lists the equivalent points for each space group. 

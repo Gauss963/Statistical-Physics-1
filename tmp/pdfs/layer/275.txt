@@ -1,0 +1,45 @@
+256 
+Phase Equilibrium 
+q = T(s2—ΛΊ), we obtain the Clapeyron-Clausius formula: 
+% = -*?-*—T· 
+(82.2) 
+dT 
+T(v2-v{) 
+v 
+' 
+This gives the change in the pressure of phases in equilibrium when the 
+temperature changes or, in other words, the change in pressure with tem­
+perature along the phase equilibrium curve. The same formula written as 
+dT _ 
+T(v2-vi) 
+dP " 
+q 
+gives the change in the temperature of the transition between phases (e.g. 
+freezing point or boiling point) when the pressure changes. Since the molec­
+ular volume of the gas is always greater than that of the liquid, and heat is 
+absorbed in the passage from liquid to vapour, it follows that the boiling 
+point always rises when the pressure increases (dT/dP > 0). The freezing 
+point may rise or fall with increasing pressure, according as the volume 
+increases or decreases on melting."* 
+All these consequences of formula (82.2) are in full agreement with Le 
+Chatelier's principle. Let us consider, for example, a liquid in equilibrium 
+with its saturated vapour. If the pressure is increased, the boiling point must 
+rise, and so some of the vapour will become liquid; this in turn will cause a 
+decrease in pressure, so that the system acts as if to oppose the interaction 
+which disturbs its equilibrium. 
+Let us consider the particular case of formula (82.2) which relates to equi­
+librium between a solid or liquid and its vapour. Then formula (82.2) deter­
+mines the change in the saturated vapour pressure with temperature. 
+The volume of a gas is usually much greater than that of a liquid or solid 
+containing the same number of particles. We can therefore neglect the volume 
+Vi in (82.2) in comparison with v2 (the second phase being taken to be a gas), 
+i.e. write dP/dT = q/Tv2. Regarding the vapour as an ideal gas, we can 
+express its volume in terms of the pressure and temperature by v2 = T/P; 
+then dP/dT = qP/T2, or 
+dlogP/dT =q/T2. 
+(82.3) 
+We may note that, in temperature intervals over which the heat of transition 
+may be regarded as constant, the saturated vapour pressure varies exponen­
+tially with the temperature (oc e~9/T). 
+t The liquid helium isotope He8 is an exception. Its heat of fusion is negative 
+over a certain temperature range. 

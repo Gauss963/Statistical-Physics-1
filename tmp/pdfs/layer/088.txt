@@ -1,0 +1,48 @@
+§23 
+Nernsfs Theorem 
+69 
+parts are equal to unity, and therefore so is their product, i.e. the statistical 
+weight of the macroscopic state of the body as a whole. The entropy of the 
+body, being the logarithm of its statistical weight, is therefore zero. 
+We consequently reach the important result that the entropy of any body 
+vanishes at the absolute zero of temperature. This is called Nernsfs theorem 
+(W. Nernst, 1906).* 
+It should be emphasised that this theorem is a deduction from quantum 
+statistics, in which the concept of discrete quantum states is of essential 
+importance. The theorem cannot be proved in purely classical statistics, 
+where the entropy is determined only to within an arbitrary additive con­
+stant (see § 7). 
+Nernst's theorem enables us to draw conclusions also concerning the 
+behaviour of certain other thermodynamic quantities as T — 0. 
+For instance, it is easy to see that for T — 0 the specific heats Cp and Cv 
+both vanish: 
+Cp = Cv=0 
+for 
+Γ = 0 . 
+(23.1) 
+This follows immediately from the definition of the specific heat in the form 
+c = Tds/dT 
+= dS/d log T. 
+When T — 0, log T — — °o, and since S tends to a finite limit, namely zero, 
+it is clear that the derivative tends to zero. 
+The thermal expansion coefficient also tends to zero: 
+(dV/dT)F = 0 
+for 
+T = 0. 
+(23.2) 
+For this derivative is equal to the derivative — (dS/dP)T (see (16.4)), which 
+vanishes for T = 0, since S = 0 for T = 0 and any pressure. 
+Similarly, we can see that 
+(dP/dT)v = 0 
+for 
+T = 0. 
+(23.3) 
+The entropy usually vanishes, for T -+ 0, according to a power law, i.e. 
+as S = aTn, where a is a function of pressure or volume. In this case, clearly, 
+the specific heats and (dV/dT)P, (dP/dT)y will tend to zero in the same way 
+(with the same value of n). 
+t To avoid misunderstandings we should emphasise that this refers to the tem­
+perature tending to zero with other conditions remaining unchanged—say at con­
+stant volume, or at constant pressure. If, on the other hand, the temperature of a gas 
+tends to zero while its density decreases without limit, for example, the entropy 
+need not tend to zero. 

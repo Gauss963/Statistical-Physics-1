@@ -1,0 +1,45 @@
+178 
+The Fermi and Bose Distributions 
+§ 61. A relatiristic degenerate electron gas 
+As the gas is compressed, the mean energy of the electrons increases (eF 
+increases); when it becomes comparable with mc2, relativistic effects begin to 
+be important. Here we shall discuss in detail a completely degenerate extreme 
+relativistic electron gas, the energy of whose particles is large compared with 
+mc2. In this case the relation between the energy and momentum of a particle 
+is 
+E = cp. 
+(61.1) 
+The previous formulae (57.1) and (57.2) give the number of quantum states 
+and hence the limiting momentum. The limiting energy (i.e. the chemical 
+potential of the gas) is now 
+/Ν\1ίΖ 
+e^cp^^n^hciyX 
+. 
+(61.2) 
+The total energy of the gas is 
+or 
+3 
+/N\1/2 
+E^^(3n^ncN^j 
+. 
+(61.3) 
+The gas pressure can be obtained by differentiating the energy with respect 
+to the volume at constant entropy (equal to zero). This gives 
+ρ =£
+=4
+( 3 π 2 ) 1 Λ Λ ο(£) ·
+ 
+(61·
+4> 
+The pressure of an extreme relativistic electron gas is proportional to the 4/3 
+power of the density. 
+It should be mentioned that the relation 
+PV = \E 
+(61.5) 
+is actually valid for an extreme relativistic gas not only at absolute zero but 
+at all temperatures. This is easily seen by exactly the same method as that 
+used to derive the relation (56.8), with the energy given by ε = cp instead of 
+ε = p2/2m. With ε = cp, formula (53.4) leads to the following expression 
+fori3: 
+fi = -OTi^log(l+^->^de, 
+■j 

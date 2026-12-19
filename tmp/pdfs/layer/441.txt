@@ -1,0 +1,52 @@
+422 
+The Symmetry of Crystals 
+representations, whose characters are shown in Table 2. The base functions 
+of these representations can be taken as 
+Γχ: cos 7tx9 βίηπχ, 
+Γ2 : cos πχ sin 2ny, 
+sin πχ sin 2ny\ 
+the coordinates x, y, z are measured in units of the respective basic vectors 
+*i, a2, as-
+Let us also consider the representations corresponding to the star of two 
+vectors 
+k = (|,0,*), 
+( f O , - x ) 
+(134.6) 
+with proper symmetry C2v (the axis C2 being along the z-axis); κ is an arbi­
+trary number between 0 and 1 (other than \). The extended group of k con­
+tains eight elements in five classes (Table 3). (The dependence of the base 
+functions of the representations of this group on z reduces to a common 
+factor e2"*** or e~2nixz
+9 which is invariant under all transformations of the 
+group; it is therefore unnecessary to extend the group by translations along 
+the z-axis.) There are four one-dimensional and one two-dimensional 
+irreducible representation of this group. The one-dimensional representations 
+must be rejected for the same reason as previously, leaving only one 
+representation, whose characters are shown in Table 3. Its base functions 
+can be taken as 
+e±2nixz cos πχ9 
+e±2nixz sJ n 
+^ 
+Avith the plus and minus signs in the exponent for the two vectors (134.6) 
+respectively; the complete irreducible representation of the whole space group 
+is four-dimensional, and is given by all four of these functions together. 
+Table 3 
+(Q|0) 
+(σχ\τ) 
+(σ,|τ) 
+(E\0) 
+(£| a i) 
+(Ql»i) 
+(<τ*Ι* + «ι) (",Ιτ + βχ) 
+2
+-
+2 
+0 
+0 
+0 
+§ 135. Symmetry under time reversal 
+In physical applications of the theory of symmetry groups, a further condi­
+tion is usually imposed on their representations, namely that the base func­
+tions should be real (or rather reducible to a real form). This arises in con­
+sequence of the symmetry under time reversal. In quantum mechanics, this 
+symmetry has the result that complex-conjugate wave functions must cor-

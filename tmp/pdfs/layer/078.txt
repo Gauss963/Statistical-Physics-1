@@ -1,0 +1,45 @@
+§ 20 
+Maximum Work Done by a Body in an External Medium 
+59 
+and receives a certain amount of energy from it isothermally. It is then adia-
+batically cooled to Tu releases energy at this temperature to the body at 7Ί, 
+and finally is adiabatically returned to its original state. In the expansions 
+involved in this process the working medium does work on external objects. 
+The cyclic process just described is called a Carnot cycle. 
+To calculate the resulting maximum work, we first note that the working 
+medium may be ignored, since it is returned to its initial state at the end of 
+the process. Let the hotter body 2 lose an amount of energy - bE2 = — T2 bS2 
+and body 1 gain energy bE\ = T\ bS\. Since the process is reversible, the 
+sum of the entropies of the two bodies remains constant, i.e. bS\ = — bS2. 
+The work done is equal to the decrease in the total energy of the two bodies, 
+i.e. 
+! bR\max = -bE1-bE2 
+= - Γ ι ό 5 ι - Γ 2 bS2 
+= -(7V-ri)OS 2, 
+or 
+\bRUx 
+= ^p^\bE2\. 
+(19.1) 
+The ratio of the work done to the amount of energy expended is called 
+the efficiency η. The maximum efficiency when energy is transferred from a 
+hotter to a cooler body is, from (19.1), 
+i?m« = ( 7 W i ) / r 2 . 
+(19.2) 
+A more convenient quantity is the utilisation coefficient n, defined as the ratio 
+of the work done to the maximum work which can be obtained in given 
+conditions. Clearly 
+w = *?/*W· 
+(19.3) 
+§ 20. Maximum work done by a body in an external medium 
+Let us now consider a different formulation of the maximum-work prob­
+lem. Let a body be in an external medium whose temperature T0 and pressure 
+Po differ from the temperature T and pressure P of the body. The body can do 
+work on some object, assumed thermally isolated both from the medium and 
+from the body. The medium, together with the body in it and the object on 
+which work is done, forms a closed system. The volume and energy of the 
+medium are so large that the change in these quantities due to processes in­
+volving the body does not lead to any appreciable change in the temperature 
+and pressure of the medium, which may therefore be regarded as constant. 
+If the medium were absent, the work done by the body on the thermally 
+isolated object, for a given change in state of the body (i.e. for given initial 
+and final states) would be completely defined, and equal to the change in the 

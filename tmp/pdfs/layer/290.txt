@@ -1,0 +1,42 @@
+§90 
+Equilibrium with Respect to the Solute 
+271 
+and over the pure solvent (Po). The relative decrease in the saturated vapour 
+pressure when the solute is added is equal to the concentration of the solu­
+tion {RaouWs law)? 
+§ 90. Equilibrium with respect to the solute 
+Let us now consider a system consisting of two solutions in contact, the 
+solutions being of the same substance in different solvents (for instance, in 
+two immiscible liquids), and their concentrations being denoted by c± 
+and c%. 
+The equilibrium condition for this system is that the chemical potentials 
+of the solute in the two solutions should be equal. Using (87.5), we can write 
+this condition in the form 
+Tlog ci + v>i(/>, T) = Tlog c2+y)2(p9 T). 
+The functions ψι and ψ2 are, of course, different for the different solvents. 
+Hence we find 
+cilct = «<*-*V7. 
+(90.1) 
+The right-hand side of this equation is a function of P and T only. Thus the 
+solute is distributed between the solvents in such a way that the ratio of 
+concentrations is always the same (for given pressure and temperature), 
+independently of the total quantities of the solute and solvents (the distri­
+bution law). The same law obviously applies to a solution of one substance 
+in two adjacent phases of the same solvent. 
+Now let us consider the equilibrium between a gas (assumed ideal) and a 
+solution of it in a liquid or solid solvent. The equilibrium condition, Le. the 
+equality of the chemical potentials of the pure gas and the dissolved gas, can 
+be written (using (42.6) and (87.5)) in the form 
+T log c+y>(P, T) = T log P+χ(Γ), 
+whence 
+c = p^x-v)^. 
+(90.2) 
+The function ψ(Ρ, T) describes the properties of the liquid (or solid) solu­
+tion. At low pressures, the properties of a liquid depend only very slightly on 
+the pressure. Hence the dependence of ψ(Ρ, T) on the pressure is unimportant, 
+and we can suppose that the coefficient of P in (90.2) is a constant independ­
+ent of the pressure: 
+c = PX constant. 
+(90.3) 
+t It will be remembered that c denotes the molecular concentration (ratio of 
+numbers of molecules, n/N). 

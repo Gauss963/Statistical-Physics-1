@@ -1,0 +1,43 @@
+402 
+The Symmetry of Crystals 
+lattice points which can be made to coincide by any symmetry transformation 
+are said to be equivalent. 
+Proceeding to study the symmetry of a crystal lattice, we must first of all 
+ascertain which elements can contribute to this symmetry. 
+The symmetry of a crystal lattice is based on its spatial periodicity, the 
+property of being unchanged by a parallel displacement or translation through 
+certain distances in certain directions ;ftranslational symmetry will be further 
+discussed in§ 129. 
+As well as translational symmetry, the lattice may also be symmetrical 
+under certain rotations and reflections; the corresponding symmetry ele­
+ments {axes of symmetry, planes of symmetry, and rotary-reflection axes) 
+are the same as-those which can occur in symmetrical bodies of finite size (see 
+Quantum Mechanics,^ 91). 
+In addition, however, crystal lattices can also possess symmetry elements 
+consisting of combinations of parallel translations with rotations and reflec­
+tions. Let us first consider combinations of translations with the axes of sym­
+metry. The combination of an axis of symmetry with a translation in a direc­
+tion perpendicular to the axis does not give a new type of symmetry element. 
+It is easy to see that a rotation through a certain angle followed by a transla­
+tion perpendicular to the axis is equivalent to a rotation through the same 
+angle about an axis parallel to the first. The combination of a rotation about 
+an axis and a translation along that axis leads to a new type of symmetry ele­
+ment, a screw axis. The lattice has a screw axis of order n if it is unchanged by 
+rotation through an angle 2π/η about the axis, accompanied by translation 
+through a certain distance d along the axis. 
+After n rotations, with accompanying translations, about a screw axis of 
+order n, the lattice is simply shifted along the axis by a distance nd. Thus, 
+when there is a screw axis, the lattice must certainly also have a simple 
+periodicity along this axis with a period not exceeding nd. This means that 
+screw axes of order n can be correlated only with translations through 
+distances d = pa/n (p = 1,2, ...,«— 1), where a is the smallest period of the 
+lattice in the direction of the axis. For example, a screw axis of order 2 can 
+be of only one type, the translation being through half a period; screw axes 
+of order 3 can be correlated with translations by y or J- period, and so on. 
+Similarly, we can combine translations with planes of symmetry. Reflection 
+in a plane together with translation in a direction perpendicular to the plane 
+does not give a new type of symmetry element, since such a transformation 
+is easily seen to be equivalent to a reflection in a plane parallel to the first. 
+The combination of a reflection with a translation along a direction lying in 
+Here the crystal lattice must be regarded as infinite, ignoring the faces of 
+the crystal. 

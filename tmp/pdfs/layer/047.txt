@@ -1,0 +1,45 @@
+28 
+Fundamental Principles of Statistical Physics 
+to describe the statistical properties of a closed system: 
+dw = constantΧό(£—E0)- [~J άΓα. 
+a 
+Here άΓα may be taken as the differential of the function Γα (Ea\ which rep­
+resents the number of quantum states of a subsystem with energies less than 
+or equal to Ea. We can write dw as 
+d*> = constantX<5(£-£0)· Υ\(άΓα/άΕα) d£a. 
+(7.15) 
+a 
+The statistical weight ΔΓα, by definition, is a function of the mean energy 
+Ea of the subsystem; the same applies to Sa = Sa(Ea). Let us now formally re­
+gard ΔΓα and Sa as functions of the actual energy Ea (the same functions as 
+they really are of Ea). Then we can replace the derivatives άΓα (Ea)/dEa in 
+(7.15) by the ratios ΔΓα/ΔΕα, where ΔΓα is a function of Ea in this sense, and 
+ΔΕα the interval of energy corresponding to ΔΓα (also a function of Ea). Fi­
+nally, replacing ΔΓα by ^
+Ε · \ we obtain 
+dw = constantXO(£-£0>*n ΑΕ«ΙΔΕ** 
+(7·16) 
+a 
+where 
+a 
+is the entropy of the whole closed system, regarded as a function of the exact 
+values of the energies of its parts. The factor e5, whose exponent is an addi­
+tive quantity, is a very rapidly varying function of the energies £α. In compari­
+son with this function, the energy dependence of the quantity ΠΔΕα is quite 
+unimportant, and we can therefore replace (7.16) with very high accuracy by 
+dw = constant xi{E-E^\[aEa. 
+(7.17) 
+a 
+But aw expressed in a form proportional to the product of all the differen­
+tials άΕα is just the probability that all the subsystems have energies in given 
+intervals between Ea and Ea + άΕα. Thus we see that this probability is deter­
+mined by the entropy of the system as a function of the energies of the sub­
+systems; the factor δ(Ε—Ε0) ensures that the sum E = ΣΕα has the given 
+value Eo of the energy of the system. This property of the entropy, as we 
+shall see later, is the basis of its applications in statistical physics. 
+We know that the most probable values of the energies Ea are their mean 
+values Ea. This means that the function S(El9 E29 ...) must have its maxi­
+mum possible value (for a given value of the sum ΣΕα = E0) when Ea = Ea. 
+But the£a are just the values of the energies of the subsystems which corres­
+pond to complete statistical equilibrium of the system. Thus we reach the 
+important conclusion that the entropy of a closed system in a state of 

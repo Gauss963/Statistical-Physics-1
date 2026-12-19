@@ -1,0 +1,46 @@
+§ 134 
+Irreducible Representations of Space Groups 
+417 
+ments of symmetry are "interlinked" with translations and do not themselves 
+form a sub-group; for example, a repeated reflection in a glide plane is not an 
+identical transformation but a translation through one of the basic vectors 
+of the lattice. 
+In order to characterise explicitly the elements of the space group, it is 
+convenient to denote them by symbols (P|t), where P is any rotation or 
+reflection and t the vector of a simultaneous translation; the effect of this 
+element on the radius vector r of any point is shown by (P | t)r = Pr -ft. The 
+multiplication of elements follows the obvious rule 
+(P'|t')(P|t) = (P'PIP't + t). 
+(134.1) 
+The element inverse to (P \ t) is 
+(Pit)"1 = (P"11 -P-H); 
+(134.2) 
+on multiplication by (P11) it gives the unit element (E | 0) of the group, wher e 
+E denotes the identical rotation. 
+In particular, the pure translations are represented by the symbol (E\ a), 
+where a is any of the lattice vectors. The rotational elements in symmorphic 
+groups, chosen as described above, are of the form (P10). In non-symmorphic 
+groups, the rotational elements have the form (P | r), where τ is the fraction 
+of a lattice vector through which translation takes place along the screw 
+axis or glide plane. In the former case, the set of rotational transformations 
+(P10) is itself a sub-group of the space group. In the latter case, the elements 
+(P| x) themselves do not form a sub-group, since a repeated application of 
+them gives not the identical transformation but a translation through one of 
+the basic lattice vectors. The rotations and reflections P as such (i.e. if 
+the differences between simple and screw axes, and between simple and glide 
+planes, are ignored) always form a group, however, namely the point sym­
+metry group which defines the crystal class; this point group may conven­
+iently be called in this respect the direction group of the latticed 
+Let us now construct the irreducible representations of the space groups.* 
+Any such representation can be given by a set of functions of the form 
+4>k« = ukae*", 
+(134.3) 
+t In every case, the relation between the space group and the direction group may 
+be formulated in the following way, using the group-theory standpoint. Let all 
+the elements of the space group be distributed into n amne classes, each containing 
+an infinity of products of one rotational element with all possible translations, 
+i.e. all elements of the form (P | τ+a) with given P and T. If we now regard the whole 
+of each of these classes as an element in a new group, we get a factor group of the 
+original space group, which is isomorphous with the direction group. 
+* The arguments below are due to F. Seitz (1936). 
+28* 

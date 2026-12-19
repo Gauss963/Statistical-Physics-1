@@ -1,0 +1,52 @@
+500 
+Phase Transitions of the Second Kind and Critical Phenomena 
+Each line in the diagram is assigned a factor x and each end of each line a 
+factor akl. 
+The fact that a non-zero contribution to the partition function comes only 
+from terms in the polynomial which contain all the au in even powers signi­
+fies geometrically that either 2 or 4 bonds must end at each point in the dia­
+gram. Hence the summation is taken only over closed diagrams, which may be 
+self-intersecting (as at the point fc, /— 1 in Fig. 70b). 
+(a) 
+(b) 
+(c) 
+kl 
+k-H,i 
+k l 
+k + l,L 
+k l 
+k * l , l 
+k-1,1-1 k,l-l 
+k-2,H k-l.l-lj 
+] 
+k + Λ-Ι 
+k-l,l -2 k 
+k+l 
+Λ-2 
+> M 
+k-2,l-2 
+k,H 
+k+l,L-l 
+k-1,1-2 
+k-2,1-3 k-1,1-3 
+FIG. 70 
+Thus the sum S may be expressed in the form 
+(151.5) 
+where gr is the number of closed diagrams formed from an (even) number r 
+of bonds, each multiple diagram (e.g. Fig. 70c) being counted as one. 
+The subsequent calculation is in two stages: (1) the sum over diagrams of 
+this type is converted into one over all possible closed loops, (2) the resulting 
+sum is calculated by reducing it to the problem of the "random walk" of a 
+point in the lattice. 
+We shall regard each diagram as consisting of one or more closed loops. 
+For non-self-intersecting diagrams this is obvious; for example, the diagram 
+in Fig. 70c consists of two loops. For self-intersecting diagrams, however, the 
+resolution into loops is not unique: a given diagram may consist of different 
+numbers of loops for different ways of construction. This is illustrated by 
+Fig. 71, which shows three ways of representing the diagram in Fig. 70b as 
+one or two non-self-intersecting loops or as one self-intersecting loop. Any 
+intersection may similarly be traversed in three ways on more complicated 
+diagrams. 
+nPoaa 
++ 
+FIG. 71 

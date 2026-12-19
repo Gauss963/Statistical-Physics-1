@@ -1,0 +1,43 @@
+312 
+Chemical Reactions 
+Similarly, for solutions 
+6 log K(P, T) 
+dT 
+J f l , . - 7 » f a 0 , U 8 ; r J ' . 
+(103.5) 
+We may note that bQp is simply proportional to bn and does not depend on 
+the values of the concentrations at any instant. These formulae are therefore 
+valid for any bn, whether small or not. 
+If Qp > 0, i.e. the reaction is endothermic, 6 log K/dT < 0, and the equi­
+librium constant decreases with increasing temperature. On the other hand, 
+for an exothermic reaction {Qp < 0) the equilibrium constant increases with 
+temperature. An increase in the equilibrium constant signifies that the chem­
+ical equilibrium is shifted back towards the re-formation of the initial sub­
+stances—the reaction goes "from right to left", so as to increase the product 
+TTcJJ. Conversely, a decrease in the equilibrium constant signifies a shift 
+of the equilibrium towards formation of the reaction products. In other 
+words, we can formulate the following rule: heating shifts the equilibrium in 
+the direction of the endothermic process, and cooling in the direction of the 
+exothermic process. This rule is entirely in agreement with Le Chatelier's 
+principle. 
+For reactions between gases the heat of reaction at constant volume (and 
+temperature) is also of interest. This quantity bQv is related in a simple 
+manner to bQp. The quantity of heat absorbed in a process at constant vol­
+ume is equal to the change in the energy of the system, whereas bQp is equal 
+to the change in the heat function. Since E = W—PV, it is clear that bQv = 
+= bQp-b{PV\ or, substitutingPV = TXNt and 6Nt =-v, bn, 
+bQv^bQp + TbnZvi. 
+(103.6) 
+Finally, let us determine the change in volume of a mixture of reacting 
+substances as a result of a reaction occurring at constant pressure (and tem­
+perature). For gases, the problem is trivial: 
+bV = {TIP) bN = -{TjP) bn £ vs. 
+(103.7) 
+In particular, reactions in which the total number of particles is unchanged 
+{Σνι = 0) occur without change of volume. 
+For reactions in weak solutions we use the formula bV = 9 b0/dP and, 
+substituting (103.3), we obtain 
+6V=T6ndl°^T\ 
+(103.8) 
+Thus a change in volume in the reaction is due to a pressure dependence of 
+the equilibrium constant. In a similar way to the previous discussion of the 

@@ -1,0 +1,43 @@
+212 
+Solids 
+of the spectrum, but to simplify the notation we shall omit in this section the 
+appropriate suffix a to the functions a>(k) and g(oi). 
+The number #(ω) άω is the volume (divided by βπ3) in k-space that lies 
+between two infinitesimally close surfaces of constant frequency a>(k) = 
+constant. At each point in k-space, the gradient of the function co(k) is along 
+the normal to the constant-frequency surface through the point. It is there­
+fore clear from the expression dco = dk· vkco(k) that the distance between two 
+such infinitesimally close surfaces (measured along the segment of the nor­
+mal between them) is do>/| vko>|. Multiplying this by the area d/k of the 
+constant-frequency surface element and integrating over the whole surface 
+within one cell of the reciprocal lattice, we find the required part of the vol­
+ume of k-space, and division by (2π)3 gives the frequency distribution density: 
+«M-TSFJF&T-
+ 
+( 7 < U > 
+In each zone (range of values traversed by some branch o>(k) in one cell 
+of the reciprocal lattice of k) the function a>(k) must have at least one mini­
+mum and one maximum. Hence it follows that this function must also have 
+saddle-points.f The existence of these various stationary points leads to 
+certain properties of the frequency distribution function g(co) (L. Van Hove, 
+1953). 
+Near an extremum at some k = k0, the difference co(k)—ω0, where ω0 = 
+co(ko), has the form 
+Taking the axes in k-space along the principal axes of this quadratic form, 
+we can write it as 
+ω-ω0 = \fri(kx-kox)2 + Y2(ky-koy)2 + Ys(kI-k0z)% 
+(70.2) 
+where γΐ9 γ2, γζ are the principal values of the symmetrical tensor yik. 
+Let us first consider a minimum or maximum of a>(k). Then γι, y%> y3 have 
+the same sign. Using instead of kx, kyy k2 the new variables κχ, κ^ κ2 accord­
+ing to κχ = V\Yi\ (kx—kqx\ etc., we have 
+ω-ω0 = ±i(*2 + *5 + *f) = ±ί*2. 
+(70.3) 
+In this case the constant-frequency surfaces in x-space are spheres. Changing 
+to integration in x-space in (70.1), we have 
+^ ω ) = ( 2 ^ { ί ^ 0 Τ ' 
+y - l ) w ! · 
+(70-4) 
+t It can be shown (but we shall not pause to do so) that there must exist at 
+least six saddle-points, three of each of two types, corresponding to the two signs 
+in (70.8). 

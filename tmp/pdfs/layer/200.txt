@@ -1,0 +1,38 @@
+§62 
+A Degenerate Bose Gas 
+181 
+The integral in (62.1) can be expressed in terms of the zeta function; see the 
+second footnote to§ 58. Denoting the required temperature by To, we obtain 
+For T 
+To, equation (56.5) has no negative solutions, whereas in Bose sta­
+tistics the chemical potential must be negative at all temperatures. 
+This apparent contradiction arises because under the conditions in ques­
+tion it is not legitimate to go from the summation in formula (54.3) to the 
+integration in (56.5): in this process the first term in the sum (with ek = 0) is 
+multiplied by y/e == 0 and so disappears from the sum; but, as the tempera­
+ture decreases, more and more particles must occupy that state of lowest 
+energy, until at T = 0 they are all in it. The mathematical effect of this is 
+that, when the limit μ — 0 is taken in the sum (54.3), the sum of all the terms 
+in the series except the first tends to a finite limit given by the integral (56.5), 
+but the first term (with ek = 0) tends to infinity. Consequently, by letting μ 
+tend not to zero but to some small finite value, we can make this first term 
+in the sum take the desired finite value. 
+In reality, therefore, the situation for T < T0 is as follows. Particles with 
+energy ε > 0 are distributed according to formula (56.4) with μ = 0: 
+gnP*V 
+Vede 
+άΝ<=- W^¥~e^^T' 
+(62J) 
+The total number of particles with energies ε >· 0 will thus be 
+0 
+The remaining 
+iV._0 - N[l -(T/Tof12] 
+(62.4) 
+particles are in the lowest state, i.e. have energy ε = 0.f The energy of the gas 
+for T -c To is, of course, determined only by the particles with ε =- 0; putting 
+μ = 0 in (56.7), we have 
+gV{mTY*T 
+f z3'2 dz 
+t The steady increase of particles in the state with ε = 0 is called Bose-Einstein 
+condensation. It should be emphasised that this refers only to "condensation" in 
+momentum space; no condensation actually occurs in the gas, of course. 

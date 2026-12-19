@@ -1,0 +1,37 @@
+110 
+The Gibbs Distribution 
+We differentiate this equation, regarding the left-hand side as a function of T 
+and of various quantities λχ, λ^ ... which represent the external conditions 
+to which the body considered is subject; these quantities may, for example, 
+determine the shape and size of the volume occupied by the body. The energy 
+levels En depend on λΐ9 λ^ ... as parameters. 
+Differentiation gives 
+a*»dA-*Z^dT = 0, 
+where for simplicity only one external parameter is used. Hence 
+On the left-hand side Lwn = 1, and on the right-hand side 
+Σ
+= 
+^, 
+dE„ 
+dE„ 
+Using also the formulae F—E = — TS and1" 
+dEJdk = 8#/9λ, 
+(36.2) 
+we have finally 
+dF = 
+-SdT+dfi/dX-dk. 
+This is the general form for the differential of the free energy. 
+In the same way we can derive the Gibbs distribution for a variable number 
+of particles. If the number of particles is regarded as a dynamical variable, it 
+is clear that it will be an "integral of the motion", and additive, for a closed 
+system. We must therefore write 
+log wnN = *+βΕη + γΝ, 
+(36.3) 
+where λ, like /?, must be the same for all parts of a system in equilibrium. 
+Putting α = Ω/Γ, β = — 1/Γ, γ = μ/Τ9 we obtain a distribution of the form 
+(35.2), and then by the same method as above we can deduce an expression 
+for the differential of the potential Ω. 
+t If the Hamiltonian U (and therefore its eigenvalues En) depends on a parameter 
+λ9 then 
+dEnldX = (dti/M)nn; 
+see Quantum Mechanics, (11.16). On statistical averaging this gives (36.2). 

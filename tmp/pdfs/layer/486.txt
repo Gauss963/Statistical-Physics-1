@@ -1,0 +1,45 @@
+§145 
+Change in Symmetry 
+467 
+Let the vector k occupy the most general position and have no proper 
+symmetry. The star of k contains n vectors according to the number of rota­
+tional elements in the group (or 2n if the space group itself does not include 
+inversion), each k being accompanied by the different vector — k. The cor­
+responding irreducible representation is given by the same number of func­
+tions φν (one for each k, and so we omit the suffix a). The quantities 
+K -k = *k*'-k-*k*-k 
+(145.12) 
+are invariant under translations. Under the rotational elements, these n (or 
+2n) quantities are transformed into combinations of one another, giving a 
+representation of the corresponding point group (crystal class) with dimen­
+sion equal to the order of the group. But this representation (called a regular 
+representation) contains all the irreducible representations of the group, 
+including those by which the components of a vector are transformed. 
+Similar considerations show that it is possible to form a vector from the 
+quantities χ^ _k/5 in cases where the group of the vector k contains one axis 
+and planes of symmetry passing through that axis. 
+This discussion becomes inapplicable, however, if the group of the vector 
+k contains axes which intersect one another or intersect planes of symmetry, 
+or contains inversion; such groups will be said to have a central point. 
+Tn such cases the question of constructing a vector from the quantities 
+(145.11) requires separate treatment in each particular case. In particular, 
+such a vector certainly can not be constructed if the group of k contains 
+inversion, so that k and — k are equivalent, and only one function φ± 
+corresponds to each k in the star; in this case there are no χ ^ invariant 
+under translations (as the components of a vector must necessarily be). 
+Thus the requirement formulated above greatly restricts the possible chan­
+ges of symmetry in a phase transition of the second kind. Of the infinity of 
+different irreducible representations of the group G0, we need consider only a 
+comparatively small number for which the group of the vector k has a central 
+point. 
+A proper symmetry of this kind can, of course, occur only for vectors 
+k which occupy certain exceptional positions in the reciprocal lattice, their 
+components being equal to certain simple fractions (γ, -|-, -J-) of the basic 
+vectors of that lattice. This means that the change in the translational sym­
+metry of the crystal (i.e. in its Bravais lattice) in a phase transition of the 
+second kind must consist in an increase by a small factor in some of the 
+basic lattice vectors. Investigation shows that in the majority of cases the 
+only possible change in the Bravais lattice is a doubling of the lattice vectors. 
+In addition, in body-centred orthorhombic, tetragonal and cubic and face-
+centred cubic lattices some lattice vectors can be quadrupled, and in a hex­
+agonal lattice tripled. The volume of the unit cell can be increased by a factor 

@@ -1,0 +1,42 @@
+58 
+Thermodynamic Quantities 
+Accordingly, the total work which can be got from a non-equilibrium 
+system will depend on the manner in which equilibrium is established, and we 
+may ask how the equilibrium state must be reached in order that the system 
+should do the maximum possible amount of work. Here we are concerned 
+with the work done because the system is not in equilibrium; that is, we must 
+exclude any work done by a general expansion of the system, since this work 
+could also be done by a system in equilibrium. We shall therefore assume 
+that the total volume of the system is unchanged by the process (although 
+it may vary during the process). 
+Let the original energy of the system be E0, and the energy in the equi­
+librium state, as a function of the entropy of the system in that state, be 
+E(S). Since the system is thermally isolated, the work which it does is just 
+the change in energy: 
+\R\=E0-E(S); 
+we write \R\9 since R -< 0 in accordance with convention if work is done 
+by the system. 
+Differentiating | R | with respect to the entropy S of the final state, we have 
+8 | Λ|/8S = -(dE/dS)v = - Γ , 
+where T is the temperature of the final state; the derivative is taken with the 
+volume of the system in its final state constant (the same as in the initial 
+state). We see that this derivative is negative, i.e. | R | decreases with increas­
+ing S. The entropy of a thermally isolated system cannot decrease, and the 
+greatest possible value of | R | therefore occurs if S remains constant through­
+out the process. 
+Thus we conclude that the system does maximum work when its entropy 
+remains constant, i.e. when the process of reaching equilibrium is revers­
+ible. 
+Let us determine the maximum work which can be done when a small 
+quantity of energy is transferred between two bodies at different tempera­
+tures Τχ and Γ2, with T2 > 7V First of all, it must be emphasised that, if the 
+energy transfer occurred directly between the bodies on contact, no work 
+would be done. The process would be irreversible, the entropy of the two 
+bodies increasing by &Ε(1/7Ί— l/Ji), where &Eis the amount of energy trans­
+ferred. 
+Consequently, in order to achieve a reversible transfer of energy and so 
+maximise the work, some further body (the working medium) must be brought 
+into the system and caused to execute a reversible cyclic process. This pro­
+cess must be carried out in such a way that the bodies between which direct 
+transfer of energy occurs are at the same temperature. The working medium 
+at temperature T2 is brought into contact with the body at that temperature 

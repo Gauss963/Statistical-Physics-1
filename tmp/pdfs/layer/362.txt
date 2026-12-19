@@ -1,0 +1,43 @@
+§ 112 
+Fluctuations of the Fundamental Thermodynamic Quantities 
+343 
+A body is characterised not only by the thermodynamic quantities consid­
+ered above but also by the momentum P of its macroscopic motion relative 
+to the medium. In a state of equilibrium there is no macroscopic motion, i.e. 
+P = 0. Motion may, however, result from fluctuation; let us determine the 
+probability of such a fluctuation. The minimum work Λ ^ in this case is 
+simply equal to the kinetic energy of the body: / ^ = P2/2M = jMu2, 
+where M is its mass and v = F/M the velocity of the macroscopic motion. 
+Thus the required probability is 
+w o c r ^ r , 
+(112.15) 
+It may be noted that the fluctuations of velocity are statistically independ­
+ent of those of the other thermodynamic quantities. The mean square 
+fluctuation of each Cartesian component of the velocity is equal to 
+((Avxf) = T/M9 
+(112.16) 
+and is inversely proportional to the mass of the body. 
+The foregoing formulae show that the mean square fluctuations of such 
+quantities as energy, volume, pressure and velocity vanish at absolute zero 
+(as the first power of the temperature). This is a general property of all 
+thermodynamic quantities which also have a purely mechanical significance, 
+but is not in general true of such purely thermodynamic quantities as entropy 
+and temperature. 
+Formula (112.6) for the fluctuations of temperature can also be interpreted 
+from a different point of view. As we know, the concept of temperature 
+may be introduced through the Gibbs distribution; it is then regarded as a 
+parameter defining this distribution. As applied to an isolated body, the 
+Gibbs distribution gives a complete description of the statistical properties, 
+except for the inaccuracy that it leads to very small but non-zero fluctuations 
+of the total energy of the body; these cannot in fact exist (see the end of 
+§ 28). Conversely, if the energy is regarded as a given quantity, we cannot 
+assign a definite temperature to the body, and we must suppose that the 
+temperature undergoes fluctuations in accordance with (112.6), where Cv 
+denotes the specific heat of the body as a whole. This quantity (112.6) obvi­
+ously describes the accuracy with which the temperature of an isolated body 
+can be defined. 
+PROBLEMS 
+PROBLEM 1. Find the mean square fluctuation of the energy (using V and T as 
+independent variables). 
+SOLUTION. We have 
+*- (If )"-(£)*- H8H A y + C^ 

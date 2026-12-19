@@ -1,0 +1,42 @@
+§44 
+The Law of Equipartition 
+129 
+PROBLEM 13. The same as Problem 12, but for gases with the same pressure P0 
+and different temperatures 7\ and T2 before the connection of the vessels. 
+SOLUTION. We have similarly 
+{
+Γ TT 
+Ί (y—1V21 
+PROBLEM 14. Find the minimum work that must be done on an ideal gas in 
+order to compress it from pressure Ρλ to P2 at a constant temperature equal to 
+that of the surrounding medium (T = T0). 
+SOLUTION. According to (20.2) the minimum work is Rmin = (E2—E{)— 
+— T0(S2—S1)+P0(V2— Ki), where the suffixes 1 and 2 refer to the gas before and 
+after compression. In the present case the energy E is unchanged (since the temper­
+ature is constant), i.e. E2—Ex = 0. Using (43.6), we find the change of entropy 
+corresponding to the change of pressure from Px to P2: S2—S1 = Nlog (P1/P2), 
+and the change of volume is V2— Vx = NTQ{\IP2—\IPl). Hence 
+^n=^0[log^0(-i-±)]. 
+PROBLEM 15. Determine the maximum work which can be obtained from an 
+ideal gas cooled from temperature T to the temperature of the medium ΤΌ at 
+constant volume. 
+SOLUTION. From the general formula (20.3), 
+*max = Ncv(T-T0)+NcvT0 
+log (Γο/Γ). 
+PROBLEM 16. The same as Problem 15, but for a gas cooled from temperature 
+T to the temperature of the medium T0 and at the same time expanding from pres­
+sure P to the pressure of the medium P0. 
+SOLUTION. 
+RmMx = Ncjr-Td+NT0 
+log {PIPQ)+NcpT0 log {TQIT)+N<TPQIP-T0). 
+PROBLEM 17. Gas at temperature T0 flows from a large thermally isolated reser­
+voir into an empty thermally isolated vessel, the gas pressure in the reservoir 
+remaining constant. Find the change in the gas temperature. 
+SOLUTION. The energy E of the gas in the vessel consists of the energy E0 which 
+it had in the reservoir and the work done on it to "expel" it from the reservoir. 
+Since the state of the gas in the reservoir may be regarded as steady, we have the 
+condition W0 = i? (cf.§ 18). The gas temperature in the vessel is therefore T = γΤ0. 
+§ 44. The law of equipartition 
+Before going on to calculate in detail the thermodynamic quantities for 
+gases, making allowance for the various quantum effects, it is useful to con­
+sider the same problem from the point of view of purely classical statistics. 

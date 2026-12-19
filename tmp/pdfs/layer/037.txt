@@ -1,0 +1,41 @@
+18 
+Fundamental Principles of Statistical Physics 
+The other expressions of quantum mechanics which involve the quantities 
+cn are similarly modified, the products encm being everywhere replaced by 
+the "averaged values" wmn: 
+For example, the probability that the subsystem is in the nth state is equal 
+to the corresponding diagonal element wm of the density matrix (instead of 
+the squared modulus c*cj. It is evident that these elements, which we shall 
+denote by wn, are always positive: 
+H>„ = wnn > 0, 
+(5.6) 
+and satisfy the normalisation condition 
+trvv = ] > > „ = 1 
+(5.7) 
+n 
+/corresponding to the condition £ kn|2 = 1). 
+It must be emphasised that the averaging over various ψ states, which we 
+have used in order to illustrate the transition from a complete to an incom­
+plete quantum-mechanical description, has only a very formal significance. 
+In particular, it would be quite incorrect to suppose that the description by 
+means of the density matrix signifies that the subsystem can be in various ψ 
+states with various probabilities and that the averaging is over these proba­
+bilities. Such a treatment would be in conflict with the basic principles of 
+quantum mechanics. 
+The states of a quantum-mechanical system that are described by wave 
+functions are sometimes called pure states, as distrinct from mixed states, 
+which are described by a density matrix. Care should, however, be taken not 
+to misunderstand the latter term in the way indicated above. 
+The averaging by means of the statistical matrix according to (5.4) has a 
+twofold nature. It comprises both the averaging due to the probabilistic 
+nature of the quantum description (even when as complete as possible) and 
+the statistical averaging necessitated by the incompleteness of our informa­
+tion concerning the object considered. For a pure state only the first averag­
+ing remains, but in statistical cases both types of averaging are always pres­
+ent. It must be borne in mind, however, that these constituents cannot be 
+separated; the whole averaging procedure is carried out as a single operation, 
+and cannot be represented as the result of successive averagings, one purely 
+quantum-mechanical and the other purely statistical. 
+The statistical matrix in quantum statistics takes the place of the distribu­
+tion function in classical statistics. The whole of the discussion in the previ­
+ous sections concerning classical statistics and the, in practice, deterministic 

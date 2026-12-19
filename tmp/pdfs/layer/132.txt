@@ -1,0 +1,42 @@
+§ 38 
+The Boltzmann Distribution in Classical Statistics 
+113 
+In particular, w0 = e°k,T is the probability that there are no particles in 
+the state concerned. In the case of interest here, for which ~nk <c 1, the 
+probability w0 is almost unity, and so in the expression W\ = eiQk+fi~ek),T for 
+the probability of finding one particle in the fcth state we can put e°k/T = ] 
+to within terms of a higher order of smallness. Then H>I = e^~*k),T. The 
+probabilities of values nk > 1 must be taken as zero in the same approxima­
+tion. Hence 
+and we have the Boltzmann distribution in the form 
+Wk = &-&T. 
+(37.5) 
+Thus the coefficient in (37.2) is expressed in terms of the chemical potential 
+of the gas. 
+§ 38. The Boltzmann distribution in classical statistics 
+If the motion of gas molecules (and of the atoms in them) were subject to 
+classical mechanics, we could use, instead of the distribution over quantum 
+states, the distribution of molecules in phase space, i.e. over momenta and 
+coordinates. Let dNbt the mean number of molecules "contained" in a vol­
+ume element of phase space of the molecule, dp dq = dpx... dpr dqx... dqr 
+(r being the number of degrees of freedom of the molecule). We may write 
+this as 
+dN = n(p, q) dr, 
+dx = dp dq/(2jih)r 
+(38.1) 
+and call n(p, q) the density in phase space (although dx differs by a factor 
+(2nK)~r from the volume element in phase space). We then have, instead of 
+(37.5), 
+n(p,q) = &-<P'MT9 
+(38.2) 
+where ε(ρ9 q) is the energy of the molecule as a function of the coordinates 
+and momenta of its atoms. 
+Usually, however, it is not the entire motion of the molecule which is 
+quasi-classical, but only the motion corresponding to some of its degrees of 
+freedom. In particular, in a gas which is not in an external field, the transla-
+tional motion of molecules is always quasi-classical. The kinetic energy of the 
+translational motion then appears in the energy ek of the molecule as an inde­
+pendent term, while the remaining part of the energy does not involve the 
+coordinates x, )>, z and momenta px, p^ pz of the centre of mass of the mole­
+cule. This enables us to separate from the general formula for the Boltzmann 
+distribution a factor which gives the distribution of the gas molecules with 

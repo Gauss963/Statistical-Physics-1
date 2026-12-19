@@ -1,0 +1,38 @@
+§103 
+Heat of Reaction 
+311 
+Formula (103.1) is the general expression for the minimum work which 
+must be done in order to bring about bn elementary reactions. It is also the 
+maximum work which can be obtained from that number of reactions occur­
+ring in the reverse direction. 
+Let us first suppose that the reaction is between gases. Using the expression 
+(102.1) for /xf, we find 
+b0 = -bniT^v, 
+log ^+ 
+%viX\, 
+or, in terms of the equilibrium constant, 
+δφ = ΓΛΛΓ-Jy/logPi + logA^T)] 
+= T bn \ - ]>> log c, + log #C(P, Γ)1. 
+(103.2) 
+For reactions in solution we similarly find, using the expressions (102.7) 
+and (102.9), 
+δΦ = T bn Γ - £ Vi log d + log K{P, Γ)1. 
+(103.3) 
+The sign of ΟΦ determines the direction in which the reaction takes place : 
+since Φ tends to a minimum, for <5Φ < 0 the reaction occurs in the forward 
+direction (i.e. "from left to right" in the equation of the chemical reaction), 
+while if <5Φ > 0 the reaction will actually go in the opposite direction in the 
+mixture concerned. It may be noted, however, that the direction of the 
+reaction is also evident directly from the law of mass action: we form the 
+product IJPf* for the mixture in question and compare it with the value of 
+the equilibrium constant for the reaction. If, for instance, we find that ΠΡ^ > 
+Kpy this means that the reaction will occur in the forward direction, so as 
+to reduce the partial pressures of the original substances (which have positive 
+Vf in the reaction equation), and increase those of the reaction products 
+(for which vt < 0). 
+We can now determine also the heat absorbed (or evolved, according to 
+sign), again for bn elementary reactions. Formula (91.4) shows that this heat 
+bQp is, for a reaction at constant temperature and pressure, 
+For reactions between gases we have, substituting (103.2), 
+4 a , = _ ™„ £ j 2 | s n . 
+(103.4, 

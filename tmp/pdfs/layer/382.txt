@@ -1,0 +1,39 @@
+§ Π9 
+Fluctuations of More than One Variable 
+363 
+This is easily seen by writing the solution of equation (118.9): 
+x(t) = e~*< J y(x)e>« dr, 
+and averaging the product x(0) x(t) after expressing it as a double integral. 
+The vanishing of the expression (118.10) when / ^ 0 signifies that the 
+values of y(t) at different instants are uncorrelated. In reality, of course, 
+this statement is an approximation and signifies only that the values of y(t) 
+are correlated over time intervals of the order of the time for partial equi­
+librium to be established (equilibrium with a given value of x), which, as 
+already mentioned, is regarded as negligibly small in the theory given here. 
+§ 119. Time correlations of the fluctuations of more than one variable 
+The results obtained in § 118 can be generalised to fluctuations in which 
+several quantities xv x2, ..., xn simultaneously deviate from their equilib­
+rium values. We shall again suppose that the latter have been subtracted, 
+so that each mean value 3cj = 0. 
+The correlation functions for the fluctuations of these quantities are de­
+fined (in the classical theory) as 
+Φ*('-0 = <*,(Ο**(0>. 
+(H9.1) 
+By virtue of this definition, they have the obvious symmetry property 
+<M0 = <M-0- 
+(H9.2) 
+There is, however, another symmetry property of the correlation func­
+tions, which has a profound physical significance. It arises from the sym­
+metry under time reversal of the equations of mechanics which describe the 
+motion of the particles in the body.f Because of this symmetry, it does not 
+matter which of the quantities xt and xk is taken at the earlier or later in­
+stant in the averaging. Hence {xt{t') xk{t)) = (*,(/) **(0)> i-e-
+<£/*(') =<£/*(-'). 
+(H9.3) 
+From (119.2) and (119.3) it also follows that φ^ί) = φΜ(ή. 
+In this derivation we have tacitly assumed that the quantities xi themselves 
+are unaffected by time reversal. There are, however, quantities which change 
+sign under time reversal, for instance quantities proportional to the velocities 
+of some macroscopic motions. If both quantities xt and xk have this property, 
+tThe system is assumed to be not in a magnetic field and not rotating as a whlole 
+(see § 120). 

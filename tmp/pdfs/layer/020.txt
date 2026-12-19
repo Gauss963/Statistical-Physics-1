@@ -1,0 +1,35 @@
+CHAPTER I 
+THE FUNDAMENTAL PRINCIPLES 
+OF STATISTICAL PHYSICS 
+§ 1. Statistical distributions 
+Statistical physics, often called for brevity simply statistics, consists in the 
+study of the special laws which govern the behaviour and properties of mac­
+roscopic bodies (that is, bodies formed of a very large number of individual 
+particles, such as atoms and molecules). To a considerable extent the general 
+character of these laws does not depend on the mechanics (classical or quan­
+tum) which describes the motion of the individual particles in a body, but 
+their substantiation demands a different argument in the two cases. For con­
+venience of exposition we shall begin by assuming that classical mechanics is 
+everywhere valid. 
+In principle, we can obtain complete information concerning the motion of 
+a mechanical system by constructing and integrating the equations of motion 
+of the system, which are equal in number to its degrees of freedom. But if we 
+are concerned with a system which, though it obeys the laws of classical me­
+chanics, has a very large number of degrees of freedom, the actual application 
+of the methods of mechanics involves the necessity of setting up and solving 
+the same number of differential equations, which in general is impracticable. 
+It should be emphasised that, even if we could integrate these equations in a 
+general form, it would be completely impossible to substitute in the general 
+solution the initial conditions for the velocities and coordinates of all the par­
+ticles. 
+At first sight we might conclude from this that, as the number of particles 
+increases, so also must the complexity and intricacy of the properties of the 
+mechanical system, and that no trace of regularity can be found in the behav­
+iour of a macroscopic body. This is not so, however, and we shall see below 
+that, when the number of particles is very large, new types of regularity ap­
+pear. 
+These statistical laws resulting from the very presence of a large number of 
+particles forming the body cannot in any way be reduced to purely mechani­
+cal laws. One of their distinctive features is that they cease to have meaning 
+when applied to mechanical systems with a small number of degrees of 
+1 

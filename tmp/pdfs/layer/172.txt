@@ -1,0 +1,35 @@
+§52 
+Magnetism of Gases 
+153 
+where 
+Ak = (mz)**, 
+(52.4) 
+and the z-axis is along H; the first term in (52.5) results in the second order 
+of perturbation theory from the term linear in H in (52.2), and the second 
+term in the first order, from the quadratic term in the Hamiltonian. 
+In calculating the free energy, we shall assume that the gas temperature 
+is not too low, so thatzJe^ <$c T. Then the partition function can be expanded 
+in powers of //, and as far as the quadratic terms we have 
+The summation over k includes in particular an averaging over directions of 
+the intrinsic magnetic moment m of the atom (on which the unperturbed 
+levels do not depend); from symmetry it is evident that the mean value Ά is 
+zero, leaving 
+where the bar denotes averaging over the Boltzmann distribution unper­
+turbed by the field. Substituting this expression in (41.4) and then differen­
+tiating the free energy with respect to H, we obtain the magnetic moment in 
+the form 3R = ΝχΗ, where 
+X = jA* + B 
+(52.6) 
+is the molecular magnetic susceptibility of the gas (J. H. Van Vleck, 1927). 
+Let us consider some particular cases. 
+We shall suppose that the temperature T is small in comparison with the 
+interval between the ground state and even the nearest excited level (including 
+the fine-structure components of the ground state). Then we can say that 
+only the ground state of the atom {k == 0) contributes to the mean values A2 
+andJ5. 
+In the simplest case, where the atom (in the ground state) has neither spin 
+nor orbital angular momentum (for example, the atoms of the inert gases), 
+all matrix elements of the intrinsic magnetic moment of the atom are also 
+zero. Then A0 = 0, and only the second term in B0 is non-zero. Because the 
+wave function of a state with L = S — 0 is spherically symmetrical, the 
+diagonal matrix elements (i.e. the mean values with respect to the state of 

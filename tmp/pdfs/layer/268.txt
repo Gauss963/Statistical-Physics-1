@@ -1,0 +1,48 @@
+§ 80 
+Thermodynamic Quantities for a Degenerate Plasma 
+249 
+immediately the required correction to the thermodynamic potential of 
+the plasma: 
+(E. Wigner and F. Seitz, 1934). 
+In the limit of a highly degenerate electron gas (T «: hV^/m), the distri­
+bution Λρ becomes a step function (n^ = 1 for p ^ pF, = 0 for p » pF). 
+The calculation of the integral then gives* 
+^cxch = -Ve*piF\Wffi 
+= -Ve>mWl7i?¥. 
+(80.11) 
+This quantity, if the chemical potential in it is expressed in terms of the 
+number density of electrons ne = NJV according to (57.3), gives the cor­
+rection to the free energy: 
+F^--K^n^. 
+(80.12) 
+In the opposite limiting case of a Boltzmann gas (μβ < 0, \μ€\ » Γ), a 
+calculation from formula (80.10) givest 
+oeMh = -ve-£LL^T 
+(80.13) 
+or, expressing μ€ in terms of ne according to (46.1a), 
+F~*=-V^r- 
+(8014) 
+t The integral 
+rr dVid3P2 
+o 
+B 
+- B 
+is converted by the substitutions Pj—p2 = q, \(p1 +P2) = s into / = j j q~2 d3q d3s, 
+taken over the range | s±-|-q| < pF. The integral f d3j (for a given q) is the volume 
+between two spheres of radius pF whose centres are at a distance q apart: 
+ί 
+Ajr 
+1 
+&s = T h\3pF-h\ 
+h = pF~- 
+q. 
+Integrating over q from 0 to 2pFt we get / = 4n2pF. 
+* In this case 
+- - _
+e
+x
+n | 2 ^ 
+ΡΪ+ΡΪ\ 
+F | Γ 
+4mr j 
+and the integration over d3j d3# extends to the whole of q-space and s-space. 

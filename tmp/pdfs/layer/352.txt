@@ -1,0 +1,34 @@
+CHAPTER XII 
+FLUCTUATIONS 
+§ 110. The Gaussian distribution 
+IT HAS already been stressed several times that the physical quantities which 
+describe a macroscopic body in equilibrium are, almost always, very nearly 
+equal to their mean values. Nevertheless, deviations from the mean values, 
+though small, do occur (quantities are said to fluctuate), and the problem 
+arises of finding the probability distribution of these deviations. 
+Let us consider some closed system, and let x be some physical quantity 
+describing the system as a whole or some part of it (in the former case x must 
+not, of course, be a quantity which is strictly constant for a closed system, 
+such as its energy). In what follows it will be convenient to suppose that the 
+mean value x has already been subtracted from x, and so we shall everywhere 
+assume that x = 0. 
+The discussion in§ 7 has shown that, if the entropy of a system is formally 
+regarded as a function of the exact values of the energies of the subsystems, 
+the function e? will give the probability distribution for these energies (for­
+mula (7.17)). It is easy to see, however, that the discussion made no use of any 
+specific properties of the energy. Similar arguments will therefore show that 
+the probability for a quantity x to have a value in the interval from x to 
+x+djc is proportional to e^(x\ where S(x) is the entropy formally regarded 
+as a function of the exact value of x. Denoting this probability by w(x) dx, 
+we have* 
+w(x) = constantX e*<*>. 
+(110.1) 
+Before proceeding to examine the consequences of this formula, let us con­
+sider its range of applicability. All the arguments leading to formula (110.1) 
+tacitly assume that the quantity x behaves classically.! We must therefore 
+find a condition which ensures that quantum effects are negligible. 
+t This formula was first applied to the study of fluctuations by A. Einstein 
+(1907). 
+i This does not mean, of course, that the whole system must be a classical one. 
+Variables other than x pertaining to the system may have quantum behaviour. 
+333 

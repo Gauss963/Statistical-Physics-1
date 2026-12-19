@@ -1,0 +1,47 @@
+§ 116 
+Spatial Correlation of Density Fluctuations 
+351 
+a given instant. To represent the correlation between the positions of par­
+ticles at two points in space, we use the spatial correlation function of the 
+density fluctuations: 
+(ΔηχΔη2) = ηχη2—τΡ9 
+(116.1) 
+where An— n—h and the suffixes 1 and 2 denote the values of n(r) at two 
+points ri and r2. In a homogeneous isotropic medium, the correlation 
+function depends only on the magnitude r = |Γ2—ΓΙ| of the distance be­
+tween these points. When r — » , the fluctuations at the points ri and r* 
+become statistically independent and the correlation function therefore 
+tends to zero. 
+It is useful to clarify the significance of this correlation function in the 
+following way. Since the volume dV is infinitesimal, it cannot contain more 
+than one particle at a time; the probability of finding two particles in it at 
+once is an infinitesimal quantity of a higher order. The mean number of 
+particles n dV is therefore also the probability that a particle is present in dV. 
+Let nwi2(r) dV2 denote the probability that there is a particle in the volume 
+element dK2 when there is one in dV± (w±2 — 1 as r -* «>). It is evident from 
+the foregoing that the mean value 
+(HI dKi«/i2 dV2) = n dVi*fiw12 dV2. 
+Hence (η\η2) = Wi2fl2. In this equation, valid when Γι T* r2, we cannot* 
+however, go to the limit r2 — ri, since the derivation ignores the fact that* 
+if the points 1 and 2 coincide, a particle in dKi is also in dV2. A relation 
+which takes account of this is clearly 
+</ii«2) = uVia+udCra-ri). 
+(116.2) 
+For let us take a small volume AV9 multiply (116.2) by dVx dV2, and integrate 
+over AV. The term n2w\2 then gives a second-order small quantity (propor­
+tional to (AV)2); the term containing the delta function gives a first-order 
+quantity, nAV> as it should, since (to the first order) the small volume can 
+only contain either no particle or one particle. 
+The delta-function term is conveniently separated also from the correla­
+tion function (116.1), by writing the latter as 
+(Am An2) = «<5(r2-ri)+«K'·), 
+(116.3) 
+where 
+KO = «[wi2to-l]. 
+(H6.4) 
+The term "correlation function" will be applied to both the original quantity 
+(An\An2) and the function v(r)J 
+t The function v(r) differs from ω12{τ) in § 79 as regards the normalisation: 
+ηω12 = v. 
+(116.3) 
+(116.4) 

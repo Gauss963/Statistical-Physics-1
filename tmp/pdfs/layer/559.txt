@@ -1,0 +1,99 @@
+540 
+Index 
+length 241 
+temperature 199 
+Degeneracy temperature 168 
+Degenerate 
+frequency 150,210 
+gas 165-71, 180-3, 245-50,354-9 
+Degrees 
+of freedom, thermodynamic 265 
+of temperature 35 
+De Haas-van Alphen effect 
+177 n. 
+Density 
+function 401-3 
+matrix 16 
+matter at high 317 if. 
+Diatomic gases 137-48 
+Dilution, heat of 285 
+Direction group 417 
+Director vector 440 
+Disordered crystal 447 
+Dispersion 
+equation 208 
+relation 208, 382 
+Displacement law 186 
+Dissipation 368-71 
+Dissociation of diatomic gas 308-10 
+Distribution function 4, 79 fT. 
+Boltzmann* 111-5 
+canonical 80 
+Gaussian 335 
+Gibbs 80; see Gibbs distribution 
+Maxwellian 83 
+microcanonical 12, 22, 79 
+Planck's 184 
+statistical 3 
+Distribution law 271 
+Dulong and Petit's law 271 
+Effective Hamiltonian 480 
+Efficiency of Carnot cycle 59 
+Electrolytes, strong 277 
+Electron- positron pair production 
+315-6 
+Endothermic reaction 310 
+Energy 11-14 
+band 427 
+free 48; see Free energy 
+gravitational 327-9 
+Ensemble 
+grand canonical 108 n. 
+statistical 9 n. 
+Enthalpy 47 n. 
+Entropy 25-33 
+law of increase of 29 
+of mixing 281 
+Equation of state 51 
+at high density 317-20 
+of ideal gas 122 
+Equilibrium 
+curves 289-94 
+incomplete 13 
+of bodies of large mass 320-6 
+of neutron sphere 329-32 
+partial 13 
+statistical 6 
+surface 290 
+thermal 6 
+thermodynamic 6 
+Equipartition, law of 131 
+Equivalent lattice points 402 
+Equivalent vectors 418 
+Ergodic hypothesis 12 n. 
+Eutectic point 298 
+Exchange effect 111 
+Excitations, elementary 216 
+Exothermic reaction 310 
+Expansion, thermal 201-3 
+Extended group 420 
+Factor group 417 n. 
+FDT 
+386 
+Fermi 
+gas 159 
+sphere 166 
+statistics 158 
+Fluctuation- dissipation theorem 386 -
+93 
+Fluctuation range 477 
+Fluctuations 333 ff. 
+in curvature x>f molecules 396-400 
+in liquid crystals 442-5 
+of order parameter 471-8 
+relative 8 
+root-mean-square (r.m.s.) 8 
+Fluorescence 188 
+Free energy 48, 49 n. 
+in Gibbs distribution 91-4 
+of ideal Boltzmann gas 120-1 

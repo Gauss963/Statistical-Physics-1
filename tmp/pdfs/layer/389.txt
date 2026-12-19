@@ -1,0 +1,46 @@
+370 
+Fluctuations 
+therefore be the derivatives (see the previous footnote) 
+XQi = (l/^dRmin/dQi 
+= 
+(l/T)dU/dQ^ 
+xPi = (ΐ/Γ) dRnjdPi 
+= (ΐ/Γ) dK/dP> 
+and equations (121.2), (121.3) will correspond to the relations (120.5) with 
+yQP z=—T = —yP{Q{, in accordance with the rule (120.12); this is a case 
+where one quantity ((?,) remains invariant under time reversal but the other 
+(Pt) changes sign. 
+In accordance with the general relations (120.5), we can now write the 
+equations of motion allowing for dissipative processes, by adding to the 
+right-hand sides of equations (121.2), (121.3) certain linear combinations of 
+the quantities XQ{, XPi> such that the required symmetry of the kinetic 
+coefficients is maintained. It is easy to see, however, that equations (121.2) 
+must be left unchanged, since they are simply a consequence of the definition 
+(121.1) of the momenta and do not depend on the presence or absence of 
+dissipative processes. This shows that the terms added to equations (121.3) 
+can only be linear combinations of the quantities XPf (i.e. of the derivatives 
+dK/dPt), since otherwise the symmetry of the kinetic coefficients would be 
+violated. 
+Thus we have a set of equations of the form 
+' " 
+dQi~£iYikdPk
+9 
+where the constant coefficients yik are related by 
+yik = yki. 
+(121.4) 
+Putting dK/dPk = £Λ, we have finally 
+Α = - ~ - Σ 
+y*&· 
+(121.5) 
+These are the required equations of motion. We see that the presence of 
+dissipative processes leads, in this approximation, to the appearance of 
+frictional forces which are linear functions of the velocities. Owing to the 
+relation (121.4) these forces can be written as the derivatives, with respect 
+to the corresponding velocities, of the quadratic function 
+/«τ^ΓΛΟιβ*. 
+(121.6) 
+which is called the dissipative function. Then 
+A—sar-ar-
+ 
+(12,·
+7) 

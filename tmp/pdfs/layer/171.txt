@@ -1,0 +1,43 @@
+152 
+Ideal Gases 
+§ 52. Magnetism of gases 
+A body in an external magnetic field H is characterised by a further macro­
+scopic quantity, the magnetic moment 3R which it acquires in the field. 
+For an ideal gas, this is 3R = Nm (where δϊ is the mean magnetic moment 
+of an individual atom or molecule), and so its calculation calls for a consid­
+eration only of the behaviour of these individual particles of the gas in the 
+magnetic field. Note also that, since the magnetisation of a rarefied medium 
+such as a gas is small in proportion to its density, we can neglect the influence 
+of the medium on the field, i.e. assume that the field acting on each particle 
+is just the external field H. 
+The change in the Hamiltonian of the gas corresponding to a small change 
+OH in the external field is δβ = -5Β·δΗ, where SR is the operator of the 
+magnetic moment of the gas.f According to (15.11) (cf. also (11.4)), in which 
+the external parameter λ is now to be taken as the field H, we therefore have 
+<9i = _(9F/9H)r,K,*. 
+(52.1) 
+In calculating the free energy of the gas in the magnetic field, we must 
+first determine the corrections, due to the field, to the energy levels of the gas 
+particles. Let us first assume that the gas is monatomic. The Hamiltonian of 
+an atom in a magnetic field is 
+Ά= # e - f t . H + ^ £ ( H X r . ) » , 
+(52.2) 
+where /3o is the Hamiltonian of the atom in the absence of the field, e and m 
+the electron charge and mass, ra the electron coordinates (the summation 
+being over all the electrons), m = -/S(2S + L) is the operator of the "in­
+trinsic" magnetic moment of the atom (S and t being its spin and orbital 
+angular momentum operators), and β = \e\hj2mc is the Bohr magneton 
+(see Quantum Mechanics, § 113). Regarding the second and third terms in 
+(52.2) as a small perturbation relative to Do9 we can determine the correction 
+to the energy levels as far as the terms quadratic in the field. Tt is 
+Aek = ε*-ef = -AkH- 
+\BklP, 
+(52.3) 
+t In classical mechanics, the small change in the Lagrangian of a system of parti­
+cles due to a change <5H in the field is bL = 2W(tf, q)*bH, where %R(q9 q) is the mag­
+netic moment of the system as a function of its dynamical variables, the coordinates 
+and velocities: see Fields, (45.3). The change in the Hamiltonian for given coordi­
+nates q and momenta/? differs from bL only in sign (see Mechanics, (40.7)): bH — 
+—*0l(qtp)»dH. In quantum mechanics there is a corresponding expression for 
+the change in the Hamiltonian, SB being the magnetic moment operator expressed 
+in terms of the coordinates and momentum operators (and spins) of the particles. 

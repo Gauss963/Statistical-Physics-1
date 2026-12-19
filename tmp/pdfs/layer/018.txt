@@ -1,0 +1,48 @@
+NOTATION 
+OPERATORS are denoted by a circumflex. 
+Mean values of quantities are denoted by a bar over the symbol or by angle 
+brackets (see the footnote after (1.5)). 
+Phase space 
+p, q generalised momenta and coordinates 
+dp dq = dpx dp2 ... dp, d^ dq2 ... dqs volume element in phase space (with s 
+degrees of freedom) 
+ÜÃ = dp dq/(2nhy 
+J ... cLT integral over all physically different states 
+Thermodynamic quantities 
+T 
+temperature 
+V 
+volume 
+P 
+pressure 
+E 
+energy 
+5 
+entropy 
+W= E+PV heat function 
+F = E-TS free energy 
+Ö = E-TS+PV 
+thermodynamic potential 
+Ù = —PV thermodynamic potential 
+Cp, C„ specific heats 
+cpt cv molecular specific heats 
+N 
+number of particles 
+ì  
+chemical potential 
+a 
+surface-tension coefficient 
+6 
+area of interface 
+In all formulae the temperature is expressed in energy units; the method of con­
+verting to degrees is described in footnotes to §§ 9 and 42. 
+References to other volumes in the Course of Theoretical Physics: 
+Mechanics = Vol. 1 (Mechanics, third English edition, 1976). 
+Fields = Vol. 2 (The Classical Theory of Fields, fourth English edition, 1975) 
+Quantum Mechanics = Vol. 3 (Quantum Mechanics, third English edition, 1977). 
+QE = Vol. 4 (Quantum Electrodynamics, second English edition, 1982). 
+Elasticity = Vol. 7 (Theory of Elasticity, second English edition, 1970). 
+Electrodynamics = Vol. 8 (Electrodynamics of Continuous Media, second 
+English edition, 1984). 
+All are published by Pergamon Press. 
+xvii 

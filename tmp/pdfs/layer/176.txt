@@ -1,0 +1,31 @@
+§ 52 
+Magnetism of Gases 
+157 
+the double! components is comparablet to the temperature T (J. H. Van Vleck, 
+1928). 
+SOLUTION. Here, in the averaging in (52.6), we have to take account of both 
+components of the doublet level with different Boltzmann factors. The diagonal 
+matrix elements of the magnetic moment for the two states \ΛΣ) are 
+<1, - | | L + 2 S | 1. - i ) = l n - 2 . | n = 0, 
+<1.1|L+2S|1. i->=2n. 
+Hence 
+3 
+i+e-W' 
+The operator L has non-zero matrix elements for transitions between these two 
+states, since Σ changes in the transition but not A, The non-diagonal matrix ele­
+ments of the operator 2SX are 
+<1.1125,11. —J->=<1, - l l 2 5 z | l , i> = -l.sin6, 
+where Θ is the angle between n and the z-axis.* According to (52.5) (where we 
+again neglect the second term), 
+B=2? 
+A 
+3 
+\+β-Δ'τ' 
+the factor -§- coming from the averaging of sin2 Θ. The complete expression for the 
+susceptibility becomes 
+f It is 180°. The lower and upper doublet components correspond to axial 
+spin components Σ = —y and -f-j- respectively. The term is case a. 
+* The operator S = \ot where σ represents the Pauli matrices with quantisation 
+along the axis of the molecule, i.e. 
+-U 
+if the coordinates are £, η, ζ with the C-axis along n. 

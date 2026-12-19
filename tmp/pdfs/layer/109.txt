@@ -1,0 +1,39 @@
+90 
+The Gibbs Distribution 
+i.e. the purely quantum probability distribution for the coordinate in the 
+ground state of the oscillator.1 This corresponds to the fact that when 
+T «: Λω the oscillations are hardly excited at all. 
+The probability distribution for the momentum of the oscillator can be 
+written by analogy with (30.3) without repeating the calculation. The reason 
+is that the problem of quantisation of the oscillator is completely symmetrical 
+as regards the coordinate and the momentum, and the oscillator wave func­
+tions in the p representation are the same as its ordinary coordinate wave 
+functions (q being replaced byp/ω; see Quantum Mechanics, § 23, Problem 1. 
+The required distribution is therefore 
+**-(i<-h£)"«p{-£-.5}*· caw» 
+In the limit of classical mechanics (Λω <sc T) this becomes the usual Maxwel-
+lian distribution: 
+dwp = {2nT)-we-p%i2T dp. 
+(30.5) 
+PROBLEM 
+Determine the coordinate density matrix for a harmonic oscillator. 
+SOLUTION. The coordinate density matrix for an oscillator in statistical equilib­
+rium is 
+Q(q, q') = a £ e-**lTyn(q') rpn(q); 
+see the footnote following (5.4). We put q = r-f st q' = r—s9 and calculate the 
+derivative (θρ/θί)Γ. As in the similar calculation above, we find 
+θρ __ θρ 
+3ρ 
+ds 
+dq 
+dq' 
+= - y ( H r ^ ) | ?Μ+1[|'Λ+ι(9)νΛ')-ψΛ)^+ι(ί')]. 
+n 
+rt=0 
+On calculating sg = y(<?—?0ρ in the same way and comparing it with the deriva­
+tive, we obtain 
+(dqlds\ = - 5ρ(2ω/ή) coth (&υ/2Γ), 
+whence 
+ρθ?, q*) = A(f) exp / - s2 ^ coth — J. 
+t This is the squared modulus of the wave function of the ground state of the 
+oscillator. 

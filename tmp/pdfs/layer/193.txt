@@ -1,0 +1,42 @@
+174 
+The Fermi and Bose Distributions 
+The condition for this to be applicable is that the relative change of F in one 
+step (n -+ /i 4-1) is small. In respect of the function (59.9), the condition is 
+βΗ<*:Τ* 
+Applying (59.10) to the sum (59.8), we have 
+0 
+I 
+= 
+\f(x)dx-
+24 
+8/x 
+The first term does not contain H, i.e. it is the potential ί20(μ) of the gas in the 
+absence of the field. Thus 
+Ω = Ω^μ)-^ΙΡ^^, 
+(59.11) 
+and hence the susceptibility ist 
+JCdia = ~2y o„2 = 
+3" Xp»ra · 
+\jy.l2) 
+Altogether, the gas is paramagnetic, with susceptibility χ = 2%para/3. Here 
+we have calculated its two parts separately in order to clarify their origin. 
+It would, of course, be possible to calculate the total susceptibility χ directly. 
+To do so, we should have to write the electron energy levels in the form 
+ε = ρ]/2ηι+(2η + 1)βΗ±βΗ, obtained by adding the spin magnetic energy 
+±βΗ to (59.6). This set of values of e may also be written 
+e = ^ + ΙηβΗ, 
+n = 0, 1, 2, ..., 
+(59.13) 
+each value with n ^ 0 occurring twice, and that with n = 0 once; in other 
+words, the number density of states with n ?* 0 is given by the same formula 
+t Otherwise, the condition is violated in the "dangerous" range of values of n 
+where μ—(2n+ Υ)βΗ is close to zero. This range causes (see § 60) the occurrence in 
+Ω of terms that oscillate rapidly as functions of H. These terms disappear if the 
+series (59.8) is averaged over a range ΔΗ such that the change of the argument 
+μ—2βηΗ near the point where it is zero is much greater than the difference of its 
+two neighbouring values: 
+βΗ^ηβΔΗ 
+- μ ΔΗ\Η% or ΔΗ\Η » βΗ/μ. 
+Formula (59.10) then becomes again valid, and the result given by it is subject 
+only to the condition βΗ <c μ. 
+t This relation is valid for any degree of degeneracy of the gas. 

@@ -1,0 +1,38 @@
+§33 
+Expansion in Powers ofh 
+103 
+for a body consisting of N identical particles. The upper sign applies for 
+Fermi statistics and the lower sign for Bose statistics; g is the total degree 
+of degeneracy with respect to the directions of the electron and nuclear 
+angular momenta. 
+From these formulae we can also obtain the correction terms in the proba­
+bility distribution functions for the coordinates and momenta of the atoms 
+of the body. According to the general results in§ 5, the momentum probabil­
+ity distribution is given by the integral of I with respect to q (see (5.10)): 
+dwp = constantXd/7 j I dq. 
+The term χιβ~~βΕ(ρ*q) in / contains a total derivative with respect to the co­
+ordinates, and the integral of it gives a surface effect which can be neglected. 
+Thus we have 
+dwp = constantXexp (-fi%rtl2m\ 
+*P$0 + &Χ&-βυ<*?. 
+The third and fourth terms in the expression (33.10) for %2 give a small con­
+stant (not involving the momenta) on integration, and this can be neglected 
+in the same approximation. Taking out also the factor J e"pu dq and includ­
+ing it in the constant coefficient, we have 
+6 i t ntjitik 
+dqidqk} 
+The mean values which appear here are related by 
+~¥~u~^_ W~dU 
+9?, 9?* ~~ 
+9#; 9?* ' 
+similarly to (33.14). Hence 
+(33.17) 
+This expression can be conveniently rewritten in the following final form: 
+6Wp = constantxexp { - - [
+? £ . - _
+?
+? ^ 
+_ _ _ | J dp> 
+(33.18) 
+the bracket in (33.17) being replaced by an exponential function to the same 
+degree of accuracy. 

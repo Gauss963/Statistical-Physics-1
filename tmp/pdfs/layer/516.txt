@@ -1,0 +1,46 @@
+§150 
+Isolated and Critical Points 
+497 
+BD separating these phases is a line of transitions of the first kind. At B, all 
+three phases are identical.* 
+Figure 68 shows a possible type of intersection of several lines of tran­
+sitions of the second kind. If I is the most symmetrical phase, the symmetry 
+groups of phases II and III are sub-groups of that of phase I, and that of 
+phase IV is a sub-group of both those of phases II and III.* 
+n 
+\ / 
+λ' 
+m 
+y 
+/ 
+\ 
+\ 
+/ 
+= 
+\ 
+/ 
+\ \ \ 
+FIG. 68 
+Finally, it remains to consider the case where the third-order terms in the 
+expansion of the thermodynamic potential do not vanish identically. In this 
+case the condition for the existence of a point of continuous phase transition 
+requires that the coefficients Ca(P, T) of the third-order invariants in the 
+expansion (145.6) should vanish, as well as A(P, T). It is evident that this is 
+possible only if there is not more than one third-order invariant, since other­
+wise we should obtain more than two equations for the two unknowns P 
+and T. When there is only one third-order invariant, the two equations 
+A(P9 T) = 0, C(P, T) = 0 determine pairs of values of P and 7\ i.e. there are 
+isolated points of continuous phase transition. 
+Since these points are isolated, they must lie in a certain way at the inter­
+section of curves (in the ΡΓ-plane) of phase transitions of the first kind. Since 
+such isolated points of continuous transition have not yet been observed 
+experimentally, we shall not pause to give a detailed discussion here, but 
+simply mention the results.9 
+The simplest type is that shown in Fig. 69a. Phase I has the higher sym­
+metry, and phases II and III the same lower symmetry, these two phases 
+t The fluctuation corrections may probably cause a singularity at B, the curves 
+AB and CB forming a cusp. 
+t A point of intersection of the type shown in Fig. 67 is called bicritical in the 
+literature, and one as in Fig. 68 tetracritical. 
+8 See L. Landau, Zhurnal aksperimentaFno! i teoreticheskoifiziki 7, 19, 1937; 
+translation in Collected Papers ofL. D. Landau, p. 193, Pergamon, Oxford, 1965. 

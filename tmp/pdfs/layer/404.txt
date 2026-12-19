@@ -1,0 +1,40 @@
+§ 124 
+The Fluctuation-dissipation Theorem 
+385 
+delta functions if it is averaged over small frequency intervals (which never­
+theless contain many levels). If Γ(Ε) is the number of energy levels less than E, 
+then 
+(x% =nh\xnm\* Γ-^£- + - ^ - 1 , 
+(124.4) 
+where Em = i^+ftft), E'm = En—h(u. 
+Let us now assume that the body is subject to a periodic perturbation (with 
+frequency ω), described by the operator 
+Y = -fx = -i(/oe-'°" +/oV"<)*. 
+(124.5) 
+Under the effect of the perturbation the system makes transitions, and the 
+probability (per unit time) of the transition n — m is given by 
+wmn = ^^-1 
+xmn |2 {δ(ω +comn) + δ(ω+ωηηί)}; 
+(124.6) 
+see Quantum Mechanics, § 42. The two terms in this formula correspond to 
+those in (124.5). In each transition the system absorbs or emits a quantum 
+ΑωΜΜ. The sum 
+Q = Σ 
+Wmnh0>mn 
+"nut* 
+is the mean energy absorbed by the body per unit time; this energy is supplied 
+by the external perturbation, and after absorption in the body it is dissipated 
+there. Substitution of (124.6) gives 
+Q = -JT l/o|2 Σ IxnmI2 {δ(ω +a>m„) + <Ηω+G>llm)}a>mil 
+or, since the delta functions are zero except when their argument is zero, 
+Q = ^ ω Ι / ο Ρ Σ ΐ ^ Ρ ί ^ + ω ^ - ί ί ω + ω ^ ) } . 
+(124.7) 
+Comparison of (124.7) and (123.11) gives 
+α"(ω) = τ Σ ΐ ^ Ι 2 { ^ + Μ-«(ω+ω„ Λ)}. 
+(124.8) 
+n m 
+The quantities (Λ:2)^ and a" thus calculated are related in a simple manner 
+but the relation appears only when these quantities are expressed in terms of 
+the temperature of the body. To do this, we average by means of the Gibbs 
+distribution (cf. the first footnote to§ 118). For (χ2)ω we have 
+|2 {ό(ω +mnm) + δ(ω +ft>mrt)}, 

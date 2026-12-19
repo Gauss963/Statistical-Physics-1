@@ -1,0 +1,33 @@
+§98 
+Examples of Phase Diagrams 
+295 
+§ 98. Examples of phase diagrams 
+In this section we shall enumerate the principal types of equilibrium curve; 
+in contrast to § 97, their form will be considered in general, and not only near 
+the singular points. These curves (also called phase diagrams) can have many 
+forms, but in most cases they belong to one of the types given below, or are 
+a combination of more than one of these. The hatched regions in all these 
+diagrams are the regions of separation into phases, and the remaining regions 
+are those of homogeneous states. The points of intersection of horizontal 
+lines with the curves bounding the regions of separation into phases deter­
+mine the composition of the phases into which separation occurs (for given 
+P and Γ). The relative amounts of the two phases are determined by the 
+"lever rule" already mentioned in § 81. 
+FIG. 31 
+In what follows we shall for definiteness discuss Tx-diagrams; similar types 
+are possible in the coordinates P nd x. The concentration x is taken as 
+abscissa, and varies from 0 to 1. 
+1. There are two phases; each can have any concentration (i.e. the two 
+components mix in any proportion in both phases). In the simplest case, 
+where the curves have no maxima or minima (apart from the pure-substance 
+point), the phase diagram has the "cigar" form shown in Fig. 31. 
+Let one of the phases be a liquid (the region below the cigar), and the 
+other a vapour (the region above the cigar). Then the upper curve of the 
+cigar is called the condensation point curve, and the lower curve the boiling 
+point curve? 
+If a liquid mixture of given composition is heated, then the liquid will 
+begin to boil at a temperature determined by the intersection B of the vertical 
+line AD (corresponding to the given concentration) with the lower curve of 
+the cigar. Vapour boils off, whose composition is given by the point C, i.e. 
+f The laws of boiling and condensation of liquid mixtures were established by 
+D. P. Konovalov (1884). 

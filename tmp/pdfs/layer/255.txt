@@ -1,0 +1,41 @@
+236 
+Non-ideal Gases 
+§ 77. Relationship of the virial coefficient and the scattering amplitude 
+In calculating the virial coefficients in §§ 74-76 we have used classical sta­
+tistics, as is practically always justifiable. There is, however, methodological 
+interest in the problem of calculating these coefficients in the quantum case; 
+and such a case may actually occur for helium at sufficiently low tempera­
+tures. We shall show how the second virial coefficient may be calculated with 
+allowance for the quantisation of the binary interaction of the gas particles 
+(E. Beth and G. E. Uhlenbeck, 1937). We shall consider a monatomic gas 
+whose atoms have no electronic angular momentum; and having in mind the 
+case of helium, we shall also suppose for definiteness that the nuclei of the 
+atoms have no spin and that the atoms obey Bose statistics. 
+In the approximation concerned, it is sufficient to retain only the first three 
+terms in the sum over N in formula (35.3), which determines the potential Ω: 
+Ω = -Tlog 
+{l +£eO*-E*n>'T+ X^-*..)/7J. 
+(77.1) 
+Here the Eu are the energy levels of a single atom, and the Eu are those of 
+a system of two interacting atoms. Our object is to calculate only those cor­
+rection terms in the thermodynamic quantities which arc due to the direct 
+interaction of the atoms; the corrections due to quantum exchange effects 
+exist even in an ideal gas and are given by formula (56.15), according to 
+which the exchange part of the second virial coefficient is (in the case of Bose 
+statistics) 
+i^xch = -K^ 2/mr) 3*. 
+(77.2) 
+Thus the problem reduces to the calculation of 
+n 
+and from this must be subtracted the expression which would be obtained 
+for two non-interacting atoms. 
+The energy levels E2n consist of the kinetic energy of the motion of the 
+centre of mass of the two atoms (p2/4m9 where p is the momentum of that 
+motion, and m the mass of an atom) and the energy of their relative motion. 
+Let the latter be denoted by ε\ this component is given by the energy levels 
+of a particle of mass \m (the reduced mass of the two atoms) moving in a 
+central field {7i2(r), where i/12 is the potential energy of the interaction of the 
+atoms. The motion of the centre of mass is always quasi-classical; integrating 
+over its coordinates and momenta in the usual manner (cf. § 42), we obtain 
+Z<2> = 
+Ve>*T{mT\nfFf»Ze-«T. 

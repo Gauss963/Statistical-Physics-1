@@ -1,0 +1,41 @@
+§151 
+A Two-dimensional Lattice 
+503 
+(151.8) 
+From the definition of Wr{k9 /, v) we have the recurrence relations* 
+Wr+1(k9 /, 1) = Wr(k-l9 /, l) + e-U"Vrr(k9 / - l , 2) 
++ 0 + e**Wr(k9l+l94)9 
+Wr+dk, /, 2) = e**Wr(k-U /, 1) + Wr(k9 / - l , 2) 
++ e-*"Wr(fc + l,/,3) + 0, 
+^ r + 1 (fc, /, 3) = 0 + e*»Wr(k9 / - 1 , 2) 
++ ^ r (Λ +1, /, 3) + e~*Wr (fc, /+1, 4), 
+Wr+i(k9 /, 4) = e-*»Wr(k-U /, l) + 0 
++ ***»Wr(fc +1, /, 3) + Wr(k91+1,4). 
+The method of constructing these relations is evident: for example, the point 
+k9 /, 1 can be reached by taking the last (r -f l)th step from the left, from below 
+or from above, but not from the right; the coefficients of Wr arise from the 
+factors e*'*. 
+Let Λ denote the matrix of the coefficients in equations (151.8) (with all 
+k9 /), written in the form 
+Wr+1(k9l9v)= 
+Y 
+A{klv\k?l'v')Wr{k'9l'9v'). 
+The method of constructing these equations enables us to associate with this 
+matrix an intuitive picture of a point moving step by step through the lattice 
+with a "transition probability" per step from one point to another which is 
+equal to the corresponding element of the matrix A; its elements are in fact 
+zero except when either k or /changes by ± 1 and the other remains constant, 
+i.e. the point traverses only one bond per step. It is evident that the "proba­
+bility" of traversing a length r will be given by the matrix Ar. In particular 
+the diagonal elements of this matrix give the "probability" that the poin, 
+will return to its original position after traversing a loop of length r, Le. they 
+are equal to Wr(k09 /0, v0). Hence 
+ti A'= 
+V Wr(k0, lo, v0). 
+Comparison with (151.7) shows that 
+2r 
+2r 
+where the Xt are the eigenvalues of the matrix A. Substituting this expression 
+in (151.6) and interchanging the order of summation over i and r, we obtain 
+= Πνα-*λ,). 
+(151.9) 

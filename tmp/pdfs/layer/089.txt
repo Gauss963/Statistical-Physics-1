@@ -1,0 +1,46 @@
+70 
+Thermodynamic Quantities 
+Finally, it may be seen that the difference Cp—Cv tends to zero more 
+rapidly than the specific heats themselves, i.e. 
+(C„ - Cv)/Cp = 0 
+for 
+T = 0. 
+(23.4) 
+For let the entropy tend to zero as S oc Tn for T -* 0. From formula (16.9) 
+we then see that Cp-Cv oc Γ2**1, so that (Cp-CO)/Cp oc Tn+1; it should be 
+borne in mind that the compressibility (dV/dP)T is in general finite and not 
+zero when T = 0. 
+If the specific heat of a body is known for all temperatures, the entropy 
+can be calculated by integration, and Nernst's theorem gives the value 
+of the constant of integration. For example, the dependence of the entropy 
+on temperature for a given pressure is determined by 
+τ 
+S= f(Cp/T)dT. 
+(23.5) 
+o 
+The corresponding formula for the heat function is 
+τ 
+W= W0 + jCpdT, 
+(23.6) 
+o 
+where W0 is the value of the heat function for T = 0. Similarly, for the 
+thermodynamic potential Φ = W—TS we have 
+τ 
+τ 
+φ = w*+ f Cp dT-T f ζ^ dr. 
+(23.7) 
+§ 24. The dependence of the thermodynamic quantities on the number of 
+particles 
+As well as the energy and entropy, such thermodynamic quantities as F, Φ 
+and W also have the property of additivity, as follows directly from their 
+definitions if we bear in mind that the pressure and temperature are constant 
+throughout a body in equilibrium. From this property we can draw certain 
+conclusions concerning the manner in which each of these quantities depends 
+on the number of particles in the body. Here we shall consider bodies con­
+sisting of identical particles (molecules); all the results can be immediately 
+generalised to mixtures of different particles (see § 85). 
+The additivity of a quantity signifies that, when the amount of matter 
+(and therefore the number N of particles) is changed by a given factor, the 
+quantity is changed by the same factor. In other words, we can say that an 
+additive thermodynamic quantity must be a homogeneous function of the 
+first order with respect to the additive variables. 

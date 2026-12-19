@@ -1,0 +1,40 @@
+524 
+Surfaces 
+where for clarity the suffixes / and g are used in place of 1 and 2. Thus we see 
+that the vapour pressure over the drop is greater than the saturated vapour 
+pressure over a plane liquid surface, and increases with decreasing radius of 
+the drop. 
+When the drop is sufficiently small and bPg/P0 is no longer small, formulae 
+(156.6) become invalid, since the large variation of the vapour volume with 
+pressure means that the expansion used to derive (156.4) from (156.3) is no 
+longer permissible. For a liquid, whose compressibility is small, the effect of 
+a change of pressure is slight, and the left-hand side of (156.3) can again be 
+replaced by vl δΡι. On the right-hand side we substitute the chemical poten­
+tial of the vapour in the form μ = Tlog Pg +χ(Γ), obtaining 
+bPt = Pi-Po = (T/Vl) log (Pg/P0). 
+Since in this case bPt:» 6Pg, the difference Pt—P0 can be replaced by Pi~Pg; 
+using formula (156.2) for the surface pressure, we then have finally 
+log (Pg/P0) = 2oLVilrT. 
+(156.7) 
+For a bubble of vapour in a liquid we similarly obtain the same formulae 
+(156.6), (156.7) but with the opposite signs. 
+§ 157. Surface* tension of solutions 
+Let us now consider an interface between a liquid solution and a gas phase 
+(a gas and a solution of it in a liquid, a liquid solution and its vapour, etc.). 
+As in§ 154, we divide all thermodynamic quantities for the system under 
+consideration into volume and surface parts, the manner of division being 
+determined by the conditions V — Vi+V2,N = Νχ +N2 for the volume and 
+number of solvent particles. That is, the total volume V of the system is divid­
+ed between the two phases in such a way that, on multiplying Vx and V2 by 
+the corresponding numbers of solvent particles per unit volume, and adding, 
+we obtain just the total number N of solvent particles in the system. Thus by 
+definition the surface part Ns = 0. 
+As well as other quantities, the number of solute particles will also be writ­
+ten as a sum of two parts, n = n0+ns. We may say that n0 is the quantity of 
+solute which would be contained in the volumes V\ and V2 if it were distrib­
+uted in each with a constant concentration equal to the volume concentra­
+tion of the corresponding solution. The number n0 thus defined may be either 
+greater or less than the actual total number n of solute particles. If ns = 
+n—no > 0, this means that the solute accumulates at a higher concentra­
+tion in the surface layer (called positive adsorption). lfns < 0, the concentra­
+tion in the surface layer is less than in the volume {negative adsorption). 

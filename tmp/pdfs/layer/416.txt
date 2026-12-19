@@ -1,0 +1,41 @@
+§ 127 
+Fluctuations in the Curvature of Long Molecules 
+397 
+ing to preserve the equilibrium straight shape of the molecule, means that 
+the fluctuation curvature of the molecule may become very large and even 
+cause the molecule to coil up. The great length of the molecule enables us to 
+consider it as a kind of macroscopic linear system, and statistical methods 
+may be used in order to calculate the mean values of quantities describing its 
+curvature (S. E. Bresler and Ya. I. Frenkel', 1939).f 
+We shall consider molecules having a uniform structure along their length. 
+Being concerned only with their shape, we can regard such molecules as 
+uniform continuous threads. The shape of a thread is defined by specifying 
+at each point in it the "curvature vector" ρ, which is along the principal 
+normal to the curve and equal in magnitude to the reciprocal of the radius 
+of curvature. 
+The curvature of the molecule is in general small at each point; since the 
+molecule is of great length this does not, of course, exclude very large relative 
+movements of distant points of it. For small values of the vector ρ, the free 
+energy per unit length of the curved molecule can be expanded in powers of 
+the components of this vector. Since the free energy is a minimum in the equi­
+librium position (the straight shape, with ρ = 0 at every point) linear terms 
+do not appear in the expansion, and we have 
+F = / r o + y ^ ^ ^ , 
+(127.1) 
+where the values of the coefficients aik represent the properties of the straight 
+molecule (its resistance to curvature) and are constant along its length, 
+since the molecule is assumed homogeneous. 
+The vector ρ is in the plane normal to the line of the molecule at the point 
+considered, and has two independent components in that plane. Accordingly, 
+the set of constants aik forms a symmetrical tensor of dimension two and 
+rank two in this plane. We refer this to its principal axes, and denote its prin­
+cipal values by ai, a^\ the thread which represents the molecule need not be 
+axially symmetrical in its properties, and so a\ and a2 need not be equal. The 
+expression (127.1) then becomes 
+where ρι and q* are the components of ρ in the direction of the corresponding 
+principal axes. 
+t In the theory given here, the molecule is regarded as an isolated system, its 
+interaction with neighbouring molecules being neglected. In a solid or liquid 
+substance this interaction may, of course, have a considerable effect on the shape 
+of the molecules. Although the applicability of the results to actual substances is 
+therefore very limited, their derivation is of considerable methodological interest. 

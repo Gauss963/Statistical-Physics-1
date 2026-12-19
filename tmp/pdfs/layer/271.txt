@@ -1,0 +1,35 @@
+252 
+Phase Equilibrium 
+with each other at all pressures and temperatures; when one of these is given, 
+the other is completely determined. 
+If the pressure and temperature are plotted as coordinates, the points at 
+which phase equilibrium is possible will lie on a curve (the phase equilibrium 
+curve), and the points lying on either side of the curve will represent homo­
+geneous states of the body. When the state of the body varies along a line 
+which intersects the equilibrium curve, the phases separate at the point of 
+intersection and the body then changes to the other phase. It may be noted 
+that, when the state of the body changes slowly, it may sometimes remain 
+homogeneous even when the phases should separate in complete equilibrium. 
+Examples are supercooled vapours and superheated liquids, but such states 
+are only metastable. 
+FIG. 12 
+If the equilibrium of phases is plotted in a diagram with temperature and 
+volume (of a fixed quantity of matter) as coordinates, then the states in 
+which two phases exist simultaneously will occupy a whole region of the 
+plane, and not simply a curve. This difference from the (P, T) diagram arises 
+because the volume V, unlike the pressure, is not the same for the two phases. 
+The resulting diagram is of the kind shown in Fig. 12. Points in the regions I 
+and II on either side of the hatched area correspond to homogeneous first 
+and second phases. The hatched area represents states in which the two 
+phases are in equilibrium: at any point a the phases I and II are in equilib­
+rium, with specific volumes given by the abscissae of the points 1 and 2 
+which lie on a horizontal line through a. It is easily deduced directly from the 
+mass balance that the quantities of phases I and II are inversely proportional 
+to the lengths of the segments a\ and al\ this is called the lever rule. 
+In a similar way to the conditions for equilibrium of two phases, the 
+equilibrium of three phases of the same substance is governed by the equa­
+tions 
+Pi = P2 = Pz, 
+Tx = T2 = Γ3, 
+μι = μ2 = μ%. 
+(81.2) 

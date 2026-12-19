@@ -1,0 +1,44 @@
+192 
+Solids 
+Consequently, for amorphous bodies the formula (64.7) derived below for the 
+entropy has to be augmented by some constant SO (and the free energy by a 
+corresponding term — Γ5Ό); we shall omit this unimportant constant, which, 
+in particular, does not affect the specific heats of a body. 
+The residual entropy, which does not vanish as T -* 0, may also be ob­
+served in crystalline solids, because of what is called ordering of crystals. 
+If the number of crystal lattice sites at which atoms of a given kind can be 
+situated is equal to the number of such atoms, there will be one atom near 
+each site; that is, the probability of finding an atom (of the kind in question) 
+in the neighbourhood of each site is equal to unity. Such crystals are said to 
+be completely ordered. There are also, however, crystals in which the atoms 
+may be not only at their "own" positions (i.e. those which they occupy in 
+complete ordering) but also at certain "other" positions. In that case the 
+number of sites that may be occupied by an atom of the given kind is 
+greater than the number of such atoms, and the probability of finding atoms 
+of this kind at either the old or the new sites will not be unity. 
+For example, solid carbon monoxide is a molecular crystal, in which the 
+CO molecule can have two opposite orientations differing by interchange of 
+the two atoms; the number of sites that may be occupied by carbon (or oxy­
+gen) atoms is here equal to twice the number of these atoms. 
+In a state of complete thermodynamic equilibrium at absolute zero, any 
+crystal must be completely ordered, and the atoms of each kind must occupy 
+entirely definite positions.1" However, because the processes of lattice re­
+arrangement are slow, especially at low temperatures, a crystal which is incom­
+pletely ordered at a high temperature may in practice remain so even at very 
+low temperatures. This "freezing" of the disorder leads to the existence of a 
+constant residual term in the entropy of the crystal. For instance, in the ex­
+ample of the CO crystal mentioned above, if the CO molecules have the two 
+orientations with equal probability, the residual entropy will be So = log 2. 
+Let N be the number of unit cells in the lattice, and v the number of 
+atoms in each cell. Then the number of atoms is Nv. Of the total number of 
+degrees of freedom 3Nv, three correspond to translational and three to rota-
+t Strictly speaking, this statement also is valid only if quantum effects are neg­
+lected. The latter may become important (at T = 0) if the amplitude of the zero-
+point vibrations of the atoms in the lattice is comparable with the interatomic 
+distances. In a "quantum crystal" of this kind, a situation is in principle possible 
+where the number of sites in the ground state (the state at T = 0) exceeds the num­
+ber of atoms. The "zero-point" defects (free vacancies) then present in the lattice 
+are, however, not localised at any particular sites as they would be in a "classical" 
+crystal, and represent a collective property of the lattice without disturbing its 
+strict periodicity; see A. F. Andreev and I. M. Lifshits, Soviet Physics JETP 29, 
+1107, 1969. 

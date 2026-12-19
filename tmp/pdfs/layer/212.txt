@@ -1,0 +1,43 @@
+§64 
+Solids at Low Temperatures 
+193 
+tional motion of the body as a whole. The number of vibrational degrees of 
+freedom is therefore 3Nv—6, but since 3Nv is extremely large we can, of 
+course, neglect 6 and assume that the number of vibrational degrees of free­
+dom is just 3Nv. 
+It should be emphasised that in discussing solids we shall entirely ignore 
+the "internal" (electronic) degrees of freedom of the atoms. Hence, if these 
+degrees of freedom are important (as they may be, for example, in metals), 
+the following formulae will relate only to the lattice part of the thermo-
+dynamic quantities for the solid, which is due to the vibrations of the atoms. 
+In order to obtain the total values of these quantities, the electronic part 
+must be added to the lattice part. 
+In mechanical terms, a system with 3Nv vibrational degrees of freedom 
+may be regarded as an assembly of 3Nv independent oscillators, each corre­
+sponding to one normal mode of vibration. The thermodynamic quantities 
+relating to one vibrational degree of freedom have already been calcuated 
+in § 49. From the formulae there we can immediately write down the free 
+energy of the solid as1 
+F = Ne0 + T £ log (1 -*-*"*T). 
+(64.1) 
+The summation is over all 3Nv normal vibrations, which are labelled by the 
+suffix oc.t We have added to the sum over vibrations a term Νε0 which repre­
+sents the energy of all the atoms in the body in their equilibrium positions 
+(more precisely, when executing their "zero-point" vibrations); this term 
+depends on the density, but not on the temperature: ε0 = eo(N/V). 
+Let us now consider the limiting case of low temperatures. For small Γ, 
+only the terms with low frequencies (hcoa ~ T) are of importance in the sum 
+over a. But vibrations with low frequencies are just ordinary sound waves, 
+whose wavelength is related to the frequency by λ ~ w/ω, where u is the 
+velocity of sound. In sound waves the wavelength is large in comparison 
+with the lattice constant (A » a% and so ω «sc u/a. In other words, the vibra­
+tions can be regarded as sound waves at temperatures such that 
+T^huja. 
+(64.2) 
+Let us assume that the body is isotropic (an amorphous solid). In an iso-
+tropic solid, longitudinal sound waves can be propagated (with velocity ut) 
+and so can transverse waves with two independent directions of polarisation 
+and equal velocities of propagation ut\ see Elasticity, § 22. The frequency 
+t Quantised vibrations were first used by Einstein (1907) to calculate the ther­
+modynamic quantities for a solid. 
+t See (71.7) for an integral form of this. 

@@ -1,0 +1,38 @@
+198 
+Solids 
+temperature. On substitution in (65.9), the first correction term to the free 
+energy will accordingly be of the form 
+F a n h= AT\ 
+(65.11) 
+i.e. proportional to the square of the temperature. In the specific heat it gives 
+a correction proportional to the temperature itself. It should be emphasised 
+that the expansion under discussion here is essentially one in powers of the 
+ratio Γ/εο» which is always small, and not, of course, in powers of the ratio 
+T/ftco, which in the present case is large. 
+PROBLEMS 
+PROBLEM 1. Determine the maximum work which can be obtained from two 
+identical solid bodies at temperatures 7\ and T2 when their temperatures are made 
+equal. 
+SOLUTION. The solution is similar to that in § 43, Problem 12, and gives 
+l^lmax^^iV^l-V^) 2. 
+PROBLEM 2. Determine the maximum work which can be obtained from a solid 
+when it is cooled from a temperature T to the temperature T0 of the medium (at 
+constant volume). 
+SOLUTION. From formula (20.3) we have 
+I rtlmax = Nc{T-T0)+NcT0 log (T0IT). 
+§ 66. Debye's interpolation formula 
+Thus in both the limiting cases of low and high temperatures it is possible 
+to make a sufficiently complete calculation of the thermodynamic quantities 
+for a solid. In the intermediate temperature range, such a calculation in a 
+general form is impossible, since the sum over frequencies in (64.1) depends 
+considerably on the actual frequency distribution over the whole spectrum 
+of vibrations of the body concerned. 
+It is therefore of interest to construct a single interpolation formula giving 
+the correct values of the thermodynamic quantities in the two limiting cases. 
+More than one such formula can be found, of course, but we should expect 
+that a reasonable interpolation formula will give at least a qualitatively cor­
+rect description of the behaviour of the body throughout the intermediate 
+range. 
+The form of the thermodynamic quantities for a solid at low temperatures 
+is given by the distribution (64.4) of the frequencies in the vibration spectrum. 
+t This correction is usually negative (corresponding to positive A in (65.11)). 

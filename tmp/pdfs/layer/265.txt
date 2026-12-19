@@ -1,0 +1,43 @@
+246 
+Non-ideal Gases 
+numbers Naf Accordingly, we shall calculate Ω, the thermodynamic poten­
+tial with respect to these variables. Note that the chemical potentials are not 
+all independent variables here: they are connected by a relation that follows 
+from the electrical neutrality of the plasma, 
+Σ Z*N* = ΣΖ* 9β/9Α*α = 0. 
+(80.3) 
+a 
+a 
+The formula 
+(dQ\ 
+/ a # \ 
+expresses the derivative of Ω with respect to a parameter λ in terms of the 
+mean value of the corresponding derivative of the Hamiltonian of the sys­
+tem; cf. the analogous formulae (11.4), (15.11). In the present case, we take 
+as the parameter λ the squared charge e2. The plasma Hamiltonian contains 
+e2 as a common coefficient in the operator 0 of the Coulomb interaction of 
+the particles. Hence 
+so that the calculation of Ω is equivalent to that of the mean value (0). 
+We shall see that, in a degenerate slightly non-ideal plasma, the main 
+contribution to the corrections to the thermodynamic quantities for an ideal 
+gas comes from the exchange part of the electrical interaction of the electrons 
+(which in the classical case is unimportant and was ignored in§ 78). We there­
+fore retain in the operator U only the terms that describe the Coulomb inter­
+action of the electrons. 
+The calculation of ( 0) is most simply carried out by the second quantisation 
+method. According to this (see Quantum Mechanics, §§ 64, 65), we define a 
+set of normalised wave functions ψ9σ which describe the states of free elec­
+trons moving in a volume V w'th momenta p and spin components a (= ± y). 
+The momentum p takes an infinity of discrete values, the intervals between 
+which tend to zero as V — «>. We also define the operators άρσ and d£ of 
+annihilation and creation of electrons in the state γ>ρσ, and use them to 
+construct the y-operators 
+ψ = Σ VW«P- 
+ψ+ = Σ vMt- 
+(80·5> 
+P» a 
+P, σ 
+The Coulomb interaction of the particles is a binary interaction; the operator 
+of such an interaction in the second quantisation method is written as the 
+t See § 85 for the definition of the chemical potentials of components of a 
+mixture. 

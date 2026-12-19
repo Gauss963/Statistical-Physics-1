@@ -1,0 +1,44 @@
+§4 
+The Significance of Energy 
+11 
+§ 4. The significance of energy 
+It follows at once from Liouville's theorem that the distribution function 
+must be expressible entirely in terms of combinations of the variables p and 
+q which remain constant when the subsystem moves as a closed subsystem. 
+These combinations are the mechanical invariants or integrals of the motion, 
+which are the first integrals of the equations of motion. We may therefore 
+say that the distribution function, being a function of the mechanical invar 
+iants, is itself an integral of the motion. 
+It proves possible to restrict very considerably the number of integrals 
+of the motion on which the distribution function can depend. To do this, we 
+must take into account the fact that the distribution ρι2 for a combination 
+of two subsystems is equal to the product of the distribution functions ρι 
+and ρ2 of the two subsystems separately: ρι2 = ριρ2· Hence 
+log ρΐ2 = log ρι + log ρ2, 
+(4.1) 
+so that the logarithm of the distribution function is an additive quantity. 
+We therefore reach the conclusion that the logarithm of the distribution 
+function must be not merely an integral of the motion, but an additive inte­
+gral of the motion. 
+As we know from mechanics, there exist only seven independent additive 
+integrals of the motion: the energy, the three components of the momentum 
+vector and the three components of the angular momentum vector. We shall 
+denote these quantities for the aih subsystem (as functions of the coordinates 
+and momenta of the particles in it) by Ea(p, q), Fa(p, q), Ma(p, ^respectively. 
+The only additive combination of these quantities is a linear combination 
+of the form 
+log Qa = αβ +βΕα{ρ9 q) + y ·Ρ«(/>, q) + β·Μβ(/>, q) 
+(4.2) 
+with constant coefficients αβ, β, y, δ, of which β, y, δ must be the same 
+for all subsystems in a given closed system. 
+We shall return in Chapter III to a detailed study of the distribution (4.2); 
+here we need note only the following points. The coefficient αα is just the 
+normalisation constant, given by the condition J qa dp(a) aq{a) = 1. The con­
+stants β, y, 0, involving seven independent quantities altogether, may be 
+determined from the seven constant values of the additive integrals of the 
+motion for the whole closed system. Thus we reach a conclusion very im­
+portant in statistical physics. The values of the additive integrals of the mo­
+tion (energy, momentum and angular momentum) completely define the 
+statistical properties of a closed system, i.e. the statistical distribution of any 
+of its subsystems, and therefore the mean values of any physical quantities 
+relating to them. These seven additive integrals of the motion replace the 

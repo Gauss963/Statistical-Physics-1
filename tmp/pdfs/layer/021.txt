@@ -1,0 +1,44 @@
+2 
+Fundamental Principles of Statistical Physics 
+freedom. Thus, although the motion of systems with a very large number of 
+degrees of freedom obeys the same laws of mechanics as that of systems con­
+sisting of a small number of particles, the existence of many degrees of free­
+dom results in laws of a different kind. 
+The importance of statistical physics in many other branches of theoretical 
+physics is due to the fact that in Nature we continually encounter macroscop­
+ic bodies whose behaviour can not be fully described by the methods of 
+mechanics alone, for the reasons mentioned above, and which obey statistical 
+laws. 
+In proceeding to formulate the fundamental problem of classical statistics, 
+we must first of all define the concept of phase space, which will be constantly 
+used hereafter. 
+Let a given macroscopic mechanical system have s degrees of freedom: 
+that is, let the position of points of the system in space be described by s co­
+ordinates, which we denote by qi9 the suffix i taking the values 1, 2, ..., s. 
+Then the state of the system at a given instant will be defined by the values at 
+that instant of the s coordinates qt and the s corresponding velocities qr In 
+statistics it is customary to describe a system by its coordinates and momenta 
+pi9 not velocities, since this affords a number of very important advantages. 
+The various states of the system can be represented mathematically by points 
+in phase space (which is, of course, a purely mathematical concept); the co­
+ordinates in phase space are the coordinates and momenta of the system con­
+sidered. Every system has its own phase space, with a number of dimensions 
+equal to twice the number of degrees of freedom. Any point in phase space, 
+corresponding to particular values of the coordinates qt and momenta pt of 
+the system, represents a particular state of the system. The state of the system 
+changes with time, and consequently the point in phase space representing 
+this state (which we shall call simply the phase point of the system) moves 
+along a curve called the phase trajectory. 
+Let us now consider a macroscopic body or system of bodies, and assume 
+that the system is closed, i.e. does not interact with any other bodies. A part 
+of the system, which is very small compared with the whole system but still 
+macroscopic, may be imagined to be separated from the rest; clearly, when 
+the number of particles in the whole system is sufficiently large, the number 
+in a small part of it may still be very large. Such relatively small but still 
+macroscopic parts will be called subsystems. A subsystem is again a mechani­
+cal system, but not a closed one; on the contrary, it interacts in various 
+ways with the other parts of the system. Because of the very large number of 
+degrees of freedom of the other parts, these interactions will be very complex 
+and intricate. Thus the state of the subsystem considered will vary with 
+time in a very complex and intricate manner. 
+An exact solution for the behaviour of the subsystem can be obtained only 

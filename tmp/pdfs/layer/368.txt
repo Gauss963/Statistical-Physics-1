@@ -1,0 +1,41 @@
+§115 
+Fluctuations in Solutions 
+349 
+The sum is just the mean number N of particles in the volume considered. 
+Thus we find 
+wN = constant Χ#"/ΛΠ, 
+and the normalisation condition then shows that the constant is e - iV giving 
+again formula (114.3). 
+§ 115. Fluctuations in solutions 
+The fluctuations of thermodynamic quantities in solutions can be calculat­
+ed by the same method as that used in§ 112 for fluctuations in bodies consist­
+ing of identical particles. The calculations are considerably simplified by the 
+following argument. 
+Let us take some small part of the solution, containing a given number N 
+of solvent molecules, and try to calculate the mean fluctuation of the number 
+n of solute molecules in that part of the solution or, what is the same thing, 
+the fluctuation of the concentration c = n/N'in that part. To do so, we must 
+consider the most complete equilibrium of the solution that is possible for 
+a given non-equilibrium value of n\ cf. the first footnote to § 111. Taking a 
+given value of the concentration does not affect the establishment of equilib­
+rium between the small part considered and the remainder of the solution as 
+regards exchange of energy between them or change in their volumes. The 
+former means (see§ 9) that the temperature remains constant throughout the 
+solution; the latter means that the pressure remains constant throughout the 
+solution (§ 12). Thus to calculate the mean square ((Ac)2), it is sufficient to 
+consider the fluctuations of concentration occurring at constant temperature 
+and pressure. 
+This fact in itself signifies that the fluctuations of concentration are statis­
+tically independent of those of temperature and pressure, i.e.* 
+(AT Ac) = 0, 
+(AcAP) = 0. 
+(115.1) 
+* That is, Ω = —PV = —NT, in accordance with the equation of state of an 
+ideal gas. 
+* This may be more rigorously proved by the method indicated in the third 
+footnote to § 112. Using the formula dE = TaS—P d V+μ' an (with N constant), 
+we can rewrite (96.1) as 
+<**min = GT-Τύ dS-(P-P0) άν+(μ'-μζ) an. 
+Thus, if we take^ = AS9x2 = A V, xz = An, thenA^ = AT IT, X2 = -AP/T, Xz = 
+Αμ'/Τ are thermodynamically conjugate to them. The equations (115.1) then 
+follow, since (x^i) = 0, (χ$Χ2) = 0. 

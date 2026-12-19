@@ -1,0 +1,97 @@
+vi 
+Contents 
+9 34. The Gibbs distribution for rotating bodies 
+104 
+S 35. The Gibbs distribution for a variable number of particles 
+106 
+§ 36. The derivation of the thermodynamic relations from the Gibbs distribution 109 
+IV. IDEAL GASES 
+9 37. The Boltzmann distribution 
+111 
+9 38. The Boltzmann distribution in classical statistics 
+113 
+§ 39. Molecular collisions 
+115 
+§ 40. Ideal gases not in equilibrium 
+118 
+§ 41. The free energy of an ideal Boltzmann gas 
+120 
+§ 42. The equation of state of an ideal gas 
+121 
+§ 43. Ideal gases with constant specific heat 
+125 
+§ 44. The law of equipartition 
+129 
+§ 45. Monatomic ideal gases 
+132 
+§ 46. Monatomic gases. The effect of the electronic angular momentum 
+135 
+§ 47. Diatomic gases with molecules of unlike atoms. Rotation of molecules 
+137 
+9 48. Diatomic gases with molecules of like atoms. Rotation of molecules 
+141 
+§ 49. Diatomic gases. Vibrations of atoms 
+143 
+9 50. Diatomic gases. The effect of the electronic angular momentum 
+146 
+9 51. Polyatomic gases 
+148 
+9 52. Magnetism of gases 
+152 
+V. THE FERMI AND BOSE DISTRIBUTIONS 
+§ 53. The Fermi distribution 
+158 
+§ 54. The Bose distribution 
+159 
+9 55. Fermi and Bose gases not in equilibrium 
+160 
+9 56. Fermi and Bose gases of elementary particles 
+162 
+9 57. A degenerate electron gas 
+166 
+9 58. The specific heat of a degenerate electron gas 
+168 
+9 59. Magnetism of an electron gas. Weak 
+fields 
+171 
+9 60. Magnetism of an electron gas. Strong 
+fields 
+175 
+9 61. A relativistic degenerate electron gas 
+178 
+9 62. A degenerate Bose gas 
+180 
+$ 63. Black-body radiation 
+183 
+VI. SOLIDS 
+9 64. Solids at low temperatures 
+191 
+§ 65. Solids at high temperatures 
+195 
+9 66. Debye's interpolation formula 
+198 
+9 67. Thermal expansion of solids 
+201 
+9 68. Highly anisotropic crystals 
+203 
+9 69. Crystal lattice vibrations 
+207 
+9 70. Number density of vibrations 
+211 
+9 71.Phonons 
+215 
+9 72. Phonon creation and annihilation operators 
+218 
+§ 73. Negative temperatures 
+221 
+VII. NON-IDEAL GASES 
+§ 74. Deviations of gases from the ideal state 
+225 
+§ 75. Expansion in powers of the density 
+230 
+9 76. Van der Waals' formula 
+232 
+9 77. Relationship of the virial coefficient and the scattering amplitude 
+236 
+§ 78. Thermodynamic quantities for a classical plasma 
+239 

@@ -1,0 +1,47 @@
+220 
+Solids 
+Thus the Hamiltonian is represented as a sum of independent terms, each 
+in the form of the Hamiltonian of a one-dimensional harmonic oscillator. 
+This way of describing a classical vibrational motion makes evident the 
+means of the transition to the quantum theory.* We must now consider the 
+canonical variables (the generalised coordinates Qka and generalised mo­
+menta Pk(Z) as operators with the commutation rule 
+A«ok«-okA. = - « . 
+(72.10) 
+The Hamiltonian (72.9) is replaced by a similar operator, whose eigenvalues 
+are known from quantum mechanics: 
+E = ζ *a).(k) {nka + 1), 
+nka = 0, 1, 2 ... . 
+(72.11) 
+This formula enables us to define the concept of phonons as in § 71: the 
+excited state of the lattice may be regarded as a set of elementary excitations 
+(quasi-particles), each with an energy ncojk) that is a definite function of the 
+parameter (quasi-momentum) k. The quantum numbers nka then become the 
+occupation numbers of the various quasi-particle states.* 
+In accordance with the known properties of the harmonic oscillator in 
+quantum mechanics, the quantities (oJk)Qkgi±iPka have non-zero matrix 
+elements only for transitions in which the numbers n^ change by unity 
+(see Quantum Mechanics, § 23). If we use the operators 
+4a 
+<*+ 
+the non-zero matrix elements are 
+(nka-11ekx\ 
+nka) = (/^, |i&| /it.-1> 
+= V"k«. 
+(72.13) 
+The commutation rules for these operators are obtained from the definition 
+(72.12) and the rule (72.10): 
+& . & - & & « = 1. 
+(72.14) 
+t As in the transition from the classical description of a free electromagnetic 
+field to the quantum picture of photons (see RQT, § 2). 
+* The "zero-point" energy Σ\%ωα which remains in (72.11) when all the nka = 0 
+is to be included in the ground-state energy of the body. It is finite (because the 
+sum contains only a finite number of terms) and its existence does not here lead 
+to any difficulties of principle (in contrast to quantum electrodynamics, where the 
+sumZhco diverges). 
+1 
+V[2ftw.(k)] 
+1 
+V[2*<o.(k)] [<ue(k)gke-/Aoc], 
+(72.12) 

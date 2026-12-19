@@ -1,0 +1,41 @@
+§ 6 
+Statistical Distributions in Quantum Statistics 
+21 
+§ 6. Statistical distributions in quantum statistics 
+In quantum mechanics a theorem can be proved which is analogous to 
+Liouville's theorem derived in § 3 on the basis of classical mechanics. 
+To do this, we first derive a general equation of quantum mechanics which 
+gives the time derivative of the statistical matrix of any (closed) system.* 
+Following the method used in§ 5, we first assume that the system is in a pure 
+state with a wave function represented in the form of a series (5.1). Since the 
+system is closed, its wave function will have the same form at all subsequent 
+instants, but the coefficients cn will depend on the time, being proportional to 
+factors e~iEnt,h. We therefore have 
+The change to the statistical matrix in the general case of mixed states is now 
+effected by replacing the products c*cm by κ ^ , and this gives the required 
+equation: 
+Wmn = (//*) (En -Em)wmn 
+. 
+(6.1) 
+This equation can be written in a general operator form by noticing that 
+(En-Em)wnm= 
+Y(wmiHi„-HmiWin)9 
+where Hmn are the matrix elements of the Hamiltonian D of the system; this 
+matrix is diagonal in the energy representation, which we are using. Hence 
+tf= (i/h)(wfi-Uw). 
+(6.2) 
+It should be pointed out that this expression differs in sign from the usual 
+quantum-mechanical expression for the operator of the time derivative of a 
+quantity. 
+We see that, if the time derivative of the statistical matrix is zero, the oper­
+ator w must commute with the Hamiltonian of the system. This result is the 
+quantum analogue of Liouville's theorem: in classical mechanics the require­
+ment of a stationary distribution function has the result that w is an integral 
+of the motion, while the commutability of the operator of a quantity with the 
+Hamiltonian is just the condition, in quantum mechanics, that that quantity 
+is conserved. 
+In the energy representation used here, the condition is particularly simple: 
+(6.1) shows that the matrix wmn must be diagonal, again in accordance with 
+t In § 5 the density matrix of a subsystem was discussed, having regard to its 
+fundamental applications in statistical physics, but a density matrix can of course 
+also be used to describe a closed system in a mixed state. 

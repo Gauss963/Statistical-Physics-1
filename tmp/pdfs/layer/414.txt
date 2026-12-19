@@ -1,0 +1,49 @@
+§ 126 
+The Operator Form of the Generalised Susceptibility 
+395 
+The real and imaginary parts of this expression can be separated by means 
+of the formula 
+1 
+= ρ 1 ΐ / π ό ( χ ) ; 
+(126.5) 
+x±iO 
+x 
+see Quantum Mechanics, (43.10). For α"(ω) we recover, of course, the previ­
+ous result (124.8). 
+It is easy to see that the expression (126.4) is the Fourier transform of the 
+function 
+(//ft)(x(t) Jc(0)-Jc(0)*(/)>, 
+/ > 0, 
+H? 
+(126.6) 
+f < 0 
+(as with the correlation function, this mean value depends, of course, only 
+on the difference between the times at which the two operators x(t) are 
+taken). For, calculating the function (126.6) as the diagonal matrix element 
+with respect to the nth stationary state of the (unperturbed) system, we have 
+for t > 0 
+« W = 
+iZiXnm(0Xmn(0)-Xnm(0)xmn(t)] 
+n m 
+n % 
+where the change to time-independent matrix elements is made by the usual 
+rule: 
+Since the function a(/) is zero except when t > 0, its Fourier transform is 
+calculated as1" 
+ί 
+<""ά' = ^Το>
+ 
+( 1 2 6 ·
+7 ) 
+0 
+and is the same as (126.4). 
+Thus we have as the final result 
+oo 
+α(ω) = jr | e*"(£(t) x(0)- x(0) x(/)> at 
+(126.8) 
+(R. Kubo, 1956). Being valid for averaging over any given stationary state 
+of the system, this formula also remains unchanged after averaging over the 
+Gibbs distribution. 
+* The integral is calculated by deflecting the contour of integration (in the com­
+plex /-plane) upwards or downwards according to the sign of ω, i.e. replacing / by 
+/(l-f/ό sgnω) and then making δ -^ +0. 

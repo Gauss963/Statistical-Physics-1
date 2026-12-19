@@ -1,0 +1,46 @@
+§73 
+Negative Temperatures 
+223 
+macroscopic motions within it. But the system of moments here considered is 
+by its nature incapable of macroscopic motion, and so the previous argu­
+ments do not apply to it; nor does the proof based on the normalisation con­
+dition for the Gibbs distribution (§ 36), since in the present case the system 
+has only a finite number of energy levels, themselves finite, and so the norma­
+lisation sum converges for any value of T. 
+Thus we have the interesting result that the system of interacting moments 
+may have either a positive or a negative temperature. Let us examine the 
+properties of the system at various temperatures. 
+At T = 0, the system is in its lowest quantum state, and its entropy is zero. 
+As the temperature increases, the energy and entropy of the system increase 
+monotonically. At T = <», the energy is £„ and the entropy reaches its maxi­
+mum value N log g; these values correspond to a distribution with equal 
+probability over all quantum states of the system, which is the limit of the 
+Gibbs distribution asT-^oo. 
+The temperature T = — <» is physically identical with T = «>; the two 
+values give the same distribution and the same values of the thermodynamic 
+quantities for the system. A further increase in the energy of the system corre­
+sponds to an increase in the temperature from T = — «>, with decreasing 
+absolute magnitude since the temperature is negative. The entropy decreases 
+monotonically (Fig. 10).* Finally, at T = 0—the energy reaches its greatest 
+s 
+A>o I τ<ο 
+\ 
+I 
+/ 
+i 
+\_. E 
+T*0* 
+T*ioo 
+T«0-
+Fio. 10 
+value and the entropy returns to zero, the system then being in its highest 
+quantum state. 
+Thus the region of negative temperatures lies not "below absolute zero" 
+but "above infinity". In this sense we can say that negative temperatures are 
+"higher" than positive ones. This is in accordance with the fact that, when a 
+system at a negative temperature interacts with one at a positive temperature 
+(i.e. the lattice vibrations), energy must pass from the former to the latter 
+system; this is easily seen by the same method as that used in § 9 to discuss the 
+exchange of energy between bodies at different temperatures. 
+t The curve S = S(E) is symmetrical near its maximum, but in general need not 
+be symmetrical far from the maximum. 

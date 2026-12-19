@@ -1,0 +1,64 @@
+170 
+The Fermi and Bose Distributions 
+Substituting the values* of the integrals, we have finally 
+1 = |7(β) άε + ^Τψ(μ) + 1^ΤΤ"(μ)+ . . . . 
+(58.1) 
+t Integrals of this type are calculated as follows: 
+oo 
+oo 
+C ζ
+χ-1άζ 
+C 
+°° 
+°° 
+_ _ _ = 
+χχ-ie-* X o(-)»e-'"dz=rU) ^ (_)« + ! ± 
+J 
+(l-2l-*)71(x) y —, 
+z* l d z (ΐ-2*-*)Λ*)ί(*) 
+(jr > o), 
+e*+l 
+δ 
+where ζ(χ) = £ I/Λ* is the Riemann zeta function. 
+F o r * = 1, the expression becomes indeterminate; the value of the integral is 
+ί 
+"7ΓΤ = l o g 2* 
+* z + l 
+For A: an even integer (= 2n) the zeta function can be expressed in terms of the 
+Bernoulli numbers B„: 
+i 
+ζ^-^άζ 
+2 2 Λ - 1 - 1 
+„ 
+π*»Βη 
+ez+\ 
+In 
+5 
+The following integrals are calculated similarly: 
+zx~l 
+άζ 
+J e*-\ 
+o 
+For or an even integer (= In), 
+= Γ(χ)ζ(χ) 
+(x> 1). 
+oo 
+J 
+z 2 " ' 1 ^ 
+(2π)2ηΒη 
+ez-1 
+4/i 
+o 
+For reference we shall give the values of the first few Bernoulli numbers and of 
+some zeta and gamma functions: 
+&l = 
+o » 
+&2 = 30» 
+&3— 42» 
+&i = 35» 
+C(|) = 2.612, 
+C(y) = 1.341, 
+CO) = 1.202, 
+C(5) = 1.037, 
+Γ(|) = | V^» 
+A 4 ) = T V * · 

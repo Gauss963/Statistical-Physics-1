@@ -1,0 +1,43 @@
+§145 
+Change in Symmetry 
+461 
+transformations in this group but certainly does not do so under all. We may 
+note that the symmetry G of the function ρ (which clearly is the symmetry 
+of δρ) has, strictly speaking, been assumed from the start to be lower than 
+Go, since otherwise the sum (145.1) would include only one term, the 
+function ρ itself, which gives the unit representation.* 
+Since the physical quantity δρ must be real and must remain real under 
+all transformations, we must assume physically irreducible representations 
+whose base functions can be taken as real (§ 135); accordingly the functions 
+φ\η) are taken to be real. 
+The thermodynamic potential Φ(ρ) of a crystal whose density function ρ 
+is given by (145.2) is a function of temperature, pressure and the coefficients 
+rfp (and depends, of course, on the specific form of the functions <$Η) 
+themselves). The actual values of the η\η) as functions of P and T are deter­
+mined thermodynamically from the conditions of equilibrium, i.e. the con­
+ditions for Φ to be a minimum. This determines also the symmetry G of the 
+crystal, since it is clear that the symmetry of the function (145.2), with func­
+tions φ\η) whose laws of transformation are known, is determined by the 
+values of the coefficients in the linear combination of the φ\η). 
+If the crystal is to have the symmetry Go at the transition point itself, it is 
+necessary that all the η\η) should be zero there, i.e. δρ = 0, ρ = ρ0. Since 
+the change in state of the crystal in a phase transition of the second kind is 
+continuous, δρ must tend continuously to zero at the transition point, not 
+discontinuously, i.e. the coefficients rfjf* must tend to zero through arbi­
+trarily small values near the transition point. Accordingly, we can expand 
+the potential Φ(Ρ, Γ, ηγ>) in powers of the rfp near the transition point. 
+First of all let us note that, since the functions φ\η) (belonging to the 
+basis of each irreducible representation) are transformed into combinations 
+of one another by the transformations in the group G0, these transformations 
+can be regarded as transforming (in the same manner) the coefficients 
+τ#° instead of the functions φ\η\ Next, since the thermodynamic potential 
+of the body must obviously be independent of the choice of coordinates, 
+it must be invariant under any transformation of the coordinate system. If 
+such a transformation converts ρ = ρ0 + <5ρ into ρ' = ρό + δρ\ then 
+Φ&ο + δρ} = Φ{ρ'0 + <V}· 
+Now let the transformation belong to the group G0, which leaves ρ0 
+invariant. Then 
+Φο{θο + δρ} = Φ{ρ0 + δρ'}. 
+t For magnetic transitions, the density ρ(χ, yf z) would have to be replaced by 
+the current density j(x, y* *) in the body. In the paramagnetic phase j = 0; beyond 
+the transition point j = dj is small. 

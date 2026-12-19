@@ -1,0 +1,47 @@
+§102 
+The Law of Mass Action 
+307 
+It is now easy to write down the condition of chemical equilibrium for 
+reactions in a mixture of gases. Substitution of (102.1) in (101.2) gives 
+£ ν§μι = ΤΣ vt log Ρ0/ + Σ vtXi = o, 
+where the P0i are the partial pressures of the gases in a state of chemical 
+equilibrium. 
+Using the notation 
+KP(T) = r V , 
+(102.2) 
+we thus have 
+Y[Pl\ = Kp{T). 
+(102.3) 
+Instead of P^ we can substitute Pc0i, where the c0i are the concentrations of 
+the gases in chemical equilibrium. Then 
+Π c» = Ρ~Σ9<ΚΡ(Τ) = KC{P, T). 
+(102.4) 
+The quantity on the right of (102.3) or (102.4) is a function only of tempera­
+ture and pressure, and does not depend on the initial amounts of the 
+reacting gases: this quantity is called the chemical equilibrium constant, and 
+the law expressed by formula (102.3) or (102.4) is called the law of mass 
+action. 
+The dependence of the gas reaction equilibrium constant on the pressure 
+is entirely determined by the factor Ρ~Σν* on the right-hand side of equation 
+(102.4); if the quantities of reacting substances are expressed in terms of their 
+partial pressures, the equilibrium constant is independent of pressure. The 
+determination of its dependence on temperature, however, requires further 
+assumptions concerning the properties of the gases. 
+For example, if the gases have constant specific heats, a comparison of the 
+expression (102.1) with formula (43.3) for the thermodynamic potential of 
+such a gas shows that the functions χ,(Γ) are of the form 
+Iff) 
+= eoi-cpiTlog 
+r - I t , . 
+(102.5) 
+where cpi is the specific heat and £, the chemical constant of the gas. Substi­
+tuting this expression in (102.2), we obtain for the equilibrium constant the 
+formula 
+KP(T) = eZ'&Tzwe-*9**"17', 
+(102.6) 
+which is essentially an exponential function of temperature. 
+The law of mass action is valid also for reactions between solutes, provided 
+that the solution may be regarded as weak. For the chemical potential of each 
+solute has the form 
+μ,= Tlogct+tp{P9T). 
+(102.7) 

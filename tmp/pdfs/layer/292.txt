@@ -1,0 +1,47 @@
+§ 90 
+Equilibrium with Respect to the Solute 
+273 
+PROBLBM 2. Find the relation between the changes in the solubilities of two sub­
+stances simultaneously dissolved in the same solvent.* 
+SOLUTION. The interaction between the two solutes is taken into account by 
+the quadratic term (proportional to n.r^) in the thermodynamic potential (87.3). 
+The chemical potentials of the solutes are 
+μ[ = ΘΦ/θ/ΐ! = r i o g q + y i + c j & i + c ^ 
+and similarly for μ2 (the concentrations are cx = nJN9 c2 = n^lN). The solu­
+bilities c01 and c^ of each substance in the absence of the other are given by the 
+equilibrium conditions. 
+μ'01 = Tlog c01+%+*oi&i. 
+/*02 = T'log Co2+V2 + c02^22 » 
+where μ'01 and μ& are the chemical potentials of the pure solutes. The joint 
+solubilities c'Q1 and c^ are given by 
+μ'01 = T log 
+Cn+fi+c'^u+c'wfin. 
+(2) 
+μ'η = Tlog ci.-hfti+ciaftB+ciA,. 
+Subtracting (1) from (2) term by term, and using the relative smallness of the chan­
+ges in the solubilities (dc01 = c'Q1—c01 <sc c01, dc^ <z c^, we find 
+TdcQ1/c01 = —c^u, 
+Tdcfnlcw = —οοιβΧ2. 
+Hence 
+dc01 = dc02 · 
+i.e. the changes in the solubilities of the two substances are equal. 
+PROBLEM 3. Find the relation between the changes of saturated vapour pressure 
+of two solutes when both are present. 
+SOLUTION. The saturated vapour pressures above solutions of each substance 
+separately are given by the equilibrium conditions 
+TlogP1+x1<T)= 
+riogcx+ft+cj/iu. 
+Tlog P2+X%(D = Tlog c2+\p2+c<£22; 
+the expressions on the left-hand side are the chemical potentials of the two sub­
+stances in the vapour. The pressures P[ and P2 above the solution of both solutes 
+are given by 
+riogPi+χ! = riogq+tft+CijSu-f 
+riogPa+K2= 
+Tlogc2+*h+c2fa+c1fi12. 
+Hence, if the changes δΡ± = P[—Px and δΡ2 are small, we have 
+ΤδΡ1/Ρ1 = οφ129 
+ΤδΡ2/Ρ2 = οφ12. 
+and the required relation 
+t The solubility is the concentration of a saturated solution. It is assumed that 
+this concentration is still so small that the formulae of the theory of weak solu­
+tions are applicable. 

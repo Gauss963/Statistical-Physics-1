@@ -1,0 +1,34 @@
+134 
+Ideal Gases 
+These expressions enable us to deduce a criterion for the validity of Boltz-
+mann statistics. In this statistics it is assumed that 
+JTk = &-β*>/τ <c 1 
+(see (37.1)). It is clearly sufficient to require the fulfilment of the condition 
+For the chemical potential μ = Φ/Ν we have from (43.3), with cv and ζ 
+given by (45.3) and (45.4), 
+Thus we obtain the condition 
+(N/V) (Ρ/ηθγ* « 1. 
+(45.6) 
+For a given temperature, this condition requires that the gas should be 
+sufficiently rarefied. Substitution of numerical values shows that in practice, 
+for any atomic (or molecular) gas, this condition can be violated only at 
+densities where the interaction of the particles becomes important and the 
+gas can in any case no longer be regarded as ideal. 
+It is useful to note the following intuitive interpretation of the above con­
+dition. Since the majority of atoms have energies of the order of T9 and 
+therefore momenta of the order of y/(mT),we can say that all the atoms oc­
+cupy in phase space a volume of the order of Κ(/ηΓ)3/2, corresponding to 
+~ K(m!T)3/2//23 quantum states. In the Boltzmann case this number must be 
+large compared with the number N of particles, and hence we have (45.6). 
+Finally, we may make the following comment. The formulae derived in 
+this section appear at first sight to contradict Nernst's theorem, since neither 
+the entropy nor the specific heat is zero at T = 0. However, it must be 
+remembered that, under the conditions for which Nernst's theorem is stated, 
+all actual gases condense at sufficiently low temperatures. For Nernst's 
+theorem requires that the entropy of a body should tend to zero at T = 0 for 
+a fixed value of its volume. But as T -* 0 the saturated vapour pressure of all 
+and the atomic nucleus in the classical distribution formulae. This energy is of the 
+form — a\r% where r is the distance of the electron from the nucleus and a is a con­
+stant. The substitution would give a factor e*,rT in the distribution, which becomes 
+infinite for r = 0. This would mean that all the electrons would have to "fall" into 
+the nucleus in thermal equilibrium. 

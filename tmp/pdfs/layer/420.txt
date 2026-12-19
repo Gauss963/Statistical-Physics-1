@@ -1,0 +1,35 @@
+CHAPTER XIII 
+THE SYMMETRY OF CRYSTALS 
+§ 128. Symmetry elements of a crystal lattice 
+THE most usual properties of symmetry of macroscopic bodies relate to the 
+symmetry of the configuration of particles in them. 
+Atoms and molecules in motion do not occupy precisely defined places in 
+a body, and for an exact statistical description of their arrangement we must 
+use a density function ρ(χ, y, z), which gives the probability of various con­
+figurations of the particles: ρ dV is the probability that an individual particle 
+is in the volume element dV. The symmetry properties of the configuration 
+of the particles are determined by the coordinate transformations (transla­
+tions, rotations and reflections) which leave the function ρ(χ, y9 z) invariant. 
+The set of all such symmetry transformations for a given body forms what is 
+called its symmetry group. 
+If the body consists of different kinds of atom, the function ρ must be deter­
+mined for each kind of atom separately; this, however, is unimportant here, 
+since all these functions in an actual body will in practice possess the same 
+symmetry. We could also use the function ρ defined as the total electron 
+density due to all the atoms at each point in the body.1, 
+The highest symmetry is that of isotropic bodies (bodies whose properties 
+are Ihe same in all directions), which include gases, liquids and amorphous 
+solids. It is evident that in such a body all positions in space of any given par­
+ticle must be equally probable, i.e. we must have ρ = constant. 
+In anisotropic crystalline solids, on the other hand, the density function is 
+not simply a constant. In this case it is a triply periodic function (with periods 
+equal to those of the crystal lattice) and has sharp maxima at the lattice 
+points. Besides translational symmetry, the lattice (i.e. the function ρ(χ, y, z)) 
+also has, in general, symmetry under certain rotations and reflections. The 
+* Moving electrons can cause not only a mean charge density eq but also a mean 
+current density K*t y* *)· Bodies in which there are non-zero currents are those 
+having a "magnetic structure", and the symmetry of the vector function jC*f y9 z) 
+determines the symmetry of that structure. This is discussed in Electrodynamics, 
+§28. 
+27· 
+401 

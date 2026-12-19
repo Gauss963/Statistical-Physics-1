@@ -1,0 +1,50 @@
+150 
+Ideal Gases 
+and the chemical constant is 
+r 
+. 
+(8π/ι/2/3)1/2 
+,cXf, 
+Crot = l o g ^ — ^ 
+. 
+(51.6) 
+For a linear molecule, i.e. one where all the atoms are collinear, there are, 
+as in the diatomic molecule, only two rotational degrees of freedom and one 
+moment of inertia /. The rotational specific heat and the chemical constant 
+are, as in a diatomic gas, 
+Crot = 1, 
+Crot = log(2//aft2), 
+(51.7) 
+where σ = 1 for an asymmetric molecule (such as NNO) and σ = 2 for a 
+molecule symmetrical about its midpoint (such as OCO). 
+The vibrational part of the free energy of a polyatomic gas is calculated 
+in a similar way to that for a diatomic gas, given above. The only difference 
+is that a polyatomic molecule has not one but several vibrational degrees of 
+freedom: a non-linear molecule of n atoms clearly has rvib = 3/2—6 vibra­
+tional degrees of freedom, while for a linear molecule of n atoms rvib = 
+3ΛΙ — 5 (see§ 44). The number of vibrational degrees of freedom determines 
+the number of normal modes of vibration of the molecule, to each of which 
+there corresponds a frequency ωβ (the suffix a numbering the normal modes). 
+It must be remembered that some of the frequencies ωβ may be equal, in 
+which case the frequency concerned is said to be degenerate, 
+In the harmonic approximation, where the vibrations are assumed small 
+(only temperatures for which this is so will be considered), all the normal 
+modes are independent, and the vibrational energy is the sum of the energies 
+of the individual modes. The vibrational partition function therefore falls 
+into a product of partition functions of the individual modes, and the free 
+energy Fvib is a sum of expressions of the type (49.1): 
+Fvib = ΝΤΣ log (l-e-^T). 
+(51.8) 
+a 
+Each frequency appears in this sum a number of times equal to its degeneracy. 
+Similar sums are obtained for the vibrational parts of the other thermody-
+namic quantities. 
+Each of the normal modes gives, in its own classical limit (T y> Λωβ), 
+a contribution c*"b = 1 to the specific heat; for T greater than the greatest 
+ficoa we should obtain 
+Cvib^'vib· 
+(51.9) 
+In practice, however, this limit is not reached, since polyatomic molecules 
+usually decompose at considerably lower temperatures. 
+The various frequencies ωβ for a polyatomic molecule generally range over 
+a very wide interval. As the temperature increases, the various normal modes 

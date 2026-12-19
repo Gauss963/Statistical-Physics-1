@@ -1,0 +1,50 @@
+§9 
+Temperature 
+35 
+This conclusion can easily be generalised to any number of bodies in equi­
+librium with one another. 
+Thus, if a system is in a state of thermodynamic equilibrium, the deriva­
+tive of the entropy with respect to the energy is the same for every part of it, 
+i.e. is constant throughout the system. A quantity which is the reciprocal 
+of the derivative of the entropy S of a body with respect to its energy E is 
+called the absolute temperature T {or simply the temperature) of the body: 
+dSjdE = 1/Γ. 
+(9.1) 
+The temperatures of bodies in equilibrium with one another are therefore 
+equal: Γι = T2. 
+Like the entropy, the temperature is seen to be a purely statistical quantity, 
+which has meaning only for macroscopic bodies. 
+Let us next consider two bodies forming a closed system but not in equi­
+librium with each other. Their temperatures T\ and T2 are then different. 
+In the course of time, equilibrium will be established between the bodies, 
+and their temperatures will gradually become equal. During this process, 
+their total entropy S = Si + S2 must increase, i.e. its time derivative is 
+positive: 
+dS __ dSi 
+dS3 
+~dT~ "dT^^dT 
+_ dSi dLEi 
+dS2 dE* 
+~6Ε~1'άΓ 
++ ~άΕ2 ~~dF^ ' 
+Since the total energy is conserved, dEi/dt + dE2/dt — 0, and so 
+^ί- (dSl 
+^Λ dEl _ [1 
+1 \ dEl ^ 0 
+at " \άΕλ 
+dE2) 
+dt ~ \J\ 
+T2) dt ^ 
+' 
+Let the temperature of the second body be greater than that of the first 
+(T2 > Γι). Then dEJdt > 0, and dE2/dt < 0. In other words, the energy 
+of the second body decreases and that of the first increases. This property 
+of the temperature may be formulated as follows: energy passes from bodies 
+at higher temperature to bodies at lower temperature. 
+The entropy S is a dimensionless quantity. The definition (9.1) therefore 
+shows that the temperature has the dimensions of energy, and so can be 
+measured in energy units, for example ergs. In ordinary circumstances, 
+however, the erg is too large a quantity, and in practice the temperature is 
+customarily measured in its own units, called degrees Kelvin or simply 
+degrees. The conversion factor between ergs and degrees, i. e. the number 
+of ergs per degree, is called Boltzmanrts constant and is usually denoted by 

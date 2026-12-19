@@ -1,0 +1,38 @@
+172 
+The Fermi and Bose Distributions 
+Landau, 1930). Let us calculate the corresponding magnetic susceptibilities, 
+assuming the gas to be degenerate (the temperature T <sc eF). The condition 
+for the magnetic field to be weak is (see below) βΗ <?c 7\ where β = 
+\e\ h/2mc is the Bohr magneton.+ 
+For a degenerate gas, the thermodynamic calculations are more conven­
+iently performed with Γ, V and μ as independent variables (instead of Γ, V 
+and N). Accordingly, in place of (52.1) for the magnetic moment of a Boltz-
+mann gas we shall use the derivative 
+»=-(aiJ/3H)r,r., 
+(59.1) 
+of the thermodynamic potential Ω. 
+Let us first find the paramagnetic part of the susceptibility. The additional 
+(spin) energy of the electron in the magnetic field is ±βΗ9 the two signs cor­
+responding to the two values ± y of the spin component along the field. The 
+statistical distribution of electrons in the magnetic field consequently differs 
+from that in the absence of the field in that the energy ε = p2/2m is replaced 
+by ε = ρ2/2η%±βΗ. But, since ε appears in the distribution together with 
+the chemical potential in the combination s—μ9 this change is equivalent to 
+replacing μ by μ^βΗ. The potential Ω of an electron gas in a magnetic 
+field may therefore be written 
+Ω(μ) = ±Ω0(μ+βΗ) + ±Ω0(μ-βΗΙ 
+(59.2) 
+where Ω0(μ) is the potential in the absence of the field (the arguments T and 
+V are omitted, for brevity); the two terms in (59.2) correspond to the sets 
+of electrons with different spin components, and the factors \ take account of 
+the halving of the number of quantum states of the electron when the value 
+of its spin component is fixed. 
+Expanding (59.2) in powers of βΗ, we have 
+Ω(μ) ~ Ω0(μ) + ±β*Η* &Ω0(μ)/Βμ*, 
+(59.3) 
+and the magnetic moment is therefore 3K = — Η/Ρθ^ο/θμ2. The derivative 
+3Ωο/3μ = — N, and the paramagnetic susceptibility, which in this section 
+is taken relative to unit volume of the gas, is 
+* In the opposite case of high temperatures (Γ ^> eF), the electrons form a Boltz-
+mann gas» and the paramagnetic part of the susceptibility per unit volume is 
+1pm = Λ02/ VT (formula (52.8) with g = 2, / = | ) . 

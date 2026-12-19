@@ -1,0 +1,48 @@
+§123 
+The Generalised Susceptibility 
+379 
+This relation is of importance in applications of the theory under dispussion. 
+If we know the expression for the change in energy in a particular process, 
+a comparison with (123.10) will show which quantity is to be interpreted as 
+the "force"/with respect to a given variable x. 
+Substituting x and/from (123.8) and (123.9) in (123.10) and averaging 
+over time, we find the mean energy Q dissipated per unit time in the system 
+under a monochromatic perturbation. The terms containing e±2iwt vanish 
+on averaging, and we obtain1 
+Q = |ιω(α*-α) |/0|2 = §*>α"(ω) |/ 0| 2. 
+(123.11) 
+From this we see that the imaginary part of the susceptibility determines the 
+dissipation of energy. Since any actual process is always accompanied by 
+some dissipation (Q > 0), we reach the important conclusion that, for all 
+positive values of the variable ω, the function a" is positive and not zero. 
+It is possible to derive some very general relations concerning the function 
+α(ω) by using the methods of the theory of functions of a complex variable. 
+We regard ω as a complex variable (ω = ω' +ico") and consider the properties 
+of the function α(ω) in the upper half of the ω-plane. From the definition 
+(123.4) and the fact that <*(/) is finite for all positive t9 it follows that α(ω) 
+is a one-valued regular function everywhere in the upper half-plane. For, 
+when ω" > 0, the integrand in (123.4) includes the exponentially decreasing 
+factor e~t0i" and, since the function a(/) is finite throughout the range of 
+integration, the integral converges. The function α(ω) has no singularity on 
+the real axis (ω" = 0), except possibly at the origin.! It is useful to notice 
+that the conclusion that α(ω) is regular in the upper half-plane is, physically, 
+a consequence of the causality principle. Owing to this principle, the inte­
+gration in (123.2) is taken only over times previous to /, and the range of 
+* If the function /(/) is not purely monochromatic but the perturbation acts 
+over a finite time (/-* 0 as |/| -* «>), the total energy dissipation in the whole 
+time is expressed in terms of the Fourier component of the perturbation by the 
+integral 
+oo 
+oo 
+f Gd/ = - 
+|"/ωα(α>)|/.|».^-
+— oo 
+—oo 
+oo 
+= 
+Ϊ2ωχ"(ω)\/ω\*^. 
+0 
+* In the lower half-plane, the definition (123.4) is invalid, since the integral 
+diverges. Hence the function α(ω) can be defined in the lower half-plane only as 
+the analytical continuation of the expression (123.4) from the upper half-plane, 
+and in general has singularities in this region. 

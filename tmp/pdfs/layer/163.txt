@@ -1,0 +1,61 @@
+144 
+Ideal Gases 
+may be formally extended to v = «>. We shall measure the energy of the 
+molecule from the lowest vibrational level (v = 0), i.e. include \hco in the 
+constant εο in (47.1). Then 
+Z v i b= £ e-h«»>rr = 
+i/(i-e-**iT), 
+r-0 
+and hence the free energy is 
+Fyib = NT log 
+(l-e-*«<Tl 
+the entropy 
+Syib = 
+-N\og{\-e-h<*i^+NtolT{e*»iT-\\ 
+the energy 
+Esih = Nha>l(e*<°iT-\\ 
+and the specific heat 
+<\ib - ( * ) V 
+^ΛωΙΤ 
+(e*°>rr- 1)2 · 
+Figure 5 shows cvib as a function of TjfuD. 
+i.v 
+0.8 L /^^~~λ 
+a 0.6 
+> 
+- 
+/ 
+0.4 - 
+/ 
+0.2 
+- Λ ί 
+1 
+'
+'
+I
+' 
+1 
+0.2 
+0.4 
+0.6 
+0.8 
+1.0 
+1.2 
+1.4 
+T 
+tiw 
+FIG. 5 
+(49.1) 
+(49.2) 
+(49.3) 
+(49.4) 
+At low temperatures (Λω y> T) all these quantities tend exponentially to 
+zero: 
+Fvib = -iVr*-A»>r, 
+(49.5) 
+cyib=(fico/T)2e-*»iT. 
+At high temperatures (Λω <sc Γ) we have 
+Fvib = -NT\ogT+m'\og(fM)--N-\h<of 
+(49.6) 
+corresponding to a constant specific heat c^ = lf and a chemical constant 
+t Again in accordance with the classical results of § 44. 

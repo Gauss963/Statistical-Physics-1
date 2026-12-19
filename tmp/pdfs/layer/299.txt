@@ -1,0 +1,41 @@
+280 
+Solutions 
+gases is 
+S = NX log {eVINx) + N2 log (eV/NJ-NJ^-NJ^in 
+(93.2) 
+or, from (42.8), 
+S = -Nx log Px-N2 log 
+P2-NlX[(T)-N2X&T) 
+= - ( # i + # 2 ) log P - # ! log (ΛΤι/ΛΓ)-ΛΓ2 log (Atytf) 
+-ΝιΧ[(Τ)-Ν2χ&η 
+(93.3) 
+The free energy of the mixture is, by (42.4), 
+F = -N1Tlog(eVIN1)-N2T\og(eVIN2)+N1f1(T)+N2f2(n 
+(93.4) 
+and similarly (42.6) gives for the potential 
+= J^CT log P+ %1) +#2(Γ log P+ ah) 
++tfiJT log (ΛΓι/JV) +ΛΓ2Τ log (ΛΓι/tf ). 
+(93.5) 
+This expression shows that the chemical potentials of the two gases in the 
+mixture are 
+μι=Τ 
+log P1 + & = T log P+ Xl + T log (NJN), 
+Λ = Γ1οΕΡ2 + χ2 = Γ1οβΡ+χ2 + Γ1οβ(ΛΓ2/ΛΓ), 
+i.e. each has the same form as the chemical potential of a pure gas with pres­
+sure Pi or P2. 
+It may be noted that the free energy (93.4) of a mixture of gases has the 
+form 
+F = F^Nu V9 T) + F2(N2, V, Γ), 
+where F± and F2 are the free energies of the two gases as functions of the num­
+ber of particles, volume and temperature. No similar formula is valid for the 
+thermodynamic potential, however: the potential Φ of the mixture has the 
+form 
+Φ = 0x(Nu P, T) +02(iV2, P, T) +N<T log (ΛΓι/ΛΓ) +N*T log (N2/N). 
+Let us suppose that we have two different gases with numbers of particles 
+Ni and N2 in vessels of volumes V\ and V2 at the same temperature and pres­
+sure, the two vessels then being connected and the gases mixed. The volume 
+of the mixture becomes Vi+V2, and the pressure and temperature obviously 
+remain the same. The entropy, however, changes: before mixing, the entropy 
+of the two gases is equal to the sum of their entropies, 
+S0 = N± log {eVJNJ +N2 log 
+(eVJNj-NJiCn-NJUT), 

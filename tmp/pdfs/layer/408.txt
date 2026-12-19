@@ -1,0 +1,44 @@
+§ 125 The Fluctuation-dissipation Theorem for More than One Variable 389 
+This result generalises formula (122.9), which relates to fluctuations of a 
+classical quantity. The expression (124.18) differs from (122.9) by a factor 
+2 ^ c o t h _ , 
+(124.19) 
+which tends to unity in the classical limit (/*ω «: T). 
+Equation (124.16) can also be viewed in another way: not as the macro­
+scopic equation of motion of a system far from equilibrium (under an ex­
+ternal interaction), but as the equation for the fluctuations of the quantity 
+x(t) in an equilibrium closed system under the action of the random force 
+f. In this interpretation, it corresponds to equation (118.9), and the two 
+definitions of the random force differ only by a factor: y = Xf/Τβ. The 
+spectral density (>>2)ω is found by substituting (124.17) in (124.12): 
+, ov 
+2λ hco 
+t Λω 
+/4Λ. Λ/νν 
+( Λ , = j 2 f c o t h
+ 
+2f > 
+(124.20) 
+which differs from the previous expression (122.10) by the same factor 
+(124.19). 
+§ 125. The fluctuation-dissipation theorem for more than one variable 
+The FDT can easily be generalised to the case where several fluctuating 
+quantities xt are considered simultaneously. The generalised susceptibilities 
+in such a case are determined from the response of the system to a pertur­
+bation having the form 
+P = -*</!W. 
+(125.1) 
+and are the coefficients in the linear relation between the Fourier components 
+of the mean values 3ζ(ί) and the generalised forces/^/): 
+χϊω = α,^ω)/^. 
+(125.2) 
+The change in the energy of the system is expressed in terms of the external 
+perturbation by 
+£ = -/&. 
+(125.3) 
+This formula, like (123.10), is generally used in particular applications of the 
+theory to establish the actual relationship between the quantities xt and f{. 
+The spectral densities of fluctuations are defined in terms of the mean 
+values of the symmetrised operator products: 
+\{xiJck(>i> + xk(i/Xim) = 2π(χι**)ωδ(ω+ a/), 
+(125.4) 

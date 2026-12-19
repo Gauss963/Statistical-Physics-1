@@ -1,0 +1,55 @@
+102 
+The Gibbs Distribution 
+momenta are independent. The averaging over momenta and over coordinates 
+can therefore be made separately. 
+The mean value of the product of two different momenta is clearly zero. 
+The mean value of the square pf is m,//}. We can therefore write 
+(PiPk) = ("*///%*, 
+where oik = 1 for / = k and 0 for i ^ k. Having averaged with respect to 
+momenta by means of this formula, we obtain 
+_ 
+β* 
+i /duy 
+β* v 
+i 
+d*u 
+The two terms here may be combined, since the mean values are related by 
+the formula 
+This is easily seen by noticing that 
+d2U 
+/9E/\ 2 
+(33.14) 
+•**-^
+r*
++'J(^)
+,r*
+d"· 
+The first term on the right-hand side gives only .a surface effect, and since 
+the body is macroscopic this effect may be neglected in comparison with 
+the second term. 
+Substituting the resulting expression for %2 in formula (33.12), and replac­
+ing β by 1/Γ, we find the following final expression for the free energy: 
+» 
+1 
+(dUV 
+247* tui/Uf// 
+^=*.+^Σ— iH · 
+(
+33-
+15> 
+We see that the correction to the classical value is always positive, and is 
+determined by the mean squares of the forces acting on the particles. This 
+correction decreases with increasing particle mass and increasing tempera­
+ture. 
+According to the above discussion, the next term in the expansion given 
+here would be of the fourth order. This enables us to calculate quite inde­
+pendently the term of order t? which occurs in the free energy because of the 
+peculiarities of the summation over momenta resulting from the identity 
+of particles in quantum mechanics. The term in question is formally the same 
+as the correction term which appears in a similar calculation for an ideal 
+gas, and is given by formula (56.14): 
+rf/2 
+τφ.ι.2. 
+FW = +— 
+— — 
+(33 16) 

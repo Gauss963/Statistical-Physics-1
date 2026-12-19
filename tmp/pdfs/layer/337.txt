@@ -1,0 +1,44 @@
+318 
+Properties of Matter at Very High Density 
+in question are given by the formulae derived in§ 57, applied to the electron 
+component. In particular, for the pressure we have* 
+Ρ=^*-(ΛΓ· 
+(106.2) 
+5 
+me\m] 
+The condition (106.1) on the density gives for the pressure the numerical 
+inequality P » 5X l(f Zim bar. 
+In the above formulae the electron gas is assumed non-relativistic. This 
+implies that the Fermi limiting momentum pF is small compared with mc 
+(see § 61), giving the numerical inequalities 
+ρ « 2X 10e g/cm3, 
+P «: 1017 bar. 
+When the density and pressure of the gas become comparable with these 
+values, the electron gas becomes relativistic, and when the opposite inequal­
+ities hold we have the extreme relativistic case, where the equation of state is 
+determined by formula (61.4) :t 
+P = \(3π2)^ hc(Qlmy*. 
+(106.3) 
+A further increase in density leads to states where nuclear reactions con­
+sisting in the capture of electrons by nuclei (with emission of neutrinos) are 
+thermodynamically favoured. Such a reaction decreases the charge on the 
+nucleus (leaving its atomic weight constant), and this in general causes a 
+decrease in the binding energy of the nucleus, i.e. a decrease in its mass 
+defect. The energy required to bring about such a process is more than 
+counterbalanced at suflBciently high densities by the decrease in the energy of 
+the degenerate electron gas because of the smaller number of electrons. 
+It is not difficult to write down the thermodynamic conditions which 
+govern the "chemical equilibrium" of the nuclear reaction mentioned, which 
+may be symbolically written as 
+Az + e~ = A z_i + v, 
+where A z denotes a nucleus of atomic weight A and charge Z, e~ an elec­
+tron and v a neutrino. The neutrinos are not retained by matter and leave 
+t Numerically, this formula gives 
+P = 1 .OX 1013 (ρ/Α ')5/3 dyn/cm2 = 1 .OX 107 (ρ/Α ')5'3 bar, 
+(106.2a) 
+where A' = m\mn is the atomic weight of the substance per electron (mn being the 
+nucleon mass); ρ is measured in g/cm3. The corrections to (106.2) because of the 
+Coulomb interaction of the particles have been discussed in § 80. 
+* With the notation of (106.2a), 
+P = 1.2X 10β (ρΜ')4/3 bar. 
+(106.3a) 

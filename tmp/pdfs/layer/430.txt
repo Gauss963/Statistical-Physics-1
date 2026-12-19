@@ -1,0 +1,51 @@
+§132 
+Space Groups 
+411 
+System 
+Classes 
+Orthorhombic 
+C%O> 
+Tetragonal 
+s* 
+c*,, 
+Rhombohedral 
+Q, 
+Hexagonal 
+C*h> 
+^ β ϋ ' 
+Cubic 
+τ, 
+In each of these sets of classes the last is the one of highest symmetry, and 
+contains all the symmetry elements of the corresponding system. The classes 
+whose symmetry is equal to that of the system are called holohedral classes. 
+Those whose number of different symmetry transformations (rotations and 
+reflections, including the identical transformation), is less than for a holo­
+hedral class by a factor of two or four are called hemihedral and tetartohedral 
+classes respectively. For example, in the cubic system the class Oh is holo­
+hedral, 0, Th and Td are hemihedral, and T is tetartohedral. 
+§ 132. Space groups 
+Having studied the symmetry of the Bravais lattices and the symmetry of 
+directions in the crystal, we can, finally, go on to consider the complete actual 
+symmetry of crystal lattices. This symmetry may be termed microscopic, in 
+contradistinction to the macroscopic symmetry of crystals discussed in § 131. 
+The microscopic symmetry determines those properties of a crystal which 
+depend on the arrangement of the atoms in its lattice (e.g. the scattering of 
+X-rays by the crystal). 
+The set of (actual) symmetry elements of the crystal lattice is called its 
+space group. The lattice always has a certain translational symmetry, and may 
+also have simple, rotary-reflection and screw axes of symmetry and simple 
+and glide-reflection planes of symmetry. The translational symmetry of the 
+lattice is entirely determined by its Bravais lattice, since by the definition of 
+the latter the crystal lattice can have no translational periods except those of 
+its Bravais lattice. Hence, to determine the space group of a crystal, it is 
+sufficient to find the Bravais lattice and to enumerate the symmetry elements 
+which involve rotations and reflections, including of course the relative 
+position of these axes and planes of symmetry. It must also be remembered 
+that the translational symmetry of the crystal lattice means that, if the lattice 
+possesses an axis or plane of symmetry, there exists an infinity of parallel 
+axes or planes which are carried into one another by displacements through 
+the lattice vectors. Finally, in addition to these axes (or planes) of symmetry 
+Z>2, 
+A» 
+O, 
+Oh 

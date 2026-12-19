@@ -1,0 +1,47 @@
+§ 55 
+Fermi and Bose Gases Not in Equilibrium 
+161 
+Again using the mean occupation numbers of the quantum states, n} = NJGj, 
+we finally have the following expression for the entropy of a Fermi gas not in 
+equilibrium: 
+S = -^GJ[WJ 
+log nj H^-^ 
+log (l-Ή])]. 
+(55.3) 
+From the condition for this expression to be a maximum according to 
+(40.8) we easily find that the equilibrium distribution is given by the formula 
+Wj= 1/(*?«+*>+1), 
+which is the Fermi distribution, as it should be. 
+Finally, for Bose statistics, each quantum state may contain any number of 
+particles, so that the statistical weight ΔΓ$ is the total number of ways of 
+distributing Nf particles among Gj states. This number isf 
+ΔΓ> = {GJ+NJ- 
+1)!/(G,-1)! Nj\. 
+(55.4) 
+Taking the logarithm of this expression and neglecting unity in comparison 
+with the very large numbers Gj +Nj and GJ9 we obtain 
+S = ^{{Gj+Nj)\og(Gj+Nj)-Nj]ogNj-Gj 
+\ogGj}. 
+(55.5) 
+In terms of the numbers n} we can write the entropy of a Bose gas not in 
+equilibrium as 
+S = £ Gj[(\ +S3 log (1 +#Q-Hi log Wj]. 
+(55.6) 
+It is easily seen that the condition for this expression to be a maximum in 
+fact gives the Bose distribution. 
+The two formulae (55.2) and (55.5) for the entropy naturally tend, in the 
+limiting case Nj«Gp 
+to the Boltzmann formula (40.4), and the statistical 
+weights (55.1) and (55.4) for Fermi and Bose statistics tend to the Boltzmann 
+expression (40.2); to see this, we must put Gy! s* (GJ-NJ)\ 
+Gf>, ((7, +Λ/,-1)! 
+t The problem is to find the number of ways of distributing Nj identical balls 
+among G} urns. Let us imagine the balls as a line of Afy points, and number the urns; 
+let us then imagine the latter to be separated by Gj—\ vertical strokes placed at 
+intervals along the line of points. For example, the diagram 
+represents ten balls distributed among five urns: one in the first, three in the second, 
+none in the third, four in the fourth and two in the fifth. The total number of 
+places (occupied by points and strokes) in the line is Gj+Nj—1. The required 
+number of distributions of the balls among the urns is the number of ways of 
+choosing Gj— 1 positions for the strokes, i.e. the number of combinations of N + 
+Gj— 1 things Gj— 1 at a time, and this gives the result (55.4). 

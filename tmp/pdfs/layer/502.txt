@@ -1,0 +1,42 @@
+§ 148 
+Critical indices 
+483 
+§ 148. Critical indices 
+The existing theory of phase transitions of the second kind is based on certain 
+hypotheses that are entirely plausible though not rigorously proved. It rests 
+also, of course, on the confirmation of these hypotheses by experimental 
+results and by numerical calculations for certain simple models. 
+These results suggest that, as T — Tc, the derivative dCp/dT always be­
+comes infinite, and so in many cases does the specific heat Cp itself. From this 
+we can already draw various conclusions about the behaviour of certain 
+other thermodynamic quantities. This will be done here on the assumption 
+that the specific heat itself becomes infinite (A. B. Pippard, 1956). 
+The tending of Cp — T(dS/dT)P to infinity means that the entropy of the 
+body can be written as 
+S = S(T9 
+P-PJT)), 
+where P = PC(T) is the equation of the curve of the points of the phase 
+transition in the ΡΓ-plane; the derivative of S with respect to its second 
+argument becomes infinite as P— Pc — 0. Denoting differentiation with 
+respect to that argument by a prime and retaining only the divergent terms, 
+we have 
+(dS/dT)P = 
+-S'dPcldT, 
+-(dv/dT)P = (ds/dP)T = sr9 
+whence 
+Cp = T^{w)p
+ as T"Tct 
+(145U) 
+i.e. the thermal expansion coefficient tends to infinity in the same way as Cp. 
+It is easily seen that this derivation amounts to equating to zero the diver­
+gent part of the derivative of S along the curve of transition points. It is 
+therefore natural that (148.1) has the same form as the equation (143.10) 
+obtained by differentiating AS = 0 along the same curve, and differs from 
+it only in the absence of the symbol Δ. We can hence write down at once 
+another relation by analogy with (143.9): 
+-(£),-(£),$-£(&)'· 
+<-> 
+i.e. the isothermal compressibility also becomes infinite (but the adiabatic 
+compressibility remains finite, by (16.14)). The specific heat Cv remains 
+finite; from (143.14) we see that it is not even discontinuous at the transition 
+point: since the right-hand side of (143.14) is zero (because (dV/dP)T is 

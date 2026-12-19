@@ -1,0 +1,41 @@
+§67 
+Thermal Expansion of Solids 
+201 
+imation,* and (66.8) gives C = 3Nv, again in full agreement with the previous 
+result (65.5).t 
+It is useful to point out that the actual form of the function D(x) is such 
+that the criterion of applicability of the limiting expressions for the specific 
+heat is the relative magnitude of T and —Θ: the specific heat may be regarded 
+as constant for T » \Θ and proportional to Γ3 for T <c \Θ* 
+According to Debye's formula, the specific heat is some universal function 
+of the ratio Θ/Τ. In other words, according to this formula, the specific 
+heats of bodies must be the same if the bodies are in corresponding states, 
+i.e. have the same value of Θ/Τ. 
+Debye's formula gives a good description of the variation of specific heat 
+with temperature (as far as can be expected from an interpolation formula) 
+only for certain substances with simple crystal lattices: most of the elements, 
+and some simple compounds such as the halides. It is inapplicable in prac­
+tice to substances of more complex structure; this is quite reasonable, since 
+in such substances the vibration spectrum is extremely complicated. 
+§ 67. Thermal expansion of solids 
+The term proportional to Γ4 in the free energy at low temperatures (64.6) 
+can be regarded as a small correction to F0 = Ne0(V/N). The small correction 
+to the free energy (for given V and T) is equal to the small correction to the 
+thermodynamic potential (for given Pand T; see (15.12)). We can therefore 
+write immediately 
+φ = φ0(ρ) -π2ΤΨ0(Ρ)/30(Μ)*. 
+(67.1) 
+Here 0o(P)is the temperature-independent part of the thermodynamic poten­
+tial, V0(P) the volume expressed as a function of pressure by means of the 
+relations P = — dF0/dV = -Nde0/dVy 
+and ΰ = u(P) is the mean velocity of 
+sound, expressed in terms of the pressure by means of the same relations. The 
+t For JC « 1 a direct expansion of the integrand in powers of x and integration 
+term by term gives 
+D(x)= 1 - | . Λ + ^ - . . . . 
+t The specific heat at high temperatures accurate to the next term in the expan­
+sion is 
+C=3Nv{\-£b(0IT)*}. 
+5 As examples, the values of Θ for a number of substances, derived from their 
+specific-heat values, are Pb 90°, Ag 210°, Al 400°, KBr 180°, NaCl 280°. For dia­
+mond, Θ is particularly large, ~ 2000°. 

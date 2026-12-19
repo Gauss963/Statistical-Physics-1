@@ -1,0 +1,41 @@
+§ 112 
+Fluctuations of the Fundamental Thermodynamic Quantities 
+341 
+These quantities are positive by virtue of the thermodynamic inequalities 
+Cv > 0 and (df/dV)T < 0. 
+Let us now take P and S as the independent variables in (112.3). Then 
+--(S),-(S)."-S"+(S)/* 
+From the formula aW = 
+TdS+VdP, 
+(dV/dS)P = d*W/dPdS = (8T/8P)S, 
+and so 
+"-(5)."*(5).~ 
+Substitution of AV and ΛΓ in (112.3) gives 
+wK^{M^)siArT'^iasf\ 
+(112,8) 
+As in (112.4), this expression is a product of factors, one depending only 
+on ΔΡ and the other only on AS. In other words, the fluctuations of entropy 
+and of pressure are statistically independent,* so that 
+(ASAP) = 0. 
+(112.9) 
+For the mean square fluctuations of entropy and pressure we find 
+{{ASf) = Cpy 
+(112.10) 
+{(APf) = -T(dP/dV)s. 
+(112.11) 
+These formulae show that the mean square fluctuations of additive thermo­
+dynamic quantities (volume and entropy) are proportional to the dimensions 
+(the volume) of those parts of the body to which they relate. Accordingly the 
+root-mean-square fluctuations of these quantities are proportional to the 
+square root of the volume, and the relative fluctuations are inversely propor­
+tional to this square root, in agreement with the general results in § 2 (for­
+mula (2.5)). But for quantities such as temperature and pressure the r.m.s. 
+fluctuations themselves are inversely proportional to the square root of 
+the volume. 
+Formula (112.7) determines the fluctuation of the volume of some part of 
+the body, containing a certain number N of particles. Dividing both sides by 
+The statistical independence of the pairs of quantities T, V and S, P is already 
+obvious from the following argument. If we take xx = AS and x2 = A V as the xt 
+in the formulae in § 111, the corresponding Xt will be Xx = AT/T, X2 = —AP/T 
+(see § 22). But (xiXk) = 0 for / ^ A: according to the general formula (111.8), and 
+this gives (112.5) and (112.9). 

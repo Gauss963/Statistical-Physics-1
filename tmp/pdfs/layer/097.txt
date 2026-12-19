@@ -1,0 +1,37 @@
+78 
+Thermodynamic Quantities 
+In a weak (Newtonian) gravitational field, goo = 1 + 2φ/α2, where φ is 
+the gravitational potential (see Fields, § 87). Substituting this expression in 
+(27.2) and taking the square root, we have to the same approximation 
+T = constantX (1 - φ/c2). 
+(27.5) 
+Since φ < 0, this shows that in equilibrium the temperature is higher at 
+points in the body where | φ | is greater, i.e. within the body. In the limit of 
+non-relativistic mechanics (c — <»), (27.5) becomes T = constant, as it 
+should. 
+We can similarly transform the condition (27.3), bearing in mind that the 
+relativistic chemical potential, in the limit of classical mechanics, does not 
+directly become the ordinary (non-relativistic) expression for the chemical 
+potential in the absence of a field, which we now denote by μ0, but μο + mc2, 
+where mc2 is the rest energy of a particle of the body. Thus we have 
+μ v&oo = (μο + mc2) (1 + φ/c2) 
+^ μο + ηΐ€2 + ηίφ, 
+so that the condition (27.3) becomes 
+μο + ηιφ = constant; 
+this agrees with (25.2), as it should. 
+Finally, we may mention a useful relation which follows immediately from 
+the conditions (27.2) and (27.3). Dividing one by the other, we find that 
+μ/Τ = constant, and hence 
+άμ/μ = dT/T. 
+From (24.12), at constant volume (equal to unity) we have 
+dP = 
+SdT+Νάμ, 
+where S and N are the entropy and number of particles in unit volume of the 
+body. Substituting άΤ = (Τ/μ) άμ and noting that μΝ+ ST = 0 + ST = ε+Ρ, 
+where ε is the energy per unit volume, gives'^ 
+άμ/μ= 
+dP/(e + P). 
+(27.6) 
+t In the non-relativistic case, putting μ ^ mc2, ε ^ QC2 » P (where ρ is the 
+density), we get άμ — v άΡ with v= m/ρ the volume per particle; this is as it 
+should be for T = constant. 

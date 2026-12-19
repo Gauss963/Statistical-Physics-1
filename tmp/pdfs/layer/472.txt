@@ -1,0 +1,43 @@
+§143 
+Tlte Discontinuity of Specific Heat 
+453 
+If, however, C is not identically zero, the transition points are deter­
+mined by the two equations A(P, T) = 0, C(P, T) = 0. In this case, therefore, 
+the continuous phase transitions can occur only at isolated points.4* 
+The most interesting case is, of course, that where there is a line of con­
+tinuous-transition points. In what follows we shall take the discussion of 
+phase transitions of the second kind to refer only to this case, which will now 
+be considered. It includes, in particular, transitions due to the appearance 
+or disappearance of a magnetic structure. This is because of the symmetry 
+under time reversal. The thermodynamic potential of the body cannot be 
+altered by this transformation, whereas the magnetic moment (which here 
+acts as the order parameter) changes sign. It is therefore clear that in such 
+cases the expansion of Φ contains no odd-order terms. 
+We shall therefore suppose that C = 0 and the expansion of the thermo­
+dynamic potential has the form 
+Φ(Ρ, Γ, η) = Φ0(Ρ, T) + A{P, 7>?2 -f- B(P, Ttf. 
+(143.3) 
+Here B > 0, while the coefficient A >· 0 in the symmetrical phase and A < 0 
+in the unsymmetrical phase; the transition points are determined by the 
+equation A(P, T) = 0. 
+In the theory given here, it is assumed that the function A(P, T) has no 
+singularity at the transition point, so that it can be expanded near this point 
+in integral powers of the "distance" from the transition: 
+A(P,T)=a(P)(T-Tc), 
+(143.4) 
+where Tc = TC{P) is the transition temperature. The coefficient B(P, T) may 
+be replaced by B(P9 Te). The expansion of the thermodynamic potential 
+therefore becomes 
+Φ(Ρ, T) = Φ0(Λ Τ) + α(Ρ)(Τ-Τ€)η* + Β(Ρ)η*9 
+(143.5) 
+with B(P) > 0. 
+The dependence of η on the temperature near the transition point, in the 
+unsymmetrical phase, is determined from the condition for Φ to be a mini­
+mum as a function of η. Equating the derivative ΘΦ/θτ? to zero, we obtain 
+η(Α +2Βη2) = 0, and hence 
+rf = -A/2B = a(Tc-T)/2B; 
+(143.6) 
+It can be shown (L. Landau, Zhurnal iksperimentaVnoi i teoreticheskol fiziki 
+7, 627, 1937; translation in Collected Papers ofL. D. Landau, p.209, Pergamon, 
+Oxford, 1965) that there is always a third-order term in the expansion for the 
+transition between an isotropic liquid and a solid crystal. 

@@ -1,0 +1,46 @@
+§135 
+Symmetry under Time Reversal 
+423 
+respond to the same energy level of the quantum system, and must therefore 
+appear among the base functions of the same physically irreducible represen­
+tation (cf. Quantum Mechanics, § 96). In classical theory, however, this 
+symmetry is expressed by the invariance of the equations of motion under 
+the change / — — /; the equation contains time derivatives of an even order, 
+the second. Consequently, the equations for the displacements us of the 
+atoms in the lattice remain real when their solution is sought in the complex 
+form (69.6) (oc e"iwt)\ the amplitudes of these expressions am therefore be 
+taken to be real.1 
+Real base functions, of course, remain real under the action of any element 
+of symmetry; thus all the group representation matrices are real. If, however, 
+any irreducible representation does not satisfy the condition, it must be 
+combined with the complex-conjugate representation to form one physically 
+irreducible representation of twice the dimension. Let us consider from this 
+standpoint the cases that can occur for representations of space groups 
+(C. Herring, 1937). 
+The simplest case in this respect is the one where the stars of the wave 
+vectors k and — k do not coincide. Then the irreducible representations con­
+structed from each star are certainly complex. For example, for the star of k 
+the base functions of the representations are multiplied by factors e*'* under 
+translations (2s|a), and these factors include none that are complex con­
+jugates; it is therefore clear that no choice of linear combinations of these 
+functions can bring the matrices of the transformations to a real form. 
+On the other hand, by taking the complex conjugates of these functions we 
+obtain the complex-conjugate representation belonging to the star of the 
+vector — k. By combining these two representations, we arrive at a real 
+representation. Thus, to find a physically irreducible representation, we must 
+include — k together with k in the star of each wave vector. That is, to obtain 
+the whole of the required star we must apply to some original k all the ele­
+ments of the direction group plus the centre of symmetry. 
+If, however, the star of the wave vector already contains all the necessary 
+values of k, this does not guarantee that the irreducible representations 
+constructed from them are real, as can be shown by a simple example. 
+Let us consider the symmorphic space group Sj, belonging to the crystal 
+class 54 and having a simple tetragonal Bravais lattice. In this group, we 
+take the representations corresponding to the star of two vectors 
+k = ( 0 , 0 , * ) , 
+(0,0, - * ) , 
+(135.1) 
+where the z-axis is along the symmetry axis S4, and κ is an arbitrary number 
+between 0 and 1 (other than ~j. The proper symmetry of these vectors is C2, 
+t This will not be so in the presence of a magnetic field or in a crystal having a 
+magnetic structure. 

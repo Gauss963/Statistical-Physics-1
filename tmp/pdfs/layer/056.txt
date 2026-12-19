@@ -1,0 +1,49 @@
+§ io 
+Macroscopic Motion 
+37 
+We shall assume that the body is a closed system. Then its total momentum 
+and angular momentum are conserved, as well as its energy: 
+£P f l = constant, 
+£r aXP f l = constant, 
+(10.2) 
+a 
+a 
+where ra is the radius vector of the ath part. In a state of equilibrium, the 
+total entropy S of the body as a function of the momenta Pa has a maximum 
+subject to the conditions (10.2). Using the familiar Lagrange's method of 
+undetermined multipliers, we find the necessary conditions for a maximum 
+by equating to zero the derivatives with respect to Pa of the sum 
+£{S a + a.Pfl + b.reXP„}, 
+(10.3) 
+a 
+where a and b are constant vectors. Differentiation of Sa with respect to PQ 
+gives,1" by the definition of the temperature, 
+_A_ c IF -JL\ - _ J^_ - _^L 
+9 P / ° P 
+2Ma) " 
+MaT~ 
+T9 
+where ya = PJMa is the velocity of the ath part of the body. Differentiation 
+of (10.3) therefore gives 
+- v a / r + a + b X r a = 0, 
+or 
+v f l = u + # X r a , 
+(10.4) 
+where u = 7a and Si = Tb are constant vectors. 
+This result has a simple physical significance. If the velocities of all the 
+parts of a body are given by formula (10.4) with the same u and # , this 
+means that we have a translational motion of the body as a whole with con­
+stant velocity u and a rotation of the body as a whole with constant angular 
+velocity Ω. Thus we arrive at the important result that in thermodynamic 
+equilibrium a closed system can execute only a uniform translational and 
+rotational motion as a whole. No internal macroscopic motion is possible 
+in a state of equilibrium.* 
+t The derivative with respect to a vector is to be understood as another vector 
+whose components are equal to the derivatives with respect to the components 
+of the first vector. 
+t To avoid misunderstanding, an important exception to this rule should be 
+noted: superfluid liquid helium cannot rotate as a whole. This effect will be discussed 
+elsewhere in the Course of Theoretical Physics. Here we shall only mention that 
+th e proof given above is invalid in that case, because the velocity distribution is 
+subject to a further condition (the superfluid flow is a potential flow) and the en­
+tropy maximum is to be sought under this condition. 

@@ -1,0 +1,41 @@
+476 
+Phase Transitions of the Second Kind and Critical Phenomena 
+over a volume V whose linear dimension ly>rc\ this quantity may be denot­
+ed by (Αη)2)ν. The mean value of the function Δη(τ) over the volume V is 
+just the Fourier component Δτ)ν = 0; it is therefore natural that the expres­
+sion (146.8) for k = 0 coincides with (146.2). The latter can also be derived 
+from the correlation function by the obvious formula 
+{{Δηγ)ν = -~ f <AKri) Jtj(r.)> dKi dV2 
+= y(G{w)dV9 
+(146.13) 
+which is valid for any finite volume V. We may note that at the point / = 0 
+itself (where G oc 1/r) this integral is proportional to 1//, where / is the linear 
+dimension of the region in which the fluctuations are considered. The mean 
+square ((Δη)2)ν depends on the shape of the region as well as on its volume. 
+We can now formulate the condition that determines the validity of this 
+theory of fluctuations based on the expansion (146.5). This condition must 
+be that the mean square fluctuation of the parameter η averaged over the 
+correlation volume is small compared with the characteristic value η2 ~ 
+a | t\/b. This quantity is given by (146.2) when V ~ r*, and we arrive at the 
+condition 
+Γ,χ//·?«α|/|/ί>, 
+(146.14) 
+or (with χ and rc from (144.8) and (146.12)) 
+*\t\»T2b2/g* 
+(146.15) 
+(A. P. Levanyuk, 1959; V. L. Ginzburg, 1960).f 
+The determination of the temperature dependences in the formulae derived 
+above has also required expansions in powers of / = T— Tc (in the coeffi­
+cients of the expansion with respect to η). The admissibility of such an 
+expansion implies that the condition t «: Tc is satisfied; for it to be com­
+patible with (146.15), we must certainly have 
+r cfc 2/a^«l· 
+(146.16) 
+The conditions (146.14)—(146.16) ensure that the fluctuations are suffi­
+ciently small, and also that the whole Landau theory of phase transitions 
+given in the preceding sections is applicable. We see that a temperature range 
+in which this theory is valid exists only if the inequality (146.16) is satisfied. 
+In such cases, the conclusions of the theory remain valid as regards the 
+t This condition can also be verified by a direct calculation of the fluctuation 
+correction to the specific heat of the body near the transition point; see § 147, 
+Problem. 

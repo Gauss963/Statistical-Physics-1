@@ -1,0 +1,41 @@
+520 
+Surfaces 
+As the critical point is approached, the width of the transition layer be­
+tween the two phases increases and becomes of macroscopic size. Suffi­
+ciently close to the critical point, it must be of the order of the correlation 
+radius rc of the fluctuations. In order to find the surface tension, we need 
+only now multiply the width rc by the characteristic thermodynamic potential 
+density, or rather its singular part, which determines the critical phenomena. 
+This density is oc (-/)2—; see the footnote to (153.12).f Thus the surface 
+tension coefficient is oc rc(-/)2~*; since rc oc (—/)""* from (148.6), and 
+2—a = vd = 3v from (149.2), we have finally 
+a oc (Tc-T)» 
+(154.10) 
+(B. Widom, 1965). In practice, 2v s 1.3.t 
+§ 155. Surface tension of crystals 
+The surface tension of an anisotropic body, a crystal, is different at different 
+faces; it may be said to depend on the direction of the face, i.e. on its Miller 
+indices. The form of this dependence is somewhat unusual. Firstly, the 
+difference in the values of a for two crystal planes with arbitrarily close direc­
+tions is itself arbitrarily small, i.e. the surface tension can be represented as a 
+continuous function of the direction of the face. It can nevertheless be shown 
+that this function nowhere has a definite derivative. For example, if we consid­
+er a set of crystal planes intersecting along a common line, and denote by φ 
+the angle of rotation around this line, which defines the direction of the plane, 
+we find that the function α = α(φ) has two different derivatives for every 
+value of φ, one for increasing and the other for decreasing values of the argu­
+ment^ 
+Let us suppose that the surface tension is a known function of the direc­
+tion of the faces. The question arises how this function can be used to deter­
+mine the equilibrium form of the crystal. (It must be emphasised that the 
+crystal shape observed under ordinary conditions is determined by the condi­
+tions of growth of the crystal and is not the equilibrium shape.) The equilib-
+t The use of the same letter for the surface tension and the critical index a is 
+unlikely to cause any misunderstanding. 
+i The width of the transition layer is equal to the correlation radius in the van 
+der Waals theory also, and therefore the form oc (—z^^·-* for the surface tension 
+(without the use of (149.2)) would be valid in that theory. With a = 0, v = ^, 
+the result would be (—tf*. 
+* This is discussed in more detail by L. D. Landau, Sbornik v chest* 70-letiya 
+A. F. Ioffe, p. 44, Moscow, 1950; translation in Collected Papers ofL. D. Landau, 
+p. 540, Pergamon, Oxford, 1965. 

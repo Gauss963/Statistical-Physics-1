@@ -1,0 +1,48 @@
+§ 102 
+The Law of Mass Action 
+309 
+and molecular (A2) components of the mixture. The degree of dissociation is defined 
+as the ratio α = ΝλΙ2Ν0 of the number \N± of dissociated molecules to the total 
+number of molecules (that would exist in a non-dissociating gas) N0 = N2+\NX. 
+In accordance with the law of mass action (102.3), we have 
+P2 
+Ν2(Νλ+Ν2) 
+1-α 2_ 
+P\ - 
+PNl 
+=-4Μ-Κρ(η 
+( 1 ) 
+whence 
+*=[\+4PKP{T)r112. 
+The equilibrium constant KP is found by substituting in (102.6) the specific heats 
+cpl = |, cp2 = \ and the chemical constants 
+Ci = log ^χ(ηιΙ2πήψ21 
+ζ2 = log [(//#>ω) (m/π^] 
+(see (45.4), (46.4), (49.8)), where m is the mass of the atom A, and gx the statis­
+tical weight of the ground state of the atom A; at sufficiently high temperatures 
+gx= (2S+l)(2Z,-f 1), where 5 and L are the spin and orbital angular momen­
+tum of the atom.* 
+The result is 
+where ε — 2e01 — ε02 is the dissociation energy of the molecule. 
+PROBLEM 2. The same as Problem 1, but to find the specific heat. 
+SOLUTION. The entropy of the gas may be calculated as the sum 
+c 
+KT I 
+, g o i ~ M t_x, /„ 
+, gQ2-/M 
+the entropy of each component is expressed in terms of its chemical potential 
+according to (43.6) and (43.3), and the equilibrium equation μ2 = 2μχ is used. 
+Expressing Nx and N2 in terms of N0 and a, writing the chemical potential as 
+μι = foi+^logPi-c^riogr-Cir, 
+Λ = 2αΡ/(1+α), 
+and substituting the values of cpl and cp2% we obtain 
+*o 
+1—a 
+1 
+a 
+1 
+— - ε0+5 log Γ 4 — a - 2 log ——+constant , 
+(3) 
+where the dissociation energy ε0 is again used, and the constant represents the 
+temperature-independent terms, which do not influence the required specific 
+t See the footnote to § 104. 

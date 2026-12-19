@@ -1,0 +1,40 @@
+498 
+Phase Transitions of the Second Kind and Critical Phenomena 
+differing only in the sign of η. At the point of continuous transition (O in 
+Fig. 69) all three phases become identical. 
+In more complex cases two or more curves of phase transition of the first 
+kind (e.g. two in Fig. 69b) touch at the point of continuous transition. Phase I 
+has the highest symmetry, phases II and III a lower symmetry, phases IV 
+and V another lower symmetry, these pairs of phases differing only in the 
+sign of η. 
+nr 
+(a) 
+(b) 
+FIG. 69 
+§ 151. Phase transitions of the second kind in a two-dimensional lattice 
+The impossibility of a general theoretical determination of the critical 
+indices lends especial interest to a simple model which allows an exact 
+analytical solution of the problem of phase transitions of the second kind. 
+This is a two-dimensional lattice model, for which the phase-transition 
+problem was first solved by L. Onsager (1944).f 
+The model considered is a plane square lattice having N points, at each of 
+which is a "dipole" with its axis perpendicular to the lattice plane. The dipole 
+can have two opposite orientations, so that the total number of possible 
+configurations of the dipoles in the lattice is 2N.t To describe the various 
+configurations we proceed as follows. To each lattice point (with integral 
+coordinates fc, /) we assign a variable okl which takes two values ± 1, corre­
+sponding to the two possible orientations of the dipole. If we take into ac­
+count only the interaction between adjoining dipoles, the energy of the 
+configuration may be written 
+L 
+E(a)=-J 
+V (<x*/tf*,^+<r*/cr*+i,/), 
+(151.1) 
+M - i 
+t The original method used by Onsager was extremely complex. Later, various 
+authors simplified the solution. The method described below (which in part makes 
+use of certain ideas in the method of M. Kac and J. C. Ward (1952)) is due to N. V. 
+Vdovichenko (1964). 
+* This model is known as the Ising model; it was in fact first used by W. Lenz 
+(1920) and was studied by E. Ising (1925) for the one-dimensional case (in which 
+there is no phase transition). 

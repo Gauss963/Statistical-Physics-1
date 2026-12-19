@@ -1,0 +1,43 @@
+182 
+The Fermi and Bose Distributions 
+This integral reduces to C(y) (see the second footnote to § 58), and we obtain 
+E = 0.770ΛΓΓ(Γ/Γο)3/2 
+= 0A2ig(m^T^/h^)V. 
+(62.5) 
+The specific heat is therefore 
+Cv .= 5Ε/ΖΓ, 
+(62.6) 
+i.e. is proportional to Γ3/2. Integration of the specific heat gives the entropy: 
+S = 5E/3T, 
+(62.7) 
+and the free energy is 
+F=E-TS = -\E. 
+(62.8) 
+This is obvious, since for μ = 0 
+F = <P-PV= 
+Νμ+Ω = Ω. 
+The pressure is 
+P = _(3F/3F)r = 0.0&5lgnP*r*i*/iP. 
+(62.9) 
+We see that for T < Γ0 the pressure is proportional to Γ5/2 and is independent 
+of the volume. This is the natural consequence of the fact that particles in a 
+state with ε = 0 have no momentum and make no contribution to the 
+pressure. 
+At the point T = Γ0 itself, all the above-mentioned thermodynamic quan­
+tities are continuous, but it may be shown that the derivative of the specific 
+heat with respect to temperature is discontinuous there (see the Problem). 
+The curve of the specific heat itself as a function of temperature has a change 
+in slope at T = Γ0, and the specific heat has its maximum value there (equal 
+to 1.28x3AT/2).f 
+PROBLEM 
+Determine the discontinuity of the derivative (dCJdT)v at T = T0. 
+SOLUTION. To solve this problem we must determine the energy of the gas for 
+small positive T—T0. The equation (56.5) is identical with 
+oo 
+gVm^2 Γ Γ 
+1 
+1 1 
+0 
+t Note, however, that this behaviour of the specific heat is the result of entirely 
+neglecting the interaction of the gas particles; even a weak interaction changes the 
+situation. 

@@ -1,0 +1,35 @@
+§163 
+Phases in One-dimensional Systems 
+537 
+corresponding to the critical radius of the nucleus. For r < rCT a decrease of r is 
+energetically favourable and the nucleus is absorbed; for r > rcr an increase of 
+r is favourable and the nucleus grows.t 
+§ 163. The impossibility of the existence of phases in one-dimensional systems 
+A problem of theoretical interest is that of the possibility of existence of 
+more than one phase in one-dimensional (linear) systems, i.e. those in which 
+the particles lie along a line. The following argument shows that in fact 
+thermodynamic equilibrium between two homogeneous phases in contact 
+at a single point and having arbitrarily large extent in length is not possible 
+(L. D. Landau, 1950). 
+To prove this, let us imagine a linear system consisting of an alternation of 
+sections formed by two different phases. Let Φο be the thermodynamic po­
+tential of this system, without allowance for the existence of points of con­
+tact between different phases, i.e. the thermodynamic potential of the total 
+amounts of the two phases without regard to their division into sections. 
+To take into account the effect of the points of contact, we note that the 
+system may be formally regarded as a "solution" of these points in the two 
+phases. If the "solution" is weak, the thermodynamic potential Φ of the 
+system will be 
+φ = 0o + nTlog(n/eL) + ηψ, 
+where n is the number of points of contact in a length L. Hence 
+d<P/dn = riog(/z/L) + v· 
+When the "concentration" n/L is sufficiently small (i.e. for a small number of 
+sections of different phases), log(n/L) is large and negative, and therefore 
+^Φ/^n < 0. Thus Φ decreases with increasing /i, and since Φ must tend to a 
+minimum n will increase (until the derivative ΒΦ/dn becomes positive). That 
+is, the two phases will tend to intermingle in shorter and shorter sections, 
+and therefore cannot exist as separate phases. 
+t The calculation of Rmn for r = rcr naturally leads to formula (162.5) if we 
+note that under these conditions μ(Ρ) — μ'(Ρ) = (v - ν')δΡ. The formulae 
+derived for the probability have no meaning if r > rcr. If a nucleus of this size 
+is to occur, the liquid must be in a completely unstable state. 

@@ -1,0 +1,45 @@
+§ 78 
+Thermodynamic Quantities for a Classical Plasma 
+241 
+Hence Boltzmann's formula (38.6) gives 
+na = nje-'+W. 
+(78.4) 
+The constant coefficient is put equal to n^ since at a large distance from the 
+centre (where φ -* 0) the density of the ion cloud must become equal to the 
+mean ion density in the gas. 
+The potential φ of the field in the ion cloud is related to the charge density 
+in it (equal to Σεζ/ι^ by the electrostatic Poisson's equation: 
+Αφ = - 4τιβ £ zana. 
+(78.5) 
+a 
+Formulae (78.4) and (78.5) together give the equations of the self-consistent 
+electric field of the electrons and ions. 
+With the above assumption that the interaction of the ions is relatively 
+weak, the energy βζαφ is small in comparison with T, and formula (78.4) may 
+be written in the approximate form 
+ηα = ηα0-^-φ. 
+(78.6) 
+Substituting this in equation (78.5) and using the condition (78.1) for the 
+gas to be neutral as a whole, we obtain 
+&φ-χ*φ = 0, 
+(78.7) 
+where 
+*2 = ^?Σ"«ο*2. 
+(78.8) 
+■* 
+a 
+The quantity κ has the dimensions of reciprocal length. 
+The spherically symmetric solution of equation (78.7) is φ = constantX 
+e~*7r. In the immediate neighbourhood of the centre, the field must become 
+the purely Coulomb field of the charge considered; this charge will be de­
+noted by zbe. In other words, for sufficiently small r we must have φ^βζ^τ. 
+This shows that the constant must be taken as zbe9 and so the required poten­
+tial distribution is given by 
+φ = ezbe-r/r. 
+(78.9) 
+Hence we see, incidentally, that the field becomes very small at distances large 
+compared with l/κ. The length l/x can therefore be regarded as determining 
+the dimensions of the ion cloud due to a given ion; it is also called the Debye 
+length. All the calculations given here assume, of course, that this length is 
+large in comparison with the mean distances between ions. This condition 
+is clearly identical with (78.2). 

@@ -1,0 +1,45 @@
+§121 
+The Dissipative Function 
+369 
+This problem, however, cannot be solved in a general form. Since the 
+internal motion of the atoms in a body depends not only on the motion of 
+the body at a given instant but also on the previous history of the motion, the 
+equations of motion will in general contain not only the macroscopic co­
+ordinates Ql9 Q2y ..., Qs of the bodies and their first and second time deriva­
+tives but also all the higher-order derivatives (more precisely, the functions 
+Qt(t) are subject to some integral operator). The Lagrangian for the macro­
+scopic motion of the system does not then exist, of course, and the equations 
+of motion will be entirely different in different cases. 
+The equations of motion can be derived in a general form if it may be 
+assumed that the state of the system at a given instant is completely deter­
+mined by the values of the coordinates Qt and velocities ζ)£, and that the 
+higher-order derivatives may be neglected; a more precise criterion of small-
+ness has to be established in each particular case. We shall further suppose 
+that the velocities Qt are themselves so small that their higher powers may be 
+neglected, and finally that the motion consists of small oscillations about 
+certain equilibrium positions. The latter is the case usually met with in this 
+connection. We shall assume the coordinates Qt to be chosen so that Qt = 0 
+in the equilibrium position. Then the kinetic energy K(Qt) of the system will 
+be a quadratic function of the velocities Qt and independent of the coordi­
+nates Q{ themselves; the potential energy U(Q{) due to the external forces 
+will be a quadratic function of the coordinates Qt. 
+We define the generalised momenta Pt in the usual way: 
+Pi = dK(&)/d&. 
+(121.1) 
+These equations define the momenta as linear combinations of the velocities; 
+using them to express the velocities in terms of the momenta and substituting 
+in the kinetic energy, we obtain the latter as a quadratic function of the 
+momenta, with 
+Qi^dKiPd/dPi. 
+(121.2) 
+If the dissipative processes are entirely neglected, the equations of motion 
+will be as in ordinary mechanics, according to which the time derivatives 
+of the momenta are equal to the corresponding generalised forces: 
+Pi^-dU/dQi. 
+(121.3) 
+First of all, let us note that equations (121.2), (121.3) are in formal agree­
+ment with the principle of the symmetry of the kinetic coefficients, if the 
+quantities x19 x29 ..., x^ defined in § 120 are taken as the coordinates Qt 
+and momenta Pr For the minimum work needed to bring the bodies from 
+a state of rest in their equilibrium positions to the positions Qt with mo­
+menta Pi is 1^ = Κ(Ρέ)+υ((2ι). The quantities Xl9 X29 ...,Λ^ will 

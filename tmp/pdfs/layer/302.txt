@@ -1,0 +1,42 @@
+§ 95 
+Vapour Pressure over Concentrated Solutions 
+283 
+(where Ci = Νχ/Ν, c2 = JVyjVare the concentrations of the isotopes). Equat­
+ing these to the chemical potentials in the gas phase (which have the forms 
+T log Pi +χι(Γ) and T log P 2 +χ£Γ))> we find for the partial vapour pressures 
+Pi = PoiCu 
+P2 = P02C2, 
+(94.3) 
+where P0i and P02 denote the vapour pressures of the two pure isotopes (at a 
+given temperature). Thus the partial vapour pressures of the two isotopes are 
+proportional to their concentrations in the condensed mixture. 
+In the classical approximation we have for the saturated vapour pressures 
+of the pure isotopes P01 = P02, as already mentioned. When quantum effects 
+are taken into account, however, the two vapour pressures are no longer 
+equal. The difference cannot be calculated in a general form applicable to all 
+substances. Such a calculation can be made only for monatomic elements 
+(the inert gases) as far as the terms of order h2 (K. F. Herzfeld and E. Teller, 
+1938). 
+The correction to the thermodynamic potential of a liquid phase is given 
+by formula (33.15);* taking the value per atom, we find the chemical poten­
+tial 
+M= /Xci + («2/24mr)F^, 
+where F2 is the mean square of the force exerted on one atom by the other 
+atoms in the liquid. The chemical potential of the gas remains equal to its 
+classical value, since the interaction between atoms in the gas is negligible. 
+Equating the chemical potentials of the liquid and the gas, we find the cor­
+rection to the classical value of the vapour pressure, and the required differ­
+ence of vapour pressures between the the two isotopes is 
+,η-^^(±-±), 
+(94.4, 
+where Po is the common classical value of P01 and P02. We see that the sign 
+of the difference is determined by that of the difference of the reciprocal mas­
+ses of the isotopes, the vapour pressure of the lighter isotope being the greater. 
+§ 95. Vapour pressure over concentrated solutions 
+Let us consider the equilibrium of a solution with the vapour over it, which 
+in general also contains both substances. The solution may be either weak 
+or strong, i.e. the quantities of the two substances in it are arbitrary. It will 
+be remembered that the results derived in § 89 apply only to weak solutions. 
+t We again make use of the fact that small increments to the various thermody­
+namic potentials, when expressed in terms of the corresponding variables, are 
+equal (§ 15). 

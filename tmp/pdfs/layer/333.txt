@@ -1,0 +1,44 @@
+314 
+Chemical Reactions 
+L and S are the orbital angular momentum and spin of the atom or ionJ 
+Substituting these values in formula (102.6), we obtain the following expres­
+sion for the required equilibrium constants: 
+^ , ( r ) = igr(lr) 3^" , Γ 
+(,04·
+4) 
+(M. N. Saha, 1921) where m is the electron mass and /„ = %,—e0,/i-i the 
+energy of the «th ionisation (nth ionisation potential) of the atom. 
+The degree of /i-fold ionisation of the gas becomes of the order of unity 
+as the temperature increases and the equilibrium constant K™ = PKj;n) 
+decreases to a value of the order of unity. It is very important to note that, 
+despite the exponential dependence of the equilibrium constant on tempera­
+ture, this stage is reached not when T ~ In but at considerably lower tem­
+peratures. The reason is that the coefficient of the exponential e1^7 is small: 
+the quantity (P/T)(h2/mT)3/2 
+= (N/V) (h2/mT)3/2 is in general very small, 
+being for T ~ / of the order of the ratio of the atomic volume to the vo­
+lume V/N per atom in the gas. 
+Thus the gas will be considerably ionised even at temperatures which are 
+small compared with the ionisation energy, but the number of excited atoms 
+in the gas will still be small, since the excitation energy of the atom is in 
+general of the same order as the ionisation energy. 
+When T becomes comparable with the ionisation energy, the gas is almost 
+completely ionised. At temperatures of the order of the binding energy of 
+the last electron in the atom, the gas may be regarded as consisting of elec­
+trons and bare nuclei only. 
+The binding energy Ix of the first electron is usually much less than the 
+subsequent ones /„; there is therefore a range of temperatures in which the 
+gas may be supposed to include only neutral atoms and singly charged ions. 
+Defining the degree of ionisation a of the gas as the ratio of the number of 
+ionised atoms to the total number of atoms, we have 
+c = cx = a/(l -fa), 
+Co = (1 -a)/(l +a), 
+and equation (104.2) gives (1-α2)/α2 = PK<1\ whence 
+α = W{l+PKjP). 
+(104.5) 
+This entirely determines the degree of ionisation as a function of pressure 
+and temperature (in the temperature range considered). 
+t For reasons given below we may assume that all atoms and ions are in the 
+ground state, even in a considerably ionised gas. If the atom (or ion) ground state 
+has a fine structure, we assume that T is large compared with the intervals in this 
+structure. 

@@ -1,0 +1,44 @@
+168 
+The Fermi and Bose Distributions 
+This condition is, as we should expect, the opposite of the condition (45.6) for 
+Boltzmann statistics to be valid. The temperature defined by the relation 
+r f s ερ is called the degeneracy temperature. 
+A degenerate electron gas has the peculiar property that it increasingly 
+approaches the ideal gas state as its density increases. This is easily seen as 
+follows. 
+Let us consider a plasma, i.e. a gas consisting of electrons and a correspond­
+ing number of positively charged nuclei which balance the charge on the 
+electrons; a gas composed of electrons alone would obviously be entirely 
+unstable, but we have not mentioned the nuclei hitherto, because the assump­
+tion of ideal-gas properties means that the presence of the nuclei does not 
+affect the thermodynamic quantities for the electron gas. The energy (per 
+electron) of the Coulomb interaction between the electrons and the nuclei is 
+of the order of Ze*\a, where Ze is the nuclear charge and a ~ (ZV/N)VZ is 
+the mean distance between the electrons and the nuclei. The condition for an 
+ideal gas is that this energy should be small compared with the mean kinetic 
+energy of the electrons, which in order of magnitude is equal to the limiting 
+energy ε^. The inequality Ze*/a « eF, after the substitution of a - 
+(ZV/N)1* 
+and the expression (57.3) for eF, gives the condition 
+N/V ^ (e2m/#*)3 Z2. 
+(57.9) 
+We see that this condition is more nearly met as the density N/V of the gas 
+increases.* 
+PROBLEM 
+Determine the number of collisions with a wall in an electron gas at absolute 
+zero. 
+SOLUTION. The number of electrons per unit volume with momenta in the inter­
+val dp at an angle 0to the normal to the wall in the interval d0 is 2·2π sin θ άθ p2 
+άρ!(2π#Ρ. The required number of collisions v (per unit area of wall) is obtained 
+by multiplying by v cos Q (v = p/m) and integrating with respect to Θ from 0 to 
+\π and with respect to p from 0 to pF. The result is 
+_ 3(3π2)1/3 *_ (M\m 
+"~Ϊ6 
+m \Vj 
+' 
+§ 58. The specific heat of a degenerate electron gas 
+At temperatures which are low compared with the degeneracy temperature 
+Tf9 the distribution function (57.4) has the form shown by the broken line in 
+Fig. 6: it is appreciably different from unity or zero only in a narrow range of 
+t The degeneracy temperature corresponding to the electron gas density 
+(etmjfPfZ1 is 40Z4'3eV ^ 0.5X 10*Z** degrees. 

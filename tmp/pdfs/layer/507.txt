@@ -1,0 +1,42 @@
+488 
+Phase Transitions of the Second Kind and Critical Phenomena 
+Moreover, when A τ* 0 the order parameter is non-zero both for / > 0 and 
+for / < 0, and t = 0 is not physically distinctive; this means that the function 
+f(x) has an expansion in integral powers of JC. 
+In weak fields when / < 0, the order parameter follows the law (148.5), 
+and for / > 0 we must have η = %h with χ given by (148.8); from these 
+requirements it follows that 
+/(*) oc (-xY 
+as 
+x - - co, f(x) ocx-v 
+as 
+x - <*>. (148.20) 
+The concept of a weak field presupposes that / ?* 0. For a given non-zero 
+value of /, a zero field is not a singularity of the thermodynamic functions. 
+Hence the function η(/, Λ) for / ^ 0 can be expanded in integral powers of 
+the variable A (and the expansion is different for / >- 0 and t < 0). A natural 
+formulation of this property would, however, require η(/, A) to be written 
+not in the form (148.18) but in terms of a function of the variable h/t^. 
+Similar considerations can be applied to the correlation function of fluc­
+tuations of the order parameter. For instance, in the absence of a field it 
+depends on the parameter / as well as on the distance r. Near the transition 
+point, however, the correlation function G(r\ i) can be written as 
+G(nt) = 7J^rg(rr)y 
+(148.21) 
+i.e. in terms of a function of the one variable x = rt9. As x -» 0, this function 
+tends to a constant limit, in accordance with the definition (148.7), and as 
+x — 0 it decays exponentially, the correlation radius as a function of tem­
+perature being given by (148.6). 
+PROBLEM 
+Find the law of temperature dependence as / -* 0 for the derivative dCJdT if 
+Cp tends to infinity as (148.4) with a > 0. 
+SOLUTION. With greater accuracy than in (148.1), (148.2), we write for / -* 0 
+^dP c/9K\ 
+c'=r'dr(sr),+e· 
+\dT)p ~ 
+[dp)T dr +TC dp f 
+with a and b constants. Substituting these expressions in (16.9), we find 
+Cv s* 
+a-b-»IC,. 
+If C,increases as |/|~β, the dCJdT oc |/|"α"·>. At / = 0 the function Cv(t) has 
+a maximum at a cusp with a vertical tangent. 

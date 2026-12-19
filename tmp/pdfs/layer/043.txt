@@ -1,0 +1,43 @@
+24 
+Fundamental Principles of Statistical Physics 
+The normalisation condition 
+J W{E) άΕ = 1 
+signifies geometrically that the area under the curve W = W(E) is unity. 
+In accordance with the general statements in § 1, the function W{E) has a 
+very sharp maximum at E = E, being appreciably different from zero only 
+in the immediate neighbourhood of this point. We may define the "width" 
+ΔΕ of the curve W = W(E) as the width of a rectangle whose height is equal 
+to the value of the function W(E) at the maximum and whose area is unity: 
+W{E)AE = l. 
+(7.2) 
+Using the expression (7.1), we can write this definition as 
+w(E)AF = 1, 
+(7.3) 
+where 
+ΔΓ=«-ψΔΕ 
+(7.4) 
+is the number of quantum states corresponding to the interval AE of energy. 
+The quantity ΑΓ thus defined may be said to represent the "degree of broad­
+ening" of the macroscopic state of the subsystem with respect to its micro­
+scopic states. The interval AE is equal in order of magnitude to the mean 
+fluctuation of energy of the subsystem. 
+These definitions can be immediately applied to classical statistics, except 
+that the function w(E) must be replaced by the classical distribution function 
+ρ, and ΔΓ by the volume of the part of phase space defined by the formula 
+Q(E)ApAq= 
+1. 
+(7.5) 
+The phase volume Ap Aq, like ΑΓ, represents the size of the region of phase 
+space in which the subsystem will almost always be found. 
+It is not difficult to establish the relation between AT in quantum theory 
+and Ap Aq in the limit of classical theory. In the quasi-classical case, a 
+correspondence can be set up between the volume of a region of phase 
+space and the "corresponding" number of quantum states (see Quantum 
+Mechanics, § 48): we can say that a "cell" of volume (2nh)s (where s is the 
+number of degrees of freedom of the system) "corresponds" in phase space 
+to each quantum state. It is therefore clear that in the quasi-classical case 
+the number of states ΔΓ may be written 
+Ar = ApAq/(2nh)\ 
+(7.6) 
+where s is the number of degrees of freedom of the subsystem considered. 
+This formula gives the required relation between ΔΓ and Ap Aq. 

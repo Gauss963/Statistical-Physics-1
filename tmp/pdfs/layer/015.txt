@@ -1,0 +1,15 @@
+xiv 
+Preface to the third Russian edition 
+that the use of the general Gibbs method in statistical physics even in the 
+1930s called for reasoning such as is given in the extracts (reproduced below) 
+from the preface to that book. Perhaps it was just in the development of the 
+exposition of general principles and numerous applications of statistical 
+physics that Landau most showed his astonishing breadth of grasp of the 
+whole subject, his astonishing ability to discern the most direct and effective 
+way of deriving every result of the theory, whether major or minor. 
+Lastly, on behalf of L. P. Pitaevskfl and myself, may I sincerely thank 
+I. E. Dzyaloshinskil, I. M. Lifshitz and V. L. Pokrovskil for many discussions 
+of matters arising in the revision of this book. 
+Moscow 
+E. M. LIFSHITZ 
+May 1975 

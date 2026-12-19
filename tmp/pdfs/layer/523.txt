@@ -1,0 +1,54 @@
+504 
+Phase Transitions of the Second Kind and Critical Phenomena 
+The matrix A is easily diagonalised with respect to the suffixes k and / by 
+using a Fourier transformation: 
+Wr(p*q9v)= 
+Y e-W+MWrik, 
+/, v). 
+(151.10) 
+Taking Fourier components on both sides of equations (151.8), we find that 
+each equation contains only Wr (/?, q> v) with the same /?, q> so that the matrix 
+Λ is diagonal with respect to p and q. For given /?, q its elements are 
+A(pqv | pqv') = 
+'ε-Ρ 
+α_1ε-« 
+0 
+αε* 
+OLE-P 
+ε~« 
+χ~ιεΡ 
+0 
+0 
+αε~« 
+εΡ 
+α"Μ 
+α -^-* 
+0 
+αε* 
+ε« 
+where a = e**71, ε = e2n//L. 
+For given p> q SL simple calculation shows that 
+2πρ +cos^r)· 
+= (1 + xif-2x(\ 
+-x*) (cos -=^ 
+Hence, from (151.3) and (151.9), we finally obtain the partition function 
+Z= 2"(l-;c2)-" Π ίθ+*2)2 
+P.9-0 
+I 
+-2x(l 
+2πρ 
+-*·>(«■ i2 +cosnr)] 
+1/2 
+(151.11) 
+The thermodynamic potential is1 
+<P = 
+-T\ogZ 
+= -NTlog 
+2 -f ivTlog (1 -x2) 
+~ T 
+£ 
+log Γ(1+χ2)2_2χ(1_^2)/( c o s — + c o s — j j 
+t In the model under discussion the temperature affects only the ordering of 
+dipole orientations, not the distances between dipoles (the "thermal expansion 
+coefficient" of the lattice is zero). It is then immaterial whether we consider the 
+free energy or the thermodynamic potential. 

@@ -1,0 +1,41 @@
+§ 36 
+The Derivation of the Thermodynamic Relations 
+109 
+tuations. The latter form in turn neglects the fluctuations in the number of 
+particles, and may be said to be "microcanonical with respect to the number 
+of particles"; the distribution (35.2) is "canonical" with respect to both the 
+energy and the number of particles. 
+Thus all three distributions, the microcanonical and the two forms of the 
+Gibbs distribution, are in principle suitable for determining the thermo­
+dynamic properties of the body. The only difference from this point of view 
+lies in the degree of mathematical convenience. In practice the microcanon­
+ical distribution is the least convenient and is never used for this purpose. 
+The Gibbs distribution for a variable number of particles is usually the most 
+convenient. 
+§ 36. The derivation of the thermodynamic relations from the Gibbs 
+distribution 
+The Gibbs distribution plays a fundamental part throughout statistical phys­
+ics. We shall therefore give here another justification of it. This distribution 
+has essentially been derived in§§ 4 and 6 directly from Liouville's theorem. 
+We have seen that the application of Liouville's theorem (together with 
+considerations of the multiplicativity of distribution functions for subsys­
+tems) enables us to deduce that the logarithm of the distribution function of a 
+subsystem must be a linear function of its energy: 
+logM>„ = a+££„, 
+(36.1) 
+the coefficients β being the same for all subsystems in a given closed system 
+(see (6.4), and the corresponding relation (4.5) for the classical case). Hence 
+wn = ea+PE»; 
+using the purely formal notation β = — I IT, a = F/T9 we have an expression 
+of the same form as the Gibbs distribution (31.1). It remains to show that the 
+fundamental thermodynamic relations can be derived from the Gibbs distri­
+bution itself, i.e. in a purely statistical manner. 
+We have already seen that the quantity /?, and therefore Γ, must be the 
+same for all parts of a system in equilibrium. It is also evident that/J < 0, i.e. 
+T > 0, since otherwise the normalisation sum Σ\νη must diverge: owing to 
+the presence of the kinetic energy of the particles, the energy En can take 
+arbitrarily large values. All these properties agree with the fundamental 
+properties of the thermodynamic temperature. 
+To derive a quantitative relation, we start from the normalisation condi­
+tion 
+n 

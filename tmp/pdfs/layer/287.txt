@@ -1,0 +1,40 @@
+268 
+Solutions 
+The pressure difference P2-P1 = ΔΡ (i.e. the osmotic pressure) is rela­
+tively small for weak solutions, and so we can expand μ0(Ρ2, T) in powers of 
+zlP, retaining only the first two terms: 
+/ι0(Ρ2, T) = μ0(Ρι, 
+Τ)+ΛΡ^μ0/ΒΡ. 
+Substitution in (88.1) gives 
+ΖΐΡ.9/χο/ΘΡ=(^-^ι)Γ. 
+But θμο/ΘΡ is just the molecular volume v of the pure solvent. Thus 
+AP= (c2-ci)T/v. 
+(88.2) 
+In particular, if there is pure solvent on one side of the membrane 
+(ci — 0, c2 = c\ the osmotic pressure is 
+ΔΡ = cT/v = nT/V, 
+(88.3) 
+where n is the number of solute molecules in a volume V of solvent; since 
+the solution is weak, V is almost exactly equal to the total volume of the 
+solution. Formula (88.3) is called varit Hoff's formula. It should be pointed 
+out that this formula is applicable to weak solutions independently of the 
+particular solvent and solute concerned, and that it resembles the equation 
+of state of an ideal gas. The gas pressure is replaced by the osmotic pressure, 
+the gas volume by the solution volume, and the number of particles in the 
+gas by the number of molecules of solute. 
+§ 89. Solvent phases in contact 
+Let us consider the equilibrium of two solvent phases in contact, with a 
+certain amount of the same substance dissolved in each. The equilibrium 
+conditions are (apart from the equality of pressures and temperatures) the 
+equality of the chemical potentials of the solvent and those of the solute in 
+the two phases. Here we shall use the first condition, writing it in the form 
+/4(P, T)-c{T 
+= μ?(Ρ, T ) - c n 7 \ 
+(89.1) 
+where cv cn are the concentrations and μ& μ? the chemical potentials of 
+the two phases of the pure solvent. 
+It must be noted that the system considered here, consisting of two compo­
+nents and two phases, has two thermodynamic degrees of freedom. Of the 
+four quantities P, Γ, cv cw therefore, only two may be chosen arbitrarily; if 
+we choose ΡοτΤ and one of the concentrations, for example, then the other 
+concentration has a definite value. 

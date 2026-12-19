@@ -1,0 +1,36 @@
+160 
+The Fermi and Bose Distributions 
+In this connection it may be recalled that for a Boltzmann gas the chem­
+ical potential always has large negative values; for a Fermi gas μ may 
+be either negative or positive. 
+Summation of the geometric progression gives 
+Qk = r i o g ( i - ^ - * ) / r ) . 
+Hence we find the mean occupation numbers 7Tk — 
+-^Ωk/^μ: 
+This is the distribution function for an ideal gas which obeys Bose statistics 
+(or, as it is called for brevity, a Bose gas). It differs from the Fermi distri­
+bution function in the sign of unity in the denominator. Like that function, 
+it tends of course to the Boltzmann distribution function when e0""'*^ «c 1. 
+The total number of particles in the gas is given by the formula 
+and the thermodynamic potential Ω of the gas as a whole is obtained by 
+summation of Qk over all quantum states: 
+Ω = T Y log (1 -*G--*vr). 
+(54.4) 
+§ 55. Fermi and Bose gases not in equilibrium 
+As in § 40, we can calculate the entropy also for Fermi and Bose gases not in 
+equilibrium, and again derive the Fermi and Bose distribution functions 
+from the condition that the entropy be a maximum. 
+In the Fermi case there can be no more than one particle in each quantum 
+state, but the numbers Nj are not small, and are in general of the same order 
+of magnitude as the numbers Gy (The notation is as in § 40.) 
+The number of possible ways of distributing Nj identical particles among 
+Gj states with not more than one particle in each is just the number of ways 
+of selecting Nj of the Gj states, i.e. the number of combinations of Gj things 
+Nj at a time. Thus 
+Arj = GjllNjWBj-Nj)l. 
+(55.1) 
+Taking the logarithm of this expression and using for the logarithm of 
+each factorial the formula (40.3), we find 
+S = ZiGjlogGj-NjlogNj-iGj-^logiGj-Nj)}. 
+(55.2) 
+j 

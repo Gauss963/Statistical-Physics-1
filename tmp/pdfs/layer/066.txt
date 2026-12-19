@@ -1,0 +1,50 @@
+§14 
+The Heat Function 
+47 
+Another case where a similar inequality can be stated is an irreversible 
+process in which the body goes from one equilibrium state to another 
+neighbouring one but is not in equilibrium during the process.* Then the 
+inequality 
+bQ^TbS 
+(13.8) 
+holds between the quantity of heat 6Q gained by the body in this process 
+and its entropy change 6S. 
+§ 14. The heat function 
+If the volume of a body remains constant during a process, then dQ = dE, 
+i.e. the quantity of heat gained by the body is equal to the change in its 
+energy. If the process occurs at constant pressure, the quantity of heat can 
+be written as the differential 
+dQ = d(E+PV) 
+= dW 
+(14.1) 
+of a quantity 
+W = E+PV, 
+(14.2) 
+called the heat function of the body.t The change in the heat function in pro­
+cesses occurring at constant pressure is therefore equal to the quantity of 
+heat gained by the body. 
+It is easy to find an expression for the total differential of the heat function. 
+Putting dE= TdS-PdV 
+and dW = dE + PdV+VdP, 
+we have 
+dW= 
+TdS+VdP. 
+(14.3) 
+From this it follows that 
+T = (dW/dS)P, 
+V = (dW/dP)s. 
+(14.4) 
+If the body is thermally isolated (which, it will be remembered, does not 
+imply that it is a closed system), dQ = 0, and (14.1) shows that, in processes 
+occurring at constant pressure and involving a thermally isolated body, 
+W = constant, 
+(14.5) 
+i.e. the heat function is conserved. 
+The specific heat Cv can be written, using the relation dE = 
+TdS—PdV, 
+as 
+Cv = (dE/dT)y. 
+(14.6) 
+t An example is the Joule-Thomson process (see§ 18) with a small change in 
+pressure. 
+t Also called the enthalpy or heat content. 

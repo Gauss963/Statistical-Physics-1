@@ -1,0 +1,40 @@
+522 
+Surfaces 
+This is just the equation of the envelope of the family of planes 
+px + qy-z = a(p, q)^{\ +/>2 + ?2)M, 
+(155.8) 
+where p and q act as parameters. 
+This result can be expressed in terms of the following geometrical con­
+struction. On each radius vector from the origin we mark off a segment ot 
+length proportional to a(p, q\ where p and q correspond to the direction of 
+that radius vector.1 A plane is drawn through the end of each segment af 
+right angles to the radius vector; then the envelope of these planes gives the 
+equilibrium form of the crystal (G. V. Vul'f)· 
+It can be shown* that the unusual behaviour of the function a mentioned 
+at the beginning of this section may have the result that the equilibrium form 
+of the crystal determined by this procedure will include a number of plane 
+areas corresponding to crystal planes with small values of the Miller indices. 
+The size of the plane areas rapidly decreases as the Miller indices increase. 
+In practice this means that the equilibrium shape will consist of a small 
+number of plane areas which are joined by rounded regions instead of inter­
+secting at sharp angles. 
+§ 156. Surface pressure 
+The condition that the pressures of two phases in contact are equal has 
+been derived (in§ 12) from the equality of the forces exerted on the interface 
+by the two phases; as elsewhere, surface effects were neglected. It is clear, 
+however, that if the interface is not plane a displacement of it will in general 
+change its area and therefore the surface energy. In other words, the exist­
+ence of a curved interface between the phases leads to additional forces, 
+as a result of which the pressures of the two phases will not be equal. The 
+difference between them is called the surface pressure. 
+This quantity is determined by the condition of mechanical equilibrium: 
+the sum of the forces acting on each phase at the interface should be zero. 
+This sum is in turn given by the derivative of a thermodynamic potential with 
+respect to the displacement of the interface, the other variables correspond­
+ing to this potential remaining constant; cf. (11.3) and (15.11). In particular, 
+in differentiating the potential Ω we must regard P, μ and the total volume of 
+the system as constants. 
+Let us consider two isotropic phases (two liquids, or a liquid and a va­
+pour). We shall assume that one of the phases (phase 1) is a sphere (of ra-
+t The direction cosines of the radius vector are proportonal to p, q, — 1. 
+i See the paper quoted in the first footnote to this section. 

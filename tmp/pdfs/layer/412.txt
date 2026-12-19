@@ -1,0 +1,44 @@
+§ 126 
+The Operator Form of the Generalised Susceptibility 
+393 
+Substituting in (125.17) *,(/) and ft(t) as the periodic functions (125.6), 
+(125.7) (with the Xk written as the linear combinations Xk = /?#*/), we 
+obtain 
+— itoXXimfom — — yik$M<*-lmf*m + ψ yimfom > 
+whence, since the f^ are arbitrary, we have the relations 
+- iaXXim + yi$kl*lm 
+= -ψ }'im 
+or 
+** = γ(β-ίωγ-ιΓΚ. 
+(125.18) 
+These are the required relations between the v.ik and the kinetic coefficients 
+7/*· 
+The quantities βιΗ are by definition symmetric with respect to their suffixes 
+(being the derivatives —d2Sjdxi dxk). Hence the symmetry of the 0Lik implies 
+that of the yik, i.e. the ordinary principle of the symmetry of the kinetic 
+coefficients. 
+Regarding the^ in equations (125.17) as random forces, and substituting 
+(125.18) in (125.12), we obtain 
+/ * τ x 
+hwT , _i 
+-i v 
+A« Λω 
+C/3/*)» = —2—(y »+y w ) c o t h ^ . 
+If the random forces y{ are defined as in (122.20), then yt = yikfk/T9 and their 
+spectral distribution is 
+OwOc* = §r(y*+y«) coth ^ . 
+(125.19) 
+This relation differs from formula (122.21) by the same factor (124.19), 
+which tends to unity in the classical limit. 
+§ 126. The operator form of the generalised susceptibility 
+The FDT can also be regarded from the opposite side, taking equation 
+(124.9) from right to left and writing (χ2)ω explicitly as the Fourier compo­
+nent of the correlation function: 
+*'» = 4rtanh % [ *
+,a,'<*(°) *W+*(') *(°»
+ d'· 
+i
+126·
+1) 
+2h 
+IT 

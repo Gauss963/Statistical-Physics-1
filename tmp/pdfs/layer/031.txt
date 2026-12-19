@@ -1,0 +1,46 @@
+12 
+Fundamental Principles of Statistical Physics 
+unimaginable multiplicity of data (initial conditions) which would be 
+required in the approach from mechanics. 
+The above arguments enable us at once to set up a simple distribution 
+function suitable for describing the statistical properties of a closed system. 
+Since, as we have seen, the values of non-additive integrals of the motion do 
+not affect these properties, the latter can be described by any function ρ 
+which depends only on the values of the additive integrals of the motion for 
+the system and which satisfies Liouville's theorem. The simplest such function 
+is ρ = constant for all points in phase space which correspond to given 
+constant values of the energy (£0), momentum (Po) and angular momentum 
+(Mo) of the system (regardless of the values of the non-additive integrals) 
+and ρ = 0 at all other points. It is clear that a function so defined will cer­
+tainly remain constant along a phase trajectory of the system, i.e. will satisfy 
+Liouville's theorem. 
+This formulation, however, is not quite exact. The reason is that the 
+points defined by the equations 
+E(p, q) = £0, 
+P(/>, ?) = Po, 
+M(p, q) = M0 
+(4.3) 
+form a manifold of only 2s—7 dimensions, not 2s like the phase volume. 
+Consequently, if the integral J ρ dp aq is to be different from zero, the func­
+tion ρ(ρ, q) must become infinite at these points. The correct way of writing 
+the distribution function for a closed system is 
+ρ = constantXi(^-£O)o(P-Po)o(M-Mo). 
+(4.4) 
+The presence of the delta functions1* ensures that ρ is zero at all points in 
+phase space where one or more of the quantities E, P, M is not equal to the 
+given value 2s0, Po or M0. The integral of ρ over the whole of a phase volume 
+which includes all or part of the above-mentioned manifold of points is 
+finite. The distribution (4.4) is called microcanonicalX 
+The momentum and angular momentum of a closed system depend on its 
+motion as a whole (uniform translation and uniform rotation). We can 
+therefore say that the statistical state of a system executing a given motion 
+depends only on its energy. In consequence, energy is of exceptional impor­
+tance in statistical physics. 
+t The definition and properties of the delta function are given, for example, in 
+Quantum Mechanics,§ 5. 
+t It should be emphasised once more that this distribution is not the true sta­
+tistical distribution for a closed system. Regarding it as the true distribution is equiv­
+alent to asserting that, in the course of a sufficiently long time, the phase trajec­
+tory of a closed system passes arbitrarily close to every point of the manifold defined 
+by equations (4.3). But this assertion (called the ergodic hypothesis) is certainly not 
+true in general. 

@@ -1,0 +1,44 @@
+378 
+Fluctuations 
+susceptibility. It plays a fundamental part in the theory described below, since, 
+as we shall see, the fluctuations of the quantity x can be expressed in terms 
+ofit.f 
+The function α(ω) is in general complex. Let its real and imaginary parts 
+be denoted by a' and a" : 
+α(ω) = α'(ω)+ζα"(ω). 
+(123.5) 
+The definition (123.4) shows immediately that 
+α(-ω) = α*(ω). 
+(123.6) 
+Separating the real and imaginary parts, we find 
+α'(-ω) = α'(ω), 
+α"(-ω) = -α"(ω), 
+(123.7) 
+i.e. α'(ω) is an even function of the frequency, and a" an odd function. 
+When ω = 0 the function α"(ω) changes sign, passing through zero (or in 
+some cases through infinity). 
+It should be emphasised that the property (123.6) simply expresses the 
+fact that the response x must be real for any real force/. If the function /is 
+purely monochromatic and is given by the real expression 
+/(/) = re/o*-'»' = i(/o*-/erf +fge*«\ 
+(123.8) 
+then by applying the operator a to each of the two terms we obtain 
+x = 1[α(ω)/ο^-^+α(-ω)/7^]; 
+(123.9) 
+the condition for this expression to be real is just (123.6). 
+As ω -* oo, the function α(ω) tends to a real finite limit «„. For definiteness 
+we shall suppose below that this limit is zero; a non-zero α^ requires only 
+some obvious slight changes in some of the formulae. 
+The change in state of the body as a result of the "force"/is accompanied 
+by absorption (dissipation) of energy; the source of this energy is the external 
+interaction, and after absorption in the body it is converted into heat. This 
+dissipation also can be expressed in terms of the quantity a. To do so, we use 
+the equation dE/dt = dH/dt9 which states that the time derivative of the 
+mean energy of the body is equal to the mean value of the partial derivative 
+of the Hamiltonian of the body with respect to time (see§ 11). Since only the 
+perturbation Ϋ in the Hamiltonian depends explicitly on the time, we have 
+dE/dt = -xdf/dt. 
+(123.10) 
+t The quantity α(ω) thus defined is more convenient than the quantity Ζ(ω) = 
+— 1//ωα(ω), called the generalised impedance, which is the coefficient in the rela­
+tion fm = Ζ(ω)χω. 

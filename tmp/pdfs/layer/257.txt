@@ -1,0 +1,45 @@
+238 
+Non-ideal Gases 
+may be replaced by an integration. To do so, we multiply the summand (for 
+a given /) by 
+1 (R 
+abt\ 
+1 IR 
+άδ,\ . 
+and integrate over/?; the result must then be multiplied by 2/+1 (the degree 
+of degeneracy with respect to orientations of the orbital angular momentum) 
+and summed over /: 
+v-
+pvmT^
+xnV
+2i^
+)\{i
++ty
+piimTap· 
+o 
+For particles obeying Bose statistics and having no spin, the coordinate wave 
+functions must be symmetric; this means that only even values of / are pos­
+sible, and so the summation over / is over all even integers. 
+In free motion, all the phase shifts bt = 0. The expression remaining when 
+ό| = 0 is therefore the part of the sum which is unrelated to the interaction 
+of the atoms and is to be omitted. Thus we obtain the following expression 
+for Ziot: 
+oo 
+Ztat = ξ*ΜΓ+ΐ£ f (2/+ l)^le->»«dp, 
+(77.4) 
+0 
+and the virial coefficient B = B^^ +Bmt is 
+B{T) = -\(nh*lmT)M 
+(1 + 16Zint). 
+(77.5) 
+The phase shifts 0; determine the scattering amplitude for particles moving 
+in the field Uu(r) by means of the formula* 
+m = ij ?(2/+1} (e2idi~ υ Pi{cos θ)' 
+where the Pt are Legendre polynomials, and Θ the angle between the directions 
+of incidence and scattering; in the present case the summation is over all 
+even values of /. It is therefore possible to express the integral in (77.4) in 
+terms of the scattering amplitude. By direct substitution of the expression for 
+/(0) the following relation may easily be verified: 
+t See Quantum Mechanics, § 123. The cross-section for scattering into the solid-
+angle element do is | /(0) |
+2 do. 

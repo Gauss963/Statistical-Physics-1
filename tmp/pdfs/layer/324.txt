@@ -1,0 +1,33 @@
+CHAPTER X 
+CHEMICAL REACTIONS 
+§ 101. The condition for chemical equilibrium 
+A CHEMICAL reaction occurring in a mixture of reacting substances ultimately 
+leads to the establishment of an equilibrium state in which the quantity of 
+each of the substances that take part in the reaction no longer changes. This 
+case of thermodynamic equilibrium is called chemical equilibrium. Any chem­
+ical reaction can take place, in general, in either direction; until equilibrium 
+is reached, one direction predominates, but in equilibrium the two opposite 
+reactions occur at rates such that the total numbers of particles of each of 
+the reacting substances remain constant. The object of thermodynamics as 
+applied to chemical reactions is to study only the chemical equilibrium, not 
+the course of the reaction leading to that equilibrium. 
+It is important to note that the state of chemical equilibrium is independ­
+ent of how and under what conditions the reaction occurred;1" it depends 
+only on the conditions under which the mixture of reacting substances exists 
+in equilibrium. In deriving the condition for chemical equilibrium, we can 
+therefore make any desired assumptions concerning the course of the 
+reaction. 
+First of all, we shall describe the method to be used for expressing the 
+reaction. Chemical reactions are commonly written as symbolic equations, 
+which, if all the terms are taken to one side, have the form 
+I > A i = 0 , 
+(101.1) 
+where the Ai are the chemical symbols of the reacting substances, and the 
+coefficients v{ are positive or negative integers. For example, in the reaction 
+2H2+Oa = 2H20 or 2H 2+0 2-2H 20 = 0 the coefficients are vHi = 2, 
+"o, = 1. "H.O = - 2 . 
+Let us assume that the reaction occurs at constant temperature and pres­
+sure. In such processes the thermodynamic potential of the system tends to 
+a minimum. In equilibrium, therefore, the potential Φ must have its least 
+t In particular, it is independent of whether a catalyst took part in the reaction. 
+305 

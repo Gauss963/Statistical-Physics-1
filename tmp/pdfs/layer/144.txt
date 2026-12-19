@@ -1,0 +1,43 @@
+§43 
+ideal Gases with Constant Specific Heat 
+125 
+§ 43. Ideal gases with constant specific heat 
+We shall see later that in many important cases the specific heat of a gas 
+is constant, independent of temperature, over a greater or smaller tempera­
+ture interval. For this reason we shall now calculate in a general form the 
+thermodynamic quantities for such a gas. 
+On differentiating the expression (42.9) for the energy, we find that the 
+function f(T) is related to the specific heat cv by — Tf"(T) = cv. Integration 
+of this relation gives 
+/(Γ) = -ΓυΓ1ο87,-ίΓ+εο, 
+where ζ and e0 are constants. Substitution in (42.4) gives for the free energy 
+the final expression 
+F = Ne0-NTlog(eV/N)-Ncjr\ogT-NCT. 
+(43.1) 
+The constant ζ is called the chemical constant of the gas. For the energy we 
+have 
+E=Ne0 + NcvT, 
+(43.2) 
+a linear function of the temperature. 
+The thermodynamic potential Φ of the gas is obtained by adding to (43.1) 
+the quantity PV = NT, the volume of the gas being expressed in terms of the 
+pressure and the temperature. The result is 
+φ = Ne0 +NT log P-NcpT log Τ-ΝζΤ. 
+(43.3) 
+The heat function W = E+PV is 
+W = Neo+NcpT. 
+(43.4) 
+Finally, differentiating (43.1) and (43.3) with respect to temperature, we ob­
+tain the entropy in terms of T and V and of T and P respectively: 
+S = N log (eV/N) +NcO log T+ (£ + cO)N, 
+(43.5) 
+S = -N log P+Ncp log T+ (C + cp)N. 
+(43.6) 
+From these expressions for the entropy we can, in particular, derive im­
+mediately a relation (called the Poisson adiabatic) between the volume, tem­
+perature and pressure of an ideal gas (of constant specific heat) undergoing 
+adiabatic expansion or compression. Since the entropy remains constant in 
+an adiabatic process, we have from (43.6) — N log P+Ncp log T = constant, 
+whence Tc*/P = constant or, using (42.11), 
+Trpi-v = constant, 
+(43.7) 

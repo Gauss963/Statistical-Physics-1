@@ -1,0 +1,45 @@
+106 
+The Gibbs Distribution 
+For a body at rest we have 
+dw = C^F-jEo(v,r)]/rdxl ayi 
+άζι 
+m 
+d V l x d t ^ d t ? l j 
+^ 
+(34 7 ) 
+with the same expression (34.5) fori?o(v, r), now a function of the velocities in 
+the fixed coordinate system. Thus we see that the Gibbs distribution for the 
+coordinates and velocities for a rotating body differs from that for a body at 
+rest only by the additional potential energy — γΣ/η(Ωχτ)2. 
+In other words, 
+as regards the statistical properties of the body, the rotation is equivalent to 
+the existence of an external field corresponding to the centrifugal force. The 
+statistical properties are not affected by the Coriolis force. 
+It should be emphasised, however, that this last result applies only to 
+classical statistics. In the quantum case the expression 
+w =* exp [(F -H+Ω·$1)ΙΤ] 
+(34.8) 
+gives the statistical operator corresponding to (34.3) for a rotating body. 
+Formally we can reduce this operator to a form analogous to (34.6), the 
+velocities v' being replaced by the operators v' = ί>'/ηι—ΩΧτ9 but the com­
+ponents of this vector operator do not commute, unlike those of the operator 
+? in the fixed system. The statistical operators corresponding to the expres­
+sions (34.6) and (34.7) will therefore in general be markedly different from each 
+other, quite apart from the fact that one of them contains the centrifugal 
+energy. 
+§ 35. The Gibbs distribution for a variable number of particles 
+So far we have always tacitly assumed that the number of particles in a body 
+is some given constant, and have deliberately passed over the fact that in 
+reality particles may be exchanged between different subsystems. In other 
+words, the number N of particles in a subsystem will necessarily fluctuate 
+about its mean value. In order to formulate precisely what we mean by the 
+number of particles, we shall use the term subsystem to refer to a part of the 
+system which is enclosed in a fixed volume. Then N will denote the number of 
+particles within that volume.* 
+Thus the problem arises of generalising the Gibbs distribution to bodies 
+with a variable number of particles. Here we shall write the formulae for 
+bodies consisting of identical particles; the further generalisation to sys­
+tems containing different particles is obvious (§ 85). 
+t In deriving the Gibbs distribution in§ 28 we have in essence already understood 
+subsystems in this sense; in going from (28.2) to (28.3) we differentiated the entropy 
+whilst regarding the volume of the body (and therefore of the medium) as constant. 

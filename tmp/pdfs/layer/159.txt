@@ -1,0 +1,47 @@
+140 
+Ideal Gases 
+Thus, at the relatively high temperatures under consideration, the rotation­
+al part of the specific heat is a constant, ctoX = 1, in accordance with the 
+general results of the classical treatment in § 44 (y for each rotational degree 
+of freedom). The rotational part of the chemical constant is Crot = log (211 h2). 
+We shall see below that there is a considerable range of temperatures over 
+which the condition T » h2l2I holds and at the same time the vibrational 
+part of the free energy, and therefore the vibrational part of the specific heat, 
+are zero. Over this range the specific heat of a diatomic gas cv = ctr +crot, i.e. 
+cv=h 
+cP = h 
+(47.11) 
+and the chemical constant ζ = Ctr+£rot: 
+ζ = log [(2I/¥) (in/2*)*l· 
+(47.12) 
+In the opposite limiting case of low temperatures, T <sc h2/2I, it is sufficient 
+to retain the first two terms of the sum: 
+Z r o t= l + 3 e - * w 
+and for the free energy we have in the same approximation 
+Ftot = 
+-3NTe-*l'IT. 
+Hence the entropy is 
+3ΝΛ2 
+STOt = 
+^e-*W(\+IT/ti2) 
+and the specific heat is 
+Crot = 3N(h2/lT)2 e-**'IT. 
+(47.15) 
+Thus the rotational entropy and specific heat of the gas tend to zero essen­
+tially exponentially as T — 0. At low temperatures, therefore, a diatomic gas 
+behaves like a monatomic one; both the specific heat and the chemical con­
+stant have the same values as in a monatomic gas of particles of mass m. 
+In the general case of arbitrary temperatures the sum Zrot must be cal­
+culated numerically. Fig. 4 shows crot as a function of ITIIh2. The rotational 
+specific heat has a maximum of 1.1 at Γ = 0.81(Λ2/27), and then tends asymp­
+totically to the classical value l.1" 
+* An asymptotic expansion of the thermodynamic quantities for large values of 
+IT I If? may be obtained. The first two terms of the expansion for the specific 
+heat are 
+1 / h2 \ 2 
+' r o t - l + — \^Γή 
+· 
+It must be remembered, however, that this expansion gives only a poor approx­
+imation to the function ctot(T). 
+(47.13) 
+(47.14) 

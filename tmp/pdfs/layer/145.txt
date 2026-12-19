@@ -1,0 +1,43 @@
+126 
+leal Gases 
+where γ denotes the constant ratio 
+y=c,/cv. 
+(43.8) 
+Using also the equation of state PV = NT> we obtain relations between Tand 
+K, and P and F: 
+TVv-1 = constant, 
+PV? = constant. 
+(43.9) 
+PROBLEMS 
+PROBLEM 1. Two identical ideal gases at the same pressure t and containing the 
+same number of particles N but at different temperatures 7\ and T2 are in vessels 
+with volumes V1 and K2. The vessels are then connected. Find the change in en­
+tropy. 
+SOLUTION. Before the vessels are connected, the entropy of the two gases, equal 
+to the sum of their entropies, is by (43.6) S0 = ~2Nlog P+Ncp log (T^o).* 
+After the connection, the temperatures of the gases become equal. The sum of the 
+energies of the two gases remains constant. Using the expression (43.2) for the 
+energy, we find T= yi^-f^), where T is the final temperature. 
+After the connection, the gas contains 2N particles and occupies a volume 
+V1+V2 = N(TX+T2)IP. Its pressure is then 2NT/(V1+V2) = P, i.e. the same as 
+before. The entropy is 
+S = -INlog P+2Ncp log (|7\ + |-T2), 
+and the change in entropy is 
+AS = 
+S-S0 
+= ^ l o g - ^ - . 
+PROBLEM 2. Find the work done on an ideal gas in adiabatic compression. 
+SOLUTION. In an adiabatic process the quantity of heat Q = 0, and so R = 
+E2—Elt where E2—E1 is the change in energy during the process. According to 
+(43.2) R — NcviTz—Ti), where 7\ and T2 are the gas temperatures before and after 
+the process. R can be expressed in terms of the initial and final volumes Vx and V2 
+by means of the relation (43.9): 
+P = iVc1,r1[(K1/K2F-1-l] 
+= Ncur2[l-(F2/F1)y-1]. 
+PROBLEM 3. Find the quantity of heat gained by a gas in an isochoric process, 
+i.e. one which occurs at constant volume. 
+SOLUTION. Since in this case the work R = 0, we have 
+Q=E2-E1 
+= Ncv(T2-T1). 
+t We everywhere omit the constant terms in the entropy and energy which are 
+unimportant in the solution of problems. 

@@ -1,0 +1,50 @@
+§65 
+Solids at High Temperatures 
+195 
+various quantum states with energies εα = Λωα, the values of these numbers 
+being arbitrary (as in Bose statistics). The appearance of the extra factor 
+Y in (64.5) is due to the fact that sound vibrations have three possible 
+directions of polarisation instead of two as for photons. 
+Thus, without having to repeat the calculations, we can use the expression 
+(63.11) derived in § 63 for the free energy of black-body radiation, if c is 
+replaced by ΰ and a factor |- included. The free energy of a solid is therefore 
+F = Nf0-V-n2T*/30(huf; 
+(64.6) 
+S= 
+ν·2π2Τ*Ι\5(Λΰ)\ 
+(64.7) 
+E = Ne0+Y-7i*T*/lO(fiuf\ 
+(64.8) 
+C = 2π2ΤΨ/5(ήΰ)\ 
+(64.9) 
+the entropy is 
+the energy 
+and the specific heat 
+Thus the specific heat of a solid at low temperatures is proportional to the 
+cube of the temperature1 (P. Debye, 1912). We write the specific heat as C 
+simply (not distinguishing Cv and Cp\ since at low temperatures the differ­
+ence Cp—CO is a quantity of a higher order of smallness than the specific 
+heat itself (see § 23; here S oc T3 and so Cp-Cv oc Γ7). 
+For solids having a simple crystal lattice (elements and simple compounds) 
+the T3 law for the specific heat does in fact begin to hold at temperatures of 
+the order of tens of degrees, but for bodies with a complex lattice this law 
+may be expected to be satisfactorily obeyed only at much lower tempera­
+tures. 
+§ 65. Solids at high temperatures 
+Let us now turn to the opposite limiting case of high temperatures (of 
+order T ^> hula, where a is the lattice constant). In this case we can put 
+log (1 -β'ηω^τ) 
+= log (tnoJT) — tio)J2T, and formula (64.1) becomes 
+F = NE'Q+T2 
+^g(ficoa/T), 
+(65.1) 
+a 
+where ε'0 = ε0 — 2 ? ^ω<χ * 
+The sum over a contains altogether 3Nv terms. We define the "geometric 
+mean " frequency ω by 
+log ω = -jj^ X log ωΛ. 
+(65.2) 
+ΐ It may be recalled that when "electronic degrees of freedom" are present 
+these formulae give only the lattice part of the thermodynamic quantities. However, 
+even when there is an electronic part (as in metals) it begins to affect the specific 
+heat, for example, only at temperatures of a few degrees. 

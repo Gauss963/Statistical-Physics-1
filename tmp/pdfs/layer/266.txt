@@ -1,0 +1,42 @@
+§ 80 
+Thermodynamic Quantities for a Degenerate Plasma 
+247 
+integral 
+°~ Hf^
++(ri)r(ra)ii^*
+ri)*
+(ir,)dFidFi· 
+(8a6) 
+The required averaging of this operator is done in two stages: first an 
+averaging for a specified quantum state of the system and then an averaging 
+over the equilibrium statistical distribution among the various quantum 
+states. In a slightly non-ideal plasma, U acts as a small perturbation. We shall 
+calculate the mean value of this quantity in the first approximation of pertur­
+bation theory, i.e. with respect to the states of a system of non-interacting 
+particles (an ideal gas). 
+The quantum averaging amounts to taking the appropriate diagonal 
+matrix element. After substitution of the y-operators (80.5), the operator 
+(80.6) is a sum of terms containing various products of four creation and 
+annihilation operators: 
+0 = \Σ&ιί 
+| U12\ PiPi>4S^4fcA«A»^. 
+(80-7) 
+where the summation is taken over all momenta and spin components, and 
+&e (P1P21U121 p^) are the matrix elements of the interaction energy of two 
+electrons, U12 = e7|ri—Γ2Ι; since the Coulomb interaction is independent 
+of the spins, these matrix elements are taken for transitions without change 
+of the electron spin component, i.e. can be calculated from the purely orbital 
+functions 
+Of all the terms in the sum (80.7), the only ones that have non-zero diago­
+nal matrix elements are those which contain two pairs of operators ό^, 
+5+ with the same suffixes, and the product a£fl9a is replaced simply by the 
+occupation number of the relevant quantum state of the electrons.1 Putting 
+Pi = Pi» Pa = Pa* w e have the terms 
+2F*J.. Σ Λ * Η ΪΪΙ^Γ' 
+(8α8) 
+and putting p[ = p2> P2 = Pi» σι = <*2» the terms 
+t The number of terms containing products of four operators with the same 
+suffixes is infinitesimal compared with the number having two pairs of like suffixes, 
+and they may therefore be omitted (the contribution of such terms to Ω would 
+contain an extra factor 1IV). 
+247 

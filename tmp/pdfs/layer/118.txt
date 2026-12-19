@@ -1,0 +1,45 @@
+§33 
+Expansion in Powers ofti 
+99 
+over different values of the particle momenta must be carried out. We shall 
+meet this later, for example in calculating partition functions for an ideal 
+quantum gas. The effect produces a term of the third order in h in the free 
+energy (as shown later) and so again does not affect the terms of order h2 
+which we shall calculate here. Thus the exchange effects can be ignored in 
+the calculation. 
+In each of the wave functions (33.1) the momenta /?,· have definite constant 
+values. The possible values of each pi form a dense discrete set (the distances 
+between neighbouring values being inversely proportional to the linear 
+dimensions of the volume occupied by the system). The summation of the 
+matrix elements exp {—ββ)ρρ 
+with respect to all possible values of the 
+momenta may therefore be replaced by integration with respect to 
+p (dp — dpx d/?2 ... dps), bearing in mind that the number of quantum 
+states "belonging" to the volume VN dp of phase space (all values of the 
+coordinates of each particle in the volume V and values of the momenta 
+in dp) is 
+VNdpl(2nh)s. 
+We shall use the notation 
+/ = exp 
+-(//Λ)Σ/># 
+[-07*) Σ, 
+exp (—βΗ) exp (ίΙ*)ΣΡ4ι 
+(33.2) 
+The required matrix elements are obtained by integrating with respect to all 
+the coordinates: 
+exp (-/?#)„ = -=^1/(1$. 
+(33.3) 
+V s \ 
+The partition function is then obtained by integration with respect to the 
+momenta. 
+Altogether, therefore, we must integrate / over all phase space, or more 
+precisely over those of its regions which correspond to physically different 
+states of the body, as explained in § 31. This is again denoted by a prime to 
+the integral sign: 
+Z = 5 > - ^ « = J ' / d r . 
+(33.4) 
+n 
+Let us first calculate / by means of the following procedure. We take the 
+derivative 
+| £ = -exp [-(///j)Z>^,]//{exp 
+[(i/h)£p^]I}, 

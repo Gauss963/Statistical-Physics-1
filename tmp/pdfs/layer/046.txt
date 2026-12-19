@@ -1,0 +1,45 @@
+§7 
+Entropy 
+27 
+tical weight ΑΓ, and therefore the entropy, directly from the same formulae 
+(7.3)-(7.12) as were used for subsystems. It is clear that the presence of the 
+thermostat has no effect on the statistical properties of individual small parts 
+(subsystems) of the system considered, which in any case are not closed and 
+are in equilibrium with the remaining parts of the system. The presence of 
+the thermostat therefore does not alter the statistical weights ΔΓα of these 
+parts, and the statistical weight defined in the way just described will be the 
+same as that previously defined as the product (7.13). 
+So far we have assumed that the closed system is in complete statistical 
+equilibrium. We must now generalise the above definitions to systems in 
+arbitrary macroscopic states (partial equilibria). 
+Let us suppose that the system is in some state of partial equilibrium, and 
+consider it over time intervals At which are small compared with the relaxa­
+tion time for complete equilibrium. Then the entropy must be defined as 
+follows. We imagine the system divided into parts so small that their re­
+spective relaxation times are small compared with the intervals At (remember­
+ing that the relaxation times in general decrease with decreasing size of the 
+system). During the time At such parts may be regarded as being in their own 
+particular equilibrium states, described by certain distribution functions. 
+We can therefore» apply to them the previous definition of the statistical 
+weights ΔΓα, and so calculate their entropies Sa. The statistical weight ΔΓ of 
+the whole system is then defined as the product (7.13), and the corresponding 
+entropy S as the sum of the entropies Sa. 
+It should be emphasised, however, that the entropy of a non-equilibrium 
+system, defined in this way as the sum of the entropies of its parts (satis­
+fying the above condition), cannot now be calculated by means of the ther­
+mostat concept without dividing the system into parts. At the same time this 
+definition is unambiguous in the sense that further division of the subsystems 
+into even smaller parts does not alter the value of the entropy, since each 
+subsystem is already in "complete" internal equilibrium. 
+In particular, attention should be drawn to the significance of time in the 
+definition of entropy. The entropy is a quantity which describes the average 
+properties of a body over some non-zero interval of time At. If At is given, to 
+determine S we must imagine the body divided into parts so small that their 
+relaxation times are small in comparison with At. Since these parts must also 
+themselves be macroscopic, it is clear that when the intervals At are too short 
+the concept of entropy becomes meaningless; in particular, we cannot speak 
+of its instantaneous value. 
+Having thus given a complete definition of the entropy, let us now ascer­
+tain the most important properties and the fundamental physical significance 
+of this quantity. To do so, we must make use of the microcanonical distribu­
+tion, according to which a distribution function of the form (6.6) may be used 

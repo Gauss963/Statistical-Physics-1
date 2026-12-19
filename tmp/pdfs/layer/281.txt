@@ -1,0 +1,51 @@
+262 
+Phase Equilibrium 
+which determine the point of inflexion on the isotherm. These equations 
+with (84.1) give 
+Tc = 4rh
+ 
+v< =
+ 3Nb>
+ ρ< = 4ίΤ?· 
+(84,3) 
+We now use the reduced temperature, pressure and volume, 
+r = Τ/Το 
+F = P/Pc, 
+V = V/Vc 
+(84.4) 
+In terms of these quantities, van der Waals' equation becomes 
+(r+-pr) ( 3 r- *) = 8 r · 
+<
+84-
+5) 
+It contains only V\ F and 7", and not quantities pertaining to a given 
+substance. Equation (84.5) is therefore the equation of state for all bodies to 
+which van der Waals' equation is applicable. The states of two bodies for 
+which their values of 7", F, V are equal are called corresponding states 
+(clearly the critical states of all bodies are corresponding states). It follows 
+from (84.5) that, if two bodies have equal values of two of the three quanti­
+ties T\ F, V\ then the values of the third quantity are also equal, i.e. they 
+are in corresponding states (the law of corresponding states). 
+The "reduced" isotherms F = F(V) 
+given by equation (84.5) are the 
+same for all substances. The positions of the straight segments which give the 
+liquid-gas transition points are therefore also the same. We can therefore 
+conclude that for equal reduced temperatures the following quantities must 
+be the same for all substances: (1) the reduced saturated vapour pressure, (2) 
+the reduced specific volume of the saturated vapour, (3) the reduced specific 
+volume of the liquid in equilibrium with the saturated vapour. 
+The law of corresponding states can also be applied to the heat of transi­
+tion from the liquid to the gaseous state. Here the "reduced heat of evapora­
+tion" must be represented by a dimensionless quantity, q/Tc. We can there­
+fore writet 
+q/Tc = f(T/Tc). 
+(84.6) 
+In conclusion, we may note that the law of corresponding states does not 
+apply only to van der Waals' equation. The parameters of a specific sub­
+stance disappear when reduced quantities are used in any equation of state 
+containing only two such parameters. The law of corresponding states, taken 
+as a general theorem not pertaining to any specific form of the equation of 
+state, is somewhat more accurate than van der Waals' equation, but its 
+applicability is in general very restricted. 
+t At temperatures considerably below the critical temperature, the ratio q/Te 
+is approximately 10 (where q is the molecular heat of evaporation). 

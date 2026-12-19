@@ -1,0 +1,45 @@
+§69 
+Crystal Lattice Vibrations 
+207 
+§ 69. Crystal lattice vibrations 
+In the preceding sections, we have considered the thermal motion of atoms 
+in a solid as a set of normal modes of small vibrations of the crystal lattice. 
+Let us now consider more closely the mechanical properties of these vibra­
+tions. 
+Each unit cell of the crystal generally contains several atoms. It is therefore 
+necessary to specify each atom by stating which unit cell contains it and 
+giving the number of the atom in that cell. The position of the unit cell can be 
+defined by the radius vector r„ of any particular vertex of it; this takes values 
+given by 
+r*i = iiai -hrt2aa +nz*z, 
+(69.1) 
+where /ii, /i2, fls are integers and ai, a2, as the basis lattice vectors corre­
+sponding to the edge lengths of the unit cell. 
+We shall denote the displacements of the atoms in their vibrations by u5, 
+where the suffix s is the number of the atom in the cell (s = 1, 2, ..., v, 
+with v the total number of atoms per cell). The Lagrangian of a crystal lattice 
+as a mechanical system of particles executing small vibrations about their 
+equilibrium positions (lattice sites) is 
+L = Ι Σ "W«")-i Σ ^ ( n - n 0 ^ ( n ) ^ ( n 0 . 
+(69.2) 
+n, * 
+n, n' 
+where the "vector" n = (nl9 n^ n3), ms are the masses of the atoms, and i, k 
+are vector suffixes taking the values *, y9 z\ summation over repeated suffixes 
+is, as usual, implied. The coefficients A depend only on the differences η—η', 
+since the interaction forces between atoms can depend only on the relative 
+position of the lattice cells, not on their absolute position in space. These 
+coefficients are symmetrical: 
+4TW = Λ?(-η), 
+(69.3) 
+as is evident from the form of the function (69.2). 
+The equations of motion 
+mfin = - Σ 4K*-iO *V*(iO 
+(69.4) 
+a'.*' 
+follow from the Lagrangian (69.2). Note that the coefficients Λ satisfy certain 
+relations which express the fact that a parallel displacement or a rotation of 
+the lattice as a whole gives rise to no forces on the atoms. For a parallel 
+displacement, all the u,(n) are constant, and therefore 
+Σ 4f (■) = o. 
+(69.5) 

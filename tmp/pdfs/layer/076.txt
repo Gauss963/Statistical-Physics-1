@@ -1,0 +1,46 @@
+§ 19 
+Maximum Work 
+57 
+ables P and Γ: 
+/8Γ\ 
+8(Γ, WQ 
+8(Γ, F»Q/8(P, Γ) 
+(8F*78P)r 
+VeP/^ 
+8(i\f*0 
+8(Ρ,»0/8(ΛΓ) ~ 
+(80787V 
+whence, by means of formulae (14.7) and (16.7), we obtain 
+9Γ\ 
+_ J _ Γ^,/δΚ^ 
+(18.2) 
+The change in entropy is given by the derivative (dS/dP)w. From the rela­
+tion dW= TdS+VdP, 
+written in the form dS = dW/T-VdP/T, 
+we 
+have 
+(dS/dP)w = -V/T. 
+(18.3) 
+This quantity is always negative, as it should be: the change of a gas to a 
+lower pressure by an irreversible Joule-Thomson process results in an in­
+crease in entropy. 
+We may add a few words concerning a process in which a gas originally 
+in one of two communicating vessels expands into the other vessel; this 
+process, of course, is not a steady one, the pressures in the two vessels varying 
+until they become equal. When a gas expands into a vacuum in this way, its 
+energy E is conserved. If, as a result of the expansion, the total volume is 
+changed only slightly, the change in temperature is given by the derivative 
+(dT/dV)E. On converting this derivative to independent variables V, Γ, we 
+obtain the formula 
+(5).-*["■(*),]· 
+The change in entropy is given by 
+(dS/dV)E = PIT. 
+(18.5) 
+The entropy increases on expansion, as it should. 
+§ 19. Maximum work 
+Let us consider a thermally isolated system consisting of several bodies not 
+in thermal equilibrium with one another. While equilibrium is being estab­
+lished, the system may do work on some external objects. The transition to 
+equilibrium may, however, occur in different ways, and the final equilibrium 
+states of the system will also be different; in particular, its energy and entropy 
+will be different. 

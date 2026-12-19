@@ -1,0 +1,37 @@
+C H A P T E R 
+II 
+THERMODYNAMIC QUANTITIES 
+§ 9. Temperature 
+Thermodynamic physical quantities are those which describe macroscopic 
+states of bodies. They include some which have both a thermodynamic and a 
+purely mechanical significance, such as energy and volume. There are also, 
+however, quantities of another kind, which appear as a result of purely 
+statistical laws and have no meaning when applied to non-macroscopic 
+systems, for example entropy. 
+In what follows we shall define a number of relations between thermody­
+namic quantities which hold good whatever the particular bodies to which 
+these quantities relate. These are called thermodynamic relations. 
+When thermodynamic quantities are discussed, the negligible fluctuations 
+to which they are subject are usually of no interest. Accordingly, we shall 
+entirely ignore such fluctuations, and regard the thermodynamic quantities 
+as varying only with the macroscopic state of the body.1 
+Let us consider two bodies in thermal equilibrium with each other, forming 
+a closed system. Then the entropy S of this system has its maximum value 
+(for a given energy E of the system). The energy E is the sum of the energies 
+Ei and E2 of the two bodies: E = Ei+E2. The same applies to the entropy S 
+of the system, and the entropy of each body is a function of its energy: 
+S = Si(Ei) + S2(E2). Since E2 = Ε—Ει, E being a constant, S is really a 
+function of one independent variable, and the necessary condition for a 
+maximum may be written 
+dS_ _ dSi 
+dS^ dii2 
+ΛΕ[" 
+άΕι* άβ2 άΕΪ 
+"" d£i 
+dE2 ~ * 
+whence 
+dSi/dE1= 
+dS2/dE2. 
+t Fluctuations of thermodynamic quantities will be discussed in a separate 
+chapter (Chapter XII). 
+34 

@@ -1,0 +1,40 @@
+82 
+The Gibbs Distribution 
+zero value, which is meaningful for a body in a medium but is entirely spu­
+rious for a closed system, since the energy of such a body is by definition 
+constant and does not fluctuate. 
+The possibility of applying the Gibbs distribution (in the manner described) 
+to closed systems is also seen from the fact that this distribution hardly differs 
+from the microcanonical distribution, while being very much more conven­
+ient for practical calculations. For the microcanonical distribution is, roughly 
+speaking, equivalent to regarding as equally probable all microstates of the 
+body which correspond to a given value of its energy. The canonical distribu­
+tion is "spread" over a certain range of energy values, but the width of this 
+range (of the order of the mean fluctuation of energy) is negligible for a 
+macroscopic body. 
+§ 29. The Maxwellian distribution 
+The energy £(/?, q) in the Gibbs distribution formula of classical statistics 
+can always be written as the sum of two parts: the kinetic energy and the 
+potential energy. The first of these is a quadratic function of the momenta of 
+the atoms,1 and the second is a function of their coordinates, the form of 
+which depends on the law of interaction between the particles within the body 
+(and on the external field, if any). If the kinetic and potential energies are 
+denoted by K(p) and U(q) respectively, then E(p, q) = K(p) + U(q), and the 
+probability dw = ρ(ρ, q) dp dq becomes 
+dw = 
+Ae-uWe-zwT&pfy 
+i.e. is the product of two factors, one of which depends only on the co­
+ordinates and the other only on the momenta. This means that the probabil­
+ities for momenta and coordinates are independent, in the se nse that any 
+particular values of the momenta do not influence the probabilities of the 
+various values of the coordinates, and vice versa. Thus the probability of the 
+various values of the momenta can be written 
+dwp = ae-KW dp, 
+(29.1) 
+and the probability distribution for the coordinates is 
+dwq = be~uWT dq. 
+(29.2) 
+Since the sum of the probabilities of all possible values of the momenta 
+must be unity (and the same applies to the coordinates), each of the probabil­
+ities dwp and dwq must be normalised, i.e. their integrals over all possible 
+It is assumed that Cartesian coordinates are used. 

@@ -1,0 +1,51 @@
+§159 
+Adsorption 
+527 
+(158.5) in (158.4) because of the electrical neutrality of the solution ( Σ ν β = 0» 
+and therefore Yjza dca = 0). 
+Thus, carrying out the integration in (158.4), we find 
+d« = ^gi^r? io8 ^ ·«*.). 
+The logarithmic divergence of the integral at both limits confirms the state­
+ment made above concerning the range of integration; we have naturally 
+taken as the upper limit the screening length l/κ, and as the lower limit a 
+quantity aa of the order of atomic dimensions, but different for the different 
+kinds of ion. Since x2 is proportional to the sum Yj^ac^ we see that the ex­
+pression obtained is a total differential and so can be integrated directly, 
+giving 
+α " α ο = T
+T
+^
+^
+l
+o
+g
+^
+, 
+(158.6) 
+8ε(ε+1)ν a 
+%c*% 
+where oco is the surface tension of the pure solvent and the λα are dimensionless 
+constants. 
+This formula gives the solution of the problem. It should be noticed that 
+the dissolution of a strong electrolyte increases the surface tension of the 
+liquid. 
+§ 159. Adsorption 
+Adsorption in the restricted sense includes cases where the solute is con­
+centrated at the surface of a solid or liquid adsorbent^ and hardly any of it 
+enters the volume of the adsorbent. The adsorbed film thus formed can be 
+described by the surface concentration y, defined as the number of particles 
+of the adsorbate (adsorbed substance) per unit surface area. At low pressures 
+of the gas from which adsorption occurs, the concentration y must be pro­
+portional to the pressure;' at high pressures, however, y increases less rapidly 
+and tends to a limiting value corresponding to the formation of a mono-
+molecular layer with the adsorbate molecules closely packed together. 
+Let μ' be the chemical potential of the adsorbate. By the same method as 
+was used in § 96 for ordinary solutions we can derive for adsorption the 
+thermodynamic inequality 
+(9/i'/9y)r » 0, 
+(159.1) 
+t The expression for x2 in a solution differs from (78.8) only by a factor e in the 
+denominator. 
+1 For definiteness we shall consider adsorption from a gas phase. 
+* This rule is, however, not obeyed in practice for adsorption on a solid surface» 
+since such a surface is never sufficiently homogeneous. 

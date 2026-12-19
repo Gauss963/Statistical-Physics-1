@@ -1,0 +1,49 @@
+§114 
+Poissoris Formula 
+347 
+§ 114. Poisson's formula 
+Knowing the mean square fluctuation of the number of particles in a given 
+volume of gas (113.1), we can write down the corresponding Gaussian proba­
+bility distribution for fluctuations in this number of particles: 
+w(N)dN = 
+l- 
+exp f-^N~~ 
+H dN 
+(114.1) 
+This formula is, however, valid only for small fluctuations: the,deviation 
+N—N must be small compared with the number # itself. 
+If the volume selected in the gas is sufficiently small, the number of parti­
+cles in it is small, and we may also consider large fluctuations, where N—N 
+becomes comparable with ft. This problem is meaningful only for a Boltz-
+mann gas, since in a Fermi or Bose gas the probability of such fluctuations 
+can become appreciable only in volumes so small that quantum fluctuations 
+become important. 
+The solution of this problem is most simply found as follows. Let V0 and 
+No be the total volume of the gas and the number of particles in it, and V a 
+part of the volume, small compared with V0. Since the gas is uniform, the 
+probability that any given particle is in the volume V is obviously just the 
+ratio V/Vo9 and the probability that N given particles are simultaneously 
+present in it is (V/V0)N. Similarly, the probability that a particle is not in the 
+volume V is (V0- V)/V0J and the same probability for N0—N given particles 
+simultaneously is [(V0—V)/V0]N°~N. The probability wN that the volume V 
+contains N molecules in all is therefore given by 
+No\ 
+I V \» i 
+V \"O-N 
+WN= Nl(No-N)l\Vo-) 
+y-Vo-) 
+'
+ 
+( Π 4 ·
+2 ) 
+where a factor has been included which gives the number of possible ways of 
+choosing N out of N0 particles. 
+In the case under consideration, V <sc F0, and the number Ny though it may 
+differ considerably from its mean valued, is of course assumed small com­
+pared with the total number N0 of particles in the gas. Then we may put 
+TVo! ^ (ΝΌ—Ν)ΙΝο and neglect iV in the exponent N0—N9 obtaining 
+1 (NoV\N(, 
+V\N* 
+w»=m[-Vo-) [l~v;) ' 
+BxxtNoVIVo is just the mean number # of particles in the volume V. Hence 
+""—my1-*) ' 

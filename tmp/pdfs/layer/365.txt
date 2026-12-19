@@ -1,0 +1,38 @@
+346 
+Fluctuations 
+For a Fermi gas we must substitute 
+_ _ 
+1 
+The differentiation gives 
+((Ank)*) = irk(l-nd. 
+(Π3.3) 
+Similarly, for a Bose gas 
+<(W> = ^0+"*")· 
+(H3.4) 
+For a Boltzmann gas the substitution JTk = el·""9^ naturally gives 
+<(Λ"*)2> = iS· 
+(H3.5) 
+which is obtained from both (113.3) and (113.4) when TTk «: 1. 
+Summation of (113.3) or (113.4) over a group of Gj neighbouring states 
+containing altogether Nj = ΣηΜ particles gives, by virtue of the statistical 
+independence (already mentioned) of the fluctuations of the various nk9 
+((ANjf) = GjTij(l TnJ) = Nj(l TNJ/GJ), 
+(113.6) 
+where nj is the common value of the neighbouring ~nk> and Nj = njGj. 
+These formulae can be applied, in particular, to black-body radiation (an 
+equilibrium Bose gas of photons), for which we must put μ = 0 in (113.4). 
+Let us consider the set of quantum states for the photon (in a volume V) with 
+neighbouring frequencies in a small interval Acoj. The number of such states 
+is Gj = VcojAcOj/7?(?; see (63.3). The total energy of the quanta in this fre­
+quency interval is ΕΔ 
+= N/uoj. Multiplying (113.6) by (fitoj)2 and omitting 
+the suffix /, we obtain the following expression for the fluctuation of the 
+energy ΕΔω of black-body radiation in a given frequency interval Aco: 
+{{AE^f) = Λω -Ε* +π2<*(ΕΔωΥ/νω* Aco, 
+(113.7) 
+a relation first derived by A. Einstein (1909). 
+PROBLEM 
+Determine ((ANY) for an electron gas at temperatures much lower than the 
+degeneracy temperature. 
+SOLUTION. In calculating (θΛ7θμ)Γ> Fwe can use the expression (57.3) for μ at 
+absolute zero. A simple calculation gives 

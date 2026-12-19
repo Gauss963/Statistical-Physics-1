@@ -1,0 +1,50 @@
+§ 5 
+The Statistical Matrix 
+17 
+pansion as 
+n 
+The mean value of any quantity/in this state can be calculated from the 
+coefficients cn by means of the formula 
+?=ΣΣ&η,/η,η, 
+(5.2) 
+n m 
+where 
+fnm= 
+jWn/Wmdq 
+(5.3) 
+are the matrix elements of the quantity/(/ being the corresponding operator). 
+The change from the complete to the incomplete quantum-mechanical 
+description of the subsystem may be regarded as a kind of averaging over its 
+various ψ states. In this averaging, the products c*cm give a double set (two 
+suffixes) of quantities, which we denote by wmn and which cannot be ex­
+pressed as products of any quantities forming a single set. The mean value 
+of/is now given by 
+/=ΣΣ**«/™· 
+(5·4) 
+m n 
+The set of quantities wmn (which in general are functions of time) is the 
+density matrix in the energy representation; in statistical physics it is called 
+the statistical matrix? 
+If we regard the wmn as the matrix elements of some statistical operator 
+vv, then the sum £ Wmnfnm wiH be a diagonal matrix element of the operator 
+n 
+product wf9 and the mean value / becomes the trace (sum of diagonal 
+elements) of this operator: 
+7=Σ(*Λ« = *(*Λ 
+(5.5) 
+n 
+This formula has the advantage of enabling us to calculate with any com­
+plete set of orthonormal wave functions: the trace of an operator is independ­
+ent of the particular set of functions with respect to which the matrix ele­
+ments are defined; see Quantum Mechanics, § 12. 
+t The energy representation is mentioned here, as being the one generally used 
+in statistical physics. We have not so far, however, made direct use of the fact that 
+the y>„ are wave functions of stationary states. It is therefore clear that the same 
+method could be used to define the density matrix with respect to any complete 
+set of wave functions. 
+The usual coordinate density matrix g(q, q') (see Quantum Mechanics, § 14) is 
+expressed in terms of the matrix wmn by 
+efo. ?') = Σ ™mniM) 
+ψηΜ)· 
+m,n 
+(5.1) 

@@ -1,0 +1,46 @@
+§ 142 
+Phase Transitions of the Second Kind 
+447 
+the body. The configuration of atoms in the crystal1 changes continuously. 
+However, an arbitrarily small displacement of the atoms from their original 
+symmetrical positions is sufficient to change the symmetry of the lattice. The 
+resulting transition from one crystal modification to another is called a 
+phase transition of the second kind, in contrast to ordinary phase transitions, 
+which in this case are said to be of the first kind.t 
+Thus a phase transition of the second kind is continuous in the sense that 
+the state of the body changes continuously. It should be emphasised, how­
+ever, that the symmetry, of course, changes discontinuously at the transition 
+point, and at any instant we can say to which of the two phases the body 
+belongs. But whereas at a phase transition point of the first kind bodies in 
+two different states are in equilibrium, the states of the two phases are the 
+same at a transition point of the second kind. 
+As well as cases where the change in symmetry of the body occurs by a 
+displacement of the atoms (as in the example given above), the change in 
+symmetry in a phase transition of the second kind may result from a change 
+in the ordering of the crystal. It has already been mentioned in § 64 that the 
+concept of ordering arises if the number of lattice points that can be occu­
+pied by atoms of a given kind exceeds the number of such atoms. We shall 
+use the word "own" for the places occupied by atoms of the kind in question 
+in a completely ordered crystal, in contrast to the "other" places which are 
+taken by some of the atoms when the crystal becomes disordered. In many 
+cases, which will be of interest in connection with transitions of the second 
+kind, it is found that the "own" and "other" lattice sites are geometrically 
+identical and differ only in that they have different probabilities of contain­
+ing atoms of the kind in question.9 If now these probabilities become equal 
+(they will not be unity, of course), all such sites become equivalent, and there­
+fore new symmetry elements appear, i.e. the symmetry of the lattice is in­
+creased. Such a crystal will be said to be disordered. 
+The foregoing may be illustrated by an example. The completely ordered 
+alloy CuZn has a cubic lattice with the zinc atoms at the vertices, say, and the 
+copper atoms at the centres of the cubic cells (Fig. 61a; a simple cubic Bra-
+vais lattice). When the alloy becomes disordered, copper and zinc atoms 
+* To simplify the discussion, we shall conventionally speak of the configuration 
+of the atoms or its symmetry as if the atoms were at rest. In reality we should 
+speak of the probability distribution for various configurations of the atoms in 
+space, and of the symmetry of this distribution. 
+X Phase transition points of the second kind are also called Curie points, especi­
+ally when they are associated with a change in the magnetic structure of the body. 
+* We may note that in this case it can always be assumed that the probability 
+of finding an atom at one of its own sites is greater than at one of the other sites 
+simply because, if it were not, we could transpose the nomenclature of the sites. 
+30 

@@ -1,0 +1,42 @@
+§97 
+Equilibrium Curves 
+293 
+part of the iT-plane contains the projections of points which represent 
+homogeneous states, at none of which does separation into two phases 
+occur. In Fig. 24 the dotted line represents the projection of a critical line 
+on the ΡΓ-plane. The letters a and b denote the two phases. The symbol a-b 
+signifies that this part of the plane contains the projections of the two phases 
+and those of states where these two phases are present in equilibrium. The 
+symbol ab denotes the single phase into which the phases a and b merge above 
+the critical points. 
+ab ..-
+,' a-b 
+Fio. 24 
+a-c ..-·-
+/ a-b-e 
+FIG. 25 
+/ 
+ac ^ 
+^ a ^ b - c 
+FIG. 26 
+'a-b 
+FIG. 27 
+The projection of a three-phase line similarly divides the ΡΓ-plane into 
+two parts. Figure 25 shows which points are projected on the two parts. 
+The symbol a-b-c signifies that this region contains the projections of points 
+which represent states of the phases a, b, c and states in which there is 
+separation into phases a and b or b and c. 
+Figure 26 shows a similar projection for a line of points of equal concentra­
+tion, and Fig. 27 for a line of phase equilibrium for a pure substance (i.e* 
+x = 0 or x = 1); the latter, of course, lies in the ΡΓ-plane. The letter b in 
+Fig. 27 signifies that this part of the plane contains the projections of points 
+corresponding to states of phase b only. In the sequence of letters in the 
+symbols a-b, a-b-c the letter b will be understood to denote a phase whose 
+concentration is higher than that of a, and c a phase whose concentration is 
+higher than that of bf 
+It may be noted that the four types of singular point on the equilibrium 
+curves (triple point, point of equal concentration, critical point, and pure-
+t To avoid misunderstanding, we should emphasise that the notation a-b-c for 
+a line of equal concentration (unlike a three-phase line) is to some extent arbitrary : 
+the letters a and c here denote states which are not two essentially different phases, 
+since they never exist simultaneously in contact. 

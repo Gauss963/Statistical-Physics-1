@@ -1,0 +1,46 @@
+§68 
+Highly Anisotropic Crystals 
+205 
+Θ = faum, where ωη ~ U/a is the limiting frequency of the "hard" vibrations 
+(a being the lattice constant); the limiting frequency of the "soft" vibrations 
+is small in comparison with a>m, in the ratio η. Lastly, it is reasonable to 
+suppose that the limiting frequency of the bending waves is of the same order 
+as or less than com\ let it be ~ a)mS Under these conditions, let us find the 
+nature of the temperature dependence of the specific heat of the crystal 
+when T « ΘΧ 
+With inclusion of the contribution from acoustic vibrations, the free 
+energy of the body is given by 
+F= NFO + T Σχ ilog(l-e-'»>^)Vdk^dk', 
+(68.4) 
+where the summation is taken over the three branches of the spectrum, and 
+the integration over the whole range of variation of the wave vector.8 
+If T :» ηΘ, we can neglect the coupling between layers, and therefore use 
+the spectrum (68.2). The main contribution to the free energy comes from 
+the "bending" branch ω3. Because of the rapid convergence when T^c Θ, 
+the integration over kx and ky can be extended from - » to « . Replacing 
+it by integration over 2πχ άκ, we find by an obvious substitution 
+oo 
+oo 
+I log (1 -e-^^)27r« dx = ^ 
+f log (1 -*-*) dx. 
+The integration over kz, with range \kx\ < fcXfinax ~ 1/tf, gives a tempera­
+ture-independent factor ~ I/a. The result is that the temperature-dependent 
+part of the free energy is proportional to T2 and correspondingly, for the 
+specific heat, 
+C oc T 
+for 
+φ<^Τ<^Θ. 
+(68.5) 
+If T <sc ηΘ9 we must use the full expressions (68.3) for coe(k) in the integrals 
+(68.4), and the integration over each component of k can be extended from 
+— oo to oo. The resulting temperature dependence of the free energy is fairly 
+complicated, but two further limiting cases may be distinguished. If T » τ^θ, 
+the main contribution again comes from the branch 0)3, and the term in x2 
+may be omitted, leaving 
+t That is, we take γ ~ ω^,α2 ~ Ua. It must be emphasised that the coefficient γ, 
+which is related to the "transverse rigidity" of the layers, is not expressible in terms 
+of the elastic moduli Xiklm alone. 
+t High temperatures Τ»Θ 
+form the classical range, in which the specific heat 
+C is constant. 
+* That is, over one reciprocal lattice cell; see (71.7). 

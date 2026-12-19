@@ -1,0 +1,47 @@
+§124 
+The Fluctuation-dissipation Theorem 
+387 
+or with the spectral densities of fluctuations, by the definition (122.4): 
+(χ2)α, = α(ω)α(-ω)(/2)α, 
+= Ι«(ω)|2(/·ν 
+The spectral density of the mean square of the random force is accordingly, 
+from (124.9), 
+^^wkf^w 
+<
+124·
+12> 
+This treatment may offer certain advantages in particular applications of the 
+theory. 
+The derivation of the FDT is based on regarding the external interaction 
+(124.5) as a small perturbation; this also ensures that the response of the 
+system is linear (there is a linear relation between x and the force / ) . It 
+should be emphasised, however, that this does not imply any physical re­
+strictions on the permissible values of the mean fluctuation of x itself. The 
+smallness of the interaction can always be achieved by making sufficiently 
+small the auxiliary quantity/, which does not appear in the final formulation 
+of the FDT. Thus, for the class of physical quantities x under consideration, 
+the properties of their fluctuations (in a system in thermodynamic equilib­
+rium) are entirely determined by the response of the system to an infinitesi­
+mal external interaction. 
+At temperatures T»hco we have coth (hco/2T) & ITIhco, and formula 
+(124.9) becomes 
+(x% = (2Τ/ω) α"(ω). 
+(124.13) 
+The constant h no longer appears, in accordance with the fact that under 
+these conditions the fluctuations are classical. 
+If the inequality T » Λω is valid for all frequencies of importance (those 
+for which α"(ω) is significantly different from zero), then we can take the 
+classical limit in the integral formula (124.10) also: 
+2Γ Γ 
+But from (123.17) this integral can be expressed in terms of the static value 
+α'(0) = α(0), and hencef 
+<JC2> = 7a(0). 
+(124.14) 
+t This expression can also be derived directly from the Gibbs distribution in 
+classical statistics. Let x = x(q, p) be a classical quantity. With a term — xf 
+(/ constant) in the energy of the system, the mean value of x is 
+x = 
+*te,p)exp \ 
+ψ 
+> dqdp. 
+By definition, a(0) = dJc/d/when / — 0; differentiating the above expression, we 

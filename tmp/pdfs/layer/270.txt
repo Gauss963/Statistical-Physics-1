@@ -1,0 +1,31 @@
+CHAPTER VIII 
+PHASE EQUILIBRIUM 
+§ 81. Conditions of phase equilibrium 
+THE (equilibrium) state of a homogeneous body is determined by specifying 
+any two thermodynamic quantities, for example the volume Kand the energy 
+E. There is, however, no reason to suppose that for every given pair of values 
+of V and E the state of the body corresponding to thermal equilibrium will be 
+homogeneous. It may be that for a given volume and energy in thermal 
+equilibrium the body is not homogeneous, but separates into two homoge­
+neous parts in contact which are in different states. 
+Such states of matter which can exist simultaneously in equilibrium with 
+one another and in contact are described as different phases. 
+Let us write down the conditions for equilibrium between two phases. 
+First of all, as for any bodies in equilibrium, the temperatures T\ and Tt of 
+the two phases must be equal : 
+Tt = Γ2. 
+The pressures in the two phases must also be equal: 
+Pi = Pa, 
+since the forces exerted by the two phases on each other at their surface of 
+contact must be equal and opposite. Finally, the chemical potentials of the 
+two phases must be equal: 
+μι = /*2; 
+this condition is derived for the two phases in exactly the same way as in § 25 
+for any two adjoining regions of a body. If the potentials are expressed as 
+functions of pressure and temperature, and the common temperature and 
+pressure are denoted by T and P, we have 
+μι(Ρ,Τ)=μ2(Ρ9Τ)9 
+(81.1) 
+whence the pressure and temperature of phases in equilibrium can be ex­
+pressed as functions of each other. Thus two phases can not be in equilibrium 
+251 

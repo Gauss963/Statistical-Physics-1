@@ -97,7 +97,7 @@ def page(i):
  for n in notes:out+=r'\fn{'+n+'}'
  out=re.sub(r'\s+\\fn\{',lambda m:r'\fn{',out.strip())
  out=out.replace(r'\fn{}','')
- out=r'\origpage{'+str(i-14)+'}%\n'+out
+ out=r'\origpage{'+str(i-19)+'}%\n'+out
  if i in starts:out=r'\chapter{'+titles[starts.index(i)]+'}\n'+out
  return out
 if __name__=='__main__':

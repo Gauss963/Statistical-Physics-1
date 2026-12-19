@@ -1,0 +1,47 @@
+<div data-bbox="167 75 203 91" data-label="Page-Header">102</div>
+<div data-bbox="400 75 601 90" data-label="Page-Header">The Gibbs Distribution</div>
+<div data-bbox="167 103 839 139" data-label="Text">
+<p>momenta are independent. The averaging over momenta and over coordinates can therefore be made separately.</p>
+</div>
+<div data-bbox="167 140 837 177" data-label="Text">
+<p>The mean value of the product of two different momenta is clearly zero. The mean value of the square <math>p_i^2</math> is <math>m_i/\beta</math>. We can therefore write</p>
+</div>
+<div data-bbox="414 186 586 203" data-label="Equation-Block">
+<math display="block">\langle p_i p_k \rangle = (m_i/\beta) \delta_{ik},</math>
+</div>
+<div data-bbox="167 215 837 251" data-label="Text">
+<p>where <math>\delta_{ik} = 1</math> for <math>i = k</math> and 0 for <math>i \neq k</math>. Having averaged with respect to momenta by means of this formula, we obtain</p>
+</div>
+<div data-bbox="317 265 839 302" data-label="Equation-Block">
+<math display="block">\bar{\chi}_2 = \frac{\beta^3}{24} \sum_i \frac{1}{m_i} \left( \frac{\partial U}{\partial q_i} \right)^2 - \frac{\beta^2}{12} \sum_i \frac{1}{m_i} \frac{\partial^2 U}{\partial q_i^2}. \quad (33.13)</math>
+</div>
+<div data-bbox="167 314 838 350" data-label="Text">
+<p>The two terms here may be combined, since the mean values are related by the formula</p>
+</div>
+<div data-bbox="418 352 837 390" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 U}{\partial q_i^2} = \beta \left( \frac{\partial U}{\partial q_i} \right)^2. \quad (33.14)</math>
+</div>
+<div data-bbox="167 399 474 417" data-label="Text">
+<p>This is easily seen by noticing that</p>
+</div>
+<div data-bbox="275 428 730 468" data-label="Equation-Block">
+<math display="block">\int \frac{\partial^2 U}{\partial q_i^2} e^{-\beta U} dq_i = \frac{\partial U}{\partial q_i} e^{-\beta U} + \beta \int \left( \frac{\partial U}{\partial q_i} \right)^2 e^{-\beta U} dq_i.</math>
+</div>
+<div data-bbox="167 480 837 534" data-label="Text">
+<p>The first term on the right-hand side gives only a surface effect, and since the body is macroscopic this effect may be neglected in comparison with the second term.</p>
+</div>
+<div data-bbox="167 535 837 573" data-label="Text">
+<p>Substituting the resulting expression for <math>\bar{\chi}_2</math> in formula (33.12), and replacing <math>\beta</math> by <math>1/T</math>, we find the following final expression for the free energy:</p>
+</div>
+<div data-bbox="358 583 835 620" data-label="Equation-Block">
+<math display="block">F = F_{cl} + \frac{\hbar^2}{24T^2} \sum_i \frac{1}{m_i} \left( \frac{\partial U}{\partial q_i} \right)^2. \quad (33.15)</math>
+</div>
+<div data-bbox="167 633 834 704" data-label="Text">
+<p>We see that the correction to the classical value is always positive, and is determined by the mean squares of the forces acting on the particles. This correction decreases with increasing particle mass and increasing temperature.</p>
+</div>
+<div data-bbox="167 707 835 834" data-label="Text">
+<p>According to the above discussion, the next term in the expansion given here would be of the fourth order. This enables us to calculate quite independently the term of order <math>\hbar^3</math> which occurs in the free energy because of the peculiarities of the summation over momenta resulting from the identity of particles in quantum mechanics. The term in question is formally the same as the correction term which appears in a similar calculation for an ideal gas, and is given by formula (56.14):</p>
+</div>
+<div data-bbox="389 843 835 877" data-label="Equation-Block">
+<math display="block">F^{(3)} = \pm \frac{\pi^{3/2}}{2g} \frac{N^2 \hbar^3}{V T^{1/2} m^{3/2}} \quad (33.16)</math>
+</div>

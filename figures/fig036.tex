@@ -1,0 +1,22 @@
+\begin{tikzpicture}[mechanics,scale=1]
+\mixaxes{T}
+\coordinate (A) at (0,1.27);
+\coordinate (B) at (2.86,2.35);
+\coordinate (D) at (1.67,2.35);
+\coordinate (C) at (5,4.06);
+\coordinate (E) at (3.74,2.35);
+\coordinate (F) at (2.33,0);
+\coordinate (G) at (4.06,0);
+\def\boundary{(F) to[bend left=6] (B) to[bend left=8] (A) to[bend left=6] (D)
+ to[bend left=10] (C) to[bend left=7] (E) to[bend left=5] (G)}
+\tier{\boundary --cycle}
+\draw[track] \boundary;
+\draw[isotherm] (D)--(E);
+\fill (A) circle (1.15pt) node[left] {A};
+\fill (B) circle (1.15pt) node[below left,xshift=-6pt,yshift=-10pt] {B};
+\fill (D) circle (1.15pt) node[above left] {D};
+\fill (C) circle (1.15pt) node[right] {C};
+\fill (E) circle (1.15pt) node[right] {E};
+\fill (F) circle (1.15pt) node[below] {F};
+\fill (G) circle (1.15pt) node[below] {G};
+\end{tikzpicture}

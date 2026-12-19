@@ -1,0 +1,280 @@
+% Source PDF 53
+\chapter{Thermodynamic Quantities}
+\origpage{34}%
+\section{Temperature}
+
+\emph{Thermodynamic} physical quantities are those which describe macroscopic states of bodies. They include some which have both a thermodynamic and a purely mechanical significance, such as energy and volume. There are also, however, quantities of another kind, which appear as a result of purely statistical laws and have no meaning when applied to non-macroscopic systems, for example entropy.
+
+In what follows we shall define a number of relations between thermodynamic quantities which hold good whatever the particular bodies to which these quantities relate. These are called \emph{thermodynamic relations}.
+
+When thermodynamic quantities are discussed, the negligible fluctuations to which they are subject are usually of no interest. Accordingly, we shall entirely ignore such fluctuations, and regard the thermodynamic quantities as varying only with the macroscopic state of the body.\fn{Fluctuations of thermodynamic quantities will be discussed in a separate chapter (Chapter XII).}
+
+Let us consider two bodies in thermal equilibrium with each other, forming a closed system. Then the entropy $S$ of this system has its maximum value (for a given energy $E$ of the system). The energy $E$ is the sum of the energies $E_1$ and $E_2$ of the two bodies: $E = E_1 + E_2$. The same applies to the entropy $S$ of the system, and the entropy of each body is a function of its energy: $S = S_1(E_1) + S_2(E_2)$. Since $E_2 = E - E_1$, $E$ being a constant, $S$ is really a function of one independent variable, and the necessary condition for a maximum may be written
+\[\begin{aligned}\frac{\dd S}{\dd E_1} &= \frac{\dd S_1}{\dd E_1} + \frac{\dd S_2}{\dd E_2} \frac{\dd E_2}{\dd E_1} \\ &= \frac{\dd S_1}{\dd E_1} - \frac{\dd S_2}{\dd E_2} = 0,\end{aligned}\]
+whence
+\[\dd S_1/\dd E_1 = \dd S_2/\dd E_2.\]
+
+% Source PDF 54
+\origpage{35}%
+This conclusion can easily be generalised to any number of bodies in equilibrium with one another.
+
+Thus, if a system is in a state of thermodynamic equilibrium, the derivative of the entropy with respect to the energy is the same for every part of it, i.e.~is constant throughout the system. A quantity which is the reciprocal of the derivative of the entropy $S$ of a body with respect to its energy $E$ is called the \emph{absolute temperature} $T$ (or simply the \emph{temperature}) of the body:
+\[\dd S/\dd E = 1/T.\tag{9.1}\]
+The temperatures of bodies in equilibrium with one another are therefore equal: $T_1 = T_2$.
+
+Like the entropy, the temperature is seen to be a purely statistical quantity, which has meaning only for macroscopic bodies.
+
+Let us next consider two bodies forming a closed system but not in equilibrium with each other. Their temperatures $T_1$ and $T_2$ are then different. In the course of time, equilibrium will be established between the bodies, and their temperatures will gradually become equal. During this process, their total entropy $S = S_1 + S_2$ must increase, i.e.~its time derivative is positive:
+\[\begin{aligned} \frac{\dd S}{\dd t} &= \frac{\dd S_1}{\dd t} + \frac{\dd S_2}{\dd t} \\ &= \frac{\dd S_1}{\dd E_1} \frac{\dd E_1}{\dd t} + \frac{\dd S_2}{\dd E_2} \frac{\dd E_2}{\dd t} > 0. \end{aligned}\]
+Since the total energy is conserved, $\dd E_1/\dd t + \dd E_2/\dd t = 0$, and so
+\[\frac{\dd S}{\dd t} = \left( \frac{\dd S_1}{\dd E_1} - \frac{\dd S_2}{\dd E_2} \right) \frac{\dd E_1}{\dd t} = \left( \frac{1}{T_1} - \frac{1}{T_2} \right) \frac{\dd E_1}{\dd t} > 0.\]
+Let the temperature of the second body be greater than that of the first ($T_2 > T_1$). Then $\dd E_1/\dd t > 0$, and $\dd E_2/\dd t < 0$. In other words, the energy of the second body decreases and that of the first increases. This property of the temperature may be formulated as follows: energy passes from bodies at higher temperature to bodies at lower temperature.
+
+The entropy $S$ is a dimensionless quantity. The definition (9.1) therefore shows that the temperature has the dimensions of energy, and so can be measured in energy units, for example ergs. In ordinary circumstances, however, the erg is too large a quantity, and in practice the temperature is customarily measured in its own units, called \emph{degrees Kelvin} or simply \emph{degrees}. The conversion factor between ergs and degrees, i. e. the number of ergs per degree, is called \emph{Boltzmann's constant} and is usually denoted by
+% Source PDF 55
+\origpage{36}%
+$k$; its value is\fn{For reference, we may also give the conversion factor between degrees and electron-volts:
+\[1 \text{ eV} = 11,606 \text{ \dd eg.}\]}
+\[k = 1.38 \times 10^{-16} \text{ erg/\dd eg.}\]
+In all subsequent formulae the temperature will be assumed measured in energy units. To convert to the temperature measured in degrees, in numerical calculations, we need only replace $T$ by $kT$. The continual use of the factor $k$, whose only purpose is to indicate the conventional units of temperature measurement, would merely complicate the formulae.
+
+If the temperature is in degrees, the factor $k$ is usually included in the definition of entropy:
+\[S = k \log \Delta T,\tag{9.2}\]
+instead of (7.7), in order to avoid the appearance of $k$ in the general relations of thermodynamics. Then formula (9.1) defining the temperature, and therefore all the general thermodynamic relations derived subsequently in this chapter, are unaffected by the change to degrees.
+
+Thus the rule for conversion to degrees is to substitute in all formulae
+\[T \rightarrow kT, \quad S \rightarrow S/k.\tag{9.3}\]
+\section{Macroscopic motion}
+
+As distinct from the microscopic motion of molecules, the \emph{macroscopic motion} is that in which the various macroscopic parts of a body participate as a whole. Let us consider the possibility of macroscopic motion in a state of thermodynamic equilibrium.
+
+Let the body be divided into a large number of small (but macroscopic) parts, and let $M_a$, $E_a$ and $\mathbf{P}_a$ denote the mass, energy and momentum of the $a$th part. The entropy $S_a$ of each part is a function of its internal energy, i.e.~the difference between its total energy $E_a$ and the kinetic energy $P_a^2/2M_a$ of its macroscopic motion.\fn{The fact that the entropy of a body is a function only of its internal energy follows at once from Galileo's relativity principle; the number of quantum states, and therefore the statistical weight (whose logarithm is the entropy), must be the same in all inertial frames of reference, and in particular that in which the body is at rest.} The total entropy of the body can therefore be written
+\[S = \sum_a S_a(E_a - P_a^2/2M_a).\tag{10.1}\]
+% Source PDF 56
+\origpage{37}%
+We shall assume that the body is a closed system. Then its total momentum and angular momentum are conserved, as well as its energy:
+\[\sum_a \mathbf{P}_a = \text{constant}, \quad \sum_a \mathbf{r}_a \times \mathbf{P}_a = \text{constant},\tag{10.2}\]
+where $\mathbf{r}_a$ is the radius vector of the $a$th part. In a state of equilibrium, the total entropy $S$ of the body as a function of the momenta $\mathbf{P}_a$ has a maximum subject to the conditions (10.2). Using the familiar Lagrange's method of undetermined multipliers, we find the necessary conditions for a maximum by equating to zero the derivatives with respect to $\mathbf{P}_a$ of the sum
+\[\sum_a \{S_a + \mathbf{a} \cdot \mathbf{P}_a + \mathbf{b} \cdot \mathbf{r}_a \times \mathbf{P}_a\},\tag{10.3}\]
+where $\mathbf{a}$ and $\mathbf{b}$ are constant vectors. Differentiation of $S_a$ with respect to $\mathbf{P}_a$ gives,\fn{The derivative with respect to a vector is to be understood as another vector whose components are equal to the derivatives with respect to the components of the first vector.} by the definition of the temperature,
+\[\frac{\partial}{\partial \mathbf{P}_a} S_a \left( E_a - \frac{P_a^2}{2M_a} \right) = - \frac{\mathbf{P}_a}{M_a T} = - \frac{\mathbf{v}_a}{T},\]
+where $\mathbf{v}_a = \mathbf{P}_a/M_a$ is the velocity of the $a$th part of the body. Differentiation of (10.3) therefore gives
+\[-\mathbf{v}_a/T + \mathbf{a} + \mathbf{b} \times \mathbf{r}_a = 0,\]
+or
+\[\mathbf{v}_a = \mathbf{u} + \bm{\Omega} \times \mathbf{r}_a,\tag{10.4}\]
+where $\mathbf{u} = T\mathbf{a}$ and $\bm{\Omega} = T\mathbf{b}$ are constant vectors.
+
+This result has a simple physical significance. If the velocities of all the parts of a body are given by formula (10.4) with the same $\mathbf{u}$ and $\bm{\Omega}$, this means that we have a translational motion of the body as a whole with constant velocity $\mathbf{u}$ and a rotation of the body as a whole with constant angular velocity $\bm{\Omega}$. Thus we arrive at the important result that in thermodynamic equilibrium a closed system can execute only a uniform translational and rotational motion as a whole. No internal macroscopic motion is possible in a state of equilibrium.\fn{To avoid misunderstanding, an important exception to this rule should be noted: superfluid liquid helium cannot rotate as a whole. This effect will be discussed elsewhere in the \emph{Course of Theoretical Physics}. Here we shall only mention that the proof given above is invalid in that case, because the velocity distribution is subject to a further condition (the superfluid flow is a potential flow) and the entropy maximum is to be sought under this condition.}
+
+% Source PDF 57
+\origpage{38}%
+In what follows we shall usually consider bodies at rest, and the energy $E$ will accordingly be the internal energy of the body.
+
+So far we have made use only of the necessary condition for a maximum of entropy as a function of the momenta, but not of the sufficient condition to be imposed on the second derivatives. It is easy to see that the latter condition leads to the very important result that the temperature must be positive: $T > 0$.\fn{The temperature $T = 0$ (absolute zero) corresponds to $-273.15^\circ\text{C}$.} To deduce this, it is not in fact necessary to calculate the second derivatives; instead, we can argue as follows.
+
+Let us consider a body forming a closed system, at rest as a whole. If the temperature were negative, the entropy would increase with decreasing argument. Since the entropy tends to increase, the body would spontaneously seek to break up into dispersing parts (with total momentum $\Sigma \mathbf{P}_a = 0$), so that the argument of each $S_a$ in the sum (10.1) should take its least possible value. In other words, bodies in equilibrium could not exist with $T < 0$.
+
+The following point should be noted, however. Although the temperature of a body or any part of it can never be negative, there may exist partial equilibria in which the temperature corresponding to a particular group of degrees of freedom of the body is negative. This is further discussed in \S{}73.
+
+\section{Adiabatic processes}
+
+Among the various kinds of external interactions to which a body is subject, those which consist in a change in the external conditions form a special group. By ``external conditions'' we mean in a wide sense various external fields. In practice the external conditions are most often determined by the fact that the body must have a prescribed volume. In one sense this case may also be regarded as a particular type of external field, since the walls which limit the volume are equivalent in effect to a potential barrier which prevents the molecules in the body from escaping.
+
+If the body is subject to no interactions other than changes in external conditions, it is said to be \emph{thermally isolated}. It must be emphasised that, although a thermally isolated body does not interact directly with any other bodies, it is not in general a closed system, and its energy may vary with time.
+
+In a purely mechanical way, a thermally isolated body differs from a closed system only in that its Hamiltonian (the energy) depends explicitly on the time: $E = E(p, q, t)$, because of the variable external field. If the body also interacted directly with other bodies, it would have no Hamiltonian of its
+% Source PDF 58
+\origpage{39}%
+own, since the interaction would depend not only on the coordinates of the molecules of the body in question but also on those of the molecules in the other bodies.
+
+This leads to the result that the law of increase of entropy is valid not only for closed systems but also for a thermally isolated body, since here we regard the external field as a completely specified function of coordinates and time, and in particular neglect the reaction of the body on the field. That is, the field is a purely mechanical and not a statistical object, whose entropy can in this sense be taken as zero. This proves the foregoing statement.
+
+Let us suppose that a body is thermally isolated, and is subject to external conditions which vary sufficiently slowly. Such a process is said to be \emph{adiabatic}. We shall show that, in an adiabatic process, the entropy of the body remains unchanged, i.e.~the process is reversible.
+
+We shall describe the external conditions by certain parameters which are given functions of time. For example, suppose that there is only one such parameter, which we denote by $\lambda$. The time derivative $\dd S/\dd t$ of the entropy will depend in some manner on the rate of variation $\dd \lambda/\dd t$ of the parameter $\lambda$. Since $\dd \lambda/\dd t$ is small, we can expand $\dd S/\dd t$ in powers of $\dd \lambda/\dd t$. The zero-order term in this expansion, which does not involve $\dd \lambda/\dd t$, is zero, since if $\dd \lambda/\dd t = 0$ then $\dd S/\dd t = 0$ also, because the entropy of a closed system in thermodynamic equilibrium must remain constant under constant external conditions. The first-order term, which is proportional to $\dd \lambda/\dd t$, must also be zero, since this term changes sign with $\dd \lambda/\dd t$, whereas $\dd S/\dd t$ is always positive, according to the law of increase of entropy. Hence it follows that the expansion of $\dd S/\dd t$ begins with the second-order term, i.e.~for small $\dd \lambda/\dd t$ we have
+\[\dd S/\dd t = A(\dd \lambda/\dd t)^2,\]
+or
+\[\dd S/\dd \lambda = A \dd \lambda/\dd t.\]
+Thus, when $\dd \lambda/\dd t$ tends to zero, so does $\dd S/\dd \lambda$, which proves that the adiabatic process is reversible.
+
+It must be emphasised that, although an adiabatic process is reversible, not every reversible process is adiabatic. The condition for a process to be reversible requires only that the total entropy of the whole of a closed system be constant, while the entropies of its individual parts may either increase or decrease. In an adiabatic process, a stronger condition holds: the entropy of a body which is only a part of a closed system also remains constant.
+
+We have defined an adiabatic process as one which is sufficiently slow. More precisely, we can say that the external conditions must change so
+% Source PDF 59
+\origpage{40}%
+slowly that at any instant the body may be regarded as being in a state of equilibrium corresponding to the prevailing external conditions. That is, the process must be slow in comparison with the processes leading to the establishment of equilibrium in the body concerned.\fn{In practice this may be a very weak condition, so that the ``slow'' adiabatic process may be quite a ``fast'' one. For example, in the expansion of a gas, say in a cylinder with a piston moving outwards, the speed of the piston need be small only compared with the velocity of sound in the gas, i.e.~it may in practice be very large.
+In general textbooks on physics an adiabatic expansion (or compression) is often defined as one which is ``sufficiently rapid''. This refers to a different aspect of the problem: the process must occur so rapidly that the body cannot exchange heat with the surrounding medium. Thus the condition in question is one which will in practice ensure that the body is thermally isolated, and the condition of slowness compared with processes leading to the establishment of equilibrium is tacitly assumed satisfied.}
+
+We may derive a formula to calculate by a purely thermodynamic method various mean values. To do so, we assume that a body undergoes an adiabatic process, and determine the time derivative $\dd E/\dd t$ of its energy. By definition, the thermodynamic energy is
+\[E = \overline{E(p, q; \lambda)},\]
+where $E(p, q; \lambda)$ is the Hamiltonian of the body, depending on $\lambda$ as a parameter. We know from mechanics that the total time derivative of the Hamiltonian is equal to its partial time derivative (see \emph{Mechanics}, \S{}40):
+\[\frac{\dd E(p, q; \lambda)}{\dd t} = \frac{\partial E(p, q; \lambda)}{\partial t}.\]
+In the present case $E(p, q; \lambda)$ depends explicitly on the time through $\lambda(t)$, and we can therefore write
+\[\frac{\dd E(p, q; \lambda)}{\dd t} = \frac{\partial E(p, q; \lambda)}{\partial \lambda} \frac{\dd \lambda}{\dd t}.\]
+Since the operations of averaging over the statistical distribution and differentiating with respect to time can clearly be interchanged, we have
+\[\frac{\dd E}{\dd t} = \frac{\overline{\dd E(p, q; \lambda)}}{\dd t} = \frac{\overline{\partial E(p, q; \lambda)}}{\partial \lambda} \frac{\dd \lambda}{\dd t};\tag{11.1}\]
+the derivative $\dd \lambda/\dd t$ is a given function of time, and can be taken outside the averaging.
+
+It is very important that, since the process is adiabatic, the mean value of the derivative $\partial E(p, q; \lambda)/\partial \lambda$ in (11.1) can be taken as the mean value over
+% Source PDF 60
+\origpage{41}%
+the statistical distribution corresponding to equilibrium for a given value of the parameter $\lambda$, i.e.~for the external conditions prevailing at a given instant.
+
+The derivative $\dd E/\dd t$ can also be written in another form by regarding the thermodynamic quantity $E$ as a function of the entropy $S$ of the body and the external parameters $\lambda$. Since, in an adiabatic process, the entropy $S$ remains constant, we have
+\[\frac{\dd E}{\dd t} = \left( \frac{\partial E}{\partial \lambda} \right)_S \frac{\dd \lambda}{\dd t},\tag{11.2}\]
+where the subscript $t$ to the parenthesis indicates that the derivative is taken for constant $S$.
+
+Comparison of (11.1) and (11.2) shows that
+\[\frac{\overline{\partial E}(p, q; \lambda)}{\partial \lambda} = \left( \frac{\partial E}{\partial \lambda} \right)_S.\tag{11.3}\]
+This is the required formula. It enables us to calculate thermodynamically the mean values (over the equilibrium statistical distribution) of quantities of the form $\partial E(p, q; \lambda)/\partial \lambda$. Such quantities are continually encountered when studying the properties of macroscopic bodies, and in consequence formula (11.3) is of great importance in statistical physics. It appears in the calculation of various forces acting on a body (the parameters $\lambda$ being the coordinates of a particular part of the body; see \S{}12), the calculation of the magnetic or electric moment of bodies (the parameters $\lambda$ being the magnetic or electric field strengths), and so on.
+
+The arguments given here for classical mechanics are entirely applicable to the quantum theory, except that the energy $E(p, q; \lambda)$ must be everywhere replaced by the Hamiltonian operator $\hat{H}$. Then formula (11.3) becomes
+\[\frac{\overline{\partial \hat{H}}}{\partial \lambda} = \left( \frac{\partial E}{\partial \lambda} \right)_S,\tag{11.4}\]
+the bar denoting complete statistical averaging (which automatically includes the quantum averaging).
+
+\section{Pressure}
+
+The energy $E$ of a body, as a thermodynamic quantity, has the property of being additive: the energy of the body is equal to the sum of the energies of its individual (macroscopic) parts.\fn{In so far as we neglect the energy of interaction of these parts; this is not permissible if we are interested in effects arising from the presence of interfaces between different bodies. Chapter XV deals with this topic.} Another fundamental thermodynamic quantity, the entropy, also has this property.
+
+% Source PDF 61
+\origpage{42}%
+The additivity of the energy and the entropy leads to the following important result. If a body is in thermal equilibrium, we can say that, for a given energy, the entropy depends only on the volume of the body, and not on its shape; the same is true of the energy for a given entropy.\fn{These statements are applicable in practice to liquids and gases but not to solids. A change in shape (deformation) of a solid involves the doing of work, so that the energy of the body is changed. This is because the deformed state of the solid is, strictly speaking, an incomplete thermodynamic equilibrium (but the relaxation time for the establishment of complete equilibrium is so long that in many respects the deformed body behaves as if in equilibrium).} For a change in the shape of the body can be regarded as a rearrangement of its individual parts, and so the entropy and energy, being additive, will remain unchanged. Here, of course, it is assumed that the body is not in an external field of force, so that the motion of the parts of the body in space does not involve a change in their energy.
+
+Thus the macroscopic state of a body at rest in equilibrium is entirely determined by only two quantities, for example the volume and the energy. All other thermodynamic quantities can be expressed as functions of these two. Of course, because of this mutual dependence of the various thermodynamic quantities, any other pair could be regarded as the independent variables.
+
+Let us now calculate the force exerted by a body on the surface bounding its volume. According to the formulae of mechanics, the force acting on a surface element $\dd s$ is
+\[F = -\partial E(p, q; \mathbf{r})/\partial \mathbf{r},\]
+where $E(p, q; \mathbf{r})$ is the energy of the body as a function of the coordinates and momenta of its particles and of the radius vector of the surface element considered, which here acts as an external parameter. Averaging this equation and using formula (11.3), we obtain
+\[\bar{F} = -\frac{\partial E(p, q; \mathbf{r})}{\partial \mathbf{r}} = -\left(\frac{\partial E}{\partial \mathbf{r}}\right)_S = -\left(\frac{\partial E}{\partial V}\right)_S \frac{\partial V}{\partial \mathbf{r}},\]
+where $V$ is the volume. Since the change in volume is $\dd s \cdot \dd \mathbf{r}$, we have $\partial V/\partial \mathbf{r} = \dd s$, the surface element, and so
+\[\bar{F} = -(\partial E/\partial V)_S \dd s.\]
+Hence we see that the mean force on a surface element is normal to the element and proportional to its area (\emph{Pascal's law}). The magnitude of the force per unit area is
+\[P = -(\partial E/\partial V)_S.\tag{12.1}\]
+This quantity is called the \emph{pressure}.
+
+% Source PDF 62
+\origpage{43}%
+In defining the temperature by formula (9.1) we were essentially considering a body which is not in direct contact with any other bodies, and in particular is not surrounded by any external medium. Under these conditions it was possible to speak of the change in energy and entropy of the body without making more specific the nature of the process. In the general case of a body in an external medium, or surrounded by the walls of a vessel, formula (9.1) must be made more precise. For if during the process the volume of the body changes, this will necessarily affect the state of the bodies in contact with it, and in order to define the temperature we should have to take into consideration at the same time all the bodies in contact (for example, both the body in question and the vessel containing it). If it is desired to define the temperature in terms of thermodynamic quantities for the given body only, its volume must be regarded as constant. In other words, the temperature is defined as the derivative of the energy of the body with respect to its entropy, taken at constant volume:
+\[T = (\partial E / \partial S)_V.\tag{12.2}\]
+The equations (12.1), (12.2) can also be written together as a relation between differentials:
+\[\dd E = T \dd S - P \dd V.\tag{12.3}\]
+This is one of the most important relations in thermodynamics.
+
+The pressures of bodies in equilibrium with one another are equal. This follows immediately from the fact that thermal equilibrium necessarily presupposes mechanical equilibrium; in other words, the forces exerted on each other by any two of these bodies at their surface of contact must be equal in magnitude and opposite in direction, and thus balance.
+
+The equality of pressures in equilibrium can also be derived from the condition of maximum entropy, in the same way as the equality of temperatures was shown in \S{}9. To do this, we consider two parts, in contact, of a closed system in equilibrium. One necessary condition for the entropy to be a maximum is that it should be a maximum with respect to a change in the volumes $V_1$ and $V_2$ of these two parts when the states of the other parts undergo no change (this means, in particular, that $V_1 + V_2$ remains constant). If the entropies of the two parts are $S_1$ and $S_2$, we have
+\[\frac{\partial S}{\partial V_1} = \frac{\partial S_1}{\partial V_1} + \frac{\partial S_2}{\partial V_2} \frac{\partial V_2}{\partial V_1} = \frac{\partial S_1}{\partial V_1} - \frac{\partial S_2}{\partial V_2} = 0.\]
+From the relation (12.3) in the form
+\[\dd S = \frac{1}{T} \dd E + \frac{P}{T} \dd V\]
+% Source PDF 63
+\origpage{44}%
+it is seen that $\partial S/\partial V = P/T$, and so $P_1/T_1 = P_2/T_2$. Since the temperatures $T_1$ and $T_2$ are the same in equilibrium, we therefore find that the pressures are equal, $P_1 = P_2$.
+
+It must be remembered that, when thermal equilibrium is established, the equality of pressures (i.e.~mechanical equilibrium) is reached much more rapidly than that of temperatures, and so cases are often met with in which the pressure is constant throughout a body but the temperature is not. The reason is that the non-constancy of pressure is due to the presence of uncompensated forces; these bring about macroscopic motion so as to equalise the pressure much more rapidly than the equalisation of temperature, which does not involve macroscopic motion.
+
+It is easy to see that the pressure must be positive in any equilibrium state: when $P > 0$ we have $(\partial S/\partial V)_E > 0$, and the entropy could increase only by an expansion of the body, which is prevented by the surrounding bodies. If $P < 0$, however, then we should have $(\partial S/\partial V)_E < 0$, and the body would spontaneously contract so as to increase its entropy.
+
+There is, however, an important difference between the requirements of positive temperature and positive pressure. Bodies of negative temperature would be completely unstable and cannot exist in Nature. States (non-equilibrium) of negative pressure can exist in Nature with restricted stability. The reason is that the spontaneous contraction of the body involves ``detaching'' it from the walls of the vessel or the formation of cavities within it, that is, the formation of a new surface, and this leads to the possibility of the existence of negative pressures in what are called \emph{metastable states}.\fn{These are defined in \S{}21. Negative pressures are further discussed in the footnote following (83.1).}
+
+\section{Work and quantity of heat}
+
+The external forces applied to a body can do \emph{work} on it, which is determined, according to the general rules of mechanics, by the products of these forces and the displacements which they cause. This work may serve to bring the body into a state of macroscopic motion (or in general to change its kinetic energy), or to move the body in an external field (for instance, to raise it against gravity). We shall, however, be mainly interested in cases where the volume of a body is changed as a result of work done on it (i.e.~the external forces compress the body but leave it at rest as a whole).
+
+We shall everywhere regard as positive an amount of work $R$ done on a given body by external forces. Negative work ($R < 0$) will correspondingly mean that the body itself does work (equal to $|R|$) on some external objects (for example, in expanding).
+
+% Source PDF 64
+\origpage{45}%
+Bearing in mind that the force per unit area of the surface of the body is the pressure, and that the product of the area of a surface element and its displacement is the volume swept out by it, we find that the work done on the body per unit time when its volume changes is
+\[\dd R/\dd t = -P \dd V/\dd t;\tag{13.1}\]
+in compression, $\dd V/\dd t < 0$, so that $\dd R/\dd t > 0$. This formula is applicable to both reversible and irreversible processes; only one condition need be satisfied, namely that throughout the process the body must be in a state of mechanical equilibrium, i.e.~at each instant the pressure must be constant throughout the body.
+
+If the body is thermally isolated, the whole of the change in its energy is due to the work done on it. In the general case of a body not thermally isolated, in addition to the work done, the body gains or loses energy by direct transfer from or to other bodies in contact with it. This part of the change in energy is called the quantity of \emph{heat} $Q$ gained or lost by the body. Thus the change in the energy of the body per unit time may be written
+\[\frac{\dd E}{\dd t} = \frac{\dd R}{\dd t} + \frac{\dd Q}{\dd t}.\tag{13.2}\]
+Like the work, the heat will be regarded as positive if gained by the body from external sources.
+
+The energy $E$ in (13.2) must, in general, be understood as the total energy of the body, including the kinetic energy of its macroscopic motion. We shall, however, usually consider the work corresponding to the change in volume of a body at rest, in which case the energy reduces to the internal energy of the body.
+
+Under conditions where the work is defined by formula (13.1), we have for the quantity of heat
+\[\frac{\dd Q}{\dd t} = \frac{\dd E}{\dd t} + P \frac{\dd V}{\dd t}.\tag{13.3}\]
+Let us assume that at every instant throughout the process the body may be regarded as being in a state of thermal equilibrium corresponding to its energy and volume at that instant; it must be emphasised that this does not mean that the process is necessarily reversible, since the body may not be in equilibrium with surrounding bodies. Then, from the relation (12.3), which gives the differential of the function $E(S, V)$, the energy of the body in the equilibrium state, we can put
+\[\frac{\dd E}{\dd t} = T \frac{\dd S}{\dd t} - P \frac{\dd V}{\dd t}.\]
+
+% Source PDF 65
+\origpage{46}%
+Comparison with (13.3) shows that
+\[\dd Q/\dd t = T \dd S/\dd t.\tag{13.4}\]
+The work $\dd R$ and the quantity of heat $\dd Q$ gained by the body in an infinitesimal change of state are not the total differentials of any quantities.\fn{In this sense the notation $\dd R$ and $\dd Q$ is not quite precise, and we therefore avoid it as far as possible.} Only the sum $\dd Q + \dd R$, i.e.~the change in energy $\dd E$, is a total differential. We can therefore speak of the energy $E$ in a given state, but not, for example, of the quantity of heat which a body possesses in a given state. In other words, the energy of the body cannot be divided into thermal and mechanical parts; this is possible only when considering the change in energy. The change in energy when a body goes from one state to another can be divided into the quantity of heat gained or lost by the body and the work done on it or by it. This division is not uniquely determined by the initial and final states of the body, but depends also on the nature of the process itself. That is, the work and the quantity of heat are functions of the process undergone by the body and not only of its initial and final states. This is seen particularly when the body undergoes a cyclic process, starting and finishing in the same state. The change in energy is then zero, but the body may gain or lose a quantity of heat or work. Mathematically this corresponds to the fact that the integral of the total differential $\dd E$ around a closed circuit is zero, but the integral of $\dd Q$ or $\dd R$, which are not total differentials, is not zero.
+
+The quantity of heat which must be gained in order to raise the temperature of the body by one unit is called its \emph{specific heat}. This clearly depends on the conditions under which the heating takes place. A distinction is usually made between the specific heat at constant volume $C_v$ and that at constant pressure $C_p$. Clearly
+\[C_v = T(\partial S / \partial T)_v,\tag{13.5}\]
+\[C_p = T(\partial S / \partial T)_p.\tag{13.6}\]
+Let us consider cases where formula (13.4) for the quantity of heat is inapplicable, but at the same time it is possible to establish certain inequalities for this quantity. There exist processes in which the body is not in thermal equilibrium although the temperature (and pressure) are constant throughout the body; for example, chemical reactions in a homogeneous mixture of reactants. Owing to the irreversible process (the chemical reaction) occurring in the body, its entropy increases independently of the heat gained, and so we can say that the inequality
+\[\dd Q/\dd t < T \dd S/\dd t\tag{13.7}\]
+holds.
+
+% Source PDF 66
+\origpage{47}%
+Another case where a similar inequality can be stated is an irreversible process in which the body goes from one equilibrium state to another neighbouring one but is not in equilibrium during the process.\fn{An example is the \emph{Joule--Thomson process} (see \S{}18) with a small change in pressure.} Then the inequality
+\[\delta Q < T \delta S\tag{13.8}\]
+holds between the quantity of heat $\delta Q$ gained by the body in this process and its entropy change $\delta S$.
+
+\section{The heat function}
+
+If the volume of a body remains constant during a process, then $\dd Q = \dd E$, i.e.~the quantity of heat gained by the body is equal to the change in its energy. If the process occurs at constant pressure, the quantity of heat can be written as the differential
+\[\dd Q = \dd (E + PV) = \dd W\tag{14.1}\]
+of a quantity
+\[W = E + PV,\tag{14.2}\]
+called the \emph{heat function} of the body.\fn{Also called the \emph{enthalpy} or \emph{heat content}.} The change in the heat function in processes occurring at constant pressure is therefore equal to the quantity of heat gained by the body.
+
+It is easy to find an expression for the total differential of the heat function. Putting $\dd E = T \dd S - P \dd V$ and $\dd W = \dd E + P \dd V + V \dd P$, we have
+\[\dd W = T \dd S + V \dd P.\tag{14.3}\]
+From this it follows that
+\[T = (\partial W / \partial S)_P, \quad V = (\partial W / \partial P)_S.\tag{14.4}\]
+If the body is thermally isolated (which, it will be remembered, does not imply that it is a closed system), $\dd Q = 0$, and (14.1) shows that, in processes occurring at constant pressure and involving a thermally isolated body,
+\[W = \text{constant},\tag{14.5}\]
+i.e.~the heat function is conserved.
+
+The specific heat $C_v$ can be written, using the relation $\dd E = T \dd S - P \dd V$, as
+\[C_v = (\partial E / \partial T)_V.\tag{14.6}\]
+% Source PDF 67
+\origpage{48}%
+Similarly, we have for the specific heat $C_p$
+\[C_p = (\partial W / \partial T)_p.\]
+We see that at constant pressure the heat function has properties similar to those of the energy at constant volume.
+
+\section{The free energy and the thermodynamic potential}
+
+The work done on a body in an infinitesimal isothermal reversible change of state can be written as a differential:
+\[\begin{aligned} \dd R &= \dd E - \dd Q = \dd E - T \dd S \\ &= \dd (E - TS) \end{aligned}\]
+or
+\[\dd R = \dd F, \tag{15.1}\]
+where
+\[F = E - TS \tag{15.2}\]
+is another function of the state of the body, called the \emph{free energy}. Thus the work done on the body in a reversible isothermal process is equal to the change in its free energy.
+
+Let us find the differential of the free energy. Substituting $\dd E = T \dd S - P \dd V$ and $\dd F = \dd E - T \dd S - S \dd T$, we have
+\[\dd F = -S \dd T - P \dd V. \tag{15.3}\]
+Hence it is evident that
+\[S = -(\partial F / \partial T)_V, \quad P = -(\partial F / \partial V)_T. \tag{15.4}\]
+Using the relation $E = F + TS$, we can express the energy in terms of the free energy as
+\[\begin{aligned} E &= F - T(\partial F / \partial T)_V \\ &= -T^2 \left( \frac{\partial}{\partial T} \frac{F}{T} \right)_V. \end{aligned} \tag{15.5}\]
+Formulae (12.1), (12.2), (14.4) and (15.4) show that, if we know any of the quantities $E$, $W$ and $F$ as a function of the corresponding two variables and take its partial derivatives, we can determine all the remaining thermodynamic quantities. For this reason $E$, $W$ and $F$ are called \emph{thermodynamic potentials} (by analogy with the mechanical potential) or \emph{characteristic functions}: the energy $E$ with respect to the variables $S$, $V$; the heat function $W$ with respect to $S$, $P$; the free energy $F$ with respect to $V$, $T$.
+
+% Source PDF 68
+\origpage{49}%
+We still lack a thermodynamic potential with respect to the variables $P, T$. To derive this we substitute in (15.3) $P \dd V = \dd (PV) - V \dd P$, take $\dd (PV)$ to the left-hand side of the equation, and obtain
+\[\dd \Phi = -S \dd T + V \dd P,\tag{15.6}\]
+with a new quantity
+\[\begin{aligned} \Phi &= E - TS + PV \\ &= F + PV \\ &= W - TS, \end{aligned}\tag{15.7}\]
+called the \emph{thermodynamic potential} (in a restricted sense of the term).\fn{In Western literature, the functions $F$ and $\Phi$ are often called respectively the \emph{Helmholtz free energy} and the \emph{Gibbs free energy}.}
+
+From (15.6) we clearly have
+\[S = -(\partial\Phi/\partial T)_P, \quad V = (\partial\Phi/\partial P)_T.\tag{15.8}\]
+The heat function is expressed in terms of $\Phi$ in the same way as $E$ in terms of $F$:
+\[\begin{aligned} W &= \Phi - T(\partial\Phi/\partial T)_P \\ &= -T^2 \left( \frac{\partial}{\partial T} \frac{\Phi}{T} \right)_P. \end{aligned}\tag{15.9}\]
+If there are other parameters $\lambda_i$ besides the volume which define the state of the system, the expression for the differential of the energy must be augmented by terms proportional to the differentials $\dd \lambda_i$:
+\[\dd E = T \dd S - P \dd V + \sum_i A_i \dd \lambda_i,\tag{15.10}\]
+where the $A_i$ are some functions of the state of the body. Since the transformation to other potentials does not affect the variables $\lambda_i$, it is clear that similar terms will be added to the differentials of $F, \Phi, W$:
+\[\dd F = -S \dd T - P \dd V + \sum_i A_i \dd \lambda_i,\]
+etc. Hence the quantities $A_i$ can be obtained by differentiation with respect to $\lambda_i$ of any of these potentials (it must be remembered which other variables are treated as constant in the differentiation). Using also formula (11.3), we can write down the analogous relation
+\[\frac{\overline{\partial E(p, q; \lambda)}}{\partial \lambda} = \left( \frac{\partial F}{\partial \lambda} \right)_{T, V},\tag{15.11}\]

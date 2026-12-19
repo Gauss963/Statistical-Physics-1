@@ -1,0 +1,5 @@
+Q=tmp/pdfs
+sed '/^\\begin{document}/,$d' main.tex >$Q/ix.tex
+print -r -- '\begin{document}\backmatter\input{index}\end{document}' >>$Q/ix.tex
+tectonic -Z search-path="$PWD" --keep-logs $Q/ix.tex >$Q/ix.out 2>&1
+tail -10 $Q/ix.out

@@ -1,0 +1,17 @@
+\begin{tikzpicture}[mechanics,scale=1.16]
+\mixaxes{P,T}
+\coordinate (A) at (1.08,2.57);
+\coordinate (B) at (2.31,2.57);
+\coordinate (C) at (3.73,2.57);
+\def\lhs{(.54,3.93) to[bend right=6] (A) to[bend right=6] (.56,1.24)}
+\def\rhs{(4.21,1.24) to[bend right=6] (C) -- (4.42,3.93)}
+\def\top{(3,3.93)--(B) to[bend left=8] (1.91,3.93)}
+\tier{\lhs --\rhs --\top --cycle}
+\draw[track] \lhs \rhs \top;
+\draw[ForceRed,thick] (A)--(C);
+\foreach \x/\v in {.54/12,1.91/12,3/23,4.42/23}
+  \node[above] at (\x,3.93) {\v};
+\node[below] at (.56,1.24){13}; \node[below] at (4.21,1.24){13};
+\node[left] at (A){A}; \node[below=2pt,plotlabel] at (B){B}; \node[right] at (C){C};
+\node at (.29,2.57){I};\node at (2.39,3.54){II};\node at (4.61,2.57){III};
+\end{tikzpicture}

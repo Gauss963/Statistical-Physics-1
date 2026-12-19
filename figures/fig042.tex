@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\phaseaxes{5.96}{5.3}{T}{P}
+\coordinate (A) at (3.84,3.39); \coordinate (B) at (5.36,2.41);
+\draw[track] (0,0) .. controls (1.69,.45) and (2.9,1.93) .. (A)
+ (0,0) .. controls (1.76,.12) and (4.12,1.04) .. (B);
+\draw[critical] (A) to[bend left=22] (B);
+\node[above left] at (A){A}; \node[right] at (B){B};
+\node at (4.84,3.56){$g\ell$};
+\node at (4,2.38){$g{-}\ell$};
+\node at (1.55,2.39){$\ell$};
+\node at (4.59,1.01){$g$};
+\end{tikzpicture}

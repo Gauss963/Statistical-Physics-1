@@ -1,0 +1,9 @@
+\begin{tikzpicture}[mechanics]
+\mixaxes{P,T}
+\def\outer{(1,1.7) .. controls (1.53,3.94) and (3.47,3.94) .. (4,1.7)}
+\def\inner{(3.43,1.7) .. controls (3.34,3.94) and (1.66,3.94) .. (1.57,1.7)}
+\tier{\outer --\inner --cycle}
+\draw[track] \outer;
+\draw[isotherm] \inner;
+\node[above] at (2.5,3.38) {K};
+\end{tikzpicture}

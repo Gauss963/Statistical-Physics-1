@@ -1,0 +1,38 @@
+<div data-bbox="164 72 200 88" data-label="Page-Header">118</div>
+<div data-bbox="444 72 549 88" data-label="Page-Header">Ideal Gases</div>
+<div data-bbox="164 110 469 127" data-label="Section-Header">
+<h3>§ 40. Ideal gases not in equilibrium</h3>
+</div>
+<div data-bbox="164 138 832 230" data-label="Text">
+<p>The Boltzmann distribution can also be derived, in a quite different manner, directly from the condition of maximum entropy of the gas as a whole, regarded as a closed system. This derivation is of considerable interest in itself, since it is based on a method whereby the entropy of gas in any non-equilibrium macroscopic state may be calculated.</p>
+</div>
+<div data-bbox="164 231 834 380" data-label="Text">
+<p>Any macroscopic state of an ideal gas may be described as follows. Let us distribute all the quantum states of an individual particle of the gas among groups each containing neighbouring states (which, in particular, have neighbouring energy values), both the number of states in each group and the number of particles in these states being still very large. Let the groups of states be numbered <math>j = 1, 2, \dots</math>, and let <math>G_j</math> be the number of states in group <math>j</math>, and <math>N_j</math> the number of particles in these states. Then the set of numbers <math>N_j</math> will completely describe the macroscopic state of the gas.</p>
+</div>
+<div data-bbox="164 381 833 474" data-label="Text">
+<p>The problem of calculating the entropy of the gas reduces to that of determining the statistical weight <math>\Delta\Gamma</math> of a given macroscopic state, i.e. the number of microscopic ways in which this state can be realised. Regarding each group of <math>N_j</math> particles as an independent system and denoting its statistical weight by <math>\Delta\Gamma_j</math>, we can write</p>
+</div>
+<div data-bbox="430 475 833 503" data-label="Equation-Block">
+<math display="block">\Delta\Gamma = \prod_j \Delta\Gamma_j. \quad (40.1)</math>
+</div>
+<div data-bbox="164 512 666 531" data-label="Text">
+<p>Thus the problem reduces to that of calculating the <math>\Delta\Gamma_j</math>.</p>
+</div>
+<div data-bbox="164 531 836 736" data-label="Text">
+<p>In Boltzmann statistics the mean occupation numbers of all quantum states are small in comparison with unity. This means that the numbers of particles <math>N_j</math> must be small compared with the numbers of states <math>G_j</math> (<math>N_j \ll G_j</math>), but of course themselves still large. As has been explained in § 37, the smallness of the mean occupation numbers enables us to suppose that all the particles are entirely independently distributed among the various states. Placing each of the <math>N_j</math> particles in one of the <math>G_j</math> states, we obtain altogether <math>G_j^{N_j}</math> possible distributions, but among these the distributions which differ only by a permutation of particles are identical, since the particles themselves are identical. The number of permutations of <math>N_j</math> particles is <math>N_j!</math>, and so the statistical weight of the distribution of <math>N_j</math> particles among <math>G_j</math> states is</p>
+</div>
+<div data-bbox="424 741 833 762" data-label="Equation-Block">
+<math display="block">\Delta\Gamma_j = G_j^{N_j}/N_j!. \quad (40.2)</math>
+</div>
+<div data-bbox="164 770 834 806" data-label="Text">
+<p>The entropy of the gas is calculated as the logarithm of the statistical weight:</p>
+</div>
+<div data-bbox="382 806 614 824" data-label="Equation-Block">
+<math display="block">S = \log \Delta\Gamma = \Sigma \log \Delta\Gamma_j.</math>
+</div>
+<div data-bbox="164 832 408 850" data-label="Text">
+<p>Substitution of (40.2) gives</p>
+</div>
+<div data-bbox="372 853 627 882" data-label="Equation-Block">
+<math display="block">S = \sum (N_j \log G_j - \log N_j!).</math>
+</div>

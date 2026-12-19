@@ -1,0 +1,17 @@
+\begin{tikzpicture}[mechanics,scale=1.35]
+\mixaxes{T}
+\coordinate (F) at (0,1.19); \coordinate (G) at (5,4.34);
+\def\dew{(F) .. controls (1.34,2.93) and (3.01,3.88) .. (G)}
+\def\bubble{(G) .. controls (3.65,2.94) and (1.78,1.52) .. (F)}
+\tier{\dew \bubble --cycle}
+\draw[track,name path=top] \dew;
+\draw[isotherm,name path=bot] \bubble;
+\path[name path=vert] (3.09,0)--(3.09,4.6);
+\path[name intersections={of=top and vert,by=D},name intersections={of=bot and vert,by=B}];
+\path[name path=bc] (0,0|-B)--(B);
+\path[name path=de] (D)--(5,0|-D);
+\path[name intersections={of=bc and top,by=C},name intersections={of=de and bot,by=E}];
+\draw[guide,thick] (3.09,1.35) node[below]{A} -- (D) --(E) (B)--(C);
+\foreach \p/\dir in {F/left,G/right,B/below right,C/above left,D/above,E/below right}
+  \fill (\p) circle (1.2pt) node[\dir=1pt] {\p};
+\end{tikzpicture}

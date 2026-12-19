@@ -1,0 +1,51 @@
+<div data-bbox="162 72 204 89" data-label="Page-Header">§ 55</div>
+<div data-bbox="314 72 679 89" data-label="Page-Header">Fermi and Bose Gases Not in Equilibrium</div>
+<div data-bbox="796 72 832 88" data-label="Page-Header">161</div>
+<div data-bbox="162 99 835 155" data-label="Text">
+<p>Again using the mean occupation numbers of the quantum states, <math>\bar{n}_j = N_j/G_j</math>, we finally have the following expression for the entropy of a Fermi gas not in equilibrium:</p>
+</div>
+<div data-bbox="309 153 835 181" data-label="Equation-Block">
+<math display="block">S = -\sum_j G_j[\bar{n}_j \log \bar{n}_j + (1 - \bar{n}_j) \log (1 - \bar{n}_j)]. \quad (55.3)</math>
+</div>
+<div data-bbox="162 194 835 230" data-label="Text">
+<p>From the condition for this expression to be a maximum according to (40.8) we easily find that the equilibrium distribution is given by the formula</p>
+</div>
+<div data-bbox="412 241 583 260" data-label="Equation-Block">
+<math display="block">\bar{n}_j = 1/(e^{\alpha + \beta \bar{n}_j} + 1),</math>
+</div>
+<div data-bbox="162 272 582 289" data-label="Text">
+<p>which is the Fermi distribution, as it should be.</p>
+</div>
+<div data-bbox="162 291 838 347" data-label="Text">
+<p>Finally, for Bose statistics, each quantum state may contain any number of particles, so that the statistical weight <math>\Delta\Gamma_j</math> is the total number of ways of distributing <math>N_j</math> particles among <math>G_j</math> states. This number is<sup>†</sup></p>
+</div>
+<div data-bbox="348 356 837 375" data-label="Equation-Block">
+<math display="block">\Delta\Gamma_j = (G_j + N_j - 1)!/(G_j - 1)! N_j!. \quad (55.4)</math>
+</div>
+<div data-bbox="162 387 836 425" data-label="Text">
+<p>Taking the logarithm of this expression and neglecting unity in comparison with the very large numbers <math>G_j + N_j</math> and <math>G_j</math>, we obtain</p>
+</div>
+<div data-bbox="259 434 837 461" data-label="Equation-Block">
+<math display="block">S = \sum_j \{(G_j + N_j) \log (G_j + N_j) - N_j \log N_j - G_j \log G_j\}. \quad (55.5)</math>
+</div>
+<div data-bbox="162 474 836 510" data-label="Text">
+<p>In terms of the numbers <math>\bar{n}_j</math> we can write the entropy of a Bose gas not in equilibrium as</p>
+</div>
+<div data-bbox="319 508 837 536" data-label="Equation-Block">
+<math display="block">S = \sum_j G_j[(1 + \bar{n}_j) \log (1 + \bar{n}_j) - \bar{n}_j \log \bar{n}_j]. \quad (55.6)</math>
+</div>
+<div data-bbox="162 549 836 585" data-label="Text">
+<p>It is easily seen that the condition for this expression to be a maximum in fact gives the Bose distribution.</p>
+</div>
+<div data-bbox="162 586 837 661" data-label="Text">
+<p>The two formulae (55.2) and (55.5) for the entropy naturally tend, in the limiting case <math>N_j \ll G_j</math>, to the Boltzmann formula (40.4), and the statistical weights (55.1) and (55.4) for Fermi and Bose statistics tend to the Boltzmann expression (40.2); to see this, we must put <math>G_j! \cong (G_j - N_j)! G_j^N</math>, <math>(G_j + N_j - 1)!</math></p>
+</div>
+<div data-bbox="162 684 838 747" data-label="Footnote">
+<p><sup>†</sup> The problem is to find the number of ways of distributing <math>N_j</math> identical balls among <math>G_j</math> urns. Let us imagine the balls as a line of <math>N_j</math> points, and number the urns; let us then imagine the latter to be separated by <math>G_j - 1</math> vertical strokes placed at intervals along the line of points. For example, the diagram</p>
+</div>
+<div data-bbox="436 760 565 775" data-label="Equation-Block">
+<math display="block">\dots | \dots | \dots | \dots |</math>
+</div>
+<div data-bbox="162 786 839 880" data-label="Footnote">
+<p>represents ten balls distributed among five urns: one in the first, three in the second, none in the third, four in the fourth and two in the fifth. The total number of places (occupied by points and strokes) in the line is <math>G_j + N_j - 1</math>. The required number of distributions of the balls among the urns is the number of ways of choosing <math>G_j - 1</math> positions for the strokes, i.e. the number of combinations of <math>N + G_j - 1</math> things <math>G_j - 1</math> at a time, and this gives the result (55.4).</p>
+</div>

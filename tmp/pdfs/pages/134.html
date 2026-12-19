@@ -1,0 +1,45 @@
+<div data-bbox="163 71 206 88" data-label="Page-Header">§ 39</div>
+<div data-bbox="410 71 593 88" data-label="Page-Header">Molecular Collisions</div>
+<div data-bbox="802 71 840 88" data-label="Page-Header">115</div>
+<div data-bbox="449 107 554 122" data-label="Section-Header">PROBLEMS</div>
+<div data-bbox="165 130 838 177" data-label="Text">
+<p><b>PROBLEM 1.</b> Find the density of gas in a cylinder of radius <math>R</math> and length <math>l</math> rotating about its axis with angular velocity <math>\Omega</math>, there being a total of <math>N</math> molecules in the cylinder.</p>
+</div>
+<div data-bbox="165 187 838 234" data-label="Text">
+<p><b>SOLUTION.</b> It has been mentioned in § 34 that the rotation of a body as a whole is equivalent to the presence of an external field with potential energy <math>-\frac{1}{2}m\Omega^2r^2</math> (where <math>r</math> is the distance from the axis of rotation). The gas density is therefore</p>
+</div>
+<div data-bbox="438 245 590 261" data-label="Equation-Block">
+<math display="block">n(r) = Ae^{m\Omega^2r^2/2T}.</math>
+</div>
+<div data-bbox="165 268 333 283" data-label="Text">
+<p>Normalisation gives</p>
+</div>
+<div data-bbox="389 282 613 316" data-label="Equation-Block">
+<math display="block">n(r) := \frac{Nm\Omega^2e^{m\Omega^2r^2/2T}}{2\pi T l(e^{m\Omega^2r^2/2T} - 1)}.</math>
+</div>
+<div data-bbox="165 333 838 365" data-label="Text">
+<p><b>PROBLEM 2.</b> Find the momentum distribution of particles for a relativistic ideal gas.</p>
+</div>
+<div data-bbox="165 374 837 420" data-label="Text">
+<p><b>SOLUTION.</b> The energy of a relativistic particle is given in terms of its momentum by <math>\varepsilon = c\sqrt{(m^2c^2 + p^2)}</math>, where <math>c</math> is the velocity of light. The normalised momentum distribution is</p>
+</div>
+<div data-bbox="224 433 775 468" data-label="Equation-Block">
+<math display="block">dN_p = \frac{N}{V} \frac{\exp\{-c\sqrt{(m^2c^2 + p^2)}/T\}}{2(T/mc^2)^2 K_1(mc^2/T) + (T/mc^2)K_0(mc^2/T)} \frac{dp_x dp_y dp_z}{4\pi(mc)^3},</math>
+</div>
+<div data-bbox="165 483 837 529" data-label="Text">
+<p>where <math>K_0</math> and <math>K_1</math> are Macdonald functions (Hankel functions of imaginary argument). In the calculation of the normalisation integral the following formulae are used:</p>
+</div>
+<div data-bbox="367 531 634 591" data-label="Equation-Block">
+<math display="block">\int_0^\infty e^{-z \cosh^2 t} \sinh^2 t dt = K_1(z)/z,</math>
+<math display="block">K_1'(z) = -K_1(z)/z - K_0(z).</math>
+</div>
+<div data-bbox="165 631 392 648" data-label="Section-Header">§ 39. Molecular collisions</div>
+<div data-bbox="165 659 837 713" data-label="Text">
+<p>The molecules of a gas enclosed in a vessel collide with its walls as they move. Let us calculate the mean number of impacts between the molecules of a gas and a unit area of the wall per unit time.</p>
+</div>
+<div data-bbox="165 715 837 824" data-label="Text">
+<p>We take an element of surface area of the vessel wall and define a coordinate system with the <math>z</math>-axis perpendicular to this element, which may then be written as <math>dx dy</math>. Of the molecules* in the gas, those which reach the vessel wall in unit time, i.e. collide with it, are just those whose <math>z</math> coordinate does not exceed the component <math>v_z</math> of their velocity along that axis (which, of course, must also be directed towards the wall, not away from it).</p>
+</div>
+<div data-bbox="165 825 837 881" data-label="Text">
+<p>The number <math>dv_z</math> of collisions of molecules per unit time (and per unit area of the wall surface), in which the velocity components are in given intervals <math>dv_x</math>, <math>dv_y</math>, <math>dv_z</math> is therefore obtained by multiplying the distribution (38.4) by</p>
+</div>

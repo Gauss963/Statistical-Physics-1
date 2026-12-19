@@ -1,0 +1,485 @@
+% Source PDF 20
+\chapter{The Fundamental Principles of Statistical Physics}
+\origpage{1}%
+\section{Statistical distributions}
+
+\emph{Statistical physics}, often called for brevity simply \emph{statistics}, consists in the study of the special laws which govern the behaviour and properties of macroscopic bodies (that is, bodies formed of a very large number of individual particles, such as atoms and molecules). To a considerable extent the general character of these laws does not depend on the mechanics (classical or quantum) which describes the motion of the individual particles in a body, but their substantiation demands a different argument in the two cases. For convenience of exposition we shall begin by assuming that classical mechanics is everywhere valid.
+
+In principle, we can obtain complete information concerning the motion of a mechanical system by constructing and integrating the equations of motion of the system, which are equal in number to its degrees of freedom. But if we are concerned with a system which, though it obeys the laws of classical mechanics, has a very large number of degrees of freedom, the actual application of the methods of mechanics involves the necessity of setting up and solving the same number of differential equations, which in general is impracticable. It should be emphasised that, even if we could integrate these equations in a general form, it would be completely impossible to substitute in the general solution the initial conditions for the velocities and coordinates of all the particles.
+
+At first sight we might conclude from this that, as the number of particles increases, so also must the complexity and intricacy of the properties of the mechanical system, and that no trace of regularity can be found in the behaviour of a macroscopic body. This is not so, however, and we shall see below that, when the number of particles is very large, new types of regularity appear.
+
+These \emph{statistical laws} resulting from the very presence of a large number of particles forming the body cannot in any way be reduced to purely mechanical laws. One of their distinctive features is that they cease to have meaning when applied to mechanical systems with a small number of degrees of
+% Source PDF 21
+\origpage{2}%
+freedom. Thus, although the motion of systems with a very large number of degrees of freedom obeys the same laws of mechanics as that of systems consisting of a small number of particles, the existence of many degrees of freedom results in laws of a different kind.
+
+The importance of statistical physics in many other branches of theoretical physics is due to the fact that in Nature we continually encounter macroscopic bodies whose behaviour can not be fully described by the methods of mechanics alone, for the reasons mentioned above, and which obey statistical laws.
+
+In proceeding to formulate the fundamental problem of classical statistics, we must first of all define the concept of \emph{phase space}, which will be constantly used hereafter.
+
+Let a given macroscopic mechanical system have $s$ degrees of freedom: that is, let the position of points of the system in space be described by $s$ coordinates, which we denote by $q_i$, the suffix $i$ taking the values $1,2,\ldots,s$. Then the state of the system at a given instant will be defined by the values at that instant of the $s$ coordinates $q_i$ and the $s$ corresponding velocities $\dot{q}_i$. In statistics it is customary to describe a system by its coordinates and momenta $p_i$, not velocities, since this affords a number of very important advantages. The various states of the system can be represented mathematically by points in \emph{phase space} (which is, of course, a purely mathematical concept); the coordinates in phase space are the coordinates and momenta of the system considered. Every system has its own phase space, with a number of dimensions equal to twice the number of degrees of freedom. Any point in phase space, corresponding to particular values of the coordinates $q_i$ and momenta $p_i$ of the system, represents a particular state of the system. The state of the system changes with time, and consequently the point in phase space representing this state (which we shall call simply the \emph{phase point} of the system) moves along a curve called the \emph{phase trajectory}.
+
+Let us now consider a macroscopic body or system of bodies, and assume that the system is closed, i.e.~does not interact with any other bodies. A part of the system, which is very small compared with the whole system but still macroscopic, may be imagined to be separated from the rest; clearly, when the number of particles in the whole system is sufficiently large, the number in a small part of it may still be very large. Such relatively small but still macroscopic parts will be called \emph{subsystems}. A subsystem is again a mechanical system, but not a closed one; on the contrary, it interacts in various ways with the other parts of the system. Because of the very large number of degrees of freedom of the other parts, these interactions will be very complex and intricate. Thus the state of the subsystem considered will vary with time in a very complex and intricate manner.
+
+An exact solution for the behaviour of the subsystem can be obtained only
+% Source PDF 22
+\origpage{3}%
+by solving the mechanical problem for the entire closed system, i.e.~by setting up and solving all the differential equations of motion with given initial conditions, which, as already mentioned, is an impracticable task. Fortunately, it is just this very complicated manner of variation of the state of subsystems which, though rendering the methods of mechanics inapplicable, allows a different approach to the solution of the problem.
+
+A fundamental feature of this approach is the fact that, because of the extreme complexity of the external interactions with the other parts of the system, during a sufficiently long time the subsystem considered will be many times in every possible state. This may be more precisely formulated as follows. Let $\Delta p$ and $\Delta q$ denote some small ``volume'' of the phase space of the subsystem, corresponding to coordinates $q_i$ and momenta $p_i$ lying in short intervals $\Delta q_i$ and $\Delta p_i$. We can say that, in a sufficiently long time $T$, the extremely intricate phase trajectory passes many times through each such volume of phase space. Let $\Delta t$ be the part of the total time $T$ during which the subsystem was in the given volume of phase space $\Delta p \Delta q$.\fn{For brevity, we shall usually say, as is customary, that the system ``is in the volume $\Delta p \Delta q$ of phase space'', meaning that the system is in states represented by phase points in that volume.} When the total time $T$ increases indefinitely, the ratio $\Delta t/T$ tends to some limit
+\[w = \lim_{T \rightarrow \infty} \Delta t/T.\tag{1.1}\]
+This quantity may clearly be regarded as the probability that, if the subsystem is observed at an arbitrary instant, it will be found in the given volume of phase space $\Delta p \Delta q$.
+
+On taking the limit of an infinitesimal phase volume\fn{In what follows we shall always use the conventional notation $\dd p$ and $\dd q$ to denote the products of the differentials of all the momenta and all the coordinates of the system respectively.}
+\[\dd q \dd p = \dd q_1 \dd q_2 \dots \dd q_s \dd p_1 \dd p_2 \dots \dd p_s,\tag{1.2}\]
+we can define the probability $\dd w$ of states represented by points in this volume element, i.e.~the probability that the coordinates $q_i$ and momenta $p_i$ have values in given infinitesimal intervals between $q_i$, $p_i$ and $q_i + \dd q_i$, $p_i + \dd p_i$. This probability $\dd w$ may be written
+\[\dd w = \rho(p_1, \dots, p_s, q_1, \dots, q_s) \dd p \dd q,\tag{1.3}\]
+where $\rho(p_1, \dots, p_s, q_1, \dots, q_s)$ is a function of all the coordinates and momenta; we shall usually write for brevity $\rho(p, q)$ or even $\rho$ simply. The function $\rho$, which represents the ``density'' of the probability distribution in phase space, is called the \emph{statistical distribution function}, or simply the
+% Source PDF 23
+\origpage{4}%
+\emph{distribution function}, for the body concerned. This function must obviously satisfy the \emph{normalisation condition}
+\[\int \rho \, \dd p \, \dd q = 1\tag{1.4}\]
+(the integral being taken over all phase space), which simply expresses the fact that the sum of the probabilities of all possible states must be unity.
+
+The following circumstance is extremely important in statistical physics. The statistical distribution of a given subsystem does not depend on the initial state of any other small part of the same system, since over a sufficiently long time the effect of this initial state will be entirely outweighed by the effect of the much larger remaining parts of the system. It is also independent of the initial state of the particular small part considered, since in time this part passes through all possible states, any of which can be taken as the initial state. Without having to solve the mechanical problem for a system (taking account of initial conditions), we can therefore find the statistical distribution for small parts of the system.
+
+The determination of the statistical distribution for any subsystem is in fact the fundamental problem of statistical physics. In speaking of ``small parts'' of a closed system, we must bear in mind that the macroscopic bodies with which we have to deal are usually themselves such ``small parts'' of a large closed system consisting of these bodies together with the external medium which surrounds them.
+
+If this problem is solved and the statistical distribution for a given subsystem is known, we can calculate the probabilities of various values of any physical quantities which depend on the states of the subsystem (i.e.~on the values of its coordinates $q$ and momenta $p$). We can also calculate the mean value of any such quantity $f(p, q)$, which is obtained by multiplying each of its possible values by the corresponding probability and integrating over all states. Denoting the averaging by a bar, we can write
+\[\bar{f} = \int f(p, q) \rho(p, q) \, \dd p \, \dd q,\tag{1.5}\]
+from which the mean values of various quantities can be calculated by using the statistical distribution function.\fn{In this book we shall denote averaging by a bar over the symbol or by angle brackets: $\bar{f}$ or $\langle f \rangle$, being influenced in this solely by convenience in writing the formulae. The second way is preferable for writing the mean values of lengthy expressions.}
+
+The averaging with respect to the distribution function (called \emph{statistical averaging}) frees us from the necessity of following the variation with time of the actual value of the physical quantity $f(p, q)$ in order to determine its mean value. It is also obvious that, by the definition (1.1) of the probability, the statistical averaging is exactly equivalent to a time averaging. The latter
+% Source PDF 24
+\origpage{5}%
+would involve following the variation of the quantity with time, establishing the function $f = f(t)$, and determining the required mean value as
+\[\bar{f} = \lim_{T \rightarrow \infty} \frac{1}{T} \int_0^T f(t) \dd t.\]
+The foregoing discussion shows that the deductions and predictions concerning the behaviour of macroscopic bodies which are made possible by statistical physics are probabilistic. In this respect statistical physics differs from (classical) mechanics, the deductions of which are entirely deterministic. It should be emphasised, however, that the probabilistic nature of the results of classical statistics is not an inherent property of the objects considered, but simply arises from the fact that these results are derived from much less information than would be necessary for a complete mechanical description (the initial values of the coordinates and momenta are not needed).
+
+In practice, however, when statistical physics is applied to macroscopic bodies, its probabilistic nature is not usually apparent. The reason is that, if any macroscopic body (in external conditions independent of time) is observed over a sufficiently long period of time, it is found that all physical quantities describing the body are practically constant (and equal to their mean values) and undergo appreciable changes relatively very rarely; we mean, of course, macroscopic quantities describing the body as a whole or macroscopic parts of it, but not individual particles.\fn{We may give an example to illustrate the very high degree of accuracy with which this is true. If we consider a region in a gas which contains, say, only 1/100 gram-molecule, we find that the mean relative variation of the energy of this quantity of matter from its mean value is only $\sim 10^{-11}$. The probability of finding (in a single observation) a relative deviation of the order of $10^{-6}$, say, is given by a fantastically small number, $\sim 10^{-3 \times 10^{15}}$} This result, which is fundamental to statistical physics, follows from very general considerations (to be discussed in \S{}2) and becomes more and more nearly valid as the body considered becomes more complex and larger. In terms of the statistical distribution, we can say that, if by means of the function $\rho(p, q)$ we construct the probability distribution function for various values of the quantity $f(p, q)$, this function will have an extremely sharp maximum for $f = \bar{f}$, and will be appreciably different from zero only in the immediate vicinity of this point.
+
+Thus, by enabling us to calculate the mean values of quantities describing macroscopic bodies, statistical physics enables us to make predictions which are valid to very high accuracy for by far the greater part of any time interval which is long enough for the effect of the initial state of the body to be entirely eliminated. In this sense the predictions of statistical physics become
+% Source PDF 25
+\origpage{6}%
+practically determinate and not probabilistic. (For this reason, we shall henceforward almost always omit the bar when using mean values of macroscopic quantities.)
+
+If a closed macroscopic system is in a state such that in any macroscopic subsystem the macroscopic physical quantities are to a high degree of accuracy equal to their mean values, the system is said to be in a state of \emph{statistical equilibrium} (or \emph{thermodynamic} or \emph{thermal equilibrium}). It is seen from the foregoing that, if a closed macroscopic system is observed for a sufficiently long period of time, it will be in a state of statistical equilibrium for much the greater part of this period. If, at any initial instant, a closed macroscopic system was not in a state of statistical equilibrium (if, for example, it was artificially disturbed from such a state by means of an external interaction and then left to itself, becoming again a closed system), it will necessarily enter an equilibrium state. The time within which it will reach statistical equilibrium is called the \emph{relaxation time}. In using the term ``sufficiently long'' intervals of time, we have meant essentially times long compared with the relaxation time.
+
+The theory of processes relating to the attainment of an equilibrium state is called \emph{kinetics}. It is not part of statistical physics proper, which deals only with systems in statistical equilibrium.
+
+\section{Statistical independence}
+
+The subsystems discussed in \S{}1 are not themselves closed systems; on the contrary, they are subject to the continuous interaction of the remaining parts of the system. But since these parts, which are small in comparison with the whole of the large system, are themselves macroscopic bodies also, we can still suppose that over not too long intervals of time they behave approximately as closed systems. For the particles which mainly take part in the interaction of a subsystem with the surrounding parts are those near the surface of the subsystem; the relative number of such particles, compared with the total number of particles in the subsystem, decreases rapidly when the size of the subsystem increases, and when the latter is sufficiently large the energy of its interaction with the surrounding parts will be small in comparison with its internal energy. Thus we may say that the subsystems are \emph{quasi-closed}. It should be emphasised once more that this property holds only over not too long intervals of time. Over a sufficiently long interval of time, the effect of interaction of subsystems, however weak, will ultimately appear. Moreover, it is just this relatively weak interaction which leads finally to the establishment of statistical equilibrium.
+
+The fact that different subsystems may be regarded as weakly interacting has the result that they may also be regarded as statistically independent.
+
+% Source PDF 26
+\origpage{7}%
+By \emph{statistical independence} we mean that the state of one subsystem does not affect the probabilities of various states of the other subsystems.
+
+Let us consider any two subsystems, and let $\dd p^{(1)}\dd q^{(1)}$ and $\dd p^{(2)}\dd q^{(2)}$ be volume elements in their phase spaces. If we regard the two subsystems together as one composite subsystem, then the statistical independence of the subsystems signifies mathematically that the probability of the composite subsystem's being in its phase volume element $\dd p^{(12)}\dd q^{(12)} = \dd p^{(1)}\dd q^{(1)}\cdot\dd p^{(2)}\dd q^{(2)}$ can be written as the product of the probabilities for the two subsystems to be respectively in $\dd p^{(1)}\dd q^{(1)}$ and $\dd p^{(2)}\dd q^{(2)}$, each of these probabilities depending only on the coordinates and momenta of the subsystem concerned. Thus we can write
+\[\rho_{12} \dd p^{(12)} \dd q^{(12)} = \rho_1 \dd p^{(1)} \dd q^{(1)} \cdot \rho_2 \dd p^{(2)} \dd q^{(2)},\]
+or
+\[\rho_{12} = \rho_1 \rho_2,\tag{2.1}\]
+where $\rho_{12}$ is the statistical distribution of the composite subsystem, and $\rho_1, \rho_2$ the distribution functions of the separate subsystems. A similar relation is valid for a group of several subsystems.\fn{Provided, of course, that these subsystems together still form only a small part of the whole closed system.}
+
+The converse statement is clearly also true: if the probability distribution for a compound system is a product of factors, each of which depends only on quantities describing one part of the system, then the parts concerned are statistically independent, and each factor is proportional to the probability of the state of the corresponding part.
+
+If $f_1$ and $f_2$ are two physical quantities relating to two different subsystems, then from (2.1) and the definition (1.5) of mean values it follows immediately that the mean value of the product $f_1 f_2$ is equal to the product of the mean values of the quantities $f_1$ and $f_2$ separately:
+\[\overline{f_1 f_2} = \bar{f}_1 \cdot \bar{f}_2.\tag{2.2}\]
+Let us consider a quantity $f$ relating to a macroscopic body or to a part of it. In the course of time this quantity varies, fluctuating about its mean value. We may define a quantity which represents the average range of this fluctuation. The mean value of the difference $\Delta f = f - \bar{f}$ is not suitable for this purpose, since the quantity $f$ varies from its mean value in both directions, and the difference $f - \bar{f}$, which is alternately positive and negative, has mean value zero regardless of how often $f$ undergoes considerable deviations from its mean value. The required characteristic may conveniently be defined as the mean square of this difference. Since $(\Delta f)^2$ is always positive, its mean value tends to zero only if $(\Delta f)^2$ itself tends to zero; that is, the mean value
+% Source PDF 27
+\origpage{8}%
+is small only when the probability of considerable deviations of $f$ from $\bar{f}$ is small. The quantity $\langle(\Delta f)^2\rangle^{1/2}$ is called the \emph{root-mean-square} (\emph{r.m.s.}) \emph{fluctuation} of the quantity $f$. Multiplying out the square $(f-\bar{f})^2$ shows that
+\[\langle(\Delta f)^2\rangle = \overline{f^2} - (\bar{f})^2,\tag{2.3}\]
+i.e.~the \emph{r.m.s.} fluctuation is determined by the difference between the mean square of the quantity and the square of its mean.
+
+The ratio $\langle(\Delta f)^2\rangle^{1/2}/\bar{f}$ is called the \emph{relative fluctuation} of the quantity $f$. The smaller this ratio is, the more negligible is the proportion of time during which the body is in states where the deviation of $f$ from its mean value is a considerable fraction of the mean value.
+
+We shall show that the relative fluctuations of physical quantities decrease rapidly when the size of the bodies (that is, the number of particles) to which they relate increases. To prove this, we first note that the majority of quantities of physical interest are additive. This property is a consequence of the fact that the various parts of a body are quasi-closed systems, and signifies that the value of such a quantity for the whole body is the sum of its values for the various (macroscopic) parts of the body. For example, since the internal energies of these parts are, as shown above, large compared with their interaction energies, it is sufficiently accurate to assume that the energy of the whole body is equal to the sum of the energies of its parts.
+
+Let $f$ be such an additive quantity. We imagine the body concerned to be divided into a large number $N$ of approximately equal small parts. Then
+\[\bar{f} = \sum_{i=1}^N \bar{f}_i,\]
+where the quantities $f_i$ relate to the individual parts of the body.
+
+It is clear that, as the size of the body increases, $\bar{f}$ increases approximately in proportion to $N$. Let us also determine the \emph{r.m.s.} fluctuation of $f$. We have
+\[\langle(\Delta f)^2\rangle = \left\langle \left( \sum_i \Delta f_i \right)^2 \right\rangle.\]
+Because of the statistical independence of the different parts of the body, the mean values of the products $\Delta f_i \Delta f_k$ are
+\[\overline{\Delta f_i \Delta f_k} = \overline{\Delta f_i} \cdot \overline{\Delta f_k} = 0 \quad (i \neq k),\]
+since each $\overline{\Delta f_i} = 0$. Hence
+\[\langle(\Delta f)^2\rangle = \sum_{i=1}^N \langle(\Delta f_i)^2\rangle.\tag{2.4}\]
+It follows that, as $N$ increases, the mean square $\langle(\Delta f)^2\rangle$ also increases in proportion to $N$. The relative fluctuation is therefore inversely proportional
+% Source PDF 28
+\origpage{9}%
+to $\sqrt{N}$:
+\[\frac{\langle (\Delta f)^2 \rangle^{1/2}}{\bar f} \propto \frac{1}{\sqrt{N}}.\tag{2.5}\]
+On the other hand, if we consider a homogeneous body to be divided into parts of a given small size, it is clear that the number of parts will be proportional to the total number of particles (molecules) in the body. Hence the result can also be stated by saying that the relative fluctuation of any additive quantity $f$ decreases inversely as the square root of the number of particles in a macroscopic body, and so, when the number of these is sufficiently large, the quantity $f$ itself may be regarded as practically constant in time and equal to its mean value. This conclusion has already been used in \S{}1.
+
+\section{Liouville's theorem}
+
+Let us now return to a further study of the properties of the statistical distribution function, and suppose that a subsystem is observed over a very long interval of time, which we divide into a very large (in the limit, infinite) number of equal short intervals between instants $t_1, t_2, \dots$. At each of these instants the subsystem considered is represented in its phase space by a point $A_1, A_2, \dots$. The set of points thus obtained is distributed in phase space with a density which in the limit is everywhere proportional to the distribution function $\rho(p, q)$. This follows from the significance of the latter function as determining the probabilities of various states of the subsystem.
+
+Instead of considering points representing states of one subsystem at different instants $t_1, t_2, \dots$, we may consider simultaneously, in a formal manner, a very large (in the limit, infinite) number of exactly identical subsystems,\fn{Such an imaginary set of identical systems is usually called a \emph{statistical ensemble}.} which at some instant, say $t = 0$, are in states represented by the points $A_1, A_2, \dots$.
+
+We now follow the subsequent movement of the phase points which represent the states of these subsystems over a not too long interval of time, such that a quasi-closed subsystem may with sufficient accuracy be regarded as closed. The movement of the phase points will then obey the equations of motion, which involve the coordinates and momenta only of the particles in the subsystem.
+
+It is clear that at any instant $t$ these points will be distributed in phase space according to the same distribution function $\rho(p, q)$, in just the same way as at $t = 0$. In other words, as the phase points move about in the course of time, they remain distributed with a density which is constant at any given point and is proportional to the corresponding value of $\rho$.
+
+% Source PDF 29
+\origpage{10}%
+This movement of phase points may be formally regarded as a steady flow of a ``gas'' in phase space of $2s$ dimensions, and the familiar equation of continuity may be applied, which expresses the constancy of the total number of ``particles'' (in this case, phase points) in the gas. The ordinary equation of continuity is
+\[\partial \rho / \partial t + \nabla\cdot (\rho \mathbf{v}) = 0,\]
+where $\rho$ is the density and $\mathbf{v}$ the velocity of the gas. For steady flow, we have
+\[\nabla\cdot (\rho \mathbf{v}) = 0.\]
+For a space of $2s$ dimensions, this will become
+\[\sum_{i=1}^{2s} \frac{\partial}{\partial x_i} (\rho v_i) = 0.\]
+In the present case the ``coordinates'' $x_i$ are the coordinates $q$ and momenta $p$, and the ``velocities'' $v_i = \dot{x}_i$ are the time derivatives $\dot{q}$ and $\dot{p}$ given by the equations of motion. Thus we have
+\[\sum_{i=1}^s \left[ \frac{\partial}{\partial q_i} (\rho \dot{q}_i) + \frac{\partial}{\partial p_i} (\rho \dot{p}_i) \right] = 0.\]
+Expanding the derivatives gives
+\[\sum_{i=1}^s \left[ \dot{q}_\ii  \frac{\partial \rho}{\partial q_i} + \dot{p}_\ii  \frac{\partial \rho}{\partial p_i} \right] + \rho \sum_{i=1}^s \left[ \frac{\partial \dot{q}_i}{\partial q_i} + \frac{\partial \dot{p}_i}{\partial p_i} \right] = 0.\tag{3.1}\]
+With the equations of motion in Hamilton's form:
+\[\dot{q}_i = \partial H / \partial p_i, \quad \dot{p}_i = -\partial H / \partial q_i,\]
+where $H = H(p, q)$ is the Hamiltonian for the subsystem considered, we see that
+\[\partial \dot{q}_i / \partial q_i = \partial^2 H / \partial q_i \partial p_i = -\partial \dot{p}_i / \partial p_i.\]
+The second term in (3.1) is therefore identically zero. The first term is just the total time derivative of the distribution function. Thus
+\[\frac{\dd \rho}{\dd t} = \sum_{i=1}^s \left( \frac{\partial \rho}{\partial q_i} \dot{q}_i + \frac{\partial \rho}{\partial p_i} \dot{p}_i \right) = 0.\tag{3.2}\]
+We therefore reach the important conclusion that the distribution function is constant along the phase trajectories of the subsystem. This is \emph{Liouville's theorem}. Since quasi-closed subsystems are under dicussion, the result is valid only for not too long intervals of time, during which the subsystem behaves as if closed, to a sufficient approximation.
+
+% Source PDF 30
+\origpage{11}%
+\section{The significance of energy}
+
+It follows at once from Liouville's theorem that the distribution function must be expressible entirely in terms of combinations of the variables $p$ and $q$ which remain constant when the subsystem moves as a closed subsystem. These combinations are the \emph{mechanical invariants} or \emph{integrals of the motion}, which are the first integrals of the equations of motion. We may therefore say that the distribution function, being a function of the mechanical invariants, is itself an integral of the motion.
+
+It proves possible to restrict very considerably the number of integrals of the motion on which the distribution function can depend. To do this, we must take into account the fact that the distribution $\rho_{12}$ for a combination of two subsystems is equal to the product of the distribution functions $\rho_1$ and $\rho_2$ of the two subsystems separately: $\rho_{12} = \rho_1 \rho_2$. Hence
+\[\log \rho_{12} = \log \rho_1 + \log \rho_2,\tag{4.1}\]
+so that the logarithm of the distribution function is an additive quantity. We therefore reach the conclusion that the logarithm of the distribution function must be not merely an integral of the motion, but an additive integral of the motion.
+
+As we know from mechanics, there exist only seven independent additive integrals of the motion: the energy, the three components of the momentum vector and the three components of the angular momentum vector. We shall denote these quantities for the $a$th subsystem (as functions of the coordinates and momenta of the particles in it) by $E_a(p, q)$, $\mathbf{P}_a(p, q)$, $\mathbf{M}_a(p, q)$ respectively. The only additive combination of these quantities is a linear combination of the form
+\[\log \rho_a = \alpha_a + \beta E_a(p, q) + \bm{\gamma} \cdot \mathbf{P}_a(p, q) + \bm{\delta} \cdot \mathbf{M}_a(p, q)\tag{4.2}\]
+with constant coefficients $\alpha_a$, $\beta$, $\bm{\gamma}$, $\bm{\delta}$, of which $\beta$, $\bm{\gamma}$, $\bm{\delta}$ must be the same for all subsystems in a given closed system.
+
+We shall return in Chapter III to a detailed study of the distribution (4.2); here we need note only the following points. The coefficient $\alpha_a$ is just the normalisation constant, given by the condition $\int \rho_a \dd p^{(a)} \dd q^{(a)} = 1$. The constants $\beta$, $\bm{\gamma}$, $\bm{\delta}$, involving seven independent quantities altogether, may be determined from the seven constant values of the additive integrals of the motion for the whole closed system. Thus we reach a conclusion very important in statistical physics. The values of the additive integrals of the motion (energy, momentum and angular momentum) completely define the statistical properties of a closed system, i.e.~the statistical distribution of any of its subsystems, and therefore the mean values of any physical quantities relating to them. These seven additive integrals of the motion replace the
+% Source PDF 31
+\origpage{12}%
+unimaginable multiplicity of data (initial conditions) which would be required in the approach from mechanics.
+
+The above arguments enable us at once to set up a simple distribution function suitable for describing the statistical properties of a closed system. Since, as we have seen, the values of non-additive integrals of the motion do not affect these properties, the latter can be described by any function $\rho$ which depends only on the values of the additive integrals of the motion for the system and which satisfies Liouville's theorem. The simplest such function is $\rho = \text{constant}$ for all points in phase space which correspond to given constant values of the energy ($E_0$), momentum ($\mathbf{P}_0$) and angular momentum ($\mathbf{M}_0$) of the system (regardless of the values of the non-additive integrals) and $\rho = 0$ at all other points. It is clear that a function so defined will certainly remain constant along a phase trajectory of the system, i.e.~will satisfy Liouville's theorem.
+
+This formulation, however, is not quite exact. The reason is that the points defined by the equations
+\[E(p, q) = E_0, \quad \mathbf{P}(p, q) = \mathbf{P}_0, \quad \mathbf{M}(p, q) = \mathbf{M}_0\tag{4.3}\]
+form a manifold of only $2s-7$ dimensions, not $2s$ like the phase volume. Consequently, if the integral $\int \rho \, \dd p \, \dd q$ is to be different from zero, the function $\rho(p, q)$ must become infinite at these points. The correct way of writing the distribution function for a closed system is
+\[\rho = \text{constant} \times \delta(E - E_0) \delta(\mathbf{P} - \mathbf{P}_0) \delta(\mathbf{M} - \mathbf{M}_0).\tag{4.4}\]
+The presence of the delta functions\fn{The definition and properties of the delta function are given, for example, in \emph{Quantum Mechanics}, \S{}5.} ensures that $\rho$ is zero at all points in phase space where one or more of the quantities $E, \mathbf{P}, \mathbf{M}$ is not equal to the given value $E_0, \mathbf{P}_0$ or $\mathbf{M}_0$. The integral of $\rho$ over the whole of a phase volume which includes all or part of the above-mentioned manifold of points is finite. The distribution (4.4) is called \emph{microcanonical}.\fn{It should be emphasised once more that this distribution is not the true statistical distribution for a closed system. Regarding it as the true distribution is equivalent to asserting that, in the course of a sufficiently long time, the phase trajectory of a closed system passes arbitrarily close to every point of the manifold defined by equations (4.3). But this assertion (called the \emph{ergodic hypothesis}) is certainly not true in general.}
+
+The momentum and angular momentum of a closed system depend on its motion as a whole (uniform translation and uniform rotation). We can therefore say that the statistical state of a system executing a given motion depends only on its energy. In consequence, energy is of exceptional importance in statistical physics.
+
+% Source PDF 32
+\origpage{13}%
+In order to exclude the momentum and angular momentum from the subsequent discussion we may use the following device. We imagine the system to be enclosed in a rigid ``box'' and take coordinates such that the ``box'' is at rest. Under these conditions the momentum and angular momentum are not integrals of the motion, and the only remaining additive integral of the motion is the energy. The presence of the ``box'', on the other hand, clearly does not affect the statistical properties of small parts of the system (subsystems). Thus for the logarithms of the distribution functions of the subsystems, instead of (4.2), we have the still simpler expressions
+\[\log \rho_a = \alpha_a + \beta E_a(p, q).\tag{4.5}\]
+The microcanonical distribution for the whole system is
+\[\rho = \text{constant} \times \delta(E - E_0).\tag{4.6}\]
+So far we have assumed that the closed system as a whole is in statistical equilibrium; that is, we have considered it over times long compared with its relaxation time. In practice, however, it is usually necessary to discuss a system over times comparable with or even short relative to the relaxation time. For large systems this can be done, owing to the existence of what are called \emph{partial} (or \emph{incomplete}) \emph{equilibria} as well as the complete statistical equilibrium of the entire closed system. Such equilibria occur because the relaxation time increases with the size of the system, and so the separate small parts of the system attain the equilibrium state considerably more quickly than equilibrium is established between these small parts. This means that each small part of the system is described by a distribution function of the form (4.2), with the parameters $\beta$, $\bm{\gamma}$, $\bm{\delta}$ of the distribution having different values for different parts. In such a case the system is said to be in \emph{partial equilibrium}. In the course of time, the partial equilibrium gradually becomes complete, and the parameters $\beta$, $\bm{\gamma}$, $\bm{\delta}$ for each small part slowly vary and finally become equal throughout the closed system.
+
+Another kind of partial equilibrium is also of frequent occurrence, namely that resulting from a difference in the rates of the various processes occurring in the system, not from a considerable difference in relaxation time between the system and its small parts. One obvious example is the partial equilibrium in a mixture of several substances involved in a chemical reaction. Owing to the comparative slowness of chemical reactions, equilibrium as regards the motion of the molecules will be reached, in general, considerably more rapidly than equilibrium as regards reactions of molecules, i.e.~as regards the composition of the mixture. This enables us to regard the partial equilibria of the mixture as equilibria at a given (actually non-equilibrium) chemical composition.
+
+% Source PDF 33
+\origpage{14}%
+The existence of partial equilibria leads to the concept of \emph{macroscopic states} of a system. Whereas a mechanical microscopic description of the system specifies the coordinates and momenta of every particle in the system, a macroscopic description is one which specifies the mean values of the physical quantities determining a particular partial equilibrium, for instance the mean values of quantities describing separate sufficiently small but macroscopic parts of the system, each of which may be regarded as being in a separate equilibrium.
+
+\section{The statistical matrix}
+
+Turning now to the distinctive features of quantum statistics, we may note first of all that the purely mechanical approach to the problem of determining the behaviour of a macroscopic body in quantum mechanics is of course just as hopeless as in classical mechanics. Such an approach would require the solution of Schrödinger's equation for a system consisting of all the particles in the body, a problem still more hopeless, one might even say, than the integration of the classical equations of motion. But even if it were possible in some particular case to find a general solution of Schrödinger's equation, it would be utterly impossible to select and write down the particular solution satisfying the precise conditions of the problem and specified by particular values of an enormous number of different quantum numbers. Moreover, we shall see below that for a macroscopic body the concept of stationary states itself becomes to some extent arbitrary, a fact of fundamental significance.
+
+Let us first elucidate some purely quantum-mechanical features of macroscopic bodies as compared with systems consisting of a relatively small number of particles.
+
+These features amount to an extremely high density of levels in the energy eigenvalue spectrum of a macroscopic body. The reason for this is easily seen if we note that, because of the very large number of particles in the body, a given quantity of energy can, roughly speaking, be ``distributed'' in innumerable ways among the various particles. The relation between this fact and the high density of levels becomes particularly clear if we take as an example a macroscopic body consisting of a ``gas'' of $N$ particles which do not interact at all, enclosed in some volume. The energy levels of such a system are just the sums of the energies of the individual particles, and the energy of each particle can range over an infinite series of discrete values.\fn{The separations between successive energy levels of a single particle are inversely proportional to the square of the linear dimensions $L$ of the volume enclosing it ($\sim \hbar^2/mL^2$, where $m$ is the mass of the particle and $\hbar$ the quantum constant).} It is clear that, on choosing in all possible ways the values of the $N$ terms in this sum, we shall
+% Source PDF 34
+\origpage{15}%
+obtain a very large number of possible values of the energy of the system in any appreciable finite part of the spectrum, and these values will therefore lie very close together.
+
+It may be shown (see (7.18)) that the number of levels in a given finite range of the energy spectrum of a macroscopic body increases exponentially with the number of particles in the body, and the separations between levels are given by numbers of the form $10^{-N}$ (where $N$ is a number of the order of the number of particles in the body), whatever the units, since a change in the unit of energy has no effect on such a fantastically small number.\fn{It should be mentioned that this discussion is inapplicable to the initial part of the energy spectrum; the separations between the first few energy levels of a macroscopic body may even be independent of the size of the body. This point, however, does not affect the subsequent conclusions: when referred to a single particle, the separations between the first few levels for a macroscopic body are negligibly small, and the high density of levels mentioned in the text is reached for very small values of the energy relative to a single particle.}
+
+In consequence of the extremely high density of levels, a macroscopic body in practice can never be in a strictly stationary state. First of all, it is clear that the value of the energy of the system will always be ``broadened'' by an amount of the order of the energy of interaction between the system and the surrounding bodies. The latter is very large in comparison with the separations between levels, not only for quasi-closed subsystems but also for systems which from any other aspect could be regarded as strictly closed. In Nature, of course, there are no completely closed systems, whose interaction with any other body is exactly zero; and whatever interaction does exist, even if it is so small that it does not affect other properties of the system, will still be very large in comparison with the infinitesimal intervals in the energy spectrum.
+
+In addition to this, there is another fundamental reason why a macroscopic body in practice cannot be in a stationary state. It is known from quantum mechanics that the state of a system described by a wave function is the result of some process of interaction of the system with another system which obeys classical mechanics to a sufficient approximation. In this respect the occurrence of a stationary state implies particular properties of the system. Here we must distinguish between the energy $E$ of the system before the interaction and the energy $E'$ of the state which results from the interaction. The uncertainties $\Delta E$ and $\Delta E'$ in the quantities $E$ and $E'$ are related to the duration $\Delta t$ of the interaction process by the formula
+\[|\Delta E' - \Delta E| \sim \hbar/\Delta t;\]
+see \emph{Quantum Mechanics}, \S{}44. The two errors $\Delta E$ and $\Delta E'$ are in general of the same order of magnitude, and analysis shows that we cannot make
+% Source PDF 35
+\origpage{16}%
+$\Delta E' \ll \Delta E$. We can therefore say that $\Delta E' \sim \hbar/\Delta t$. In order that the state may be regarded as stationary, the uncertainty $\Delta E'$ must certainly be small in comparison with the separations between adjoining levels. Since the latter are extremely small, we see that, in order to bring the macroscopic body into a particular stationary state, an extremely long time $\Delta t \sim \hbar/\Delta E'$ would be necessary. In other words, we again conclude that strictly stationary states of a macroscopic body cannot exist.
+
+To describe the state of a macroscopic body by a wave function at all is impracticable, since the available data concerning the state of such a body are far short of the complete set of data necessary to establish its wave function. Here the position is somewhat similar to that which occurs in classical statistics, where the impossibility of taking account of the initial conditions for every particle in a body makes impossible an exact mechanical description of its behaviour; the analogy is imperfect, however, since the impossibility of a complete quantum-mechanical description and the lack of a wave function describing a macroscopic body may, as we have seen, possess a much more profound significance.
+
+The quantum-mechanical description based on an incomplete set of data concerning the system is effected by means of what is called a \emph{density matrix}; see \emph{Quantum Mechanics}, \S{}14. A knowledge of this matrix enables us to calculate the mean value of any quantity describing the system, and also the probabilities of various values of such quantities. The incompleteness of the description lies in the fact that the results of various kinds of measurement which can be predicted with a certain probability from a knowledge of the density matrix might be predictable with greater or even complete certainty from a complete set of data for the system, from which its wave function could be derived.
+
+We shall not pause to write out here the formulae of quantum mechanics relating to the density matrix in the coordinate representation, since this representation is seldom used in statistical physics, but we shall show how the density matrix may be obtained directly in the energy representation, which is necessary for statistical applications.
+
+Let us consider some subsystem, and define its ``stationary states'' as the states obtained when all interactions of the subsystem with the surrounding parts of a closed system are entirely neglected. Let $\psi_n(q)$ be the normalised wave functions of these states (without the time factor), $q$ conventionally denoting the set of all coordinates of the subsystem, and the suffix $n$ the set of all quantum numbers which distinguish the various stationary states; the energies of these states will be denoted by $E_n$.
+
+Let us assume that at some instant the subsystem is in a completely described state with wave function $\psi$. The latter may be expanded in terms of the functions $\psi_n(q)$, which form a complete set; we write the ex%
+% Source PDF 36
+\origpage{17}%
+pansion as
+\[\psi = \sum_n c_n \psi_n.\tag{5.1}\]
+The mean value of any quantity $f$ in this state can be calculated from the coefficients $c_n$ by means of the formula
+\[\bar{f} = \sum_n \sum_m c_n^* c_m f_{nm},\tag{5.2}\]
+where
+\[f_{nm} = \int \psi_n^* \hat{f} \psi_m \dd q\tag{5.3}\]
+are the matrix elements of the quantity $f$ ($\hat{f}$ being the corresponding operator).
+
+The change from the complete to the incomplete quantum-mechanical description of the subsystem may be regarded as a kind of averaging over its various $\psi$ states. In this averaging, the products $c_n^* c_m$ give a double set (two suffixes) of quantities, which we denote by $w_{mn}$ and which cannot be expressed as products of any quantities forming a single set. The mean value of $f$ is now given by
+\[\bar{f} = \sum_m \sum_n w_{mn} f_{nm}.\tag{5.4}\]
+The set of quantities $w_{mn}$ (which in general are functions of time) is the density matrix in the energy representation; in statistical physics it is called the \emph{statistical matrix}.\fn{The energy representation is mentioned here, as being the one generally used in statistical physics. We have not so far, however, made direct use of the fact that the $\psi_n$ are wave functions of stationary states. It is therefore clear that the same method could be used to define the density matrix with respect to any complete set of wave functions.\par The usual coordinate density matrix $\rho(q, q')$ (see \emph{Quantum Mechanics}, \S{}14) is expressed in terms of the matrix $w_{mn}$ by
+\[\rho(q, q') = \sum_{m,n} w_{mn} \psi_n^*(q') \psi_m(q).\]}
+
+If we regard the $w_{mn}$ as the matrix elements of some \emph{statistical operator} $\hat{w}$, then the sum $\sum_n w_{mn} f_{nm}$ will be a diagonal matrix element of the operator product $\hat{w}\hat{f}$, and the mean value $\bar{f}$ becomes the trace (sum of diagonal elements) of this operator:
+\[\bar{f} = \sum_n (\hat{w}\hat{f})_{nn} = \tr (\hat{w}\hat{f}).\tag{5.5}\]
+This formula has the advantage of enabling us to calculate with any complete set of orthonormal wave functions: the trace of an operator is independent of the particular set of functions with respect to which the matrix elements are defined; see \emph{Quantum Mechanics}, \S{}12.
+
+% Source PDF 37
+\origpage{18}%
+The other expressions of quantum mechanics which involve the quantities $c_n$ are similarly modified, the products $c_n^* c_m$ being everywhere replaced by the ``averaged values'' $w_{mn}$:
+\[c_n^* c_m \rightarrow w_{mn}.\]
+For example, the probability that the subsystem is in the $n$th state is equal to the corresponding diagonal element $w_{nn}$ of the density matrix (instead of the squared modulus $c_n^* c_n$). It is evident that these elements, which we shall denote by $w_n$, are always positive:
+\[w_n = w_{nn} > 0,\tag{5.6}\]
+and satisfy the normalisation condition
+\[\tr  \hat{w} = \sum_n w_n = 1\tag{5.7}\]
+(corresponding to the condition $\sum_n |c_n|^2 = 1$).
+
+It must be emphasised that the averaging over various $\psi$ states, which we have used in order to illustrate the transition from a complete to an incomplete quantum-mechanical description, has only a very formal significance. In particular, it would be quite incorrect to suppose that the description by means of the density matrix signifies that the subsystem can be in various $\psi$ states with various probabilities and that the averaging is over these probabilities. Such a treatment would be in conflict with the basic principles of quantum mechanics.
+
+The states of a quantum-mechanical system that are described by wave functions are sometimes called \emph{pure states}, as distinct from \emph{mixed states}, which are described by a density matrix. Care should, however, be taken not to misunderstand the latter term in the way indicated above.
+
+The averaging by means of the statistical matrix according to (5.4) has a twofold nature. It comprises both the averaging due to the probabilistic nature of the quantum description (even when as complete as possible) and the statistical averaging necessitated by the incompleteness of our information concerning the object considered. For a pure state only the first averaging remains, but in statistical cases both types of averaging are always present. It must be borne in mind, however, that these constituents cannot be separated; the whole averaging procedure is carried out as a single operation, and cannot be represented as the result of successive averagings, one purely quantum-mechanical and the other purely statistical.
+
+The statistical matrix in quantum statistics takes the place of the distribution function in classical statistics. The whole of the discussion in the previous sections concerning classical statistics and the, in practice, deterministic
+% Source PDF 38
+\origpage{19}%
+nature of its predictions applies entirely to quantum statistics also. The proof given in \S{}2 that the relative fluctuations of additive physical quantities tend to zero as the number of particles increases made no use of any specific properties of classical mechanics, and so remains entirely valid in the quantum case. We can therefore again assert that macroscopic quantities remain practically equal to their mean values.
+
+In classical statistics the distribution function $\rho(p, q)$ gives directly the probability distribution of the various values of the coordinates and momenta of the particles of the body. In quantum statistics this is no longer true; the quantities $w_n$ give only the probabilities of finding the body in a particular quantum state, with no direct indication of the values of the coordinates and momenta of the particles.
+
+From the very nature of quantum mechanics, the statistics based on it can deal only with the determination of the probability distribution for the coordinates and momenta separately, not together, since the coordinates and momenta of a particle cannot simultaneously have definite values. The required probability distributions must reflect both the statistical uncertainty and the uncertainty inherent in the quantum-mechanical description. To find these distributions, we repeat the arguments given above. We first assume that the body is in a pure quantum state with the wave function (5.1). The probability distribution for the coordinates is given by the squared modulus
+\[|\psi|^2 = \sum_n \sum_m c_n^* c_m \psi_n^* \psi_m,\]
+so that the probability that the coordinates have values in a given interval $\dd q = \dd q_1 \dd q_2 \dots \dd q_s$ is $\dd w_q = |\psi|^2 \dd q$. For a mixed state, the products $c_n^* c_m$ are replaced by the elements $w_{mn}$ of the statistical matrix, and $|\psi|^2$ thus becomes
+\[\sum_n \sum_m w_{mn} \psi_n^* \psi_m.\]
+By the definition of the matrix elements,
+\[\sum_m w_{mn} \psi_m = \hat{w} \psi_n,\]
+and so
+\[\sum_n \sum_m w_{mn} \psi_n^* \psi_m = \sum_n \psi_n^* \hat{w} \psi_n.\]
+Thus we have the following formula for the coordinate probability distribution:
+\[\dd w_q = \sum_n \psi_n^* \hat{w} \psi_n \cdot \dd q.\tag{5.8}\]
+In this expression the functions $\psi_n$ may be any complete set of normalised wave functions.
+
+% Source PDF 39
+\origpage{20}%
+Let us next determine the momentum probability distribution. The quantum states in which all the momenta have definite values correspond to free motion of all the particles. We denote the wave functions of these states by $\psi_p(q)$, the suffix $p$ conventionally representing the set of values of all the momenta. As we know, the diagonal elements of the density matrix are the probabilities that the system is in the corresponding quantum states. Hence, having determined the density matrix with respect to the set of functions $\psi_p$, we obtain the required momentum probability distribution from the formula\fn{The functions $\psi_p(q)$ are plane waves in the configuration space of the system; they are assumed normalised by the delta function of all the momenta.}
+\[\dd w_p = w_{pp} \dd p = \dd p \cdot \int \psi_p^* \hat{w} \psi_p \dd q,\tag{5.9}\]
+where $\dd p = \dd p_1 \dd p_2 \dots \dd p_s$.
+
+It is interesting that both distributions (coordinate and momentum) can be obtained by integrating the same function
+\[I(q, p) = \psi_p^*(q) \hat{w} \psi_p(q).\tag{5.10}\]
+Integration of this expression with respect to $q$ gives the momentum distribution (5.9). Integration with respect to $p$ gives
+\[\dd w_q = \dd q \int \psi_p^*(q) \hat{w} \psi_p(q) \dd p,\tag{5.11}\]
+in agreement with the general definition (5.8). Note also that the function (5.10) can be expressed in terms of the coordinate density matrix $\rho(q, q')$ by
+\[I(q, p) = \psi_p^*(q) \int \rho(q, q') \psi_p(q') \dd q'.\tag{5.12}\]
+It must be emphasised, however, that this does not at all imply that the function $I(q, p)$ may be regarded as a probability distribution for coordinates and momenta simultaneously; the expression (5.10) is in any case complex, quite apart from the fact that such a treatment would altogether contradict the fundamental principles of quantum mechanics.\fn{Since $I(q, p)$ has no direct physical significance, the definition of the function with the properties stated is of course not unique. For example, the $q$ and $p$ distributions can be obtained by the same method from the function
+\[I_W(q, p) = \int_{-\infty}^{\infty} \rho(q + \frac{1}{2}\xi, q - \frac{1}{2}\xi) \psi_p^*(q + \frac{1}{2}\xi) \psi_p(q - \frac{1}{2}\xi) \dd \xi,\tag{5.10a}\]
+where $\xi$ denotes the set of auxiliary variables $\xi_1, \dots, \xi_s$, and $\dd \xi = \dd \xi_1 \dots \dd \xi_s$ (E. P. Wigner, 1932): since
+\[\int \psi_p^*(q + \frac{1}{2}\xi) \psi_p(q - \frac{1}{2}\xi) \dd p = \delta(q + \frac{1}{2}\xi - q + \frac{1}{2}\xi) = \delta(\xi),\]
+the integral $\int I_W \dd p = \rho(q, q)$. The integral $\int I_W \dd q$, after the change of variables $q + \frac{1}{2}\xi \rightarrow q$, $q - \frac{1}{2}\xi \rightarrow q'$, is the same as $\int I \dd q$. Unlike $I(q, p)$, $I_W(q, p)$ is real (as can be easily seen by using the fact that the matrix $\rho(q, q')$ is Hermitian), but in general it is not everywhere positive.}
+
+% Source PDF 40
+\origpage{21}%
+\section{Statistical distributions in quantum statistics}
+
+In quantum mechanics a theorem can be proved which is analogous to Liouville's theorem derived in \S{}3 on the basis of classical mechanics.
+
+To do this, we first derive a general equation of quantum mechanics which gives the time derivative of the statistical matrix of any (closed) system.\fn{In \S{}5 the density matrix of a subsystem was discussed, having regard to its fundamental applications in statistical physics, but a density matrix can of course also be used to describe a closed system in a mixed state.} Following the method used in \S{}5, we first assume that the system is in a pure state with a wave function represented in the form of a series (5.1). Since the system is closed, its wave function will have the same form at all subsequent instants, but the coefficients $c_n$ will depend on the time, being proportional to factors $\e^{-\ii E_n t/\hbar}$. We therefore have
+\[\frac{\partial}{\partial t} (c_n^* c_m) = \frac{\ii}{\hbar} (E_n - E_m) c_n^* c_m.\]
+The change to the statistical matrix in the general case of mixed states is now effected by replacing the products $c_n^* c_m$ by $w_{mn}$, and this gives the required equation:
+\[\dot{w}_{mn} = (\ii/\hbar) (E_n - E_m) w_{mn}.\tag{6.1}\]
+This equation can be written in a general operator form by noticing that
+\[(E_n - E_m) w_{mn} = \sum_l (w_{ml} H_{ln} - H_{ml} w_{ln}),\]
+where $H_{mn}$ are the matrix elements of the Hamiltonian $\hat{H}$ of the system; this matrix is diagonal in the energy representation, which we are using. Hence
+\[\hat{w} = (\ii/\hbar) (\hat{w} \hat{H} - \hat{H} \hat{w}).\tag{6.2}\]
+It should be pointed out that this expression differs in sign from the usual quantum-mechanical expression for the operator of the time derivative of a quantity.
+
+We see that, if the time derivative of the statistical matrix is zero, the operator $\hat{w}$ must commute with the Hamiltonian of the system. This result is the quantum analogue of Liouville's theorem: in classical mechanics the requirement of a stationary distribution function has the result that $w$ is an integral of the motion, while the commutability of the operator of a quantity with the Hamiltonian is just the condition, in quantum mechanics, that that quantity is conserved.
+
+In the energy representation used here, the condition is particularly simple: (6.1) shows that the matrix $w_{mn}$ must be diagonal, again in accordance with
+% Source PDF 41
+\origpage{22}%
+the usual matrix condition that a quantity is conserved in quantum mechanics, namely that the matrix of such a quantity can be brought to diagonal form simultaneously with the Hamiltonian.
+
+As in \S{}3, we can now apply the results obtained to quasi-closed subsystems, for intervals of time during which they behave to a sufficient approximation as closed systems. Since the statistical distributions (or in this case the statistical matrices) of subsystems must be stationary, by the definition of statistical equilibrium, we first of all conclude that the matrices $w_{mn}$ are diagonal for all subsystems.\fn{Since this statement involves neglecting the interactions between subsystems, it is more precise to say that the non-diagonal elements $w_{mn}$ tend to zero as the relative importance of these interactions decreases, and therefore as the number of particles in the subsystems increases.} The problem of determining the statistical distribution therefore amounts to a calculation of the probabilities $w_n = w_{nn}$, which represent the ``distribution function'' in quantum statistics. Formula (5.4) for the mean value of any quantity $f$ becomes simply
+\[\bar f = \sum_n w_n f_{nn},\tag{6.3}\]
+and contains only the diagonal matrix elements $f_{nn}$.
+
+Next, using the facts that $w$ must be a quantum-mechanical integral of the motion and that the subsystems are quasi-independent, we find in a similar way to the derivation of (4.5) that the logarithm of the distribution function for subsystems must be of the form
+\[\log w_n^{(a)} = \alpha^{(a)} + \beta E_n^{(a)},\tag{6.4}\]
+where the index $a$ corresponds to the various subsystems. Thus the probabilities $w_n$ can be expressed as a function of the energy level alone: $w_n = w(E_n)$.
+
+Finally, the discussion in \S{}4 concerning the significance of additive integrals of the motion, and in particular the energy, as determining all the statistical properties of a closed system, remains entirely valid. This again enables us to set up for a closed system a simple distribution function suitable for describing its statistical properties though (as in the classical case) certainly not the true distribution function.
+
+To formulate mathematically this ``quantum microcanonical distribution'' we must use the following device. The energy spectra of macroscopic bodies being ``almost continuous'', we make use of the concept of the number of quantum states of a closed system which ``belong'' to a particular infinitesimal range of values of its energy.\fn{It will be remembered that in \S{}4 we agreed to ignore entirely the momentum and angular momentum of the system as a whole, for which purpose it is sufficient to consider a system enclosed in a rigid ``box'' with coordinates such that the box is at rest.} We denote this number by $\dd\Gamma$; it plays a
+% Source PDF 42
+\origpage{23}%
+part analogous to that of the phase volume element $\dd p \dd q$ in the classical case.
+
+If we regard a closed system as consisting of subsystems, and neglect the interaction of the latter, every state of the whole system can be described by specifying the states of the individual subsystems, and the number $\dd \Gamma$ is a product
+\[\dd \Gamma = \prod_a \dd \Gamma_a\tag{6.5}\]
+of the numbers $\dd \Gamma_a$ of the quantum states of the subsystems (such that the sum of the energies of the subsystems lies in the specified interval of energy of the whole system).
+
+We can now formulate the microcanonical distribution analogously to the classical expression (4.6), writing
+\[\dd w = \text{constant} \times \delta(E - E_0) \prod_a \dd \Gamma_a\tag{6.6}\]
+for the probability $\dd w$ of finding the system in any of the $\dd \Gamma$ states.
+
+\section{Entropy}
+
+Let us consider a closed system for a period of time long compared with its relaxation time; this implies that the system is in complete statistical equilibrium.
+
+The following discussion will be given first of all for quantum statistics. Let us divide the system into a large number of macroscopic parts (subsystems) and consider any one of them. Let $w_n$ be the distribution function for this subsystem; to simplify the formulae we shall at present omit from $w_n$ (and other quantities) the suffix indicating the subsystem. By means of the function $w_n$ we can, in particular, calculate the probability distribution of the various values of the energy $E$ of the subsystem. We have seen that $w_n$ may be written as a function of the energy alone, $w_n = w(E_n)$. In order to obtain the probability $W(E)\dd E$ that the subsystem has an energy between $E$ and $E+\dd E$, we must multiply $w(E)$ by the number of quantum states with energies in this interval; here we use the same idea of a ``broadened'' energy spectrum as was mentioned at the end of \S{}6. Let $\Gamma(E)$ denote the number of quantum states with energies less than or equal to $E$. Then the required number of states with energy between $E$ and $E+\dd E$ can be written
+\[\frac{\dd \Gamma(E)}{\dd E} \dd E,\]
+and the energy probability distribution is
+\[W(E) = \frac{\dd \Gamma(E)}{\dd E} w(E).\tag{7.1}\]
+% Source PDF 43
+\origpage{24}%
+The normalisation condition
+\[\int W(E) \dd E = 1\]
+signifies geometrically that the area under the curve $W = W(E)$ is unity.
+
+In accordance with the general statements in \S{}1, the function $W(E)$ has a very sharp maximum at $E = \bar E$, being appreciably different from zero only in the immediate neighbourhood of this point. We may define the ``width'' $\Delta E$ of the curve $W = W(E)$ as the width of a rectangle whose height is equal to the value of the function $W(E)$ at the maximum and whose area is unity:
+\[W(\bar E) \Delta E = 1.\tag{7.2}\]
+Using the expression (7.1), we can write this definition as
+\[w(\bar E) \Delta \Gamma = 1,\tag{7.3}\]
+where
+\[\Delta \Gamma = \frac{\dd \Gamma(\bar E)}{\dd E} \Delta E\tag{7.4}\]
+is the number of quantum states corresponding to the interval $\Delta E$ of energy. The quantity $\Delta \Gamma$ thus defined may be said to represent the ``degree of broadening'' of the macroscopic state of the subsystem with respect to its microscopic states. The interval $\Delta E$ is equal in order of magnitude to the mean fluctuation of energy of the subsystem.
+
+These definitions can be immediately applied to classical statistics, except that the function $w(E)$ must be replaced by the classical distribution function $\rho$, and $\Delta \Gamma$ by the volume of the part of phase space defined by the formula
+\[\rho(\bar E) \Delta p \Delta q = 1.\tag{7.5}\]
+The phase volume $\Delta p \Delta q$, like $\Delta \Gamma$, represents the size of the region of phase space in which the subsystem will almost always be found.
+
+It is not difficult to establish the relation between $\Delta \Gamma$ in quantum theory and $\Delta p \Delta q$ in the limit of classical theory. In the quasi-classical case, a correspondence can be set up between the volume of a region of phase space and the ``corresponding'' number of quantum states (see \emph{Quantum Mechanics}, \S{}48): we can say that a ``cell'' of volume $(2\pi\hbar)^s$ (where $s$ is the number of degrees of freedom of the system) ``corresponds'' in phase space to each quantum state. It is therefore clear that in the quasi-classical case the number of states $\Delta \Gamma$ may be written
+\[\Delta \Gamma = \Delta p \Delta q / (2\pi\hbar)^s,\tag{7.6}\]
+where $s$ is the number of degrees of freedom of the subsystem considered. This formula gives the required relation between $\Delta \Gamma$ and $\Delta p \Delta q$.
+
+% Source PDF 44
+\origpage{25}%
+The quantity $\Delta\Gamma$ is called the \emph{statistical weight} of the macroscopic state of the subsystem, and its logarithm
+\[S = \log \Delta\Gamma\tag{7.7}\]
+is called the \emph{entropy} of the subsystem. In the case of classical statistics the corresponding expression is
+\[S = \log \frac{\Delta p \Delta q}{(2\pi\hbar)^s}.\tag{7.8}\]
+The entropy thus defined is dimensionless, like the statistical weight itself. Since the number of states $\Delta\Gamma$ is not less than unity, the entropy cannot be negative. The concept of entropy is one of the most important in statistical physics.
+
+It is apposite to mention that, if we adhere strictly to the standpoint of classical statistics, the concept of the ``number of microscopic states'' cannot be defined at all, and we should have to define the statistical weight simply as $\Delta p \Delta q$. But this quantity, like any volume in phase space, has the dimensions of the product of $s$ momenta and $s$ coordinates, i.e.~the $s$th power of action $((\text{erg} \cdot \text{sec})^s)$. The entropy, defined as $\log \Delta p \Delta q$, would then have the peculiar dimensions of the logarithm of action. This means that the entropy would change by an additive constant when the unit of action changed: if the unit were changed by a factor $a$, $\Delta p \Delta q$ would become $a^s \Delta p \Delta q$, and $\log \Delta p \Delta q$ would become $\log \Delta p \Delta q + s \log a$. In purely classical statistics, therefore, the entropy is defined only to within an additive constant which depends on the choice of units, and only differences of entropy, i.e.~changes of entropy in a given process, are definite quantities independent of the choice of units.
+
+This accounts for the appearance of the quantum constant $\hbar$ in the definition (7.8) of the entropy for classical statistics. Only the concept of the number of discrete quantum states, which necessarily involves a non-zero quantum constant, enables us to define a dimensionless statistical weight and so to give an unambiguous definition of the entropy.
+
+We may write the definition of the entropy in another form, expressing it directly in terms of the distribution function. According to (6.4), the logarithm of the distribution function of a subsystem has the form
+\[\log w(E_n) = \alpha + \beta E_n.\]
+Since this expression is linear in $E_n$, the quantity
+\[\log w(\bar E) = \alpha + \beta \bar E\]
+can be written as the mean value $\langle \log w(E_n) \rangle$. The entropy $S = \log \Delta\Gamma = - \log w(\bar E)$ (from (7.3)) can therefore be written
+\[S = - \langle \log w(E_n) \rangle,\tag{7.9}\]
+% Source PDF 45
+\origpage{26}%
+i.e.~the entropy can be defined as minus the mean logarithm of the distribution function of the subsystem. From the significance of the mean value,
+\[S = -\sum_n w_n \log w_n;\tag{7.10}\]
+this expression can be written in a general operator form independent of the choice of the set of wave functions with respect to which the statistical matrix elements are defined:\fn{In accordance with the general rules, the operator $\log \hat{w}$ must be understood as an operator whose eigenvalues are equal to the logarithms of the eigenvalues of the operator $\hat{w}$, and whose eigenfunctions are the same as those of $\hat{w}$.}
+\[S = -\tr (\hat{w} \log \hat{w}).\tag{7.11}\]
+Similarly, in classical statistics, the definition of the entropy can be written
+\[\begin{aligned} S &= -\langle \log [(2\pi\hbar)^s \rho] \rangle \\ &= -\int \rho \log [(2\pi\hbar)^s \rho] \dd p \dd q. \end{aligned}\tag{7.12}\]
+Let us now return to the closed system as a whole, and let $\Delta\Gamma_1, \Delta\Gamma_2, \dots$ be the statistical weights of its various subsystems. If each of the subsystems can be in one of $\Delta\Gamma_a$ quantum states, this gives
+\[\Delta\Gamma = \prod_a \Delta\Gamma_a\tag{7.13}\]
+as the number of different states of the whole system. This is called the statistical weight of the closed system, and its logarithm is the entropy $S$ of the system. Clearly
+\[S = \sum_a S_a,\tag{7.14}\]
+i.e.~the entropy thus defined is additive: the entropy of a composite system is equal to the sum of the entropies of its parts.
+
+For a clear understanding of the way in which entropy is defined, it is important to bear in mind the following point. The entropy of a closed system (whose total energy we denote by $E_0$) in complete statistical equilibrium can also be defined directly, without dividing the system into subsystems. To do this, we imagine that the system considered is actually only a small part of a fictitious very large system (called in this connection a \emph{thermostat} or \emph{heat bath}). The thermostat is assumed to be in complete equilibrium, in such a way that the mean energy of the system considered (which is now a non-closed subsystem of the thermostat) is equal to its actual energy $E_0$. Then we can formally assign to the system a distribution function of the same form as for any subsystem of it, and by means of this distribution determine its statis%
+% Source PDF 46
+\origpage{27}%
+tical weight $\Delta\Gamma$, and therefore the entropy, directly from the same formulae (7.3)--(7.12) as were used for subsystems. It is clear that the presence of the thermostat has no effect on the statistical properties of individual small parts (subsystems) of the system considered, which in any case are not closed and are in equilibrium with the remaining parts of the system. The presence of the thermostat therefore does not alter the statistical weights $\Delta\Gamma_a$ of these parts, and the statistical weight defined in the way just described will be the same as that previously defined as the product (7.13).
+
+So far we have assumed that the closed system is in complete statistical equilibrium. We must now generalise the above definitions to systems in arbitrary macroscopic states (partial equilibria).
+
+Let us suppose that the system is in some state of partial equilibrium, and consider it over time intervals $\Delta t$ which are small compared with the relaxation time for complete equilibrium. Then the entropy must be defined as follows. We imagine the system divided into parts so small that their respective relaxation times are small compared with the intervals $\Delta t$ (remembering that the relaxation times in general decrease with decreasing size of the system). During the time $\Delta t$ such parts may be regarded as being in their own particular equilibrium states, described by certain distribution functions. We can therefore apply to them the previous definition of the statistical weights $\Delta\Gamma_a$, and so calculate their entropies $S_a$. The statistical weight $\Delta\Gamma$ of the whole system is then defined as the product (7.13), and the corresponding entropy $S$ as the sum of the entropies $S_a$.
+
+It should be emphasised, however, that the entropy of a non-equilibrium system, defined in this way as the sum of the entropies of its parts (satisfying the above condition), cannot now be calculated by means of the thermostat concept without dividing the system into parts. At the same time this definition is unambiguous in the sense that further division of the subsystems into even smaller parts does not alter the value of the entropy, since each subsystem is already in ``complete'' internal equilibrium.
+
+In particular, attention should be drawn to the significance of time in the definition of entropy. The entropy is a quantity which describes the average properties of a body over some non-zero interval of time $\Delta t$. If $\Delta t$ is given, to determine $S$ we must imagine the body divided into parts so small that their relaxation times are small in comparison with $\Delta t$. Since these parts must also themselves be macroscopic, it is clear that when the intervals $\Delta t$ are too short the concept of entropy becomes meaningless; in particular, we cannot speak of its instantaneous value.
+
+Having thus given a complete definition of the entropy, let us now ascertain the most important properties and the fundamental physical significance of this quantity. To do so, we must make use of the microcanonical distribution, according to which a distribution function of the form (6.6) may be used
+% Source PDF 47
+\origpage{28}%
+to describe the statistical properties of a closed system:
+\[\dd w = \text{constant} \times \delta(E - E_0) \cdot \prod_a \dd \Gamma_a.\]
+Here $\dd \Gamma_a$ may be taken as the differential of the function $\Gamma_a(E_a)$, which represents the number of quantum states of a subsystem with energies less than or equal to $E_a$. We can write $\dd w$ as
+\[\dd w = \text{constant} \times \delta(E - E_0) \cdot \prod_a (\dd \Gamma_a/\dd E_a) \dd E_a.\tag{7.15}\]
+The statistical weight $\Delta\Gamma_a$, by definition, is a function of the mean energy $\bar E_a$ of the subsystem; the same applies to $S_a = S_a(\bar E_a)$. Let us now formally regard $\Delta\Gamma_a$ and $S_a$ as functions of the actual energy $E_a$ (the same functions as they really are of $\bar E_a$). Then we can replace the derivatives $\dd \Gamma_a(E_a)/\dd E_a$ in (7.15) by the ratios $\Delta\Gamma_a/\Delta E_a$, where $\Delta\Gamma_a$ is a function of $E_a$ in this sense, and $\Delta E_a$ the interval of energy corresponding to $\Delta\Gamma_a$ (also a function of $E_a$). Finally, replacing $\Delta\Gamma_a$ by $\e^{S_a(E_a)}$, we obtain
+\[\dd w = \text{constant} \times \delta(E - E_0) \e^S \prod_a \dd E_a/\Delta E_a,\tag{7.16}\]
+where
+\[S = \sum_a S_a(E_a)\]
+is the entropy of the whole closed system, regarded as a function of the exact values of the energies of its parts. The factor $\e^S$, whose exponent is an additive quantity, is a very rapidly varying function of the energies $E_a$. In comparison with this function, the energy dependence of the quantity $\prod\Delta E_a$ is quite unimportant, and we can therefore replace (7.16) with very high accuracy by
+\[\dd w = \text{constant} \times \delta(E - E_0) \e^S \prod_a \dd E_a.\tag{7.17}\]
+But $\dd w$ expressed in a form proportional to the product of all the differentials $\dd E_a$ is just the probability that all the subsystems have energies in given intervals between $E_a$ and $E_a + \dd E_a$. Thus we see that this probability is determined by the entropy of the system as a function of the energies of the subsystems; the factor $\delta(E - E_0)$ ensures that the sum $E = \sum E_a$ has the given value $E_0$ of the energy of the system. This property of the entropy, as we shall see later, is the basis of its applications in statistical physics.
+
+We know that the most probable values of the energies $E_a$ are their mean values $\bar E_a$. This means that the function $S(E_1, E_2, \dots)$ must have its maximum possible value (for a given value of the sum $\sum E_a = E_0$) when $E_a = \bar E_a$. But the $\bar E_a$ are just the values of the energies of the subsystems which correspond to complete statistical equilibrium of the system. Thus we reach the important conclusion that the entropy of a closed system in a state of
+% Source PDF 48
+\origpage{29}%
+complete statistical equilibrium has its greatest possible value (for a given energy of the system).
+
+Finally, we may mention another interesting interpretation of the function $S = S(E)$, the entropy of any subsystem or closed system; in the latter case it is assumed that the system is in complete equilibrium, so that its entropy may be expressed as a function of its total energy alone. The statistical weight $\Delta\Gamma = \e^{S(E)}$, by definition, is the number of energy levels in the interval $\Delta E$ which describes in a certain way the width of the energy probability distribution. Dividing $\Delta E$ by $\Delta\Gamma$, we obtain the mean separation between adjoining levels in this interval (near the energy $E$) of the energy spectrum of the system considered. Denoting this distance by $D(E)$, we can write
+\[D(E) = \Delta E \cdot \e^{-S(E)}.\tag{7.18}\]
+Thus the function $S(E)$ determines the density of levels in the energy spectrum of a macroscopic system. Since the entropy is additive, we can say that the mean separations between the levels of a macroscopic body decrease exponentially with increasing size of the body (i.e.~with increasing number of particles in it).
+
+\section{The law of increase of entropy}
+
+If a closed system is not in a state of statistical equilibrium, its macroscopic state will vary in time, until ultimately the system reaches a state of complete equilibrium. If each macroscopic state of the system is described by the distribution of energy between the various subsystems, we can say that the sequence of states successively traversed by the system corresponds to more and more probable distributions of energy. This increase in probability is in general very considerable, because it is exponential, as shown in \S{}7. We have seen that the probability is given by $\e^S$, the exponent being an additive quantity, the entropy of the system. We can therefore say that the processes occurring in a non-equilibrium closed system do so in such a way that the system continually passes from states of lower to those of higher entropy until finally the entropy reaches the maximum possible value, corresponding to complete statistical equilibrium.
+
+Thus, if a closed system is at some instant in a non-equilibrium macroscopic state, the most probable consequence at later instants is a steady increase in the entropy of the system. This is the \emph{law of increase of entropy} or \emph{second law of thermodynamics}, discovered by R. Clausius (1865); its statistical explanation was given by L. Boltzmann in the 1870s.
+
+In speaking of the ``most probable'' consequence, we must remember that in reality the probability of transition to states of higher entropy is so enormous in comparison with that of any appreciable decrease in entropy that
+% Source PDF 49
+\origpage{30}%
+in practice the latter can never be observed in Nature. Ignoring decreases in entropy due to negligible fluctuations, we can therefore formulate the law of increase of entropy as follows: if at some instant the entropy of a closed system does not have its maximum value, then at subsequent instants the entropy will not decrease; it will increase or at least remain constant.
+
+There is no doubt that the foregoing simple formulations accord with reality; they are confirmed by all our everyday observations. But when we consider more closely the problem of the physical nature and origin of these laws of behaviour, substantial difficulties arise, which to some extent have not yet been overcome.
+
+Firstly, if we attempt to apply statistical physics to the entire Universe, regarded as a single closed system, we immediately encounter a glaring contradiction between theory and experiment. According to the results of statistics, the universe ought to be in a state of complete statistical equilibrium. More precisely, any finite region of it, however large, should have a finite relaxation time and should be in equilibrium. Everyday experience shows us, however, that the properties of Nature bear no resemblance to those of an equilibrium system; and astronomical results show that the same is true throughout the vast region of the Universe accessible to our observation.
+
+The escape from this contradiction is to be sought in the general theory of relativity. The reason is that, when large regions of the Universe are considered, the gravitational fields present become important. These fields are just a change in the space-time metric. When the statistical properties of bodies are discussed, the metric properties of space-time may in a sense be regarded as ``external conditions'' to which the bodies are subject. The statement that a closed system must, over a sufficiently long time, reach a state of equilibrium, applies of course only to a system in steady external conditions. On the other hand, the general cosmological expansion of the Universe means that its metric depends essentially on time, so that the ``external conditions'' are by no means steady in this case. Here it is important that the gravitational field cannot itself be included in a closed system, since the conservation laws which are, as we have seen, the foundation of statistical physics would then reduce to identities. For this reason, in the general theory of relativity, the Universe as a whole must be regarded not as a closed system but as a system in a variable gravitational field. Consequently the application of the law of increase of entropy does not prove that statistical equilibrium must necessarily exist.
+
+Thus this aspect of the problem of the Universe as a whole indicates the physical basis of the apparent contradictions. There are, however, other difficulties in understanding the physical nature of the law of increase of entropy.
+
+% Source PDF 50
+\origpage{31}%
+Classical mechanics itself is entirely symmetrical with respect to the two directions of time. The equations of mechanics remain unaltered when the time $t$ is replaced by $-t$; if these equations allow any particular motion, they will therefore allow the reverse motion, in which the mechanical system passes through the same configurations in the reverse order. This symmetry must naturally be preserved in a statistics based on classical mechanics. Hence, if any particular process is possible which is accompanied by an increase in the entropy of a closed macroscopic system, the reverse process must also be possible, in which the entropy of the system decreases. The formulation of the law of increase of entropy given above does not itself contradict this symmetry, since it refers only to the most probable consequence of a macroscopically described state. In other words, if some non-equilibrium macroscopic state is given, the law of increase of entropy asserts only that, out of all the microscopic states which meet the given macroscopic description, the great majority lead to an increase of entropy at subsequent instants.
+
+A contradiction arises, however, if we look at another aspect of the problem. In formulating the law of increase of entropy, we have referred to the most probable consequence of a macroscopic state given at some instant. But this state must itself have resulted from some other states by means of processes occurring in Nature. The symmetry with respect to the two directions of time means that, in any macroscopic state arbitrarily selected at some instant $t = t_0$, we can say not only that much the most probable consequence at $t > t_0$ is an increase in entropy, but also that much the most probable origin of the state was from states of greater entropy; that is, the presence of a minimum of entropy as a function of time at the arbitrarily chosen instant $t = t_0$ is much the most probable.\fn{For a better understanding of this symmetry, we may plot diagrammatically the variation of the entropy of a system that is closed during a very long interval of time (Fig.~1). Let a macroscopic state with entropy $S = S_1 < S_{\max}$ be observed in such a system, arising from a (very improbable) large fluctuation. Then we can say that it will be, with very high probability, a point of type 1, at which the entropy has reached a minimum, and not one of type 2, at which the entropy will decrease further.
+\par\smallskip\noindent\begin{minipage}{\linewidth}
+  \centering\input{figures/fig001}
+  \captionsetup{type=figure}\caption{}\label{fig:1}
+\end{minipage}}\par
+
+% Source PDF 51
+\origpage{32}%
+This assertion, of course, is not at all equivalent to the law of increase of entropy, according to which the entropy never decreases (apart from entirely negligible fluctuations) in any closed systems which actually occur in Nature. And it is precisely this general formulation of the law of increase of entropy which is confirmed by all natural phenomena. It must be emphasised that it is certainly not equivalent to the formulation given at the beginning of this section, as it might appear to be. In order to derive one formulation from the other, it would be necessary to use the concept of an observer who artificially ``creates'' a closed system at some instant, so that the problem of its previous behaviour does not arise. Such a dependence of the laws of physics on the nature of an observer is quite inadmissible, of course.
+
+It is doubtful whether the law of increase of entropy thus formulated could be derived on the basis of classical mechanics. Moreover, because of the invariance of the equations of classical mechanics under time reversal, one could seek only to derive a monotonic variation of entropy. In order to obtain a law of monotonic increase, we should have to define the direction of time as that in which the entropy increases. The problem would then arise of proving that such a thermodynamic definition was identical with the quantum-mechanical definition (see below).
+
+In quantum mechanics, the situation is substantially changed. The fundamental equation of quantum mechanics, namely Schrödinger's equation, is itself symmetrical under time reversal, provided that the wave function $\Psi$ is also replaced by $\Psi^*$. This means that, if at some instant $t = t_1$ the wave function $\Psi = \Psi(t_1)$ is given, and if according to Schrödinger's equation it should become $\Psi(t_2)$ at some other instant $t_2$, then the change from $\Psi(t_1)$ to $\Psi(t_2)$ is reversible; in other words, if $\Psi = \Psi^*(t_2)$ at the initial instant $t_1$, then $\Psi = \Psi^*(t_1)$ at $t_2$.
+
+However, despite this symmetry, quantum mechanics does in fact involve an important non-equivalence of the two directions of time. This appears in connection with the interaction of a quantum object with a system which with sufficient accuracy obeys the laws of classical mechanics, a process of fundamental significance in quantum mechanics. If two interactions $A$ and $B$ with a given quantum object occur in succession, then the statement that the probability of any particular result of process $B$ is determined by the result of process $A$ can be valid only if process $A$ occurred earlier than process $B$; see also \emph{Quantum Mechanics}, \S{}7.
+
+Thus in quantum mechanics there is a physical non-equivalence of the two directions of time, and theoretically the law of increase of entropy might be its macroscopic expression. In that case, there must exist an inequality involving the quantum constant $\hbar$ which ensures the validity of this law and is satisfied in the real world. Up to the present, however, no such relation has been at all convincingly shown to exist.
+
+% Source PDF 52
+\origpage{33}%
+The question of the physical foundations of the law of monotonic increase of entropy thus remains open: it may be of cosmological origin and related to the general problem of initial conditions in cosmology; the violation of symmetry under time reversal in some weak interactions between elementary particles may play some part. The answers to such questions may be achieved only in the course of further synthesis of physical theories.
+
+Summarising, we may repeat the general formulation of the law of increase of entropy: in all closed systems which occur in Nature, the entropy never decreases; it increases, or at least remains constant. In accordance with these two possibilities, all processes involving macroscopic bodies are customarily divided into \emph{irreversible} and \emph{reversible} processes. The former comprise those which are accompanied by an increase of entropy of the whole closed system; the reverse processes cannot occur, since the entropy would then have to decrease. Reversible processes are those in which the entropy of the closed system remains constant,\fn{It must be emphasised that the entropies of the individual parts of the system need not remain constant also.} and which can therefore take place in the reverse direction. A strictly reversible process is, of course, an ideal limiting case; processes actually occurring in Nature can be reversible only to within a certain degree of approximation.

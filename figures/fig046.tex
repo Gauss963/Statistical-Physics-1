@@ -1,0 +1,16 @@
+\begin{tikzpicture}[mechanics,font=\footnotesize]
+\phaseaxes{6.35}{5.56}{T}{P}
+\coordinate (A) at (3.99,2.79);
+\coordinate (B) at (4.85,1.52);
+\coordinate (C) at (2.69,3.54);
+\draw[track] (0,0) to[bend right=6] (A) (0,0) .. controls (2.2,.3) and (3.58,.61) .. (B);
+\draw[triple] (0,0) to[bend right=3] (C);
+\draw[critical] (C) to[bend left=8] (A)
+ (B) .. controls (5.46,1.96) and (5.99,2.9) .. (6.23,4.12);
+\node[right] at (A){A};\node[right] at (B){B};\node[above] at (C){C};
+\node at (1,2.11){$\ell_1{-}\ell_2$};
+\node[rotate=38] at (2.52,2.21){$\ell_1{-}g{-}\ell_2$};
+\node at (4.03,3.69){$\ell_1{-}g\ell_2$};
+\node at (2.87,1.19){$\ell_1{-}g$};
+\node at (3.81,.49){$g$};
+\end{tikzpicture}

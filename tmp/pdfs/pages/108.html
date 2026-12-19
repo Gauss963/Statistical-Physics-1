@@ -1,0 +1,60 @@
+<div data-bbox="164 72 207 89" data-label="Page-Header">§ 30</div>
+<div data-bbox="311 72 707 91" data-label="Page-Header">The Probability Distribution for an Oscillator</div>
+<div data-bbox="811 72 840 89" data-label="Page-Header">89</div>
+<div data-bbox="167 101 449 117" data-label="Text">
+<p>Here we have used the relations</p>
+</div>
+<div data-bbox="315 133 688 150" data-label="Equation-Block">
+<math display="block">p_{n-1,n} = -i\omega q_{n-1,n}, \quad p_{n+1,n} = i\omega q_{n+1,n}</math>
+</div>
+<div data-bbox="167 165 720 182" data-label="Text">
+<p>between the momentum and coordinate matrix elements. Thus</p>
+</div>
+<div data-bbox="229 195 779 233" data-label="Equation-Block">
+<math display="block">\frac{d\varrho_q}{dq} = \frac{2\alpha\omega}{\hbar} \left\{ \sum_{n=0}^{\infty} q_{n-1,n} \psi_n \psi_{n-1} e^{-\epsilon_n T} - \sum_{n=0}^{\infty} q_{n+1,n} \psi_n \psi_{n+1} e^{-\epsilon_n T} \right\}.</math>
+</div>
+<div data-bbox="166 250 839 284" data-label="Text">
+<p>In the first sum we change the summation suffix from <math>n</math> to <math>n+1</math> and use the relations</p>
+</div>
+<div data-bbox="285 293 717 310" data-label="Equation-Block">
+<math display="block">\epsilon_{n+1} = \epsilon_n + \hbar\omega, \quad q_{n+1,n} = q_{n,n+1}, \quad q_{-1,0} = 0,</math>
+</div>
+<div data-bbox="166 315 254 332" data-label="Text">
+<p>obtaining</p>
+</div>
+<div data-bbox="285 339 720 375" data-label="Equation-Block">
+<math display="block">\frac{d\varrho_q}{dq} = -\frac{2\alpha\omega}{\hbar} (1 - e^{-\hbar\omega/T}) \sum_{n=0}^{\infty} q_{n,n+1} \psi_n \psi_{n+1} e^{-\epsilon_n T}.</math>
+</div>
+<div data-bbox="166 391 583 408" data-label="Text">
+<p>In an exactly similar manner we can prove that</p>
+</div>
+<div data-bbox="313 422 691 455" data-label="Equation-Block">
+<math display="block">\varrho_q = a(1 + e^{-\hbar\omega/T}) \sum_{n=0}^{\infty} q_{n,n+1} \psi_n \psi_{n+1} e^{-\epsilon_n T}.</math>
+</div>
+<div data-bbox="166 472 520 489" data-label="Text">
+<p>A comparison of the two equations gives</p>
+</div>
+<div data-bbox="369 501 634 537" data-label="Equation-Block">
+<math display="block">\frac{d\varrho_q}{dq} = -\left(\frac{2\omega}{\hbar} \tanh \frac{\hbar\omega}{2T}\right) \varrho_q,</math>
+</div>
+<div data-bbox="166 547 234 562" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="322 570 682 608" data-label="Equation-Block">
+<math display="block">\varrho_q = \text{constant} \times \exp \left\{ -q^2 \frac{\omega}{\hbar} \tanh \frac{\hbar\omega}{2T} \right\}.</math>
+</div>
+<div data-bbox="164 621 838 656" data-label="Text">
+<p>Determining the constant from the normalisation condition, we finally obtain the formula</p>
+</div>
+<div data-bbox="274 669 838 707" data-label="Equation-Block">
+<math display="block">dw_q = \left( \frac{\omega}{\pi\hbar} \tanh \frac{\hbar\omega}{2T} \right)^{1/2} \exp \left\{ -q^2 \frac{\omega}{\hbar} \tanh \frac{\hbar\omega}{2T} \right\} dq \quad (30.3)</math>
+</div>
+<div data-bbox="164 724 839 815" data-label="Text">
+<p>(F. Bloch, 1932). Thus in the quantum case also the probabilities of various values of the coordinate of an oscillator are distributed according to a law of the form <math>\exp(-\alpha q^2)</math>, but the coefficient <math>\alpha</math> differs from that in the classical case. In the limit <math>\hbar\omega \ll T</math>, where the quantisation is unimportant, formula (30.3) becomes (30.1), as we should expect.</p>
+</div>
+<div data-bbox="185 815 729 833" data-label="Text">
+<p>In the opposite limiting case <math>\hbar\omega \gg T</math>, formula (30.3) becomes</p>
+</div>
+<div data-bbox="361 846 641 882" data-label="Equation-Block">
+<math display="block">dw_q = \sqrt{\frac{\omega}{\pi\hbar}} \exp(-q^2 \omega/\hbar) dq,</math>
+</div>

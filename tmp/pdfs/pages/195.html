@@ -1,0 +1,44 @@
+<div data-bbox="165 74 200 90" data-label="Page-Header">176</div>
+<div data-bbox="348 72 643 88" data-label="Page-Header">The Fermi and Bose Distributions</div>
+<div data-bbox="165 102 221 117" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="165 132 835 186" data-label="Equation-Block">
+<math display="block">I_k = -2\beta H \int_{-\infty}^{\infty} \int_{\delta}^{\infty} \log \left[ 1 + \exp \left( \frac{\mu}{T} - \frac{p_z^2}{2mT} - \frac{2x\beta H}{T} \right) \right] e^{2\pi i k x} dx dp_z, \quad (60.4)</math>
+</div>
+<div data-bbox="165 206 771 224" data-label="Text">
+<p>and <math>\Omega_0(\mu)</math> is the thermodynamic potential in the absence of the field.</p>
+</div>
+<div data-bbox="165 224 836 262" data-label="Text">
+<p>In the integrals <math>I_k</math>, we replace the variable <math>x</math> by <math>\varepsilon = p_z^2/2m + 2x\beta H</math>. For the required oscillatory part of the integrals, denoted by <math>I_k</math>, we have</p>
+</div>
+<div data-bbox="168 275 823 329" data-label="Equation-Block">
+<math display="block">I_k = - \int_{-\infty}^{\infty} \int_{\delta}^{\infty} \log \left[ 1 + \exp \left( \frac{\mu - \varepsilon}{T} \right) \right] \exp \left( \frac{i\pi k \varepsilon}{\beta H} \right) \exp \left( -\frac{i\pi k p_z^2}{2m\beta H} \right) d\varepsilon dp_z.</math>
+</div>
+<div data-bbox="165 347 836 422" data-label="Text">
+<p>In the integral over <math>p_z</math>, the important values are <math>p_z^2/2m \sim \beta H</math>. The oscillatory part of the integral, however, comes from the range of values of <math>\varepsilon</math> near <math>\mu</math> (see below); the lower limit of integration over <math>\varepsilon</math> is therefore taken as zero instead of <math>p_z^2/2m</math>.</p>
+</div>
+<div data-bbox="165 422 834 458" data-label="Text">
+<p>The integration over <math>p_z</math> is separable and is effected by means of the formula<sup>†</sup></p>
+</div>
+<div data-bbox="375 468 623 521" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} e^{-i\alpha p^4} dp = e^{-i\pi/4} \sqrt{\frac{\pi}{\alpha}},</math>
+</div>
+<div data-bbox="165 529 232 547" data-label="Text">
+<p>leaving</p>
+</div>
+<div data-bbox="267 555 729 607" data-label="Equation-Block">
+<math display="block">I_k = -e^{-i\pi/4} \sqrt{\frac{2m\beta H}{k}} \int_{\delta}^{\infty} \log [1 + e^{(\mu-\varepsilon)/T}] e^{i\pi k \varepsilon/\beta H} d\varepsilon.</math>
+</div>
+<div data-bbox="165 630 836 684" data-label="Text">
+<p>In this integral, we integrate twice by parts, and in the remaining integral make the change of variable <math>(\varepsilon - \mu)/T = \xi</math>. Omitting the non-oscillatory part, we have</p>
+</div>
+<div data-bbox="189 698 809 752" data-label="Equation-Block">
+<math display="block">I_k = \frac{\sqrt{(2m)(\beta H)^{5/2}}}{T\pi^2 k^{5/2}} \exp \left( \frac{i\pi k \mu}{\beta H} - \frac{i\pi}{4} \right) \int_{-\infty}^{\infty} \frac{e^{\xi}}{(e^{\xi} + 1)^2} \exp \left( \frac{i\pi k T}{\beta H} \xi \right) d\xi.</math>
+</div>
+<div data-bbox="165 771 836 809" data-label="Text">
+<p>The lower limit <math>-\mu/T</math> of the integral over <math>\xi</math> is replaced by <math>-\infty</math>, since <math>\mu \gg T</math>. When <math>\beta H \gtrsim T</math>, the range <math>\xi \sim 1</math> predominates in the integral, i.e. the range</p>
+</div>
+<div data-bbox="165 845 835 877" data-label="Footnote">
+<p><sup>†</sup> This is derived by rotating the path of integration in the complex <math>p</math>-plane: we put <math>p = e^{-i\pi/4}u</math> and integrate over real <math>u</math> from <math>-\infty</math> to <math>\infty</math>.</p>
+</div>

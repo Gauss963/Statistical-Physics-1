@@ -1,0 +1,54 @@
+<div data-bbox="162 71 838 90" data-label="Page-Header">
+<p>§ 35 <i>The Gibbs Distribution for a Variable Number of Particles</i> 107</p>
+</div>
+<div data-bbox="165 100 839 194" data-label="Text">
+<p>The distribution function now depends not only on the energy of the quantum state but also on the number <math>N</math> of particles in the body, and the energy levels <math>E_{nN}</math> are of course themselves different for different <math>N</math> (as indicated by the suffix <math>N</math>). The probability that the body contains <math>N</math> particles and is in the <math>n</math>th state will be denoted by <math>w_{nN}</math>.</p>
+</div>
+<div data-bbox="165 194 839 323" data-label="Text">
+<p>The form of this function can be determined in exactly the same way as the function <math>w_n</math> in § 28. The only difference is that the entropy of the medium is now a function not only of its energy <math>E'</math> but also of the number <math>N'</math> of particles in it: <math>S' = S'(E', N')</math>. Writing <math>E' = E^{(0)} - E_{nN}</math> and <math>N' = N^{(0)} - N</math> (where <math>N</math> is the number of particles in the body, and <math>N^{(0)}</math> the given total number of particles in the entire closed system, which is large compared with <math>N</math>), we have in accordance with (28.2)</p>
+</div>
+<div data-bbox="289 335 712 354" data-label="Equation-Block">
+<math display="block">w_{nN} = \text{constant} \times \exp \{S'(E^{(0)} - E_{nN}, N^{(0)} - N)\};</math>
+</div>
+<div data-bbox="165 367 626 387" data-label="Text">
+<p>the quantity <math>\Delta E'</math> is regarded as constant, as in § 28.</p>
+</div>
+<div data-bbox="165 387 838 423" data-label="Text">
+<p>Next, we expand <math>S'</math> in powers of <math>E_{nN}</math> and <math>N</math>, again taking only the linear terms. Equation (24.5), in the form</p>
+</div>
+<div data-bbox="379 436 622 469" data-label="Equation-Block">
+<math display="block">dS = \frac{dE}{T} + \frac{P}{T} dV - \frac{\mu}{T} dN,</math>
+</div>
+<div data-bbox="163 486 690 506" data-label="Text">
+<p>shows that <math>(\partial S / \partial E)_{V,N} = 1/T</math>, <math>(\partial S / \partial N)_{E,V} = -\mu/T</math>. Hence</p>
+</div>
+<div data-bbox="261 517 733 549" data-label="Equation-Block">
+<math display="block">S'(E^{(0)} - E_{nN}, N^{(0)} - N) \cong S'(E^{(0)}, N^{(0)}) - \frac{E_{nN}}{T} + \frac{\mu N}{T},</math>
+</div>
+<div data-bbox="163 567 838 604" data-label="Text">
+<p>the chemical potential <math>\mu</math> (and the temperature) being the same for the body and the medium, from the conditions of equilibrium.</p>
+</div>
+<div data-bbox="184 604 717 623" data-label="Text">
+<p>Thus we obtain for the distribution function the expression</p>
+</div>
+<div data-bbox="406 634 839 652" data-label="Equation-Block">
+<math display="block">w_{nN} = A e^{(\mu N - E_{nN})/T}. \quad (35.1)</math>
+</div>
+<div data-bbox="163 666 838 704" data-label="Text">
+<p>The normalisation constant <math>A</math> can be expressed in terms of the thermodynamic quantities in the same way as in § 31. The entropy of the body is</p>
+</div>
+<div data-bbox="324 715 675 747" data-label="Equation-Block">
+<math display="block">S = -\langle \log w_{nN} \rangle = -\log A - \frac{\mu \bar{N}}{T} + \frac{E}{T},</math>
+</div>
+<div data-bbox="163 761 227 777" data-label="Text">
+<p>and so</p>
+</div>
+<div data-bbox="399 782 616 800" data-label="Equation-Block">
+<math display="block">T \log A = E - TS - \mu \bar{N}.</math>
+</div>
+<div data-bbox="163 813 838 852" data-label="Text">
+<p>But <math>E - TS = F</math>, and the difference <math>F - \mu \bar{N}</math> is the thermodynamic potential <math>\Omega</math>. Thus <math>T \log A = \Omega</math>, and (35.1) may be rewritten as</p>
+</div>
+<div data-bbox="401 862 839 880" data-label="Equation-Block">
+<math display="block">w_{nN} = e^{(\Omega + \mu N - E_{nN})/T}. \quad (35.2)</math>
+</div>

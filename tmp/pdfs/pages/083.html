@@ -1,0 +1,65 @@
+<div data-bbox="163 71 191 87" data-label="Page-Header">64</div>
+<div data-bbox="381 71 617 89" data-label="Page-Header">Thermodynamic Quantities</div>
+<div data-bbox="163 99 834 135" data-label="Text">
+<p>Expanding <math>\delta E</math> as a series (regarding <math>E</math> as a function of <math>S</math> and <math>V</math>), we have as far as the second-order terms</p>
+</div>
+<div data-bbox="180 147 815 186" data-label="Equation-Block">
+<math display="block">\delta E = \frac{\partial E}{\partial S} \delta S + \frac{\partial E}{\partial V} \delta V + \frac{1}{2} \left[ \frac{\partial^2 E}{\partial S^2} (\delta S)^2 + 2 \frac{\partial^2 E}{\partial S \partial V} \delta S \delta V + \frac{\partial^2 E}{\partial V^2} (\delta V)^2 \right].</math>
+</div>
+<div data-bbox="163 199 836 236" data-label="Text">
+<p>But <math>\partial E / \partial S = T</math>, <math>\partial E / \partial V = -P</math>, so that the first-order terms are <math>T \delta S - P \delta V</math>, and cancel when <math>\delta E</math> is substituted in (21.1). Thus we obtain the condition</p>
+</div>
+<div data-bbox="295 247 836 281" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 E}{\partial S^2} (\delta S)^2 + 2 \frac{\partial^2 E}{\partial S \partial V} \delta S \delta V + \frac{\partial^2 E}{\partial V^2} (\delta V)^2 &gt; 0. \quad (21.2)</math>
+</div>
+<div data-bbox="163 298 836 334" data-label="Text">
+<p>If such an inequality holds for arbitrary <math>\delta S</math> and <math>\delta V</math>, two conditions must be satisfied:<sup>†</sup></p>
+</div>
+<div data-bbox="501 334 836 352" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 E}{\partial S^2} \delta S^2 &gt; 0, \quad (21.3)</math>
+</div>
+<div data-bbox="371 356 836 394" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 E}{\partial S^2} \frac{\partial^2 E}{\partial V^2} - \left( \frac{\partial^2 E}{\partial S \partial V} \right)^2 &gt; 0. \quad (21.4)</math>
+</div>
+<div data-bbox="185 396 238 412" data-label="Text">
+<p>Since</p>
+</div>
+<div data-bbox="365 412 632 431" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 E}{\partial S^2} \delta S^2 = (\partial T / \partial S)_V = T / C_v,</math>
+</div>
+<div data-bbox="163 442 546 462" data-label="Text">
+<p>the condition (21.3) becomes <math>T / C_v &gt; 0</math>, or</p>
+</div>
+<div data-bbox="460 469 836 487" data-label="Equation-Block">
+<math display="block">C_v &gt; 0, \quad (21.5)</math>
+</div>
+<div data-bbox="163 500 683 517" data-label="Text">
+<p>i.e. the specific heat at constant volume is always positive.</p>
+</div>
+<div data-bbox="185 518 730 535" data-label="Text">
+<p>The condition (21.4) may be written in terms of the Jacobian</p>
+</div>
+<div data-bbox="285 547 728 583" data-label="Equation-Block">
+<math display="block">\frac{\partial [(\partial E / \partial S)_V, (\partial E / \partial V)_S]}{\partial (S, V)} = -\partial(T, P) / \partial (S, V) &gt; 0.</math>
+</div>
+<div data-bbox="163 598 560 616" data-label="Text">
+<p>Changing to the variables <math>T</math> and <math>V</math>, we have</p>
+</div>
+<div data-bbox="220 627 779 666" data-label="Equation-Block">
+<math display="block">\frac{\partial(T, P)}{\partial(S, V)} = \frac{\partial(T, P) / \partial(T, V)}{\partial(S, V) / \partial(T, V)} = \frac{(\partial P / \partial V)_T}{(\partial S / \partial T)_V} = \frac{T}{C_v} \left( \frac{\partial P}{\partial V} \right)_T &lt; 0.</math>
+</div>
+<div data-bbox="163 679 594 698" data-label="Text">
+<p>Since <math>C_v &gt; 0</math>, this is equivalent to the condition</p>
+</div>
+<div data-bbox="429 708 836 726" data-label="Equation-Block">
+<math display="block">(\partial P / \partial V)_T &lt; 0, \quad (21.6)</math>
+</div>
+<div data-bbox="163 737 836 773" data-label="Text">
+<p>i.e. an increase in volume at constant temperature is always accompanied by a decrease in pressure.</p>
+</div>
+<div data-bbox="163 773 836 827" data-label="Text">
+<p>The conditions (21.5) and (21.6) are called <i>thermodynamic inequalities</i>. States in which these conditions are not satisfied are unstable and cannot exist in Nature.</p>
+</div>
+<div data-bbox="163 846 834 878" data-label="Footnote">
+<p><sup>†</sup> The special case where the equality sign holds in (21.4) will be discussed in § 152.</p>
+</div>

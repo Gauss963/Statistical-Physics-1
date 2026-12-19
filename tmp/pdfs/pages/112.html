@@ -1,0 +1,39 @@
+<div data-bbox="165 70 207 88" data-label="Page-Header">§ 31</div>
+<div data-bbox="316 70 684 89" data-label="Page-Header">The Free Energy in the Gibbs Distribution</div>
+<div data-bbox="810 70 839 87" data-label="Page-Header">93</div>
+<div data-bbox="166 99 839 211" data-label="Text">
+<p>factor. For example, let us consider a gas of <math>N</math> identical atoms. Then we can integrate with respect to the coordinates of each atom separately, extending the integration over the whole volume occupied by the gas; but the result must be divided by the number of possible permutations of <math>N</math> atoms, which is <math>N!</math>. In other words, the integral <math>\int'</math> can be replaced by the integral over all phase space, divided by <math>N!</math>:</p>
+</div>
+<div data-bbox="381 226 838 267" data-label="Equation-Block">
+<math display="block">\int' \dots dI' = \frac{1}{N!} \int \dots dI. \quad (31.7)</math>
+</div>
+<div data-bbox="165 281 839 430" data-label="Text">
+<p>Similarly, it is convenient to extend the region of integration for a gas consisting of <math>N</math> identical molecules: the integration with respect to the coordinates of each molecule as a whole (i.e. the coordinates of its centre of mass) is carried out independently over the whole volume, whilst that with respect to the coordinates of the atoms within the molecule is carried out over the "volume" belonging to each molecule (i.e. over a small region in which there is an appreciable probability of finding the atoms forming the molecule). Then the integral must again be divided by <math>N!</math>.</p>
+</div>
+<div data-bbox="447 467 550 482" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="165 490 836 552" data-label="Text">
+<p><b>PROBLEM 1.</b> The potential energy of the interaction between the particles in a body is a homogeneous function of degree <math>n</math> in their coordinates. Using similarity arguments, determine the form of the free energy of such a body in classical statistics.</p>
+</div>
+<div data-bbox="183 561 474 578" data-label="Text">
+<p><b>SOLUTION.</b> In the partition function</p>
+</div>
+<div data-bbox="391 589 614 611" data-label="Equation-Block">
+<math display="block">Z = \int' e^{-[K(p) + U(q)]/T} dI',</math>
+</div>
+<div data-bbox="162 620 836 762" data-label="Text">
+<p>we replace each <math>q</math> by <math>\lambda q</math> and each <math>p</math> by <math>\lambda^{n/2}p</math>, where <math>\lambda</math> is an arbitrary constant. If at the same time we replace <math>T</math> by <math>\lambda^n T</math>, the integrand is unchanged, but the limits of integration with respect to the coordinates are altered: the linear size of the region of integration is multiplied by <math>1/\lambda</math>, and so the volume is multiplied by <math>1/\lambda^3</math>. In order to restore the limits of integration, we must therefore at the same time replace <math>V</math> by <math>\lambda^3 V</math>. The result of these changes is to multiply the integral by <math>\lambda^{3N(1+n/2)}</math> because of the change of variables in <math>dI'(s = 3N</math> coordinates and the same number of momenta, <math>N</math> being the number of particles in the body). Thus we conclude that the substitutions <math>V \rightarrow \lambda^3 V</math>, <math>T \rightarrow \lambda^n T</math> give</p>
+</div>
+<div data-bbox="426 771 571 788" data-label="Equation-Block">
+<math display="block">Z \rightarrow \lambda^{3N(1+n/2)} Z.</math>
+</div>
+<div data-bbox="162 804 711 821" data-label="Text">
+<p>The most general form of function <math>Z(V, T)</math> having this property is</p>
+</div>
+<div data-bbox="381 829 611 848" data-label="Equation-Block">
+<math display="block">Z = T^{3N(1/2+1/n)} f(VT^{-3/n}),</math>
+</div>
+<div data-bbox="160 863 557 880" data-label="Text">
+<p>where <math>f</math> is an arbitrary function of one variable.</p>
+</div>

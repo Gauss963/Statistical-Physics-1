@@ -1,0 +1,45 @@
+<div data-bbox="164 73 207 90" data-label="Page-Header">§ 33</div>
+<div data-bbox="387 73 611 90" data-label="Page-Header">Expansion in Powers of <math>h</math></div>
+<div data-bbox="798 73 837 89" data-label="Page-Header">103</div>
+<div data-bbox="166 101 837 174" data-label="Text">
+<p>for a body consisting of <math>N</math> identical particles. The upper sign applies for Fermi statistics and the lower sign for Bose statistics; <math>g</math> is the total degree of degeneracy with respect to the directions of the electron and nuclear angular momenta.</p>
+</div>
+<div data-bbox="166 176 837 250" data-label="Text">
+<p>From these formulae we can also obtain the correction terms in the probability distribution functions for the coordinates and momenta of the atoms of the body. According to the general results in § 5, the momentum probability distribution is given by the integral of <math>I</math> with respect to <math>q</math> (see (5.10)):</p>
+</div>
+<div data-bbox="376 256 622 276" data-label="Equation-Block">
+<math display="block">dw_p = \text{constant} \times dp \int I dq.</math>
+</div>
+<div data-bbox="166 285 837 340" data-label="Text">
+<p>The term <math>\chi_1 e^{-\beta E(p, q)}</math> in <math>I</math> contains a total derivative with respect to the coordinates, and the integral of it gives a surface effect which can be neglected. Thus we have</p>
+</div>
+<div data-bbox="234 344 770 378" data-label="Equation-Block">
+<math display="block">dw_p = \text{constant} \times \exp \left( -\beta \sum_i p_i^2 / 2m_i \right) dp \int (1 + \hbar^2 \chi_2) e^{-\beta U} dq.</math>
+</div>
+<div data-bbox="166 393 837 466" data-label="Text">
+<p>The third and fourth terms in the expression (33.10) for <math>\chi_2</math> give a small constant (not involving the momenta) on integration, and this can be neglected in the same approximation. Taking out also the factor <math>\int e^{-\beta U} dq</math> and including it in the constant coefficient, we have</p>
+</div>
+<div data-bbox="190 477 808 557" data-label="Equation-Block">
+<math display="block">dw_p = \text{constant} \times \exp \left( -\beta \sum_i p_i^2 / 2m_i \right) \left[ 1 - \hbar^2 \frac{\beta^4}{8} \sum_i \sum_k \frac{p_i p_k}{m_i m_k} \frac{\partial U}{\partial q_i} \frac{\partial U}{\partial q_k} + \hbar^2 \frac{\beta^3}{6} \sum_i \sum_k \frac{p_i p_k}{m_i m_k} \frac{\partial^2 U}{\partial q_i \partial q_k} \right] dp.</math>
+</div>
+<div data-bbox="166 570 616 588" data-label="Text">
+<p>The mean values which appear here are related by</p>
+</div>
+<div data-bbox="397 597 606 635" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 U}{\partial q_i \partial q_k} = \beta \frac{\partial U}{\partial q_i} \frac{\partial U}{\partial q_k},</math>
+</div>
+<div data-bbox="166 645 406 662" data-label="Text">
+<p>similarly to (33.14). Hence</p>
+</div>
+<div data-bbox="173 672 838 731" data-label="Equation-Block">
+<math display="block">dw_p = \text{constant} \times \exp \left( -\beta \sum_i p_i^2 / 2m_i \right) \left[ 1 + \frac{\hbar^2 \beta^4}{24} \sum_k \sum_k \frac{p_i p_k}{m_i m_k} \frac{\partial U}{\partial q_i} \frac{\partial U}{\partial q_k} \right] dp. \quad (33.17)</math>
+</div>
+<div data-bbox="166 744 825 762" data-label="Text">
+<p>This expression can be conveniently rewritten in the following final form:</p>
+</div>
+<div data-bbox="185 770 839 830" data-label="Equation-Block">
+<math display="block">dw_p = \text{constant} \times \exp \left\{ -\frac{1}{T} \left[ \sum_i \frac{p_i^2}{2m_i} - \frac{\hbar^2}{24T^3} \sum_i \sum_k \frac{p_i p_k}{m_i m_k} \frac{\partial U}{\partial q_i} \frac{\partial U}{\partial q_k} \right] \right\} dp, \quad (33.18)</math>
+</div>
+<div data-bbox="166 842 840 879" data-label="Text">
+<p>the bracket in (33.17) being replaced by an exponential function to the same degree of accuracy.</p>
+</div>

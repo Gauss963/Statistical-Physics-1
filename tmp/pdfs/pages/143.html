@@ -1,0 +1,56 @@
+<div data-bbox="165 71 201 87" data-label="Page-Header">124</div>
+<div data-bbox="445 71 550 87" data-label="Page-Header">Ideal Gases</div>
+<div data-bbox="164 99 323 114" data-label="Text">
+<p>The entropy is now</p>
+</div>
+<div data-bbox="368 120 634 155" data-label="Equation-Block">
+<math display="block">S = 2N \log \frac{P_1 + P_2}{2P_1 P_2} - 2N\chi'(T).</math>
+</div>
+<div data-bbox="164 172 444 187" data-label="Text">
+<p>The change in entropy is therefore</p>
+</div>
+<div data-bbox="392 192 595 228" data-label="Equation-Block">
+<math display="block">\Delta S = N \log \frac{(P_1 + P_2)^2}{4P_1 P_2}.</math>
+</div>
+<div data-bbox="164 246 832 277" data-label="Text">
+<p><b>PROBLEM 3.</b> Find the energy of an ideal gas in a cylindrical vessel of radius <math>R</math> and length <math>l</math> rotating about its axis with angular velocity <math>\Omega</math>.</p>
+</div>
+<div data-bbox="164 286 832 334" data-label="Text">
+<p><b>SOLUTION.</b> According to § 34, the rotation is equivalent to the presence of an external “centrifugal” field with potential energy <math>u = -\frac{1}{2}m\Omega^2 r^2</math> (<math>r</math> being the distance of a particle from the axis of rotation).</p>
+</div>
+<div data-bbox="164 333 832 386" data-label="Text">
+<p>When an external field is present, the integrand in (42.2) contains an extra factor <math>e^{-u/T}</math>, and so in the argument of the logarithm in (42.3) the volume <math>V</math> is replaced by the integral <math>\int e^{-u/T} dV</math>. Thus</p>
+</div>
+<div data-bbox="362 389 626 427" data-label="Equation-Block">
+<math display="block">F = F_0 - NT \log \frac{1}{V} \int e^{-u/T} dV,</math>
+</div>
+<div data-bbox="164 436 754 453" data-label="Text">
+<p>where <math>F_0</math> is the free energy of the gas in the absence of the external field.</p>
+</div>
+<div data-bbox="164 452 832 483" data-label="Text">
+<p>In the present case this formula for the free energy becomes (in a rotating coordinate system)</p>
+</div>
+<div data-bbox="306 488 686 588" data-label="Equation-Block">
+<math display="block">\begin{aligned} F' &amp;= F_0 - NT \log \frac{1}{\pi R^2 l} \int_0^l \int_0^R e^{m\Omega^2 r^2/2T} 2\pi r dr dz \\ &amp;= F_0 - NT \log \left[ \frac{2T}{m\Omega^2 R^2} (e^{m\Omega^2 R^2/2T} - 1) \right]. \end{aligned}</math>
+</div>
+<div data-bbox="164 601 469 617" data-label="Text">
+<p>The angular momentum of the gas is</p>
+</div>
+<div data-bbox="362 628 629 689" data-label="Equation-Block">
+<math display="block">\begin{aligned} M &amp;= -\partial F' / \partial \Omega \\ &amp;= -\frac{2NT}{\Omega} + \frac{NmR^2\Omega}{1 - e^{-m\Omega^2 R^2/2T}}. \end{aligned}</math>
+</div>
+<div data-bbox="164 706 564 722" data-label="Text">
+<p>The energy in a system rotating with the body is</p>
+</div>
+<div data-bbox="283 733 701 767" data-label="Equation-Block">
+<math display="block">E' = F' - T \partial F' / \partial T = E_0 - \frac{Nm\Omega^2 R^2}{2(1 - e^{-m\Omega^2 R^2/2T})} + NT,</math>
+</div>
+<div data-bbox="164 783 556 800" data-label="Text">
+<p>and in a fixed system of coordinates (see (26.5))</p>
+</div>
+<div data-bbox="309 810 680 844" data-label="Equation-Block">
+<math display="block">E = E' + M\Omega = E_0 + \frac{Nm\Omega^2 R^2}{2(1 - e^{-m\Omega^2 R^2/2T})} - NT,</math>
+</div>
+<div data-bbox="164 860 496 877" data-label="Text">
+<p>where <math>E_0</math> is the energy of the gas at rest.</p>
+</div>

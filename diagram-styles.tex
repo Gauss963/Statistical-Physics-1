@@ -13,3 +13,25 @@
  motion/.style={postaction={decorate},decoration={markings,mark=at position #1 with {\arrow{Stealth}}}},
  motion/.default=.55
 }
+
+% Pressure, temperature and composition axes.
+\newcommand{\phaseaxes}[4]{%
+  \draw[axisline] (0,0)--(#1,0) node[right] {$#3$};
+  \draw[axisline] (0,0)--(0,#2) node[above] {$#4$};}
+\tikzset{coex/.style={FieldTeal,thick},isotherm/.style={ForceRed,thick},
+  level/.style={FieldTeal!80,thin},
+  plotlabel/.style={inner sep=1.5pt,fill=white,text=black}}
+% In composition plots, the right and left edges denote pure phases.
+\newcommand{\mixaxes}[1]{%
+ \draw[Guide] (0,4.6) node[above] {$#1$} -- (0,0) -- (5,0) node[right] {$x$} -- (5,4.6);}
+\newcommand{\tier}[1]{%
+ \begin{scope}
+  \clip #1;
+  \fill[FieldTeal!5] (0,0) rectangle (6,5);
+  \foreach \ty in {.06,.22,...,4.95} {\draw[level] (0,\ty)--(6,\ty);}
+ \end{scope}}
+% Line conventions of section 99.
+\tikzset{
+ critical/.style={FieldTeal,very thick,dotted},
+ triple/.style={AngleInk,thick,dash pattern=on 5pt off 2pt on .8pt off 2pt},
+ equalx/.style={ForceRed,thick,dashed}}

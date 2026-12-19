@@ -1,0 +1,50 @@
+<div data-bbox="161 75 197 90" data-label="Page-Header">100</div>
+<div data-bbox="395 75 596 90" data-label="Page-Header">The Gibbs Distribution</div>
+<div data-bbox="161 102 830 139" data-label="Text">
+<p>the operator <math>\hat{H}</math> acting on all factors to its right, and expand the right-hand side, using the explicit expression for the Hamiltonian of the body:</p>
+</div>
+<div data-bbox="307 157 832 193" data-label="Equation-Block">
+<math display="block">\hat{H} = \sum_i \frac{\hat{p}_i^2}{2m_i} + U = -\frac{1}{2} \hbar^2 \sum_i \frac{1}{m_i} \frac{\partial^2}{\partial q_i^2} + U, \quad (33.5)</math>
+</div>
+<div data-bbox="161 216 832 270" data-label="Text">
+<p>where <math>U = U(q_1, q_2, \dots, q_s)</math> is the potential energy of interaction between all particles in the body. By means of (33.5) we obtain after a straightforward calculation the following equation for <math>I</math>:</p>
+</div>
+<div data-bbox="300 288 697 325" data-label="Equation-Block">
+<math display="block">\frac{\partial I}{\partial \beta} = -E(p, q)I + \sum_i \frac{\hbar^2}{2m_i} \left( \frac{2i}{\hbar} p_i \frac{\partial I}{\partial q_i} + \frac{\partial^2 I}{\partial q_i^2} \right),</math>
+</div>
+<div data-bbox="161 335 219 351" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="398 358 833 392" data-label="Equation-Block">
+<math display="block">E(p, q) = \sum_i \frac{p_i^2}{2m_i} + U \quad (33.6)</math>
+</div>
+<div data-bbox="161 415 686 433" data-label="Text">
+<p>is the usual classical expression for the energy of the body.</p>
+</div>
+<div data-bbox="161 434 832 470" data-label="Text">
+<p>This equation is to be solved with the obvious condition that <math>I = 1</math> when <math>\beta = 0</math>. The substitution</p>
+</div>
+<div data-bbox="437 476 833 493" data-label="Equation-Block">
+<math display="block">I = e^{-\beta E(p, q)} \chi \quad (33.7)</math>
+</div>
+<div data-bbox="161 507 210 523" data-label="Text">
+<p>gives</p>
+</div>
+<div data-bbox="208 534 830 618" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial \chi}{\partial \beta} = &amp; \sum_i \frac{\hbar^2}{2m_i} \left[ -\frac{2i\beta p_i}{\hbar} \frac{\partial U}{\partial q_i} \chi + \frac{2ip_i}{\hbar} \frac{\partial \chi}{\partial q_i} - \beta \chi \frac{\partial^2 U}{\partial q_i^2} + \beta^2 \chi \left( \frac{\partial U}{\partial q_i} \right)^2 \right. \\ &amp; \left. - 2\beta \frac{\partial \chi}{\partial q_i} \frac{\partial U}{\partial q_i} + \frac{\partial^2 \chi}{\partial q_i^2} \right] \end{aligned} \quad (33.8)</math>
+</div>
+<div data-bbox="161 639 571 657" data-label="Text">
+<p>with the boundary condition <math>\chi = 1</math> for <math>\beta = 0</math>.</p>
+</div>
+<div data-bbox="161 657 829 693" data-label="Text">
+<p>In order to obtain an expansion in powers of <math>\hbar</math>, we solve equation (33.8) by successive approximations, putting</p>
+</div>
+<div data-bbox="379 705 830 723" data-label="Equation-Block">
+<math display="block">\chi = 1 + \hbar \chi_1 + \hbar^2 \chi_2 + \dots, \quad (33.9)</math>
+</div>
+<div data-bbox="161 741 829 777" data-label="Text">
+<p>with <math>\chi_1 = 0</math>, <math>\chi_2 = 0</math>, <math>\dots</math> for <math>\beta = 0</math>. Substituting this expansion in equation (33.8) and separating terms in different powers of <math>\hbar</math>, we obtain the equations</p>
+</div>
+<div data-bbox="210 795 765 878" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial \chi_1}{\partial \beta} &amp;= -i\beta \sum_i \frac{p_i}{m_i} \frac{\partial U}{\partial q_i}, \\ \frac{\partial \chi_2}{\partial \beta} &amp;= \sum_i \frac{1}{2m_i} \left[ -2i\beta p_i \frac{\partial U}{\partial q_i} \chi_1 + 2ip_i \frac{\partial \chi_1}{\partial q_i} - \beta \frac{\partial^2 U}{\partial q_i^2} + \beta^2 \left( \frac{\partial U}{\partial q_i} \right)^2 \right]. \end{aligned}</math>
+</div>

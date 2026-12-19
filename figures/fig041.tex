@@ -1,0 +1,50 @@
+\begin{tikzpicture}[mechanics,font=\footnotesize]
+\begin{scope}
+\draw[critical] (-1.05,1.17) to[bend left=6] (1.06,0);
+\draw[track] (-1.16,-1.22) to[bend right=6] (1.06,0);
+\node at (.13,1.01) {$ab$}; \node at (.01,0) {$a{-}b$}; \node at (.53,-.84) {$b$};
+\node at (0,-1.61) {(a)};
+\end{scope}
+\begin{scope}[xshift=3.35cm]
+\draw[critical] (-1.18,.87) to[bend left=12] (1.16,0);
+\draw[triple] (-1.23,-1.01) to[bend left=11] (1.16,0);
+\node at (.05,1.13) {$ab{-}c$}; \node at (-.28,.02) {$a{-}b{-}c$};
+\node at (.53,-.61) {$a{-}c$};\node at (0,-1.61) {(b)};
+\end{scope}
+\begin{scope}[xshift=6.85cm]
+\draw[track] (-1.45,-.64) .. controls (-.78,-.19) and (-.32,.19) .. (.54,0)
+ .. controls (.97,-.095) and (1.18,-.25) .. (1.48,-.51);
+\draw[equalx] (-1.4,1.25) .. controls (-.83,.76) and (-.32,.19) .. (.54,0);
+\node at (-.11,.94) {$ac$}; \node at (-.96,.15) {$a{-}b{-}c$};
+\node at (.05,-.51) {$b{-}c$};\node at (0,-1.61) {(c)};
+\end{scope}
+\begin{scope}[xshift=10.73cm]
+\draw[critical] (-1.62,-.87) .. controls (-1.22,.09) and (-.51,.51) .. (.08,.4)
+ .. controls (.67,.29) and (1.14,-.08) .. (1.62,-.95);
+\draw[equalx] (.08,.4) .. controls (.67,.29) and (1.1,.31) .. (1.72,.41);
+\node at (.63,.79) {$a$};\node at (-.36,-.11) {$a{-}b$};\node at (1.63,-.02) {$a{-}b{-}c$};
+\node at (0,-1.61) {(d)};
+\end{scope}
+\begin{scope}[shift={(.87,-3.96)}]
+\draw[triple] (-1.61,.7) .. controls (-1.04,.57) and (-.71,.45) .. (-.23,.18)
+ .. controls (.25,-.09) and (.64,-.39) .. (.98,-.92);
+\draw[equalx] (-.23,.18) .. controls (.25,-.09) and (1.31,-.13) .. (1.96,.02);
+\node at (.63,.51) {$a{-}d$};\node at (-.84,-.44) {$a{-}b{-}d$};
+\node at (1.67,-.58) {$a{-}b{-}c{-}d$};\node at (0,-1.8) {(e)};
+\end{scope}
+\begin{scope}[shift={(5.46,-3.96)}]
+\draw[triple] (-1.73,1.37) to[bend left=10] (0,0) to[bend left=8] (.54,-1.41)
+ (-1.71,-.83) to[bend left=7] (0,0) to[bend left=6] (1.86,.96);
+\node at (.11,1.06) {$a{-}d$}; \node at (-1.12,.24) {$a{-}b{-}d$};
+\node at (1.25,-.12) {$a{-}c{-}d$};\node at (-.68,-.98) {$a{-}b{-}c{-}d$};
+\node at (0,-1.8) {(f)};
+\end{scope}
+\begin{scope}[shift={(10.3,-3.96)}]
+\draw[track] (-.77,1.52) to[bend right=7] (0,0) --(1.22,1.04)
+ (-1.53,-.98) to[bend left=6] (0,0);
+\draw[triple] (0,0) to[bend right=7] (1.79,-1.22);
+\node at (.28,1.17) {$b{-}c$};\node at (-.64,.18) {$c$};
+\node at (-.25,-.63) {$a{-}c$}; \node at (1.14,.05) {$a{-}b{-}c$};
+\node at (0,-1.8) {(g)};
+\end{scope}
+\end{tikzpicture}

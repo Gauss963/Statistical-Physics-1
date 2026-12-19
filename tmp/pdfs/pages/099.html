@@ -1,0 +1,44 @@
+<div data-bbox="163 73 190 89" data-label="Page-Header">80</div>
+<div data-bbox="397 73 599 89" data-label="Page-Header">The Gibbs Distribution</div>
+<div data-bbox="163 99 838 137" data-label="Text">
+<p>where <math>S'(E')</math> is the entropy of the medium as a function of its energy; <math>\Delta E'</math> is, of course, also a function of <math>E'</math>. Thus we have</p>
+</div>
+<div data-bbox="301 148 700 189" data-label="Equation-Block">
+<math display="block">w_n = \text{constant} \times \int \frac{e^{S'}}{\Delta E'} \delta(E' + E_n - E^{(0)}) dE'.</math>
+</div>
+<div data-bbox="163 207 839 245" data-label="Text">
+<p>Owing to the presence of the delta function, the result of the integration is simply to replace <math>E'</math> by <math>E^{(0)} - E_n</math>:</p>
+</div>
+<div data-bbox="348 256 839 295" data-label="Equation-Block">
+<math display="block">w_n = \text{constant} \times \left( \frac{e^{S'}}{\Delta E'} \right)_{E' = E^{(0)} - E_n}. \quad (28.2)</math>
+</div>
+<div data-bbox="163 312 839 407" data-label="Text">
+<p>We now use the fact that, since the body is small, its energy <math>E_n</math> is small in comparison with <math>E^{(0)}</math>. The quantity <math>\Delta E'</math> undergoes only a very small relative change when <math>E'</math> varies slightly, and so in <math>\Delta E'</math> we can simply put <math>E' = E^{(0)}</math>; it then becomes a constant independent of <math>E_n</math>. In the exponential factor <math>e^{S'}</math>, we must expand <math>S'(E^{(0)} - E_n)</math> in powers of <math>E_n</math> as far as the linear term:</p>
+</div>
+<div data-bbox="301 416 691 435" data-label="Equation-Block">
+<math display="block">S'(E^{(0)} - E_n) = S'(E^{(0)}) - E_n dS'(E^{(0)})/dE^{(0)}.</math>
+</div>
+<div data-bbox="163 453 840 509" data-label="Text">
+<p>The derivative of the entropy <math>S'</math> with respect to energy is just <math>1/T</math>, where <math>T</math> is the temperature of the system; the temperatures of the body and the medium are the same, since the system is assumed to be in equilibrium.</p>
+</div>
+<div data-bbox="184 510 557 528" data-label="Text">
+<p>Thus we have finally for <math>w_n</math> the expression</p>
+</div>
+<div data-bbox="433 538 839 557" data-label="Equation-Block">
+<math display="block">w_n = A e^{-E_n/T}, \quad (28.3)</math>
+</div>
+<div data-bbox="163 574 839 684" data-label="Text">
+<p>where <math>A</math> is a normalisation constant independent of <math>E_n</math>. This is one of the most important formulae in statistical physics. It gives the statistical distribution of any macroscopic body which is a comparatively small part of a large closed system. The distribution (28.3) is called the <i>Gibbs distribution</i> or <i>canonical distribution</i>; it was discovered by J. W. Gibbs for classical statistics in 1901.</p>
+</div>
+<div data-bbox="184 686 838 705" data-label="Text">
+<p>The normalisation constant <math>A</math> is given by the condition <math>\Sigma w_n = 1</math>, whence</p>
+</div>
+<div data-bbox="426 716 839 750" data-label="Equation-Block">
+<math display="block">\frac{1}{A} = \sum_n e^{-E_n/T}. \quad (28.4)</math>
+</div>
+<div data-bbox="163 771 838 808" data-label="Text">
+<p>The mean value of any physical quantity <math>f</math> pertaining to the body can be calculated by means of the Gibbs distribution, using the formula</p>
+</div>
+<div data-bbox="379 817 839 880" data-label="Equation-Block">
+<math display="block">\begin{aligned} \bar{f} &amp;= \sum_n w_n f_{nn} \\ &amp;= \sum_n f_{nn} e^{-E_n/T} / \sum_n e^{-E_n/T}. \end{aligned} \quad (28.5)</math>
+</div>

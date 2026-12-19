@@ -1,0 +1,48 @@
+<div data-bbox="162 72 204 89" data-label="Page-Header">§ 33</div>
+<div data-bbox="386 72 612 90" data-label="Page-Header">Expansion in Powers of <math>\hbar</math></div>
+<div data-bbox="800 72 837 88" data-label="Page-Header">101</div>
+<div data-bbox="165 100 838 136" data-label="Text">
+<p>The first equation gives <math>\chi_1</math>, and then the second equation gives <math>\chi_2</math>. A simple calculation leads to the results</p>
+</div>
+<div data-bbox="253 150 837 274" data-label="Equation-Block">
+<math display="block">\begin{aligned}\chi_1 &amp;= -\frac{1}{2} i\beta^2 \sum_i \frac{p_i}{m_i} \frac{\partial U}{\partial q_i}, \\ \chi_2 &amp;= -\frac{1}{8} \beta^4 \left( \sum_i \frac{p_i}{m_i} \frac{\partial U}{\partial q_i} \right)^2 + \frac{1}{6} \beta^3 \sum_i \sum_k \frac{p_i}{m_i} \frac{p_k}{m_k} \frac{\partial^2 U}{\partial q_i \partial q_k} \\ &amp;\quad + \frac{1}{6} \beta^3 \sum_i \frac{1}{m_i} \left( \frac{\partial U}{\partial q_i} \right)^2 - \frac{1}{4} \beta^2 \sum_i \frac{1}{m_i} \frac{\partial^2 U}{\partial q_i^2}.\end{aligned}\quad (33.10)</math>
+</div>
+<div data-bbox="186 285 550 303" data-label="Text">
+<p>The required partition function (33.4) is</p>
+</div>
+<div data-bbox="342 315 837 339" data-label="Equation-Block">
+<math display="block">Z = \int' (1 + \hbar \chi_1 + \hbar^2 \chi_2) e^{-\beta E(p, q)} d\Gamma. \quad (33.11)</math>
+</div>
+<div data-bbox="163 349 837 440" data-label="Text">
+<p>The term of the first order in <math>\hbar</math> in this integral is easily seen to be zero, since the integrand <math>\chi_1 e^{-\beta E(p, q)}</math> in that term is an odd function of the momenta <math>(E(p, q))</math> being quadratic in the momenta and <math>\chi_1</math>, by (33.10), linear), and so the result on integrating with respect to momenta is zero. Thus we can write (33.11) as</p>
+</div>
+<div data-bbox="366 441 632 463" data-label="Equation-Block">
+<math display="block">Z = (1 + \hbar^2 \bar{\chi}_2) \int' e^{-\beta E(p, q)} d\Gamma,</math>
+</div>
+<div data-bbox="163 474 820 493" data-label="Text">
+<p>where <math>\bar{\chi}_2</math> is the value of <math>\chi_2</math> averaged over the classical Gibbs distribution:</p>
+</div>
+<div data-bbox="389 504 607 551" data-label="Equation-Block">
+<math display="block">\bar{\chi}_2 = \frac{\int' \chi_2 e^{-\beta E(p, q)} d\Gamma}{\int' e^{-\beta E(p, q)} d\Gamma}.</math>
+</div>
+<div data-bbox="163 565 837 601" data-label="Text">
+<p>Substituting this expression for the partition function in formula (31.3), we have for the free energy</p>
+</div>
+<div data-bbox="378 602 617 636" data-label="Equation-Block">
+<math display="block">F = F_{cl} - \frac{1}{\beta} \log(1 + \hbar^2 \bar{\chi}_2),</math>
+</div>
+<div data-bbox="163 647 389 663" data-label="Text">
+<p>or, to the same accuracy,</p>
+</div>
+<div data-bbox="378 669 835 687" data-label="Equation-Block">
+<math display="block">F = F_{cl} - \hbar^2 \bar{\chi}_2 / \beta. \quad (33.12)</math>
+</div>
+<div data-bbox="163 697 733 715" data-label="Text">
+<p>Here <math>F_{cl}</math> is the free energy in classical statistics (formula (31.5)).</p>
+</div>
+<div data-bbox="163 716 837 844" data-label="Text">
+<p>Thus the next term after the classical expression in the expansion of the free energy is of the second order in <math>\hbar</math>. This is not accidental: in equation (33.8), solved here by the method of successive approximations, the quantum constant appears only as <math>i\hbar</math>, and so the resulting expansion is one in powers of <math>i\hbar</math>; but the free energy, being a real quantity, can contain only powers of <math>i\hbar</math> which are real. Thus this expansion of the free energy (ignoring exchange effects) is an expansion in even powers of <math>\hbar</math>.</p>
+</div>
+<div data-bbox="163 844 837 880" data-label="Text">
+<p>It remains to calculate the mean value <math>\bar{\chi}_2</math>. We have seen in § 29 that in classical statistics the probability distributions for the coordinates and</p>
+</div>

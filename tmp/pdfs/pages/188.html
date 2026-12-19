@@ -1,0 +1,42 @@
+<div data-bbox="162 71 204 89" data-label="Page-Header">§ 58</div>
+<div data-bbox="287 71 713 89" data-label="Page-Header">The Specific Heat of a Degenerate Electron Gas</div>
+<div data-bbox="799 71 837 87" data-label="Page-Header">169</div>
+<div data-bbox="164 99 837 135" data-label="Text">
+<p>values of the energy <math>\varepsilon</math> close to the limiting energy <math>\varepsilon_F</math>. The width of this "transition zone" of the Fermi distribution is of the order of <math>T</math>.</p>
+</div>
+<div data-bbox="164 136 838 192" data-label="Text">
+<p>The expressions (57.6), (57.7) are the first terms in the expansions of the corresponding quantities in powers of the small ratio <math>T/T_F</math>. Let us now determine the next terms in the expansions.</p>
+</div>
+<div data-bbox="185 192 604 210" data-label="Text">
+<p>Formula (56.6) involves an integral of the form</p>
+</div>
+<div data-bbox="409 219 589 272" data-label="Equation-Block">
+<math display="block">I := \int_0^{\infty} \frac{f(\varepsilon) d\varepsilon}{e^{(\varepsilon-\mu)/T} + 1},</math>
+</div>
+<div data-bbox="164 284 838 322" data-label="Text">
+<p>where <math>f(\varepsilon)</math> is a function such that the integral converges; in (56.6), <math>f(\varepsilon) = \varepsilon^{3/2}</math>. We transform this integral by the substitution <math>\varepsilon - \mu = Tz</math>:</p>
+</div>
+<div data-bbox="308 329 693 449" data-label="Equation-Block">
+<math display="block">\begin{aligned} I &amp;= \int_{-\mu/T}^{\infty} \frac{f(\mu+Tz)}{e^z + 1} T dz \\ &amp;= T \int_0^{\mu/T} \frac{f(\mu-Tz)}{e^{-z} + 1} dz + T \int_0^{\infty} \frac{f(\mu+Tz)}{e^z + 1} dz. \end{aligned}</math>
+</div>
+<div data-bbox="164 462 730 484" data-label="Text">
+<p>In the first integral we put <math>1/(e_{3,1}^{-z} + 1) = 1 - 1/(e^z + 1)</math>, obtaining</p>
+</div>
+<div data-bbox="257 490 744 545" data-label="Equation-Block">
+<math display="block">I := \int_0^{\mu} f(\varepsilon) d\varepsilon - T \int_0^{\mu/T} \frac{f(\mu-Tz)}{e^z + 1} dz + T \int_0^{\infty} \frac{f(\mu+Tz)}{e^z + 1} dz.</math>
+</div>
+<div data-bbox="164 559 840 597" data-label="Text">
+<p>In the second of these integrals we replace the upper limit by infinity, since <math>\mu/T \gg 1</math> and the integral is rapidly convergent.<sup>†</sup> This gives</p>
+</div>
+<div data-bbox="313 603 717 657" data-label="Equation-Block">
+<math display="block">I = \int_0^{\mu} f(\varepsilon) d\varepsilon + T \int_0^{\infty} \frac{f(\mu+Tz) - f(\mu-Tz)}{e^z + 1} dz.</math>
+</div>
+<div data-bbox="164 671 842 708" data-label="Text">
+<p>We now expand the numerator of the second integrand as a Taylor series of powers of <math>z</math> and integrate term by term:</p>
+</div>
+<div data-bbox="353 716 674 830" data-label="Equation-Block">
+<math display="block">\begin{aligned} I &amp;= \int_0^{\mu} f(\varepsilon) d\varepsilon + 2T^2 f'(\mu) \int_0^{\infty} \frac{z dz}{e^z + 1} \\ &amp;\quad + \frac{1}{3} T^4 f'''(\mu) \int_0^{\infty} \frac{z^3 dz}{e^z + 1} + \dots . \end{aligned}</math>
+</div>
+<div data-bbox="167 846 842 879" data-label="Footnote">
+<p><sup>†</sup> This amounts to neglecting exponentially small terms. It must be remembered that the expansion (58.1) derived below is an asymptotic, not a convergent, series.</p>
+</div>

@@ -1,0 +1,62 @@
+<div data-bbox="164 74 190 89" data-label="Page-Header">94</div>
+<div data-bbox="400 74 600 89" data-label="Page-Header">The Gibbs Distribution</div>
+<div data-bbox="184 101 678 117" data-label="Text">
+<p>Hence we find for the free energy an expression of the form</p>
+</div>
+<div data-bbox="307 120 835 140" data-label="Equation-Block">
+<math display="block">F = -3\left(\frac{1}{2} + 1/n\right)NT \log T + NT\phi(VT^{-3/n}/N), \quad (1)</math>
+</div>
+<div data-bbox="164 151 834 198" data-label="Text">
+<p>which involves only one unknown function of one variable; the number <math>N</math> is included in the second term in (1) so that <math>F</math> shall have the necessary property of additivity.</p>
+</div>
+<div data-bbox="164 208 835 254" data-label="Text">
+<p><b>PROBLEM 2.</b> Derive the virial theorem for a macroscopic body for which the potential energy of interaction of the particles is a homogeneous function of degree <math>n</math> in their coordinates.</p>
+</div>
+<div data-bbox="164 265 834 327" data-label="Text">
+<p><b>SOLUTION.</b> Following the derivation of the virial theorem in mechanics (see <i>Mechanics</i>, § 10), we calculate the time derivative of the sum <math>\sum \mathbf{r} \cdot \mathbf{p}</math>, where <math>\mathbf{r}</math> and <math>\mathbf{p}</math> are the radius vectors and momenta of the particles in the body. Since <math>\mathbf{r} = \partial K(p)/\partial \mathbf{p}</math> and <math>K(p)</math> is a homogeneous function of degree two in the momenta, we have</p>
+</div>
+<div data-bbox="303 332 690 366" data-label="Equation-Block">
+<math display="block">\frac{d}{d\mathbf{r}} \sum \mathbf{r} \cdot \mathbf{p} = \sum \mathbf{p} \cdot \frac{\partial K(p)}{\partial \mathbf{p}} + \sum \mathbf{r} \cdot \dot{\mathbf{p}} = 2K(p) + \sum \mathbf{r} \cdot \dot{\mathbf{p}}.</math>
+</div>
+<div data-bbox="164 383 834 430" data-label="Text">
+<p>The particles in the body execute a motion in a finite region of space with velocities which do not become infinite. The quantity <math>\sum \mathbf{r} \cdot \mathbf{p}</math> is therefore bounded and the mean value of its time derivative is zero, so that</p>
+</div>
+<div data-bbox="424 435 569 452" data-label="Equation-Block">
+<math display="block">2K + \langle \sum \mathbf{r} \cdot \dot{\mathbf{p}} \rangle = 0,</math>
+</div>
+<div data-bbox="164 459 834 523" data-label="Text">
+<p>where <math>K = \overline{K(p)}</math>. The derivatives <math>\dot{\mathbf{p}}</math> are determined by the forces acting on the particles in the body. In summing over all particles we must take into account not only the forces of interaction between the particles but also the forces exerted on the surface of the body by surrounding bodies:</p>
+</div>
+<div data-bbox="272 528 723 567" data-label="Equation-Block">
+<math display="block">\langle \sum \mathbf{r} \cdot \dot{\mathbf{p}} \rangle = -\left\langle \sum \mathbf{r} \cdot \frac{\partial U(q)}{\partial \mathbf{r}} \right\rangle - P \oint \mathbf{r} \cdot d\mathbf{f} = -nU - 3PV;</math>
+</div>
+<div data-bbox="164 579 833 625" data-label="Text">
+<p>the surface integral is transformed to a volume integral and we use the fact that <math>\text{div } \mathbf{r} = 3</math>. Thus we have <math>2K - nU - 3PV = 0</math> or, in terms of the total energy <math>E = U + K</math>,</p>
+</div>
+<div data-bbox="401 625 833 641" data-label="Equation-Block">
+<math display="block">(n+2)K = nE + 3PV. \quad (2)</math>
+</div>
+<div data-bbox="164 653 833 685" data-label="Text">
+<p>This is the required theorem. It is valid in both classical and quantum theory. In the classical case, the mean kinetic energy <math>K = 3NT/2</math>, and (2) gives</p>
+</div>
+<div data-bbox="374 687 833 707" data-label="Equation-Block">
+<math display="block">E + (3/n)PV = 3\left(\frac{1}{2} + 1/n\right)NT. \quad (3)</math>
+</div>
+<div data-bbox="164 718 833 749" data-label="Text">
+<p>This formula could also be derived from the expression (1) for the free energy (Problem 1).</p>
+</div>
+<div data-bbox="184 749 833 765" data-label="Text">
+<p>When the particles interact by Coulomb's law (<math>n = -1</math>), we have from (2)</p>
+</div>
+<div data-bbox="427 770 558 785" data-label="Equation-Block">
+<math display="block">K = -E + 3PV.</math>
+</div>
+<div data-bbox="164 798 575 813" data-label="Text">
+<p>This is the limiting case of the relativistic relation</p>
+</div>
+<div data-bbox="371 817 618 835" data-label="Equation-Block">
+<math display="block">E - 3PV = \sum mc^2 \sqrt{(1 - v^2/c^2)},</math>
+</div>
+<div data-bbox="164 847 833 878" data-label="Text">
+<p>in which the energy <math>E</math> includes the rest energy of the particles in the body; see <i>Fields</i>, § 35.</p>
+</div>

@@ -1,0 +1,42 @@
+<div data-bbox="161 75 204 92" data-label="Page-Header">§ 32</div>
+<div data-bbox="335 75 658 92" data-label="Page-Header">Thermodynamic Perturbation Theory</div>
+<div data-bbox="810 75 840 91" data-label="Page-Header">95</div>
+<div data-bbox="163 112 527 130" data-label="Section-Header">
+<h3>§ 32. Thermodynamic perturbation theory</h3>
+</div>
+<div data-bbox="165 141 840 233" data-label="Text">
+<p>In the actual calculation of thermodynamic quantities there occur cases where the energy <math>E(p, q)</math> of a body contains relatively small terms which may be neglected to a first approximation. These may be, for instance, the potential energy of the particles of the body in an external field. The conditions under which such terms may be regarded as small are discussed below.</p>
+</div>
+<div data-bbox="165 234 840 307" data-label="Text">
+<p>In these cases a kind of “perturbation theory” may be employed for the calculation of the thermodynamic quantities (R. E. Peierls, 1932). We shall first show how this is to be done when the classical Gibbs distribution is applicable.</p>
+</div>
+<div data-bbox="186 309 542 327" data-label="Text">
+<p>We write the energy <math>E(p, q)</math> in the form</p>
+</div>
+<div data-bbox="365 331 839 350" data-label="Equation-Block">
+<math display="block">E(p, q) = E_0(p, q) + V(p, q), \quad (32.1)</math>
+</div>
+<div data-bbox="165 361 839 398" data-label="Text">
+<p>where <math>V</math> represents the small terms. To calculate the free energy of the body, we put</p>
+</div>
+<div data-bbox="318 397 839 480" data-label="Equation-Block">
+<math display="block">\begin{aligned} e^{-F/T} &amp;= \int' e^{-[E_0(p, q) + V(p, q)]/T} d\Gamma \\ &amp;\cong \int' e^{-E_0/T} \left(1 - \frac{V}{T} + \frac{V^2}{2T^2}\right) d\Gamma; \end{aligned} \quad (32.2)</math>
+</div>
+<div data-bbox="165 492 839 566" data-label="Text">
+<p>in the expansion in powers of <math>V</math> we shall always omit terms above the second order, in order to calculate the corrections only to the first and second orders of approximation. Taking logarithms and again expanding in series, we have to the same accuracy</p>
+</div>
+<div data-bbox="323 565 672 648" data-label="Equation-Block">
+<math display="block">\begin{aligned} F &amp;= F_0 + \int' \left( V - \frac{V^2}{2T} \right) e^{[F_0 - E_0(p, q)]/T} d\Gamma \\ &amp;\quad + \frac{1}{2T} \left[ \int' V e^{[F_0 - E_0(p, q)]/T} d\Gamma \right]^2, \end{aligned}</math>
+</div>
+<div data-bbox="165 657 799 676" data-label="Text">
+<p>where <math>F_0</math> denotes the “unperturbed” free energy, calculated for <math>V = 0</math>.</p>
+</div>
+<div data-bbox="165 676 839 734" data-label="Text">
+<p>The resulting integrals are the mean values of the corresponding quantities over the “unperturbed” Gibbs distribution. Taking the averaging in this sense and noticing that <math>\overline{V^2} - \mathcal{V}^2 = \langle (V - \mathcal{V})^2 \rangle</math>, we have finally</p>
+</div>
+<div data-bbox="368 739 839 771" data-label="Equation-Block">
+<math display="block">F = F_0 + \mathcal{V} - \frac{1}{2T} \langle (V - \mathcal{V})^2 \rangle. \quad (32.3)</math>
+</div>
+<div data-bbox="163 789 840 881" data-label="Text">
+<p>Thus the first-order correction to the free energy is just the mean value of the energy perturbation <math>V</math>. The second-order correction is always negative, and is determined by the mean square of the deviation of <math>V</math> from its mean value. In particular, if the mean value <math>\mathcal{V}</math> is zero, the perturbation reduces the free energy.</p>
+</div>

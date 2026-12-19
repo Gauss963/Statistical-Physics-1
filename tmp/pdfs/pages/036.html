@@ -1,0 +1,51 @@
+<div data-bbox="161 73 194 91" data-label="Page-Header">§ 5</div>
+<div data-bbox="397 73 598 90" data-label="Page-Header">The Statistical Matrix</div>
+<div data-bbox="808 73 838 90" data-label="Page-Header">17</div>
+<div data-bbox="161 102 262 119" data-label="Text">
+<p>pansion as</p>
+</div>
+<div data-bbox="438 118 838 145" data-label="Equation-Block">
+<math display="block">\psi = \sum_n c_n \psi_n. \quad (5.1)</math>
+</div>
+<div data-bbox="161 158 838 195" data-label="Text">
+<p>The mean value of any quantity <math>f</math> in this state can be calculated from the coefficients <math>c_n</math> by means of the formula</p>
+</div>
+<div data-bbox="412 205 838 233" data-label="Equation-Block">
+<math display="block">\bar{f} = \sum_n \sum_m c_n^* c_m f_{nm}, \quad (5.2)</math>
+</div>
+<div data-bbox="161 240 221 256" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="413 255 838 277" data-label="Equation-Block">
+<math display="block">f_{nm} = \int \psi_n^* \hat{f} \psi_m dq \quad (5.3)</math>
+</div>
+<div data-bbox="161 285 838 305" data-label="Text">
+<p>are the matrix elements of the quantity <math>f</math> (<math>\hat{f}</math> being the corresponding operator).</p>
+</div>
+<div data-bbox="161 305 838 416" data-label="Text">
+<p>The change from the complete to the incomplete quantum-mechanical description of the subsystem may be regarded as a kind of averaging over its various <math>\psi</math> states. In this averaging, the products <math>c_n^* c_m</math> give a double set (two suffixes) of quantities, which we denote by <math>w_{mn}</math> and which cannot be expressed as products of any quantities forming a single set. The mean value of <math>f</math> is now given by</p>
+</div>
+<div data-bbox="412 417 838 444" data-label="Equation-Block">
+<math display="block">\bar{f} = \sum_m \sum_n w_{mn} f_{nm}. \quad (5.4)</math>
+</div>
+<div data-bbox="161 457 838 511" data-label="Text">
+<p>The set of quantities <math>w_{mn}</math> (which in general are functions of time) is the density matrix in the energy representation; in statistical physics it is called the <i>statistical matrix</i>.<sup>†</sup></p>
+</div>
+<div data-bbox="161 512 838 596" data-label="Text">
+<p>If we regard the <math>w_{mn}</math> as the matrix elements of some <i>statistical operator</i> <math>\hat{w}</math>, then the sum <math>\sum_n w_{mn} f_{nm}</math> will be a diagonal matrix element of the operator product <math>\hat{w}\hat{f}</math>, and the mean value <math>\bar{f}</math> becomes the trace (sum of diagonal elements) of this operator:</p>
+</div>
+<div data-bbox="383 599 838 627" data-label="Equation-Block">
+<math display="block">\bar{f} = \sum_n (\hat{w}\hat{f})_{nn} = \text{tr}(\hat{w}\hat{f}). \quad (5.5)</math>
+</div>
+<div data-bbox="161 640 838 714" data-label="Text">
+<p>This formula has the advantage of enabling us to calculate with any complete set of orthonormal wave functions: the trace of an operator is independent of the particular set of functions with respect to which the matrix elements are defined; see <i>Quantum Mechanics</i>, § 12.</p>
+</div>
+<div data-bbox="161 741 838 818" data-label="Footnote">
+<p><sup>†</sup> The energy representation is mentioned here, as being the one generally used in statistical physics. We have not so far, however, made direct use of the fact that the <math>\psi_n</math> are wave functions of stationary states. It is therefore clear that the same method could be used to define the density matrix with respect to any complete set of wave functions.</p>
+</div>
+<div data-bbox="161 817 838 850" data-label="Footnote">
+<p>The usual coordinate density matrix <math>\varrho(q, q')</math> (see <i>Quantum Mechanics</i>, § 14) is expressed in terms of the matrix <math>w_{mn}</math> by</p>
+</div>
+<div data-bbox="369 852 627 880" data-label="Equation-Block">
+<math display="block">\varrho(q, q') = \sum_{m,n} w_{mn} \psi_n^*(q') \psi_m(q).</math>
+</div>

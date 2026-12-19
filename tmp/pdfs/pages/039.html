@@ -1,0 +1,50 @@
+<div data-bbox="165 72 191 88" data-label="Page-Header">20</div>
+<div data-bbox="302 71 691 88" data-label="Page-Header">Fundamental Principles of Statistical Physics</div>
+<div data-bbox="165 99 833 265" data-label="Text">
+<p>Let us next determine the momentum probability distribution. The quantum states in which all the momenta have definite values correspond to free motion of all the particles. We denote the wave functions of these states by <math>\psi_p(q)</math>, the suffix <math>p</math> conventionally representing the set of values of all the momenta. As we know, the diagonal elements of the density matrix are the probabilities that the system is in the corresponding quantum states. Hence, having determined the density matrix with respect to the set of functions <math>\psi_p</math>, we obtain the required momentum probability distribution from the formula<sup>†</sup></p>
+</div>
+<div data-bbox="354 264 832 284" data-label="Equation-Block">
+<math display="block">dw_p = w_{pp} dp = dp \cdot \int \psi_p^* \hat{w} \psi_p dq, \quad (5.9)</math>
+</div>
+<div data-bbox="165 289 418 307" data-label="Text">
+<p>where <math>dp = dp_1 dp_2 \dots dp_s</math>.</p>
+</div>
+<div data-bbox="165 307 832 343" data-label="Text">
+<p>It is interesting that both distributions (coordinate and momentum) can be obtained by integrating the same function</p>
+</div>
+<div data-bbox="395 349 832 367" data-label="Equation-Block">
+<math display="block">I(q, p) = \psi_p^*(q) \hat{w} \psi_p(q). \quad (5.10)</math>
+</div>
+<div data-bbox="165 373 832 409" data-label="Text">
+<p>Integration of this expression with respect to <math>q</math> gives the momentum distribution (5.9). Integration with respect to <math>p</math> gives</p>
+</div>
+<div data-bbox="374 413 832 434" data-label="Equation-Block">
+<math display="block">dw_q = dq \int \psi_p^*(q) \hat{w} \psi_p(q) dp, \quad (5.11)</math>
+</div>
+<div data-bbox="165 440 832 478" data-label="Text">
+<p>in agreement with the general definition (5.8). Note also that the function (5.10) can be expressed in terms of the coordinate density matrix <math>\varrho(q, q')</math> by</p>
+</div>
+<div data-bbox="342 482 832 503" data-label="Equation-Block">
+<math display="block">I(q, p) = \psi_p^*(q) \int \varrho(q, q') \psi_p(q') dq'. \quad (5.12)</math>
+</div>
+<div data-bbox="165 510 832 602" data-label="Text">
+<p>It must be emphasised, however, that this does not at all imply that the function <math>I(q, p)</math> may be regarded as a probability distribution for coordinates and momenta simultaneously; the expression (5.10) is in any case complex, quite apart from the fact that such a treatment would altogether contradict the fundamental principles of quantum mechanics.<sup>‡</sup></p>
+</div>
+<div data-bbox="165 619 832 653" data-label="Footnote">
+<p><sup>†</sup> The functions <math>\psi_p(q)</math> are plane waves in the configuration space of the system; they are assumed normalised by the delta function of all the momenta.</p>
+</div>
+<div data-bbox="165 652 832 702" data-label="Footnote">
+<p><sup>‡</sup> Since <math>I(q, p)</math> has no direct physical significance, the definition of the function with the properties stated is of course not unique. For example, the <math>q</math> and <math>p</math> distributions can be obtained by the same method from the function</p>
+</div>
+<div data-bbox="267 708 832 745" data-label="Equation-Block">
+<math display="block">I_W(q, p) = \int_{-\infty}^{\infty} \varrho(q + \frac{1}{2}\xi, q - \frac{1}{2}\xi) \psi_p^*(q + \frac{1}{2}\xi) \psi_p(q - \frac{1}{2}\xi) d\xi, \quad (5.10a)</math>
+</div>
+<div data-bbox="165 750 832 782" data-label="Text">
+<p>where <math>\xi</math> denotes the set of auxiliary variables <math>\xi_1, \dots, \xi_s</math>, and <math>d\xi = d\xi_1 \dots d\xi_s</math> (E. P. Wigner, 1932): since</p>
+</div>
+<div data-bbox="267 784 728 807" data-label="Equation-Block">
+<math display="block">\int \psi_p^*(q + \frac{1}{2}\xi) \psi_p(q - \frac{1}{2}\xi) dp = \delta(q + \frac{1}{2}\xi - q + \frac{1}{2}\xi) = \delta(\xi),</math>
+</div>
+<div data-bbox="162 808 832 878" data-label="Text">
+<p>the integral <math>\int I_W dp = \varrho(q, q)</math>. The integral <math>\int I_W dq</math>, after the change of variables <math>q + \frac{1}{2}\xi \rightarrow q</math>, <math>q - \frac{1}{2}\xi \rightarrow q'</math>, is the same as <math>\int I dq</math>. Unlike <math>I(q, p)</math>, <math>I_W(q, p)</math> is real (as can be easily seen by using the fact that the matrix <math>\varrho(q, q')</math> is Hermitian), but in general it is not everywhere positive.</p>
+</div>

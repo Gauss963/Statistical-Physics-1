@@ -1,0 +1,63 @@
+<div data-bbox="163 71 203 89" data-label="Page-Header">§ 31</div>
+<div data-bbox="311 71 680 89" data-label="Page-Header">The Free Energy in the Gibbs Distribution</div>
+<div data-bbox="809 71 837 89" data-label="Page-Header">91</div>
+<div data-bbox="163 98 838 145" data-label="Text">
+<p>The function <math>A(r)</math> is determined by the condition that for <math>s = 0</math>, i.e. <math>q = q' = r</math>, the “diagonal elements” <math>\varrho(q, q)</math> of the density matrix agree with (30.3). The final result is</p>
+</div>
+<div data-bbox="172 147 825 188" data-label="Equation-Block">
+<math display="block">\varrho(q, q') = \left( \frac{\omega}{\pi\hbar} \tanh \frac{\hbar\omega}{2T} \right)^{1/2} \exp \left\{ -\frac{\omega(q+q')^2}{4\hbar} \tanh \frac{\hbar\omega}{2T} - \frac{\omega(q-q')^2}{4\hbar} \coth \frac{\hbar\omega}{2T} \right\}.</math>
+</div>
+<div data-bbox="163 219 572 237" data-label="Section-Header">
+<h3>§ 31. The free energy in the Gibbs distribution</h3>
+</div>
+<div data-bbox="163 246 838 283" data-label="Text">
+<p>According to formula (7.9) the entropy of a body can be calculated as the mean logarithm of its distribution function:</p>
+</div>
+<div data-bbox="441 289 580 307" data-label="Equation-Block">
+<math display="block">S = -\langle \log w_n \rangle.</math>
+</div>
+<div data-bbox="163 318 583 337" data-label="Text">
+<p>Substituting the Gibbs distribution (28.3) gives</p>
+</div>
+<div data-bbox="413 342 590 360" data-label="Equation-Block">
+<math display="block">S = -\log A + E/T,</math>
+</div>
+<div data-bbox="163 368 839 443" data-label="Text">
+<p>whence <math>\log A = (E - TS)/T</math>. But the mean energy <math>E</math> is just what is meant by the term “energy” in thermodynamics; hence <math>E - TS = F</math> and <math>\log A = F/T</math>, i.e. the normalisation constant of the distribution is directly related to the free energy of the body.</p>
+</div>
+<div data-bbox="184 443 675 462" data-label="Text">
+<p>Thus the Gibbs distribution may be written in the form</p>
+</div>
+<div data-bbox="435 467 839 485" data-label="Equation-Block">
+<math display="block">w_n = e^{(F - E_n)/T}, \quad (31.1)</math>
+</div>
+<div data-bbox="163 497 838 533" data-label="Text">
+<p>and this is the form most frequently used. The same method gives in the classical case, using (7.12), the expression</p>
+</div>
+<div data-bbox="393 537 839 556" data-label="Equation-Block">
+<math display="block">\varrho = (2\pi\hbar)^{-s} e^{(F - E(p, q))/T}. \quad (31.2)</math>
+</div>
+<div data-bbox="184 567 690 586" data-label="Text">
+<p>The normalisation condition for the distribution (31.1) is</p>
+</div>
+<div data-bbox="382 589 620 617" data-label="Equation-Block">
+<math display="block">\sum_n w_n = e^{F/T} \sum_n e^{-E_n/T} = 1,</math>
+</div>
+<div data-bbox="163 620 189 636" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="399 634 839 660" data-label="Equation-Block">
+<math display="block">F = -T \log \sum_n e^{-E_n/T}. \quad (31.3)</math>
+</div>
+<div data-bbox="163 671 838 727" data-label="Text">
+<p>This formula is fundamental in thermodynamic applications of the Gibbs distribution. It affords, in principle, the possibility of calculating the thermodynamic functions for any body whose energy spectrum is known.</p>
+</div>
+<div data-bbox="163 727 839 781" data-label="Text">
+<p>The sum in the logarithm in (31.3) is usually called the <i>partition function</i> (or <i>sum over states</i>). It is just the trace of the operator <math>\exp(-\hat{H}/T)</math>, where <math>\hat{H}</math> is the Hamiltonian of the body:<sup>†</sup></p>
+</div>
+<div data-bbox="352 787 839 815" data-label="Equation-Block">
+<math display="block">Z \equiv \sum_n e^{-E_n/T} = \text{tr} \exp(-\hat{H}/T). \quad (31.4)</math>
+</div>
+<div data-bbox="161 831 839 880" data-label="Footnote">
+<p><sup>†</sup> In accordance with the general rules, <math>\exp(-\hat{H}/T)</math> denotes an operator whose eigenfunctions are the same as those of the operator <math>\hat{H}</math> and whose eigenvalues are <math>e^{-E_n/T}</math>.</p>
+</div>

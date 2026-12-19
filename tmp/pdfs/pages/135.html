@@ -1,0 +1,32 @@
+<div data-bbox="165 72 200 88" data-label="Page-Header">116</div>
+<div data-bbox="446 71 550 87" data-label="Page-Header"><i>Ideal Gases</i></div>
+<div data-bbox="165 100 659 117" data-label="Text">
+<p>the volume of a cylinder of unit base area and height <math>v_z</math>:</p>
+</div>
+<div data-bbox="223 129 832 166" data-label="Equation-Block">
+<math display="block">dv_v = \frac{N}{V} \left( \frac{m}{2\pi T} \right)^{3/2} \exp [-m(v_x^2 + v_y^2 + v_z^2)/(2T)] \times v_z dv_x dv_y dv_z. \quad (39.1)</math>
+</div>
+<div data-bbox="164 185 832 276" data-label="Text">
+<p>From this we easily find the total number <math>\nu</math> of impacts of gas molecules on unit area of the vessel wall per unit time. To do so, we integrate (39.1) over all velocities <math>v_z</math> from 0 to <math>\infty</math> and over <math>v_x</math> and <math>v_y</math> from <math>-\infty</math> to <math>\infty</math>; integration over <math>v_z</math> from <math>-\infty</math> to 0 is not required, since when <math>v_z &lt; 0</math> the molecule is travelling away from the wall, and so does not collide with it. Hence</p>
+</div>
+<div data-bbox="366 292 830 328" data-label="Equation-Block">
+<math display="block">\nu = \frac{N}{V} \sqrt{\frac{T}{2\pi m}} = \frac{P}{\sqrt{(2\pi mT)}}; \quad (39.2)</math>
+</div>
+<div data-bbox="164 346 830 383" data-label="Text">
+<p>here we have expressed the density of the gas in terms of its pressure by means of Clapeyron's equation.</p>
+</div>
+<div data-bbox="164 384 832 457" data-label="Text">
+<p>Formula (39.1) may be written in spherical polar coordinates in velocity space, using instead of <math>v_x</math>, <math>v_y</math>, <math>v_z</math> the absolute magnitude of the velocity and the polar angles <math>\theta</math> and <math>\phi</math> which define its direction. Taking the polar axis along the <math>z</math>-axis, we have <math>v_z = v \cos \theta</math> and</p>
+</div>
+<div data-bbox="276 466 830 502" data-label="Equation-Block">
+<math display="block">dv_v = \frac{N}{V} \left( \frac{m}{2\pi T} \right)^{3/2} e^{-mv^2/2T} v^3 \sin \theta \cos \theta d\theta d\phi dv. \quad (39.3)</math>
+</div>
+<div data-bbox="164 520 832 685" data-label="Text">
+<p>Let us now consider collisions between gas molecules. To do this, we must first find the velocity distribution of the molecules (the term velocity everywhere referring to the velocity of the centre of mass) relative to one another. We take any one gas molecule and consider the motion of all the other molecules relative to it, i.e. consider for each molecule not its absolute velocity <math>v</math> (relative to the walls of the vessel) but its velocity <math>v'</math> relative to some other molecule. That is, instead of dealing with individual molecules, we always consider the relative motion of a pair of molecules, ignoring the motion of their common centre of mass.</p>
+</div>
+<div data-bbox="162 687 830 833" data-label="Text">
+<p>We know from mechanics that the energy of the relative motion of two particles of masses <math>m_1</math> and <math>m_2</math> is <math>\frac{1}{2}m'v'^2</math>, where <math>m' = m_1m_2/(m_1 + m_2)</math> is their "reduced mass" and <math>v'</math> their relative velocity. The relative-velocity distribution of the molecules of an ideal gas therefore has the same form as the absolute-velocity distribution, except that <math>m</math> is replaced by the reduced mass <math>m'</math>. Since all the molecules are alike, <math>m' = \frac{1}{2}m</math>, and the number of molecules per unit volume with a velocity relative to the selected molecule between <math>v'</math> and <math>v' + dv'</math> is</p>
+</div>
+<div data-bbox="327 838 828 875" data-label="Equation-Block">
+<math display="block">dN_{v'} = \frac{N}{V} \frac{\pi}{2} \left( \frac{m}{\pi T} \right)^{3/2} e^{-mv'^2/4T} v'^2 dv'. \quad (39.4)</math>
+</div>

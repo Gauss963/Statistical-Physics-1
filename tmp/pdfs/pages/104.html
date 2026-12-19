@@ -1,0 +1,53 @@
+<div data-bbox="166 71 208 88" data-label="Page-Header">§ 29</div>
+<div data-bbox="385 71 638 88" data-label="Page-Header">The Maxwellian Distribution</div>
+<div data-bbox="811 71 840 88" data-label="Page-Header">85</div>
+<div data-bbox="169 98 243 116" data-label="Text">ponent<sup>†</sup></div>
+<div data-bbox="359 127 838 204" data-label="Equation-Block">
+<math display="block">\begin{aligned}\bar{v}_x^2 &amp;= \sqrt{\frac{m}{2\pi T}} \int_{-\infty}^{\infty} v_x^2 e^{-mv_x^2/2T} dv_x \\ &amp;= T/m.\end{aligned}\quad (29.9)</math>
+</div>
+<div data-bbox="166 216 837 288" data-label="Text">
+<p>The mean value of the kinetic energy of the atom is therefore <math>3T/2</math>. We can thus say that the mean kinetic energy of all the particles in the body in classical statistics is always <math>3NT/2</math>, where <math>N</math> is the total number of particles.</p>
+</div>
+<div data-bbox="449 308 553 322" data-label="Section-Header">PROBLEMS</div>
+<div data-bbox="166 330 837 362" data-label="Text">
+<p><b>PROBLEM. 1.</b> Find the mean value of the <math>n</math>th power of the absolute magnitude of the velocity.</p>
+</div>
+<div data-bbox="184 371 448 388" data-label="Text">
+<p><b>SOLUTION.</b> Using (29.7), we find</p>
+</div>
+<div data-bbox="345 401 653 500" data-label="Equation-Block">
+<math display="block">\begin{aligned}\bar{v}^n &amp;= 4\pi \left( \frac{m}{2\pi T} \right)^{3/2} \int_0^{\infty} e^{-mv^2/2T} v^{n+2} dv \\ &amp;= \frac{2}{\sqrt{\pi}} \left( \frac{2T}{m} \right)^{n/2} \Gamma\left(\frac{n+3}{2}\right).\end{aligned}</math>
+</div>
+<div data-bbox="181 520 743 538" data-label="Text">
+<p><sup>†</sup> For reference we shall give the values of the integrals of the form</p>
+</div>
+<div data-bbox="413 545 581 582" data-label="Equation-Block">
+<math display="block">I_n = \int_0^{\infty} e^{-\alpha x^2} x^n dx,</math>
+</div>
+<div data-bbox="159 590 833 622" data-label="Text">
+<p>which often occur in applications of the Maxwellian distribution. The substitution <math>\alpha x^2 = y</math> gives</p>
+</div>
+<div data-bbox="358 629 633 689" data-label="Equation-Block">
+<math display="block">\begin{aligned}I_n &amp;= \frac{1}{2} \alpha^{-(n+1)/2} \int_0^{\infty} e^{-y} y^{(n-1)/2} dy \\ &amp;= \frac{1}{2} \alpha^{-(n+1)/2} \Gamma\left(\frac{1}{2} n + \frac{1}{2}\right),\end{aligned}</math>
+</div>
+<div data-bbox="159 692 789 710" data-label="Text">
+<p>where <math>\Gamma(x)</math> is the gamma function. In particular, if <math>n = 2r</math> with <math>r &gt; 0</math>, then</p>
+</div>
+<div data-bbox="384 715 607 751" data-label="Equation-Block">
+<math display="block">I_{2r} = \frac{(2r-1)!!}{2^{r+1}} \sqrt{\frac{\pi}{\alpha^{2r+1}}},</math>
+</div>
+<div data-bbox="159 758 596 775" data-label="Text">
+<p>where <math>(2r-1)!! = 1 \cdot 3 \cdot 5 \cdot \dots (2r-1)</math>. If <math>r = 0</math>, then</p>
+</div>
+<div data-bbox="424 777 561 797" data-label="Equation-Block">
+<math display="block">I_0 = \frac{1}{2} \sqrt{(\pi/\alpha)}.</math>
+</div>
+<div data-bbox="159 802 314 818" data-label="Text">
+<p>If <math>n = 2r+1</math>, then</p>
+</div>
+<div data-bbox="423 822 568 840" data-label="Equation-Block">
+<math display="block">I_{2r+1} = r!/2\alpha^{r+1}.</math>
+</div>
+<div data-bbox="159 848 833 879" data-label="Text">
+<p>The same integral from <math>-\infty</math> to <math>+\infty</math> is zero if <math>n = 2r+1</math> and twice the integral from 0 to <math>\infty</math> if <math>n = 2r</math>.</p>
+</div>

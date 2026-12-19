@@ -1,0 +1,50 @@
+<div data-bbox="166 75 193 90" data-label="Page-Header">90</div>
+<div data-bbox="401 75 601 90" data-label="Page-Header">The Gibbs Distribution</div>
+<div data-bbox="166 102 837 156" data-label="Text">
+<p>i.e. the purely quantum probability distribution for the coordinate in the ground state of the oscillator.<sup>†</sup> This corresponds to the fact that when <math>T \ll \hbar\omega</math> the oscillations are hardly excited at all.</p>
+</div>
+<div data-bbox="166 158 837 287" data-label="Text">
+<p>The probability distribution for the momentum of the oscillator can be written by analogy with (30.3) without repeating the calculation. The reason is that the problem of quantisation of the oscillator is completely symmetrical as regards the coordinate and the momentum, and the oscillator wave functions in the <math>p</math> representation are the same as its ordinary coordinate wave functions (<math>q</math> being replaced by <math>p/\omega</math>; see <i>Quantum Mechanics</i>, § 23, Problem 1. The required distribution is therefore</p>
+</div>
+<div data-bbox="264 299 837 338" data-label="Equation-Block">
+<math display="block">dw_p = \left( \frac{1}{\pi\hbar\omega} \tanh \frac{\hbar\omega}{2T} \right)^{1/2} \exp \left\{ -\frac{p^2}{\hbar\omega} \tanh \frac{\hbar\omega}{2T} \right\} dp. \quad (30.4)</math>
+</div>
+<div data-bbox="166 351 837 386" data-label="Text">
+<p>In the limit of classical mechanics (<math>\hbar\omega \ll T</math>) this becomes the usual Maxwellian distribution:</p>
+</div>
+<div data-bbox="378 393 837 411" data-label="Equation-Block">
+<math display="block">dw_p = (2\pi T)^{-1/2} e^{-p^2/2T} dp. \quad (30.5)</math>
+</div>
+<div data-bbox="453 440 546 454" data-label="Section-Header">
+<h3>PROBLEM</h3>
+</div>
+<div data-bbox="186 464 736 479" data-label="Text">
+<p>Determine the coordinate density matrix for a harmonic oscillator.</p>
+</div>
+<div data-bbox="166 488 835 519" data-label="Text">
+<p>SOLUTION. The coordinate density matrix for an oscillator in statistical equilibrium is</p>
+</div>
+<div data-bbox="364 527 646 560" data-label="Equation-Block">
+<math display="block">\varrho(q, q') = a \sum_{n=0}^{\infty} e^{-\epsilon_n T} \psi_n(q') \psi_n(q);</math>
+</div>
+<div data-bbox="166 576 835 608" data-label="Text">
+<p>see the footnote following (5.4). We put <math>q = r+s</math>, <math>q' = r-s</math>, and calculate the derivative <math>(\partial\varrho/\partial s)_r</math>. As in the similar calculation above, we find</p>
+</div>
+<div data-bbox="222 619 774 697" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial\varrho}{\partial s} &amp;= \frac{\partial\varrho}{\partial q} - \frac{\partial\varrho}{\partial q'} \\ &amp;= -\frac{a\omega}{\hbar} (1 + e^{-\hbar\omega/T}) \sum_{n=0}^{\infty} q_{n+1} [\psi_{n+1}(q) \psi_n(q') - \psi_n(q) \psi_{n+1}(q')]. \end{aligned}</math>
+</div>
+<div data-bbox="166 710 835 744" data-label="Text">
+<p>On calculating <math>s\varrho = \frac{1}{2}(q-q')\varrho</math> in the same way and comparing it with the derivative, we obtain</p>
+</div>
+<div data-bbox="335 750 631 766" data-label="Equation-Block">
+<math display="block">(\partial\varrho/\partial s)_r = -s\varrho(2\omega/\hbar) \coth(\hbar\omega/2T),</math>
+</div>
+<div data-bbox="166 771 230 786" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="340 794 657 828" data-label="Equation-Block">
+<math display="block">\varrho(q, q') = A(r) \exp \left( -s^2 \frac{\omega}{\hbar} \coth \frac{\hbar\omega}{2T} \right).</math>
+</div>
+<div data-bbox="166 848 835 879" data-label="Footnote">
+<p><sup>†</sup> This is the squared modulus of the wave function of the ground state of the oscillator.</p>
+</div>

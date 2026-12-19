@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\mixaxes{T}
+\coordinate (K) at (2.52,3.84);
+\def\dew{(0,2.37) .. controls (.58,3.28) and (1.65,3.84) .. (K)
+ .. controls (3.58,3.84) and (4.5,3.36) .. (5,2.74)}
+\def\bubble{(5,2.74) .. controls (4.07,2.93) and (3,3.84) .. (K)
+ .. controls (2.06,3.84) and (.94,2.57) .. (0,2.37)}
+\tier{\dew \bubble --cycle}
+\draw[track] \dew; \draw[isotherm] \bubble;
+\end{tikzpicture}

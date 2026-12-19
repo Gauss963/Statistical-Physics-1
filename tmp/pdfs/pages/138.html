@@ -1,0 +1,48 @@
+<div data-bbox="162 71 206 89" data-label="Page-Header">§ 40</div>
+<div data-bbox="363 71 634 89" data-label="Page-Header"><i>Ideal Gases Not in Equilibrium</i></div>
+<div data-bbox="797 71 835 88" data-label="Page-Header">119</div>
+<div data-bbox="165 98 780 119" data-label="Text">
+<p>Since the numbers <math>N_j</math> are large, we can use the approximate formula<sup>†</sup></p>
+</div>
+<div data-bbox="398 124 835 143" data-label="Equation-Block">
+<math display="block">\log N! \cong N \log (N/e), \quad (40.3)</math>
+</div>
+<div data-bbox="165 144 253 161" data-label="Text">
+<p>obtaining</p>
+</div>
+<div data-bbox="391 159 835 187" data-label="Equation-Block">
+<math display="block">S = \sum_j N_j \log (eG_j/N_j). \quad (40.4)</math>
+</div>
+<div data-bbox="165 200 837 275" data-label="Text">
+<p>This formula gives the solution of the problem, determining the entropy of an ideal gas in any macroscopic state defined by the set of numbers <math>N_j</math>. It may be rewritten by using the mean numbers <math>\bar{n}_j</math> of particles in each of the quantum states in group <math>j</math>: <math>\bar{n}_j = N_j/G_j</math>. Then</p>
+</div>
+<div data-bbox="398 277 835 305" data-label="Equation-Block">
+<math display="block">S = \sum_j G_j \bar{n}_j \log (e/\bar{n}_j). \quad (40.5)</math>
+</div>
+<div data-bbox="165 317 837 411" data-label="Text">
+<p>If the motion of the particles is quasi-classical, then in this formula we can change to the particle distribution in phase space. Let the phase space of a particle be divided into regions <math>\Delta p^{(j)} \Delta q^{(j)}</math>, each of which is small but nevertheless contains a large number of particles. The numbers of quantum states belonging to these regions are</p>
+</div>
+<div data-bbox="354 415 835 435" data-label="Equation-Block">
+<math display="block">G_j = \Delta p^{(j)} \Delta q^{(j)} / (2\pi\hbar)^r = \Delta \tau^{(j)}, \quad (40.6)</math>
+</div>
+<div data-bbox="163 446 835 558" data-label="Text">
+<p>where <math>r</math> is the number of degrees of freedom of the particle; the numbers of particles in these states may be written as <math>N_j = n(p, q) \Delta \tau^{(j)}</math>, where <math>n(p, q)</math> is the particle density distribution in phase space. We substitute these expressions in (40.5), and use the fact that the regions <math>\Delta \tau^{(j)}</math> are small in size and large in number to replace the summation over <math>j</math> by integration over the whole phase space of the particle:</p>
+</div>
+<div data-bbox="400 561 835 583" data-label="Equation-Block">
+<math display="block">S = \int n \log (e/n) d\tau. \quad (40.7)</math>
+</div>
+<div data-bbox="163 593 835 704" data-label="Text">
+<p>In a state of equilibrium, the entropy must be a maximum (as applied to the ideal gas, this statement is sometimes called <i>Boltzmann's H theorem</i>). We shall show how this condition may be used to find the distribution function for the gas particles in a state of statistical equilibrium. The problem is to find <math>\bar{n}_j</math> such that the sum (40.5) has the maximum value possible under the subsidiary conditions</p>
+</div>
+<div data-bbox="386 708 610 768" data-label="Equation-Block">
+<math display="block">\begin{aligned} \sum_j N_j &amp;= \sum_j G_j \bar{n}_j = N, \\ \sum_j \varepsilon_j N_j &amp;= \sum_j \varepsilon_j G_j \bar{n}_j = E, \end{aligned}</math>
+</div>
+<div data-bbox="163 784 835 817" data-label="Footnote">
+<p><sup>†</sup> When <math>N</math> is large, the sum <math>\log N! = \log 1 + \log 2 + \dots + \log N</math> may be approximately replaced by the integral</p>
+</div>
+<div data-bbox="444 819 548 859" data-label="Equation-Block">
+<math display="block">\int_0^N \log x \cdot dx,</math>
+</div>
+<div data-bbox="163 864 340 881" data-label="Text">
+<p>which leads to (40.3).</p>
+</div>

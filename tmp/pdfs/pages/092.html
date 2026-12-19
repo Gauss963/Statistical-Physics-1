@@ -1,0 +1,46 @@
+<div data-bbox="163 71 206 89" data-label="Page-Header">§ 25</div>
+<div data-bbox="314 71 692 89" data-label="Page-Header">Equilibrium of a Body in an External Field</div>
+<div data-bbox="810 71 839 87" data-label="Page-Header">73</div>
+<div data-bbox="449 107 544 121" data-label="Section-Header">PROBLEM</div>
+<div data-bbox="182 129 816 146" data-label="Text">
+<p>Derive an expression for the specific heat <math>C_v</math> in terms of the variables <math>T, \mu, V</math>.</p>
+</div>
+<div data-bbox="163 154 833 187" data-label="Text">
+<p>SOLUTION. We transform the derivative <math>C_v = T(\partial S/\partial T)_{V,N}</math> to the variables <math>T, V, \mu</math>, writing (with <math>V</math> regarded as a constant throughout)</p>
+</div>
+<div data-bbox="186 191 805 229" data-label="Equation-Block">
+<math display="block">\left(\frac{\partial S}{\partial T}\right)_N = \frac{\partial(S, N)}{\partial(T, N)} = \frac{\partial(S, N)/\partial(T, \mu)}{\partial(T, N)/\partial(T, \mu)} = \left(\frac{\partial S}{\partial T}\right)_\mu - \frac{(\partial S/\partial \mu)_T(\partial N/\partial T)_\mu}{(\partial N/\partial \mu)_T}.</math>
+</div>
+<div data-bbox="161 240 628 259" data-label="Text">
+<p>But <math>(\partial S/\partial \mu)_T = -\partial^2 \Omega/\partial T \partial \mu = (\partial N/\partial T)_\mu</math>, and therefore</p>
+</div>
+<div data-bbox="363 263 638 302" data-label="Equation-Block">
+<math display="block">C_v = T \left\{ \left( \frac{\partial S}{\partial T} \right)_\mu - \frac{[(\partial N/\partial T)_\mu]^2}{(\partial N/\partial \mu)_T} \right\}.</math>
+</div>
+<div data-bbox="161 333 572 351" data-label="Section-Header">
+<h3>§ 25. Equilibrium of a body in an external field</h3>
+</div>
+<div data-bbox="161 360 836 453" data-label="Text">
+<p>Let us consider a body in an external field which is constant in time. The different parts of the body are in different conditions, and the body will therefore be inhomogeneous. One of the conditions of equilibrium of such a body is again that the temperature should be constant throughout it, but the pressure will now vary from point to point.</p>
+</div>
+<div data-bbox="161 454 836 564" data-label="Text">
+<p>To derive the second condition of equilibrium, let us consider two adjoining volumes in the body and maximise their entropy <math>S = S_1 + S_2</math> when the remainder of the body is in a fixed state. One necessary condition for a maximum is that the derivative <math>\partial S/\partial N_1</math> should be zero. Since the total number of particles <math>N_1 + N_2</math> in these two parts of the body is regarded as constant, we have</p>
+</div>
+<div data-bbox="293 570 703 605" data-label="Equation-Block">
+<math display="block">\frac{\partial S}{\partial N_1} = \frac{\partial S_1}{\partial N_1} + \frac{\partial S_2}{\partial N_2} \frac{\partial N_2}{\partial N_1} = \frac{\partial S_1}{\partial N_1} - \frac{\partial S_2}{\partial N_2} = 0.</math>
+</div>
+<div data-bbox="161 622 634 640" data-label="Text">
+<p>The equation <math>dE = T dS + \mu dN</math>, written in the form</p>
+</div>
+<div data-bbox="411 646 585 679" data-label="Equation-Block">
+<math display="block">dS = \frac{dE}{T} - \frac{\mu}{T} dN,</math>
+</div>
+<div data-bbox="161 697 839 770" data-label="Text">
+<p>shows that the derivative <math>\partial S/\partial N</math> for constant <math>E</math> and <math>V</math> is <math>-\mu/T</math>. Thus <math>\mu_1/T_1 = \mu_2/T_2</math>. But in equilibrium <math>T_1 = T_2</math>, so that <math>\mu_1 = \mu_2</math>. We therefore conclude that in equilibrium in an external field, in addition to the constancy of temperature, we must have</p>
+</div>
+<div data-bbox="437 773 839 791" data-label="Equation-Block">
+<math display="block">\mu = \text{constant}, \quad (25.1)</math>
+</div>
+<div data-bbox="161 802 839 876" data-label="Text">
+<p>i.e. the chemical potential of every part of the body must be the same. The chemical potential of each part is a function of its temperature and pressure, as well as of the parameters which define the external field. If there is no field, the constancy of <math>\mu</math> and <math>T</math> necessarily implies that of the pressure.</p>
+</div>

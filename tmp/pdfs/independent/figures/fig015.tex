@@ -1,0 +1,7 @@
+\begin{tikzpicture}[mechanics]
+\phaseaxes{5}{4.7}{T}{\mu}
+\draw[guide] (2.18,0) node[below] {$T_0$} -- (2.18,2.69);
+\draw[track] plot[domain=.68:3.72] (\x,{2.69-.55*(\x-2.18)-.073*(\x-2.18)^2}) node[right] {$\mu_1$};
+\draw[isotherm] plot[domain=.9:3.2] (\x,{2.69-1.16*(\x-2.18)-.14*(\x-2.18)^2}) node[below right] {$\mu_2$};
+\fill (2.18,2.69) circle (1.4pt);
+\end{tikzpicture}

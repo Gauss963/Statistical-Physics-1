@@ -1,0 +1,19 @@
+% Parametrise by the order parameter. B and B' are exact turning points.
+\begin{tikzpicture}[mechanics]
+\foreach \off/\lab/\sign in {0/a/>,7.5/b/<}{
+ \begin{scope}[xshift=\off cm]
+ \draw[Guide,thin] (-2.83,0)--(2.87,0) node[below] {$h$}
+ (0,-2.76)--(0,2.76) node[left] {$\eta$};
+ \node at (2.12,-1.83) {$t\sign0$};
+ \node at (0,-3.17) {(\lab)};
+ \end{scope}}
+\draw[track] plot[samples=81,domain=-1.95:1.95] ({.92*\x+.112*\x^3},\x);
+\begin{scope}[xshift=7.5cm]
+\draw[guide] (-.58,.9)--(-.58,-1.8) (.58,-.9)--(.58,1.8);
+\draw[isotherm,dashed] plot[domain=-1.73205:1.73205,samples=105] ({.29*(\x^3-3*\x)},.9*\x);
+\foreach \s in {-1,1}{
+ \draw[isotherm] plot[domain=1.73205:2.55,samples=51] ({.29*\s*(\x^3-3*\x)},.9*\s*\x);}
+\foreach \x/\y/\n/\p in {0/0/O/above right,0/1.559/A/above left,0/-1.559/A'/below right,-.58/.9/B/left,.58/-.9/B'/right,.58/1.8/D/above,-.58/-1.8/D'/below}
+ \fill[ForceRed] (\x,\y) circle (1.25pt) node[\p,text=black,font=\footnotesize] {$\n$};
+\end{scope}
+\end{tikzpicture}

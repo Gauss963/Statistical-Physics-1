@@ -1,0 +1,754 @@
+% Source PDF 282
+\chapter{Solutions}
+\origpage{263}%
+\section{Systems containing different particles}
+
+\lead{Hitherto} we have considered only bodies consisting of identical particles. Let us now go on to discuss systems which contain different particles. These include all kinds of mixtures of more than one substance; if the mixture contains much more of one substance than of the others, it is called a \emph{solution} of the other substances in the predominant substance (the \emph{solvent}).
+
+The number of \emph{independent components} of the system customarily signifies the number of substances whose quantities in a state of complete equilibrium can be specified arbitrarily. All the thermodynamic quantities for a system in complete equilibrium are entirely determined, for example, by the temperature, the pressure and the numbers of particles of the independent components. The number of independent components may not be the same as the total number of different substances in the system if a chemical reaction can occur between the latter; if such a system is in partial equilibrium only, the determination of its thermodynamic quantities requires, in general, a knowledge of the amounts of all the substances present in it.
+
+It is easy to generalise the results of \S{}24 to bodies consisting of different substances. Firstly, all the thermodynamic quantities must be homogeneous functions of the first order in all the additive variables---the numbers of the different particles and the volume.
+
+Next, instead of the concept of a single chemical potential of the body as the derivative of some one of its thermodynamic potentials with respect to the number of particles (\S{}24), there are chemical potentials $\mu_i$ for each component of the mixture, which are the derivatives of the thermodynamic potential with respect to the numbers $N_i$ of particles of the components. Accordingly, the sum $\sum \mu_i \dd N_i$ must now replace $\mu \dd N$ in all the formulae (24.5) and (24.7)--(24.9).
+
+For example, the expression for the differential $\dd \Phi$ becomes
+\[\dd \Phi = -S \dd T + V \dd P + \sum_i \mu_i \dd N_i\]
+and the chemical potential is
+\[\mu_i = (\partial\Phi/\partial N_i)_{P,T}.\tag{85.1}\]
+% Source PDF 283
+\origpage{264}%
+The chemical potentials are then expressed as functions of the pressure, the temperature and the \emph{concentrations}, i.e.~the ratios of the numbers of particles of the different substances. These numbers of particles can appear in $\mu_i$ only as ratios, since $\Phi$ is a homogeneous function of the first order in the $N_i$, and the chemical potentials must therefore be homogeneous functions of zero order in these variables.
+
+From the fact that $\Phi$ is a homogeneous function of the first order in the $N_i$, we have, using Euler's theorem,
+\[\Phi = \sum_i N_i \partial \Phi / \partial N_i = \sum_i \mu_i N_i,\tag{85.2}\]
+which is a generalisation of the formula $\Phi = N\mu$.
+
+For the potential $\Omega$ we now have
+\[\Omega = F - \sum \mu_i N_i\]
+and hence again $\Omega = -PV$. The last formula ceases to be valid only for bodies in an external field, when the pressure in different parts of the bodies is different.
+
+The results of \S{}25 can also be generalised immediately: the conditions of equilibrium for a system in an external field require the temperature and also the chemical potential of each component to be constant throughout the system:
+\[\mu_i = \text{constant.}\tag{85.3}\]
+Finally, the Gibbs distribution for systems consisting of different particles becomes
+\[w_{nN_1N_2\dots} = \exp \left\{ \frac{\Omega + \sum \mu_i N_i - E_{nN_1N_2\dots}}{T} \right\},\tag{85.4}\]
+an obvious generalisation of formula (35.2).
+
+\section{The phase rule}
+
+Let us now consider a system consisting of different substances and comprising $r$ phases in contact (each phase containing, in general, all the substances).
+
+Let the number of independent components in the system be $n$. Then each phase is described by its pressure, temperature and $n$ chemical potentials. We have seen in \S{}81 that the condition for equilibrium of phases consisting of identical particles is that temperature, pressure and chemical potential should be equal. It is evident that, in the general case of more than one component, the phase equilibrium condition will be that the temperature, pressure and each chemical potential are equal. Let $T$ and $P$ be the common
+% Source PDF 284
+\origpage{265}%
+temperature and pressure of the phases. In order to distinguish the chemical potentials belonging to different phases and components we shall write them with a roman index for the phase and an arabic suffix for the component. Then the phase equilibrium conditions may be written
+\[\left.\begin{array}{ccccccc}\mu_1^{\mathrm I}&=&\mu_1^{\mathrm{II}}&=&\cdots&=&\mu_1^r,\\\mu_2^{\mathrm I}&=&\mu_2^{\mathrm{II}}&=&\cdots&=&\mu_2^r,\\\cdots&&\cdots&&\cdots&&\cdots\\\mu_n^{\mathrm I}&=&\mu_n^{\mathrm{II}}&=&\cdots&=&\mu_n^r.\end{array}\right\}\tag{86.1}\]
+Each of these potentials is a function of $n+1$ independent variables: $P$, $T$, and $n-1$ concentrations of different components in the phase concerned (each phase contains $n$ independent numbers of particles of different kinds, giving $n-1$ independent ratios).
+
+The conditions (86.1) form a set of $n(r-1)$ equations. The number of unknowns is $2+r(n-1)$. If these equations have solutions, the number of equations must certainly not be greater than the number of unknowns, i.e.~$n(r-1) \leq 2+r(n-1)$, or
+\[r \leq n+2.\tag{86.2}\]
+In other words, in a system consisting of $n$ independent components, not more than $n+2$ phases can be in equilibrium simultaneously. This is called \emph{Gibbs' phase rule}. We have seen a particular case of it in \S{}81: when there is one component, the number of phases that exist in contact at one time cannot exceed three.
+
+If the number $r$ of coexisting phases is less than $n+2$, $n+2-r$ of the variables in equations (86.1) can obviously take arbitrary values. That is, we can arbitrarily vary any $n+2-r$ variables without destroying the equilibrium; the other variables must, of course, be varied in a definite manner. The number of variables which can be arbitrarily varied without destroying the equilibrium is called the number of \emph{thermodynamic degrees of freedom} of the system. If this is denoted by $f$, the phase rule may be written
+\[f = n+2-r,\tag{86.3}\]
+where $f$ cannot, of course, be less than zero. If the number of phases has its maximum possible value $n+2$, then $f = 0$, i.e.~all the variables in equations (86.1) have definite values, and none of them can be varied without destroying the equilibrium and causing one of the phases to disappear.
+
+\section{Weak solutions}
+
+We shall now consider (in \S{}\S{}87--91) the thermodynamic properties of weak solutions, i.e.~those in which the number of molecules of the dissolved substances (the \emph{solutes}) is much less than the number of solvent molecules. Let
+% Source PDF 285
+\origpage{266}%
+us first take the case of a solution with only one solute; the generalisation to a solution with more than one solute is immediate.
+
+Let $N$ be the number of solvent molecules in the solution, and $n$ the number of solute molecules. The ratio $c = n/N$ is the \emph{concentration} of the solution, and from the above hypothesis $c \ll 1$.
+
+Let us derive an expression for the thermodynamic potential of the solution. Let $\Phi_0(P, T, N)$ be the thermodynamic potential of the pure solvent (containing no solute). According to the formula $\Phi = N\mu$ (which is valid for pure substances) it can be written $\Phi_0 = N\mu_0(P, T)$, where $\mu_0(P, T)$ is the chemical potential of the pure solvent. Let $\alpha = \alpha(P, T, N)$ denote the small change which would occur in the thermodynamic potential if one molecule of solute were added to the solvent. Since the solution is assumed weak, the solute molecules in it are comparatively far apart, and their interaction is therefore weak. Neglecting this interaction, we can then say that the change in the thermodynamic potential when $n$ molecules are added to the solvent is $n\alpha$. But the expression $\Phi_0 + n\alpha$ thus obtained fails to take account of the fact that all the molecules of the solute are identical. This is the expression which would be obtained from formula (31.5) if all the solute particles were regarded as different in calculating the partition function. As we know (cf.~31.7), the partition function thus calculated must in fact be divided by $n!$.\fn{Here we neglect quantum effects, which is always permissible for a weak solution, as it is for a sufficiently rarefied gas.}
+
+This leads to an additional term $T \log n!$ in the free energy, and therefore in the potential $\Phi$. Thus
+\[\Phi = N\mu_0(P, T) + n\alpha(P, T, N) + T \log n!.\]
+Next, since $n$ is itself a very large number, though small in comparison with $N$, we can write $\log n! = n \log (n/e)$ in the last term. Then
+\[\begin{aligned} \Phi &= N\mu_0 + n[\alpha + T \log (n/e)] \\ &= N\mu_0 + nT \log [(n/e)e^{\alpha/T}]. \end{aligned}\]
+We now take into consideration the fact that $\Phi$ must be a homogeneous function of the first order in $n$ and $N$. For this to be so it is clearly necessary that $e^{\alpha/T}$ in the argument of the logarithm should be of the form $f(P, T)/N$. Thus
+\[\Phi = N\mu_0 + nT \log [(n/eN)f(P, T)].\]
+Defining a new function $\psi(P, T) = T \log f(P, T)$, we finally have for the thermodynamic potential of the solution the expression
+\[\Phi = N\mu_0(P, T) + nT \log (n/eN) + n\psi(P, T).\tag{87.1}\]
+% Source PDF 286
+\origpage{267}%
+The assumption, made at the beginning of this section, about the addition of a term of the form $n\alpha$ to the potential of the pure solvent amounts essentially to an expansion in powers of $n$, retaining only the leading terms. The term of the next order in $n$ is proportional to $n^2$, and by the homogeneity in the variables $n$ and $N$ it must be $n^2\beta(P, T)/2N$, where $\beta$ is a function of $P$ and $T$ only. Thus the thermodynamic potential of a weak solution as far as the second-order terms is
+\[\Phi = N\mu_0(P, T) + nT \log(n/eN) + n\psi(P, T) + (n^2/2N)\beta(P, T).\tag{87.2}\]
+The generalisation of this to the case of a solution of more than one substance will obviously be
+\[\Phi = N\mu_0 + \sum_i n_i T \log(n_i/eN) + \sum_i n_i \psi_i + \sum_{i,k} (n_i n_k / 2N) \beta_{ik},\tag{87.3}\]
+where the $n_i$ are the numbers of molecules of the various solutes.
+
+From (87.1) we can easily find the chemical potentials for the solvent ($\mu$) and the solute ($\mu'$): the former is
+\[\mu = \partial\Phi/\partial N = \mu_0 - Tn/N = \mu_0 - Tc,\tag{87.4}\]
+and the latter is
+\[\mu' = \partial\Phi/\partial n = T \log(n/N) + \psi = T \log c + \psi.\tag{87.5}\]
+\section{Osmotic pressure}
+
+In this and the following sections we shall discuss some properties of solutions, again assuming them weak and therefore using the results of \S{}87.
+
+Let us suppose that two solutions of the same substance in the same solvent but with different concentrations $c_1$ and $c_2$ are separated by a partition through which solvent molecules can pass but solute molecules cannot (a semi-permeable membrane). The pressures on the two sides of the membrane will then be different; the argument in \S{}12 to prove the equality of pressures is invalid here, because of the presence of the semi-permeable membrane. The difference between the pressures is called the \emph{osmotic pressure}.
+
+The condition of equilibrium between the two solutions is (apart from the equality of their temperatures) that the chemical potentials of the solvent in them should be equal. The chemical potentials of the solute need not be the same, since the semi-permeability of the membrane means that there is equilibrium only with respect to the solvent.
+
+Denoting the pressures in the two solutions by $P_1$ and $P_2$, and using the expression (87.4), we obtain the equilibrium condition in the form
+\[\mu_0(P_1, T) - c_1 T = \mu_0(P_2, T) - c_2 T.\tag{88.1}\]
+% Source PDF 287
+\origpage{268}%
+The pressure difference $P_2 - P_1 = \Delta P$ (i.e.~the osmotic pressure) is relatively small for weak solutions, and so we can expand $\mu_0(P_2, T)$ in powers of $\Delta P$, retaining only the first two terms:
+\[\mu_0(P_2, T) = \mu_0(P_1, T) + \Delta P \cdot \partial \mu_0 / \partial P.\]
+Substitution in (88.1) gives
+\[\Delta P \cdot \partial \mu_0 / \partial P = (c_2 - c_1)T.\]
+But $\partial \mu_0 / \partial P$ is just the molecular volume $v$ of the pure solvent. Thus
+\[\Delta P = (c_2 - c_1)T/v.\tag{88.2}\]
+In particular, if there is pure solvent on one side of the membrane ($c_1 = 0$, $c_2 = c$), the osmotic pressure is
+\[\Delta P = cT/v = nT/V,\tag{88.3}\]
+where $n$ is the number of solute molecules in a volume $V$ of solvent; since the solution is weak, $V$ is almost exactly equal to the total volume of the solution. Formula (88.3) is called \emph{van't Hoff's formula}. It should be pointed out that this formula is applicable to weak solutions independently of the particular solvent and solute concerned, and that it resembles the equation of state of an ideal gas. The gas pressure is replaced by the osmotic pressure, the gas volume by the solution volume, and the number of particles in the gas by the number of molecules of solute.
+
+\section{Solvent phases in contact}
+
+Let us consider the equilibrium of two solvent phases in contact, with a certain amount of the same substance dissolved in each. The equilibrium conditions are (apart from the equality of pressures and temperatures) the equality of the chemical potentials of the solvent and those of the solute in the two phases. Here we shall use the first condition, writing it in the form
+\[\mu_0^{\mathrm I}(P, T) - c_{\mathrm I} T = \mu_0^{\mathrm{II}}(P, T) - c_{\mathrm{II}} T,\tag{89.1}\]
+where $c_{\mathrm I}$, $c_{\mathrm{II}}$ are the concentrations and $\mu_0^{\mathrm I}$, $\mu_0^{\mathrm{II}}$ the chemical potentials of the two phases of the pure solvent.
+
+It must be noted that the system considered here, consisting of two components and two phases, has two thermodynamic degrees of freedom. Of the four quantities $P$, $T$, $c_{\mathrm I}$, $c_{\mathrm{II}}$, therefore, only two may be chosen arbitrarily; if we choose $P$ or $T$ and one of the concentrations, for example, then the other concentration has a definite value.
+
+% Source PDF 288
+\origpage{269}%
+If the two solvent phases contained no solute, the condition for their equilibrium would be
+\[\mu_0^{\mathrm I}(P_0, T_0) = \mu_0^{\mathrm{II}}(P_0, T_0),\tag{89.2}\]
+the temperature and pressure of both phases being denoted by $T_0$ and $P_0$.
+
+Thus, whereas in the equilibrium of pure solvent phases the relation between pressure and temperature is given by equation (89.2), when any substance is dissolved in these phases the relation is given by equation (89.1). For weak solutions the two equations are not greatly different.
+
+Let us now expand $\mu_0^{\mathrm I}(P, T)$ and $\mu_0^{\mathrm{II}}(P, T)$ in equation (89.1) in powers of $P - P_0 = \Delta P$ and $T - T_0 = \Delta T$, where $P_0$ and $T_0$ are the pressure and temperature at some point on the equilibrium curve of the pure solvent phases close to a given point $P, T$ on the equilibrium curve of the solution phases. Retaining in the expansion only the first-order terms in $\Delta P$ and $\Delta T$, and using (89.2), we have from (89.1)
+\[\frac{\partial \mu_0^{\mathrm I}}{\partial T} \Delta T + \frac{\partial \mu_0^{\mathrm I}}{\partial P} \Delta P - c_{\mathrm I} T = \frac{\partial \mu_0^{\mathrm{II}}}{\partial T} \Delta T + \frac{\partial \mu_0^{\mathrm{II}}}{\partial P} \Delta P - c_{\mathrm{II}} T.\]
+But $-\partial \mu_0 / \partial T$ and $\partial \mu_0 / \partial P$ are just the entropy $s$ and the volume $v$ of the pure solvent (per molecule). Adding the suffix denoting the phase, we have
+\[-(s_{\mathrm I} - s_{\mathrm{II}}) \Delta T + (v_{\mathrm I} - v_{\mathrm{II}}) \Delta P = (c_{\mathrm I} - c_{\mathrm{II}}) T.\tag{89.3}\]
+According to formula (81.5), we have $(s_{\mathrm{II}} - s_{\mathrm I}) T = q$, where $q$ is the latent heat of transition of the solvent from phase I to phase II. Thus (89.3) may be written
+\[(q/T) \Delta T + (v_{\mathrm I} - v_{\mathrm{II}}) \Delta P = (c_{\mathrm I} - c_{\mathrm{II}}) T.\tag{89.4}\]
+Let us examine two particular cases of this formula. We first choose the point $P_0, T_0$ such that $P_0 = P$. Then $\Delta T$ will be the horizontal distance between the two curves, i.e.~the change in the temperature of transition between the two phases when the solute is added, or the difference between the transition temperature $T$ (at pressure $P$) when both phases are solutions and the transition temperature $T_0$ (at the same pressure) for the pure solvent. Since $\Delta P = 0$ here, (89.4) gives
+\[\Delta T = T^2(c_{\mathrm I} - c_{\mathrm{II}})/q.\tag{89.5}\]
+If one of the phases (I, say) is the pure solvent ($c_{\mathrm{II}} = 0, c_{\mathrm I} = c$), then
+\[\Delta T = T^2 c / q.\tag{89.6}\]
+This formula determines, in particular, the change in the freezing point when the solute is added, if the solute is insoluble in the solid phase; the two phases are then the liquid solution and the solid solvent, and $\Delta T$ is the difference between the temperature at which the solvent freezes out of the solution and
+% Source PDF 289
+\origpage{270}%
+that at which the pure solvent freezes. On freezing, heat is liberated, i.e.~$q$ is negative. Hence $\Delta T < 0$ also; i.e.~if the pure solvent freezes out, the addition of solute lowers the freezing point.
+
+The relation (89.6) also determines the change in the boiling point when the solute is added, if the solute is not volatile; the two phases are then the liquid solution and the solvent vapour, and $\Delta T$ is the difference between the temperature at which the solvent boils off from the solution and that at which the pure solvent boils. Since heat is absorbed in boiling, $q > 0$ and therefore $\Delta T > 0$, i.e.~the boiling point is raised by the addition of the solute.
+
+All these consequences of formula (89.6) are fully in accordance with Le Chatelier's principle. For example, let a liquid solution be in equilibrium with the solid solvent. If the concentration of the solution is increased, then by Le Chatelier's principle the freezing point must be lowered so that part of the solid solvent is added to the solution and the concentration is thereby lowered. The system as it were counteracts its disturbance from the equilibrium state. Similarly, if the concentration of the liquid solution in equilibrium with the solvent vapour is increased, the boiling point must be raised so that part of the vapour condenses into the solution and the concentration is lowered.
+
+Let us now consider another particular case of formula (89.4), choosing the point $P_0$, $T_0$ so that $T = T_0$. Then $\Delta P$ is the vertical distance between the two curves, i.e.~the difference between the pressure of the two solution phases in equilibrium and that of the two pure solvent phases in equilibrium (at the same temperature). Here $\Delta T = 0$, and from (89.4) we have
+\[\Delta P = T(c_{\mathrm I} - c_{\mathrm{II}})/(v_{\mathrm I} - v_{\mathrm{II}}).\tag{89.7}\]
+Let us apply formula (89.7) to an equilibrium between liquid and gaseous phases. Then the volume of one phase (the liquid) may be neglected in comparison with that of the other, and (89.7) becomes
+\[\Delta P = T(c_{\mathrm I} - c_{\mathrm{II}})/v,\tag{89.8}\]
+where $v$ is the molecular volume of the gas phase (I). Noting that $Pv = T$, and substituting to the same accuracy $P \cong P_0$ (where $P_0$ is the saturated vapour pressure over the pure solvent), we can write this formula as
+\[\Delta P = P_0(c_{\mathrm I} - c_{\mathrm{II}}).\tag{89.9}\]
+If the gas phase is the pure solvent vapour ($c_{\mathrm I} = 0$, $c_{\mathrm{II}} = c$), then (89.9) becomes
+\[\Delta P/P_0 = -c,\tag{89.10}\]
+where $c$ is the concentration of the solution. This formula gives the difference between the saturated vapour pressure of the solvent over the solution ($P$)
+% Source PDF 290
+\origpage{271}%
+and over the pure solvent ($P_0$). The relative decrease in the saturated vapour pressure when the solute is added is equal to the concentration of the solution (\emph{Raoult's law}).\fn{It will be remembered that $c$ denotes the molecular concentration (ratio of numbers of molecules, $n/N$).}
+
+\section{Equilibrium with respect to the solute}
+
+Let us now consider a system consisting of two solutions in contact, the solutions being of the same substance in different solvents (for instance, in two immiscible liquids), and their concentrations being denoted by $c_1$ and $c_2$.
+
+The equilibrium condition for this system is that the chemical potentials of the solute in the two solutions should be equal. Using (87.5), we can write this condition in the form
+\[T \log c_1 + \psi_1(p, T) = T \log c_2 + \psi_2(p, T).\]
+The functions $\psi_1$ and $\psi_2$ are, of course, different for the different solvents. Hence we find
+\[c_1/c_2 = e^{(\psi_2 - \psi_1)/T}.\tag{90.1}\]
+The right-hand side of this equation is a function of $P$ and $T$ only. Thus the solute is distributed between the solvents in such a way that the ratio of concentrations is always the same (for given pressure and temperature), independently of the total quantities of the solute and solvents (the \emph{distribution law}). The same law obviously applies to a solution of one substance in two adjacent phases of the same solvent.
+
+Now let us consider the equilibrium between a gas (assumed ideal) and a solution of it in a liquid or solid solvent. The equilibrium condition, i.e.~the equality of the chemical potentials of the pure gas and the dissolved gas, can be written (using (42.6) and (87.5)) in the form
+\[T \log c + \psi(P, T) = T \log P + \chi(T),\]
+whence
+\[c = P e^{(\chi - \psi)/T}.\tag{90.2}\]
+The function $\psi(P, T)$ describes the properties of the liquid (or solid) solution. At low pressures, the properties of a liquid depend only very slightly on the pressure. Hence the dependence of $\psi(P, T)$ on the pressure is unimportant, and we can suppose that the coefficient of $P$ in (90.2) is a constant independent of the pressure:
+\[c = P \times \text{constant}.\tag{90.3}\]
+% Source PDF 291
+\origpage{272}%
+Thus, when a gas dissolves, the concentration of the (weak) solution is proportional to the gas pressure (\emph{Henry's law}).\fn{It is assumed that the molecules dissolve unchanged. If they dissociate (as in the dissolution of hydrogen $\mathrm{H}_2$ in certain metals), the dependence of the concentration on the pressure is different; see \S{}102, Problem 3.}
+
+\problems
+
+\problem Find the variation of concentration with height for a solution in a gravitational field.
+
+\solution We apply the equilibrium condition (85.3) in an external field, writing it for the solute: $T \log c + \psi(P, T) + mgz = \text{constant}$, since the potential energy of a solute molecule in the gravitational field is $mgz$ ($z$ being the height, and $m$ the mass of the molecule). We differentiate this equation with respect to $z$, noting that the temperature is constant by one of the conditions of equilibrium:
+\[\frac{T}{c} \frac{\dd c}{\dd z} + mg + \frac{\partial \psi}{\partial P} \frac{\dd P}{\dd z} = 0.\]
+Since the volume of the solution is
+\[\frac{\partial \Phi}{\partial P} = N \frac{\partial \mu_0}{\partial P} + n \frac{\partial \psi}{\partial P}\]
+(substituting for $\Phi$ the expression (87.1)), the quantity $\partial \psi / \partial P$ may be called the volume $v'$ per molecule of solute. Hence
+\[\frac{T}{c} \frac{\dd c}{\dd z} + mg + v' \frac{\dd P}{\dd z} = 0.\]
+In order to find $P$ as a function of $z$, we use the equilibrium condition for the solvent:\fn{In this condition the term involving the concentration $(-T \dd c/\dd z)$ is small and may be omitted; in the condition for the solute, it contained $c$ in the denominator and was therefore not small.}
+\[v \dd P / \dd z + Mg = 0,\]
+where $v = \partial \mu_0 / \partial P$ is the molecular volume and $M$ the mass of a solvent molecule. Substituting $\dd P / \dd z$ in the previous condition, we find
+\[\frac{T}{c} \frac{\dd c}{\dd z} + mg - Mg \frac{v'}{v} = 0.\]
+If the solution may be regarded as incompressible, i.e.~$v$ and $v'$ are constants, this gives
+\[c = c_0 e^{-(gz/T)(m-v'M/v)},\]
+where $c_0$ is the concentration of the solution when $z = 0$, i.e.~the usual barometric formula corrected in accordance with Archimedes' principle.
+
+% Source PDF 292
+\origpage{273}%
+\problem Find the relation between the changes in the solubilities of two substances simultaneously dissolved in the same solvent.\fn{The solubility is the concentration of a saturated solution. It is assumed that this concentration is still so small that the formulae of the theory of weak solutions are applicable.}
+
+\solution The interaction between the two solutes is taken into account by the quadratic term (proportional to $n_1 n_2$) in the thermodynamic potential (87.3). The chemical potentials of the solutes are
+\[\mu'_1 = \partial \Phi / \partial n_1 = T \log c_1 + \psi_1 + c_1 \beta_{11} + c_2 \beta_{12}\]
+and similarly for $\mu'_2$ (the concentrations are $c_1 = n_1/N$, $c_2 = n_2/N$). The solubilities $c_{01}$ and $c_{02}$ of each substance in the absence of the other are given by the equilibrium conditions.
+\[\begin{aligned} \mu'_{01} &= T \log c_{01} + \psi_1 + c_{01} \beta_{11}, \\ \mu'_{02} &= T \log c_{02} + \psi_2 + c_{02} \beta_{22}, \end{aligned}\tag{1}\]
+where $\mu'_{01}$ and $\mu'_{02}$ are the chemical potentials of the pure solutes. The joint solubilities $c'_{01}$ and $c'_{02}$ are given by
+\[\begin{aligned} \mu'_{01} &= T \log c'_{01} + \psi_1 + c'_{01} \beta_{11} + c'_{02} \beta_{12}, \\ \mu'_{02} &= T \log c'_{02} + \psi_2 + c'_{02} \beta_{22} + c'_{01} \beta_{12}. \end{aligned}\tag{2}\]
+Subtracting (1) from (2) term by term, and using the relative smallness of the changes in the solubilities ($\delta c_{01} = c'_{01} - c_{01} \ll c_{01}$, $\delta c_{02} \ll c_{02}$), we find
+\[T \delta c_{01} / c_{01} = -c_{02} \beta_{12}, \quad T \delta c_{02} / c_{02} = -c_{01} \beta_{12}.\]
+Hence
+\[\delta c_{01} = \delta c_{02},\]
+i.e.~the changes in the solubilities of the two substances are equal.
+
+\problem Find the relation between the changes of saturated vapour pressure of two solutes when both are present.
+
+\solution The saturated vapour pressures above solutions of each substance separately are given by the equilibrium conditions
+\[T \log P_1 + \chi_1(T) = T \log c_1 + \psi_1 + c_1 \beta_{11},\]
+\[T \log P_2 + \chi_2(T) = T \log c_2 + \psi_2 + c_2 \beta_{22};\]
+the expressions on the left-hand side are the chemical potentials of the two substances in the vapour. The pressures $P'_1$ and $P'_2$ above the solution of both solutes are given by
+\[T \log P'_1 + \chi_1 = T \log c_1 + \psi_1 + c_1 \beta_{11} + c_2 \beta_{12},\]
+\[T \log P'_2 + \chi_2 = T \log c_2 + \psi_2 + c_2 \beta_{22} + c_1 \beta_{12}.\]
+Hence, if the changes $\delta P_1 = P'_1 - P_1$ and $\delta P_2$ are small, we have
+\[T \delta P_1 / P_1 = c_2 \beta_{12}, \quad T \delta P_2 / P_2 = c_1 \beta_{12}.\]
+and the required relation
+\[\frac{\delta P_1}{P_1} / \frac{\delta P_2}{P_2} = \frac{c_2}{c_1}.\]
+
+% Source PDF 293
+\origpage{274}%
+\section{Evolution of heat and change of volume on dissolution}
+
+The process of dissolution is accompanied by the evolution or absorption of heat. Let us now calculate the quantity of heat involved, and first determine the maximum work which can be done as a result of the dissolution process.
+
+Let us suppose that the dissolution occurs at constant pressure and temperature. In this case the maximum work is determined by the change in the thermodynamic potential. Let us calculate it for a process in which a small number $\delta n$ of solute molecules are dissolved in a solution already of concentration $c$. The change $\delta\Phi$ in the total thermodynamic potential of the system is equal to the sum of the changes in the potentials of the solution and the pure solute. Since $\delta n$ molecules of solute are added to the solution, the change in its thermodynamic potential is
+\[\delta\Phi_{\text{sol}} = \frac{\partial\Phi_{\text{sol}}}{\partial n} \delta n = \mu' \delta n,\]
+where $\mu'$ is the chemical potential of the solute in the solution. The change in the potential $\Phi'_0$ of the pure solute is
+\[\delta\Phi'_0 = -\frac{\partial\Phi'_0}{\partial n} \delta n = -\mu'_0 \delta n,\]
+since the number of molecules of it decreases by $\delta n$, $\mu'_0$ being the chemical potential of the pure solute. The total change in the thermodynamic potential in this process is therefore
+\[\delta\Phi = \delta n(\mu' - \mu'_0).\tag{91.1}\]
+We now substitute $\mu'$ from (87.5):
+\[\delta\Phi = -T \delta n \log \frac{c_0(P, T)}{c},\tag{91.2}\]
+where
+\[c_0(P, T) = e^{(\mu'_0 - \psi)/T}\tag{91.3}\]
+is the solubility, i.e.~the concentration of a saturated solution (that is, one which is in equilibrium with the pure solute). This is clear from the fact that in equilibrium $\Phi$ must have a minimum, i.e.~we must have $\delta\Phi = 0$. Formula (91.3) can also be derived directly from the condition for equilibrium between the solution and the pure solute, i.e.~from the equality of the chemical potentials of the pure solute and that in the solution. Note, however, that $c_0$ may be identified with the concentration of the saturated solution only if $c_0$ is small, since all the formulae in the last few sections are applicable only to small concentrations.
+
+% Source PDF 294
+\origpage{275}%
+The expression obtained gives the required quantity of work: $|\delta\Phi|$ is the maximum work which can be done by the dissolution of $\delta n$ molecules, and is also the minimum work which is needed to separate $\delta n$ molecules of solute from a solution of concentration $c$.
+
+There is now no difficulty in calculating the heat $\delta Q_P$ absorbed in dissolution at constant pressure (if $\delta Q_P < 0$, this means that heat is evolved). The quantity of heat absorbed in a process which occurs at constant pressure is equal to the change in the heat function (\S{}14). Since, on the other hand,
+\[W = -T^2 \left( \frac{\partial}{\partial T} \frac{\Phi}{T} \right)_P,\]
+we have\fn{The corresponding formula for the quantity of heat in a process which occurs at constant volume is
+\[\delta Q_V = -T^2 \left( \frac{\partial}{\partial T} \frac{\delta F}{T} \right)_V.\tag{91.4a}\]}
+\[\delta Q_P = -T^2 \left( \frac{\partial}{\partial T} \frac{\delta \Phi}{T} \right)_P.\tag{91.4}\]
+Substituting the expression (91.2) in this formula, we find the required quantity of heat:
+\[\delta Q_P = T^2 \delta n \partial \log c_0 / \partial T.\tag{91.5}\]
+Thus the quantity of heat involved in the dissolution process is related to the temperature dependence of the solubility. We see that $\delta Q_P$ is simply proportional to $\delta n$; this formula is therefore applicable also to the dissolution of any finite quantity of substance (so long as the solution remains weak, of course). The quantity of heat absorbed in the dissolution of $n$ molecules is
+\[Q_P = T^2 n \partial \log c_0 / \partial T.\tag{91.6}\]
+We may also determine the change in volume on dissolution, i.e.~the difference between the volume of the solution and the sum of the volumes of the pure solute and the solvent in which it is dissolved. Let us calculate this change $\delta V$ in the dissolution of $\delta n$ molecules. The volume is the derivative of the thermodynamic potential with respect to the pressure. The change in volume is therefore equal to the derivative, with respect to pressure, of the change in the thermodynamic potential:
+\[\delta V = \frac{\partial}{\partial P} \delta \Phi.\tag{91.7}\]
+% Source PDF 295
+\origpage{276}%
+Substituting $\delta\Phi$ from (91.2), we find
+\[\delta V = -T \delta n \frac{\partial}{\partial P} \log c_0.\tag{91.8}\]
+In conclusion, it may be noted that formula (91.6) is in accordance with Le Chatelier's principle. Let us suppose, for example, that $Q_P$ is negative, i.e.~that heat is evolved on dissolution, and let us consider a saturated solution. If this is cooled, then by Le Chatelier's principle the solubility must increase so that more dissolution occurs. Heat is then evolved, i.e.~the system as it were counteracts the cooling which disturbs its equilibrium. The same follows from (91.6), since in this case $\partial c_0 / \partial T$ is negative. Similar arguments show that formula (91.8) is also in accordance with Le Chatelier's principle.
+
+\problems
+
+\problem Find the maximum work that can be done in the formation of a saturated solution.
+
+\solution Before dissolution, the thermodynamic potential of the pure solvent was $N\mu_0$, and that of the pure solute $n\mu_0'$. The potential of the whole system was $\Phi_1 = N\mu_0 + n\mu_0'$. After dissolution, the thermodynamic potential $\Phi_2 = N\mu_0 + nT \log(n/eN) + n\psi$. The maximum work is
+\[\begin{aligned} R_{\max} &= \Phi_1 - \Phi_2 \\ &= -nT \log(n/eN) + n(\mu_0' - \psi) \\ &= nT \log(ec_0/c); \end{aligned}\]
+this may also be derived by integration of (91.2). If a saturated solution is formed, i.e.~$c = c_0$ and $n = Nc = Nc_0$, then
+\[R_{\max} = nT = Nc_0T.\]
+\problem Find the minimum work which must be done to raise the concentration of a solution from $c_1$ to $c_2$ by removing some of the solvent.
+
+\solution Before the removal, the thermodynamic potential of the solution was $\Phi_1 = N\mu_0 + Nc_1T \log(c_1/e) + Nc_1\psi$ (the number of solute molecules was $Nc_1$, where $N$ was the original number of solvent molecules). In order to raise the concentration of the solution to $c_2$, we must remove from it $N(1 - c_1/c_2)$ solvent molecules. The sum of the thermodynamic potentials of the remaining solution and the solvent removed gives $\Phi_2 = N\mu_0 + Nc_1T \log(c_2/e) + Nc_1\psi$. The minimum work is
+\[R_{\min} = \Phi_2 - \Phi_1 = Nc_1T \log(c_2/c_1).\]
+
+% Source PDF 296
+\origpage{277}%
+\section{Solutions of strong electrolytes}
+
+The method of expanding the thermodynamic quantities in powers of the concentration used in the preceding sections is completely inapplicable in the important case of solutions of \emph{strong electrolytes}, that is, substances which dissociate almost completely into ions when dissolved. The slow decrease of the Coulomb interaction forces between ions with increasing distance leads to terms proportional to a power of the concentration lower than the second (namely, the $\frac{3}{2}$ power).
+
+It is easy to see that the problem of determining the thermodynamic quantities of a weak solution of a strong electrolyte reduces to the problem of a completely ionised gas discussed in \S{}78 (P. Debye and E. Hückel, 1923). This result may be derived by starting from the fundamental statistical formula (31.5) for the free energy. The integration in the partition function will be carried out in two stages, first integrating over the coordinates and momenta of the solvent molecules. Then the partition function becomes
+\[\int e^{-F(p, q)/T} \dd \Gamma,\]
+where the integration is now taken only over the phase space of the electrolyte particles, and $F(p, q)$ is the free energy of the solvent with the ions ``fixed'' in it, the ion coordinates and momenta being regarded as parameters. We know from electrodynamics that the free energy of a system of charges in a medium (of given volume and temperature) can be deduced from the energy of the charges in empty space by dividing the products of each pair of charges by the dielectric constant $\varepsilon$ of the medium.\fn{This assumes that the distances between ions are large compared with molecular dimensions, but we know from \S{}78 that in the approximation considered the main contribution to the thermodynamic quantities comes in fact from these distances.} The second step in calculating the free energy of the solution is therefore identical with the calculations given in \S{}78.
+
+Thus the required contribution of the strong electrolyte to the free energy of the solution is given, according to (78.12), by
+\[-\frac{2e^3}{3\varepsilon^{3/2}} \left( \frac{\pi}{TV} \right)^{1/2} \left( \sum_a n_a z_a^2 \right)^{3/2},\]
+where the summation is over all the kinds of ion in the solution; in accordance with the notation used in this chapter, $n_a$ denotes the total number of ions of the $a$th kind (in the whole volume of the solution). The same expression gives the contribution to the thermodynamic potential for given temperature and pressure. Putting $V \cong Nv$, where $v(P, T)$ is the molecular volume
+% Source PDF 297
+\origpage{278}%
+of the solvent, we can write the thermodynamic potential of the solution in the form
+\[\begin{aligned} \Phi &= N\mu_0 + \sum_a n_a T \log(n_a/eN) + \sum_a n_a \psi_a \\ &\qquad {}- \frac{2e^3}{3\varepsilon^{3/2}} \left( \frac{\pi}{vT} \right)^{1/2} \left( \frac{\sum n_a z_a^2}{N} \right)^{3/2}.\end{aligned}\tag{92.1}\]
+From this we can find, by the usual rules, any of the thermodynamic properties of the electrolyte solution. For example, to calculate the osmotic pressure we write chemical potential of the solvent as
+\[\mu = \mu_0 - \frac{T}{N} \sum_a n_a + \frac{e^3}{3\varepsilon^{3/2}} \left( \frac{\pi}{vT} \right)^{1/2} \left( \frac{\sum n_a z_a^2}{N} \right)^{3/2}.\tag{92.2}\]
+As in \S{}88, we find from this the osmotic pressure (at an interface with the pure solvent)
+\[\Delta P = \frac{T}{V} \sum_a n_a - \frac{e^3}{3\varepsilon^{3/2}} \left( \frac{\pi}{T} \right)^{1/2} \left( \frac{\sum n_a z_a^2}{V} \right)^{3/2}.\tag{92.3}\]
+The heat function of the solution is
+\[\begin{aligned} W &= -T^2 \left( \frac{\partial}{\partial T} \frac{\Phi}{T} \right)_P = Nw_0 - T^2 \sum_a n_a \frac{\partial}{\partial T} \frac{\psi_a}{T} \\ &\qquad {}+ \frac{2e^3}{3} \left( \frac{\pi}{N} \right)^{1/2} (\sum n_a z_a^2)^{3/2} T^2 \frac{\partial}{\partial T} \left( \frac{1}{\varepsilon^{3/2} T^{3/2} v^{1/2}} \right).\end{aligned}\tag{92.4}\]
+From this we can find the \emph{heat of solution} $Q$ which is liberated when the solution is diluted (at constant $P$ and $T$) with a very large amount of solvent (so that the concentration tends to zero). This quantity of heat is given by the change in the heat function during the process. The terms linear in the number of particles obviously give zero difference, and we find from (92.4)
+\[Q = \frac{2e^3 \pi^{1/2}}{3} N \left( \frac{\sum n_a z_a^2}{N} \right)^{3/2} T^2 \frac{\partial}{\partial T} \left( \frac{1}{\varepsilon^{3/2} T^{3/2} v^{1/2}} \right).\tag{92.5}\]
+The only condition for the above formulae to be valid is that the concentration should be sufficiently small. For the fact that the electrolyte is strong means that the energy of attraction between ions of different kinds is always less than $T$. Hence it follows that the interaction energy is certainly small compared with $T$ at distances large compared with molecular distances. But the condition $n \ll N$ for the solution to be weak means precisely that the mean distance between ions is large in comparison with molecular dimensions. Thus this condition necessarily implies that the condition of weak interaction
+\[n/V \ll (\varepsilon T/z^2 e^2)^3\]
+(cf.~(78.2)) is satisfied, and this is the basis of the approximations used in \S{}78.
+
+% Source PDF 298
+\origpage{279}%
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the change in the solubility (assumed small) of a strong electrolyte when a certain quantity of another electrolyte is added to the solution (all the ions of the second electrolyte being different from those of the first).
+
+\solution The solubility (i.e.~the concentration of a saturated solution) of the strong electrolyte is given by the equation
+\[\begin{aligned} \mu_s(P, T) &= \sum_a \nu_a \mu_a = T \sum_a \nu_a \log(n_a/N) + \sum_a \nu_a \psi_a \\ &\qquad {}- \frac{e^3}{\varepsilon^{3/2}} \left( \frac{\pi}{NvT} \right)^{1/2} \left( \sum_a \nu_a z_a^2 \right) \left( \sum_b n_b z_b^2 \right)^{1/2}\end{aligned}\tag{1}\]
+Here $\mu_s$ is the chemical potential of the pure solid electrolyte, and $\nu_a$ the number of ions of the $a$th kind per molecule of the electrolyte. When other ions are added to the solution, the chemical potentials of the original ions are changed because of the change in the sum $\sum n_b z_b^2$, which must include all ions present in the solution. Having defined the solubility $c_0$ by $n_a/N = \nu_a c_0$, we find the change in it by varying the expression (1) for given $P$ and $T$:
+\[\delta c_0 = \frac{\pi^{1/2} e^3 (\sum n_b z_b^2)^{1/2}}{2 \varepsilon^{3/2} v^{1/2} T^{3/2} N^{3/2} \sum_a \nu_a} \delta (\sum n_b z_b^2).\]
+The sum following $\delta$ includes only the added kinds of ion. It should be noted that the solubility is raised under the conditions assumed.
+
+\section{Mixtures of ideal gases}
+
+The additivity of the thermodynamic quantities (such as energy and entropy) holds good only so long as the interaction between the various parts of a body is negligible. For a mixture of several substances, e.g.~a mixture of several liquids, the thermodynamic quantities are therefore not equal to the sums of the thermodynamic quantities for the individual components of the mixture.
+
+An exception is formed by mixtures of ideal gases, since the interaction between their molecules is by definition negligible. For example, the entropy of such a mixture is equal to the sum of the entropies which each of the gases forming the mixture would have if the other gases were absent and the volume of the one gas were equal to that of the mixture, its pressure therefore being equal to its partial pressure in the mixture. The partial pressure $P_i$ of the $i$th gas is expressed in terms of the pressure $P$ of the whole mixture by
+\[P_i = N_i T / V = N_i P / N,\tag{93.1}\]
+where $N$ is the total number of molecules in the mixture, and $N_i$ the number of molecules of the $i$th gas. Hence, by (42.7), the entropy of a mixture of two
+% Source PDF 299
+\origpage{280}%
+gases is
+\[S = N_1 \log (eV/N_1) + N_2 \log (eV/N_2) - N_1 f_1'(T) - N_2 f_2'(T),\tag{93.2}\]
+or, from (42.8),
+\[\begin{aligned} S &= -N_1 \log P_1 - N_2 \log P_2 - N_1 \chi_1'(T) - N_2 \chi_2'(T) \\ &= -(N_1 + N_2) \log P - N_1 \log (N_1/N) - N_2 \log (N_2/N) \\ &\quad - N_1 \chi_1'(T) - N_2 \chi_2'(T). \end{aligned}\tag{93.3}\]
+The free energy of the mixture is, by (42.4),
+\[F = -N_1 T \log (eV/N_1) - N_2 T \log (eV/N_2) + N_1 f_1(T) + N_2 f_2(T),\tag{93.4}\]
+and similarly (42.6) gives for the potential $\Phi$
+\[\begin{aligned} \Phi &= N_1 T \log P_1 + N_2 T \log P_2 + N_1 \chi_1(T) + N_2 \chi_2(T) \\ &= N_1(T \log P + \chi_1) + N_2(T \log P + \chi_2) \\ &\quad + N_1 T \log (N_1/N) + N_2 T \log (N_2/N). \end{aligned}\tag{93.5}\]
+This expression shows that the chemical potentials of the two gases in the mixture are
+\[\begin{aligned} \mu_1 &= T \log P_1 + \chi_1 = T \log P + \chi_1 + T \log (N_1/N), \\ \mu_2 &= T \log P_2 + \chi_2 = T \log P + \chi_2 + T \log (N_2/N), \end{aligned}\tag{93.6}\]
+i.e.~each has the same form as the chemical potential of a pure gas with pressure $P_1$ or $P_2$.
+
+It may be noted that the free energy (93.4) of a mixture of gases has the form
+\[F = F_1(N_1, V, T) + F_2(N_2, V, T),\]
+where $F_1$ and $F_2$ are the free energies of the two gases as functions of the number of particles, volume and temperature. No similar formula is valid for the thermodynamic potential, however: the potential $\Phi$ of the mixture has the form
+\[\Phi = \Phi_1(N_1, P, T) + \Phi_2(N_2, P, T) + N_1 T \log (N_1/N) + N_2 T \log (N_2/N).\]
+Let us suppose that we have two different gases with numbers of particles $N_1$ and $N_2$ in vessels of volumes $V_1$ and $V_2$ at the same temperature and pressure, the two vessels then being connected and the gases mixed. The volume of the mixture becomes $V_1 + V_2$, and the pressure and temperature obviously remain the same. The entropy, however, changes: before mixing, the entropy of the two gases is equal to the sum of their entropies,
+\[S_0 = N_1 \log (eV_1/N_1) + N_2 \log (eV_2/N_2) - N_1 f_1'(T) - N_2 f_2'(T),\]
+% Source PDF 300
+\origpage{281}%
+while after mixing the entropy is, by (93.2),
+\[S = N_1 \log [e(V_1 + V_2)/N_1] + N_2 \log [e(V_1 + V_2)/N_2] - N_1 f'_1 - N_2 f'_2.\]
+The change in entropy is
+\[\begin{aligned} \Delta S &= S - S_0 \\ &= N_1 \log [(V_1 + V_2)/V_1] + N_2 \log [(V_1 + V_2)/V_2], \end{aligned}\]
+or, since the volume is proportional to the number of particles for given pressure and temperature,
+\[\Delta S = N_1 \log (N/N_1) + N_2 \log (N/N_2).\tag{93.7}\]
+This quantity is positive, i.e.~the entropy increases on mixing, as it should, because the process is clearly irreversible. The quantity $\Delta S$ is called the \emph{entropy of mixing}.
+
+If the two gases were identical, the entropy after connecting the vessels would be
+\[S = (N_1 + N_2) \log [(V_1 + V_2)/(N_1 + N_2)] - (N_1 + N_2)f',\]
+and, since $(V_1 + V_2)/(N_1 + N_2) = V_1/N_1 = V_2/N_2$ (the pressures and temperatures being equal), the change in entropy would be zero.
+
+Thus the change in entropy on mixing is due to the difference in the molecules of the gases that are mixed. This is in accordance with the fact that some work must be done in order to separate again the molecules of the two gases.
+
+\section{Mixtures of isotopes}
+
+A mixture of different isotopes (in any aggregate state) is a kind of ``solution''. For simplicity and definiteness we shall speak of a mixture of two isotopes of any element, but the same results apply to a mixture of any number of isotopes and also to chemical compounds in which different molecules contain different isotopes.
+
+In classical mechanics, the difference between isotopes is simply a difference in mass, the laws of interaction between atoms of different isotopes being identical. This enables us to express the thermodynamic quantities for the mixture very simply in terms of those for the pure isotopes. In calculating the partition function for the mixture, the essential difference is that the phase volume element should be divided not by $N!$ as for a pure substance but by the product $N_1!N_2!$ of the factorials of the numbers of atoms of the two components of the system. This gives in the free energy the further terms
+\[N_1 T \log (N_1/N) + N_2 T \log (N_2/N)\]
+% Source PDF 301
+\origpage{282}%
+(where $N = N_1 + N_2$), which correspond to the ``entropy of mixing'' discussed in \S{}93 for the case of a mixture of gases.
+
+Similar terms appear in the thermodynamic potential of the mixture, which may be written
+\[\Phi = N_1 T \log(N_1/N) + N_2 T \log(N_2/N) + N_1 \mu_{01} + N_2 \mu_{02}.\tag{94.1}\]
+Here $\mu_{01}$ and $\mu_{02}$ are the chemical potentials of the pure isotopes, which differ only by a constant times the temperature:
+\[\mu_{01} - \mu_{02} = -\frac{3}{2} T \log(m_1/m_2),\tag{94.2}\]
+where $m_1$ and $m_2$ are the atomic masses of the two isotopes. This difference arises from the integration over the atomic momenta in the partition function; for gases, (94.2) is simply the difference between the chemical constants multiplied by $T$.
+
+The difference (94.2) is the same for all phases of a given substance. The equation of phase equilibrium (the condition that the chemical potentials of the phases are equal) is therefore the same for every isotope. In particular, we can say that in the classical approximation the saturated vapour pressures of the various isotopes are equal.
+
+The situation is no longer so simple when the substance cannot be described by means of classical statistics. In quantum theory, the difference between isotopes becomes considerably more profound, because of the differences in the vibrational and rotational levels, nuclear spins, etc.
+
+It is important to note, however, that, even when the first correction terms (of order $\hbar^2$; see \S{}33) in the thermodynamic quantities are taken into account, the thermodynamic potential of the mixture may be written in the form (94.1), since the terms in question form a sum, with each term containing the mass of only one atom (see formula (33.15) for the free energy). These terms may therefore be grouped so as to include them in the chemical potentials $\mu_{01}$ and $\mu_{02}$, and hence formula (94.1) (but not, of course, (94.2)) remains valid.
+
+It should be pointed out that the thermodynamic potential (94.1) is formally identical with that of a mixture of any two gases (\S{}93). Mixtures having this property are called \emph{ideal mixtures}. Thus mixtures of isotopes are ideal mixtures up to and including terms of order $\hbar^2$. In this sense, mixtures of isotopes form an exceptional case, since condensed (solid or liquid) mixtures of different substances which are not isotopes can be ideal mixtures only to a very rough approximation.
+
+Within the limits of validity of formula (94.1) we can draw certain conclusions about the vapour pressure of the isotopes over the condensed mixture. The chemical potentials of the two components of the mixture are
+\[\mu_1 = T \log c_1 + \mu_{01},\]
+\[\mu_2 = T \log c_2 + \mu_{02}\]
+% Source PDF 302
+\origpage{283}%
+(where $c_1 = N_1/N$, $c_2 = N_2/N$ are the concentrations of the isotopes). Equating these to the chemical potentials in the gas phase (which have the forms $T \log P_1 + \chi_1(T)$ and $T \log P_2 + \chi_2(T)$), we find for the partial vapour pressures
+\[P_1 = P_{01}c_1, \quad P_2 = P_{02}c_2,\tag{94.3}\]
+where $P_{01}$ and $P_{02}$ denote the vapour pressures of the two pure isotopes (at a given temperature). Thus the partial vapour pressures of the two isotopes are proportional to their concentrations in the condensed mixture.
+
+In the classical approximation we have for the saturated vapour pressures of the pure isotopes $P_{01} = P_{02}$, as already mentioned. When quantum effects are taken into account, however, the two vapour pressures are no longer equal. The difference cannot be calculated in a general form applicable to all substances. Such a calculation can be made only for monatomic elements (the inert gases) as far as the terms of order $\hbar^2$ (K. F. Herzfeld and E. Teller, 1938).
+
+The correction to the thermodynamic potential of a liquid phase is given by formula (33.15);\fn{We again make use of the fact that small increments to the various thermodynamic potentials, when expressed in terms of the corresponding variables, are equal (\S{}15).} taking the value per atom, we find the chemical potential
+\[\mu = \mu_{\mathrm{cl}} + (\hbar^2/24mT)\overline{F^2},\]
+where $\overline{F^2}$ is the mean square of the force exerted on one atom by the other atoms in the liquid. The chemical potential of the gas remains equal to its classical value, since the interaction between atoms in the gas is negligible. Equating the chemical potentials of the liquid and the gas, we find the correction to the classical value of the vapour pressure, and the required difference of vapour pressures between the two isotopes is
+\[P_{01} - P_{02} = P_0 \frac{\hbar^2 \overline{F^2}}{24T^2} \left( \frac{1}{m_1} - \frac{1}{m_2} \right),\tag{94.4}\]
+where $P_0$ is the common classical value of $P_{01}$ and $P_{02}$. We see that the sign of the difference is determined by that of the difference of the reciprocal masses of the isotopes, the vapour pressure of the lighter isotope being the greater.
+
+\section{Vapour pressure over concentrated solutions}
+
+Let us consider the equilibrium of a solution with the vapour over it, which in general also contains both substances. The solution may be either weak or strong, i.e.~the quantities of the two substances in it are arbitrary. It will be remembered that the results derived in \S{}89 apply only to weak solutions.
+
+% Source PDF 303
+\origpage{284}%
+Since the solution and the vapour are in equilibrium, the chemical potentials $\mu_1$ and $\mu_2$ in the solution and in the vapour are equal. If the numbers of particles of the two substances in the solution are $N_{1s}$ and $N_{2s}$, we can write the expression (24.14) for the solution in the form
+\[\dd \Omega = -N_{1s} \dd \mu_1 - N_{2s} \dd \mu_2 - S_s \dd T - P \dd V_s,\tag{95.1}\]
+where $S_s$ and $V_s$ are the entropy and volume of the solution; the temperature $T$ and pressure $P$ are the same for the solution and the vapour.
+
+We shall assume that the vapour over the solution is so rarefied that it may be regarded as an ideal gas; its pressure is small. Then we can neglect in (95.1) the terms proportional to $P$, viz. $P \dd V$ and $\dd \Omega$. Let us first consider all derivatives to be taken at constant temperature. Then (95.1) gives
+\[N_{1s} \dd \mu_1 + N_{2s} \dd \mu_2 = 0.\tag{95.2}\]
+For the gas phase we have
+\[\begin{aligned} \mu_{1g} &= T \log P_1 + \chi_1(T), \\ \mu_{2g} &= T \log P_2 + \chi_2(T), \end{aligned}\]
+where $P_1$ and $P_2$ are the partial pressures of the two components of the vapour. Differentiating these expressions (with $T$ constant), we find
+\[\dd \mu_{1g} = T \dd \log P_1, \quad \dd \mu_{2g} = T \dd \log P_2.\]
+Substitution in (95.2) gives
+\[N_{1s} \dd \log P_1 + N_{2s} \dd \log P_2 = 0.\tag{95.3}\]
+The concentration $\xi$ of the solution can be defined as the ratio of the number of particles of the first component to the total number of particles:
+\[\xi = N_{1s}/(N_{1s} + N_{2s}),\]
+and we can similarly define the concentration $x$ of the vapour. The partial pressures $P_1$ and $P_2$ are equal to the total pressure $P$ of the vapour multiplied by the concentrations of the corresponding components, i.e.~$P_1 = xP$, $P_2 = (1-x)P$. Substituting these values in (95.3) and dividing this equation by the total number of particles in the solution, $N = N_{1s} + N_{2s}$, we find
+\[\xi \dd \log Px + (1-\xi) \dd \log P(1-x) = 0,\]
+whence
+\[\dd \log P = (x-\xi) \dd x/x(1-x),\]
+or
+\[\xi = x - x(1-x) \partial \log P/\partial x.\tag{95.4}\]
+This equation relates the solution and vapour concentrations to the dependence of the vapour pressure on the vapour concentration.
+
+% Source PDF 304
+\origpage{285}%
+One further general relation can be obtained by considering the dependence of quantities on temperature. The condition for equality of the chemical potentials of one component, say the first, in the vapour and in the solution is $\mu_{1g} = \partial \Phi_s / \partial N_{1s}$. Dividing both sides by $T$ and using the fact that the derivative with respect to the number of particles is taken at constant temperature, we write
+\[\frac{\mu_{1g}}{T} = \frac{\partial}{\partial N_{1s}} \frac{\Phi_s}{T},\]
+and then take the total derivative of each side with respect to temperature. In doing so we may assume with sufficient accuracy that the thermodynamic potential of the condensed phase (the solution) is independent of pressure. Noting also that the partial derivative with respect to temperature is
+\[\frac{\partial}{\partial T} \frac{\Phi}{T} = -\frac{1}{T^2} \left( \Phi - T \frac{\partial \Phi}{\partial T} \right) = -\frac{W}{T^2},\]
+we obtain the relation
+\[T^2 \frac{\partial \log P_1}{\partial T} = w_{1g} - \frac{\partial W_s}{\partial N_{1s}}.\tag{95.5}\]
+Here $w_{1g}$ is the molecular heat function of the first substance as a gas; the derivative $\partial W_s / \partial N_{1s}$ gives the change in the heat function of the solution when one molecule of that substance is added to it. The quantity on the right of (95.5) is therefore the heat absorbed when one particle of the first substance goes from the solution to the vapour.
+
+For the first substance in the pure state, the relation (95.5) becomes the ordinary Clapeyron--Clausius equation,
+\[T^2 \frac{\partial \log P_{10}}{\partial T} = w_{1g} - w_{1l},\]
+where $P_{10}$ is the vapour pressure of the first substance in the pure state, and $w_{1l}$ its molecular heat function when liquid. Subtracting this equation term by term from (95.5), we have finally
+\[T^2 \frac{\partial}{\partial T} \log \frac{P_1}{P_{10}} = -q_1,\tag{95.6}\]
+where $q_1 = \partial W_s / \partial N_{1s} - w_{1l}$ denotes the molecular \emph{heat of dilution}, i.e.~the quantity of heat absorbed when one particle from the liquid first substance goes into the solution. A similar relation can, of course, be written down for the second substance also.
+
+% Source PDF 305
+\origpage{286}%
+\section{Thermodynamic inequalities for solutions}
+
+It has been shown in \S{}21 that a body can exist only in states for which certain conditions called \emph{thermodynamic inequalities} are satisfied. These conditions were derived, however, for bodies consisting of identical particles. We shall now give a corresponding analysis for solutions, taking only the case of a mixture of two substances.
+
+In \S{}21 the condition of equilibrium used was not the condition of maximum entropy of a closed system as a whole but the equivalent condition which requires that the minimum work needed to bring any small part of the system from the equilibrium state to any neighbouring state should be positive.
+
+We now use a similar procedure, considering some small part of the solution, which contains $N$ solvent and $n$ solute particles, say. In the equilibrium state the temperature, pressure and concentration in this small part are equal to their values in the rest of the solution (which acts as an external medium). Let us determine the minimum work needed to bring the temperature, pressure and number of solute particles in the small part considered (containing a fixed number $N$ of solvent particles) to values which differ by small but finite amounts $\delta T$, $\delta P$ and $\delta n$ from their equilibrium values.
+
+The minimum work will be done if the process occurs reversibly. The work done by an external source is then equal to the change in the energy of the system, i.e.
+\[\delta R_{\min } = \delta E + \delta E_0;\]
+quantities without suffix refer to the small part considered, and those with suffix zero refer to the remainder of the system. We express $\delta E_0$ in terms of the changes in the independent variables:
+\[\delta R_{\min } = \delta E + T_0 \delta S_0 - P_0 \delta V_0 + \mu'_0 \delta n_0,\]
+where $\mu'_0$ is the chemical potential of the solute in the medium; the number of solvent particles is unchanged in the process considered, and so the corresponding term for the solvent may be omitted.\fn{The differential of the energy of the medium (at constant $N$) is
+\[\dd E_0 = T_0 \dd S_0 - P_0 \dd V_0 + \mu'_0 \dd n_0.\]
+Since the quantities $T_0$, $P_0$, $\mu'_0$ may be regarded as constant, integration of this relation leads to a similar relation between the finite variations of the quantities $E_0$, $S_0$, $V_0$, $n_0$.
+The quantity $\mu'_0$ should not be confused with the chemical potential of the pure solute.} From the reversibility of the process it follows that $\delta S_0 = -\delta S$, and from the conservation of the
+% Source PDF 306
+\origpage{287}%
+total volume and quantity of solute in the whole solution we have $\delta V = -\delta V_0$, $\delta n = -\delta n_0$. Substituting these, we obtain the final expression for the work:
+\[\delta R_{\min} = \delta E - T_0 \delta S + P_0 \delta V - \mu'_0 \delta n.\tag{96.1}\]
+Thus the condition of equilibrium can be taken to be that for any small part of the solution the inequality
+\[\delta E - T_0 \delta S + P_0 \delta V - \mu'_0 \delta n > 0\tag{96.2}\]
+holds. Henceforward, as in \S{}21, we shall omit the suffix zero in expressions which are coefficients of the deviations of quantities from their equilibrium values; the values of these expressions in the equilibrium state will always be meant.
+
+We expand $\delta E$ in powers of $\delta V$, $\delta S$ and $\delta n$ (regarding $E$ as a function of $V$, $S$ and $n$). As far as the second-order terms this gives
+\[\begin{aligned} \delta E = & \frac{\partial E}{\partial S} \delta S + \frac{\partial E}{\partial V} \delta V + \frac{\partial E}{\partial n} \delta n \\ & + \frac{1}{2} \left[ \frac{\partial^2 E}{\partial S^2} (\delta S)^2 + \frac{\partial^2 E}{\partial V^2} (\delta V)^2 + \frac{\partial^2 E}{\partial n^2} (\delta n)^2 \right. \\ & \left. + 2 \frac{\partial^2 E}{\partial S \partial V} \delta S \delta V + 2 \frac{\partial^2 E}{\partial S \partial n} \delta S \delta n + 2 \frac{\partial^2 E}{\partial V \partial n} \delta V \delta n \right]. \end{aligned}\]
+But $\partial E / \partial V = -P$, $\partial E / \partial S = T$, $\partial E / \partial n = \mu'$. Thus the first-order terms cancel on substitution in (96.2), leaving
+\[\begin{aligned} 2 \delta R_{\min} = & \frac{\partial^2 E}{\partial S^2} (\delta S)^2 + \frac{\partial^2 E}{\partial V^2} (\delta V)^2 + \frac{\partial^2 E}{\partial n^2} (\delta n)^2 \\ & + 2 \frac{\partial^2 E}{\partial S \partial V} \delta S \delta V + 2 \frac{\partial^2 E}{\partial S \partial n} \delta S \delta n + 2 \frac{\partial^2 E}{\partial V \partial n} \delta V \delta n > 0. \end{aligned}\tag{96.3}\]
+It is known from the theory of quadratic forms that, for a form in three variables (here $\delta S$, $\delta V$, $\delta n$) to be everywhere positive, its coefficients must satisfy three conditions, which for the form (96.3) are
+\[\begin{vmatrix} \partial^2 E / \partial V^2 & \partial^2 E / \partial V \partial S & \partial^2 E / \partial V \partial n \\ \partial^2 E / \partial S \partial V & \partial^2 E / \partial S^2 & \partial^2 E / \partial S \partial n \\ \partial^2 E / \partial n \partial V & \partial^2 E / \partial n \partial S & \partial^2 E / \partial n^2 \end{vmatrix} > 0,\tag{96.4}\]
+\[\begin{vmatrix} \partial^2 E / \partial V^2 & \partial^2 E / \partial V \partial S \\ \partial^2 E / \partial S \partial V & \partial^2 E / \partial S^2 \end{vmatrix} > 0, \quad \partial^2 E / \partial S^2 > 0.\]
+
+% Source PDF 307
+\origpage{288}%
+Substituting the values of the derivatives of $E$ with respect to $V$, $S$ and $n$, we can write these conditions as
+\[\begin{vmatrix} \partial P/\partial V & \partial P/\partial S & \partial P/\partial n \\ \partial T/\partial V & \partial T/\partial S & \partial T/\partial n \\ \partial \mu'/\partial V & \partial \mu'/\partial S & \partial \mu'/\partial n \end{vmatrix} < 0,\]
+\[\begin{vmatrix} \partial P/\partial V & \partial P/\partial S \\ \partial T/\partial V & \partial T/\partial S \end{vmatrix} < 0, \quad \partial T/\partial S > 0.\]
+These determinants are Jacobians:
+\[\frac{\partial(P, T, \mu')}{\partial(V, S, n)} < 0, \quad \left( \frac{\partial(P, T)}{\partial(V, S)} \right)_n < 0, \quad \left( \frac{\partial T}{\partial S} \right)_{V, n} > 0.\tag{96.5}\]
+The second and third conditions give the already known inequalities $(\partial P/\partial V)_{T, n} < 0$ and $C_v > 0$. The first condition may be transformed as follows:
+\[\begin{aligned} \frac{\partial(P, T, \mu')}{\partial(V, S, n)} &= \frac{\partial(P, T, \mu')/\partial(P, T, n)}{\partial(V, S, n)/\partial(P, T, n)} \\ &= \frac{(\partial \mu'/\partial n)_{P, T}}{(\partial(V, S)/\partial(P, T))_n} < 0. \end{aligned}\]
+Since the denominator is negative by the second condition (96.5), we must have
+\[(\partial \mu'/\partial n)_{P, T} > 0.\tag{96.6}\]
+Using instead of $n$ the concentration $c = n/N$, we find (since $N$ is constant)
+\[(\partial \mu'/\partial c)_{P, T} > 0.\tag{96.7}\]
+Thus, as well as the inequalities $(\partial P/\partial V)_{T, c} < 0$, $C_v > 0$, the inequality (96.7) must also be satisfied in solutions.
+
+It may be noted that for weak solutions $\partial \mu'/\partial c = T/c$, so that the inequality (96.7) is always satisfied.
+
+The case where
+\[(\partial \mu'/\partial c)_{P, T} = 0\tag{96.8}\]
+needs special consideration.
+
+The equality (96.8) corresponds to the vanishing of the first determinant in (96.4) (the third-order determinant). In this case the quadratic form (96.3) may vanish for certain values of $\delta S$, $\delta V$ and $\delta n$, and higher-order terms in its expansion would have to be examined in order to ascertain the conditions for the inequality (96.2) to be satisfied.
+
+However, we shall see in \S{}97 that such a state is a critical point for the equilibrium of two liquid phases (two solutions with different concentra%
+% Source PDF 308
+\origpage{289}%
+tions), which is analogous to the critical point of a liquid and a vapour. As in the latter case, the critical point in solutions is actually a singularity of the thermodynamic functions of the substance, and a regular expansion of these becomes impossible there. We shall merely mention that the regular expansion would lead (as in \S{}152 for the critical point of a liquid and a vapour) to the conditions
+\[(\partial^2 \mu' / \partial c^2)_{P,T} = 0, \quad (\partial^3 \mu' / \partial c^3)_{P,T} > 0,\tag{96.9}\]
+which would have to be satisfied together with (96.8).
+
+\section{Equilibrium curves}
+
+The state of a body consisting of identical particles is defined by the values of any two quantities, for instance $P$ and $T$. To define the state of a system having two components (a \emph{binary mixture}) it is necessary to specify three quantities, for instance $P$, $T$ and the concentration. In this and subsequent sections, the concentration of the mixture will be defined as the ratio of the quantity of one of the substances to the total quantity of both, and will be denoted by $x$; clearly $x$ takes values from 0 to 1. The state of a binary mixture may be represented by a point in a three-dimensional coordinate system, whose axes correspond to these three quantities (just as the state of a system of identical particles was represented by a point in the $PT$-plane).
+
+According to the phase rule, a two-component system can consist of not more than four phases in contact. The number of degrees of freedom of such a system is two when there are two phases, one for three phases, and none for four phases. The states in which two phases are in equilibrium are therefore represented by points forming a surface in the three-dimensional coordinate system; states with three phases (triple points) by points forming a line (called the \emph{line of triple points} or the \emph{three-phase line}) and states with four phases by isolated points.
+
+It has already been shown in \S{}81 that, for systems with only one component, the states in which two phases are in equilibrium are represented by a curve in the $PT$-plane; each point on this curve determines the pressure and temperature (which are the same in both phases, from the conditions of equilibrium). Points not lying on the curve represent homogeneous states of the system. If the temperature and volume are taken as coordinates, the phase equilibrium is represented by a curve such that points within it represent states where there is separation into two phases represented by the points of intersection of a straight line $T =$ constant with the equilibrium curve.
+
+The situation is similar for mixtures. If we take as coordinates $P$, $T$ and the chemical potential of one component (i.e.~quantities which have equal
+% Source PDF 309
+\origpage{290}%
+values for phases in contact), equilibrium of two phases is represented by a surface, each point of which determines $P$, $T$ and $\mu$ for the two phases in equilibrium. When three phases are present, the points representing their equilibrium (triple points) will lie on the curves of intersection of the equilibrium surfaces for each pair of them.
+
+The use of the variables $P$, $T$, $\mu$ is inconvenient, however, and in what follows we shall use $P$, $T$, $x$ as independent variables. In terms of these variables the equilibrium of two phases is represented by a surface whose points of intersection with a straight line $P = \text{constant}$, $T = \text{constant}$ represent the states of the two phases in contact for the relevant values of $P$ and $T$ (i.e.~determine the concentrations of the phases, which may of course be different). The points on this line between the two points of intersection represent states in which a homogeneous body is unstable and therefore separates into two phases (represented by the points of intersection).
+
+We shall generally use two-dimensional diagrams with $P$ and $x$, or $T$ and $x$, as coordinates; the lines of intersection of the equilibrium surface with the planes of constant temperature or pressure can then be drawn. We shall call these lines \emph{equilibrium curves}.
+
+Let us consider the points on an equilibrium curve at which the concentration becomes equal in the two phases. Two cases are possible: (1) at such a point all other properties of the two phases also become equal, i.e.~the phases become identical, (2) at such a point two distinct phases continue to exist. In case (1) the point is said to be a \emph{critical point}, in case (2) it will be called a \emph{point of equal concentration}.
+
+Near a critical point the equilibrium curve has the form shown in Fig.~20, or a similar form with a minimum at the critical point $K$ (the abscissa being $x$ and the ordinate $P$ or $T$; the curve is then the intersection of the equilibrium surface with a plane of constant temperature or constant pressure respectively). Points lying within this curve (in the hatched region) represent states in which there is separation into two phases; the concentrations in these phases are determined by the points of intersection of the curve with the appropriate horizontal line. At the point $K$ the two phases coalesce. A continuous passage can be effected between any two points in the non-hatched region along any path that passes round the critical point.
+\begin{figure}[htbp]
+  \centering
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig020}\caption{}\label{fig:20}\end{minipage}\hfill%
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig021}\caption{}\label{fig:21}\end{minipage}
+\end{figure}
+
+% Source PDF 310
+\origpage{291}%
+Figure 20 shows that near the critical point there exist states in which two phases are in equilibrium which have concentrations $x$ and $x + \delta x$ differing by an arbitrarily small amount. For such phases the equilibrium condition is $\mu(P, T, x) = \mu(P, T, x + \delta x)$, where $\mu$ is the chemical potential of one of the substances in the mixture. Hence we see (cf.~\S{}83) that at the critical point the condition
+\[(\partial \mu / \partial x)_{P,T} = 0\tag{97.1}\]
+must hold.
+
+This condition is identical with (96.8), and hence the two definitions of the critical point (here and in \S{}96) are equivalent. It may be noted that $\mu$ in (97.1) signifies the chemical potential of either of the two substances in the mixture; but the two conditions obtained by taking these two chemical potentials in (97.1) are actually equivalent. This is easily seen by noting that each of the chemical potentials is the derivative of $\Phi$ with respect to the corresponding number of particles, and $\Phi$ is a first-order homogeneous function in both numbers of particles.
+
+The critical points clearly form a line on the equilibrium surface.
+
+Near a point of equal concentration the equilibrium curves must have the form shown in Fig.~21, or a similar form with a minimum at the point $K$. The two curves touch at the maximum (or minimum). The region between the two curves is that where separation into phases occurs. At the point $K$ the concentrations of the two phases in equilibrium become equal, but the different phases continue to exist, since any path between the points which coincide at $K$ must pass through the region of separation into two phases. Like critical points, points of equal concentration lie on a curve on the equilibrium surface.
+
+Let us now consider the properties of the equilibrium curves at low concentrations (i.e.~when one of the substances is present in the mixture in a considerably smaller quantity than the other; $x$ is close to zero or to unity).
+
+It has been shown in \S{}89 that at low concentrations (weak solutions) the difference between the phase equilibrium temperatures of solutions and of the pure substance (at a given pressure) is proportional to the difference of concentrations of the two phases. The same applies to the pressure difference at a given temperature. Moreover, it has been shown in \S{}90 (also for low concentrations) that the ratio of concentrations in the two phases depends only on $P$ and $T$, and so it may be regarded as constant in the neighbourhood of $x = 0$.
+
+From the above it follows that at low concentrations the equilibrium curves have the form shown in Fig.~22, i.e.~consist of two straight lines intersecting on the ordinate axis (or a similar form with the straight lines ascending). The region between the two lines is the region of separation into
+% Source PDF 311
+\origpage{292}%
+phases. The regions above and below the lines are the regions of the two different phases.
+
+At the beginning of this section it has already been mentioned that a system with two components may consist of three phases in contact. Near a triple point the equilibrium curves appear as shown in Fig.~23. All three phases have equal pressure and temperature in equilibrium. The points $A$, $B$, $C$ which determine their concentrations therefore lie on a straight line parallel to the axis of abscissae. The point $A$, which gives the concentration of the first phase at the triple point, is the point of intersection of the equilibrium curves 12 and 13 between the first and second, and first and third, phases. Similarly, the points $B$ and $C$ are the intersections of the equilibrium curves 12 and 23 between the first and second, and second and third,
+\begin{figure}[htbp]
+  \centering
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig022}\caption{}\label{fig:22}\end{minipage}\hfill%
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig023}\caption{}\label{fig:23}\end{minipage}
+\end{figure}
+phases ($B$), and of the equilibrium curves 23 and 13 between the second and third, and first and third, phases ($C$). The points $A$, $B$, $C$ are of course, the points of intersection of the plane $P = \text{constant}$ or $T = \text{constant}$ with three lines on the equilibrium surface; we shall call the line corresponding to the point $B$ a \emph{line of triple points} or a \emph{three-phase line}. The regions I, II, III represent states of the separate phases, first, second and third. The region between the two curves 13 below the line $ABC$ is the region of separation into the first and third phases, and those between the two curves 12 and the two curves 23 (above the line $ABC$) are respectively the regions of separation into the first and second, and second and third, phases. Region II must obviously lie entirely above $ABC$ (or entirely below $ABC$). At the points $A$, $B$ and $C$ the curves 12, 13 and 23 intersect, in general, at certain angles, and do not join smoothly. The directions of the curves 12, 13, 23 need not necessarily be as shown in Fig.~23, of course. The only essential feature is that the curves 12 and 23 and the curves 13 must lie on opposite sides of the straight line $ABC$.
+
+If any of these singular lines on the equilibrium surface is projected on the $PT$-plane, the projection divides this plane into two parts. For a critical line, the points projected on one part are those corresponding to the two different phases and those corresponding to separation into these phases. The other
+% Source PDF 312
+\origpage{293}%
+part of the \emph{PT}-plane contains the projections of points which represent homogeneous states, at none of which does separation into two phases occur. In Fig.~24 the dotted line represents the projection of a critical line on the \emph{PT}-plane. The letters \emph{a} and \emph{b} denote the two phases. The symbol \emph{a-b} signifies that this part of the plane contains the projections of the two phases and those of states where these two phases are present in equilibrium. The symbol \emph{ab} denotes the single phase into which the phases \emph{a} and \emph{b} merge above the critical points.
+\begin{figure}[htbp]
+  \centering
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig024}\caption{}\label{fig:24}\end{minipage}\hfill%
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig025}\caption{}\label{fig:25}\end{minipage}
+\end{figure}
+\begin{figure}[htbp]
+  \centering
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig026}\caption{}\label{fig:26}\end{minipage}\hfill%
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig027}\caption{}\label{fig:27}\end{minipage}
+\end{figure}
+The projection of a three-phase line similarly divides the \emph{PT}-plane into two parts. Figure 25 shows which points are projected on the two parts. The symbol \emph{a-b-c} signifies that this region contains the projections of points which represent states of the phases \emph{a}, \emph{b}, \emph{c} and states in which there is separation into phases \emph{a} and \emph{b} or \emph{b} and \emph{c}.
+
+Figure 26 shows a similar projection for a line of points of equal concentration, and Fig.~27 for a line of phase equilibrium for a pure substance (i.e.~$x = 0$ or $x = 1$); the latter, of course, lies in the \emph{PT}-plane. The letter \emph{b} in Fig.~27 signifies that this part of the plane contains the projections of points corresponding to states of phase \emph{b} only. In the sequence of letters in the symbols \emph{a-b}, \emph{a-b-c} the letter \emph{b} will be understood to denote a phase whose concentration is higher than that of \emph{a}, and \emph{c} a phase whose concentration is higher than that of \emph{b}.\fn{To avoid misunderstanding, we should emphasise that the notation \emph{a-b-c} for a line of equal concentration (unlike a three-phase line) is to some extent arbitrary: the letters \emph{a} and \emph{c} here denote states which are not two essentially different phases, since they never exist simultaneously in contact.}
+
+It may be noted that the four types of singular point on the equilibrium curves (triple point, point of equal concentration, critical point, and pure-%
+% Source PDF 313
+\origpage{294}%
+substance point) correspond to the four possible types of maximum (or minimum) on these curves.
+
+If any phase has the same fixed composition everywhere (i.e.~independently of the values of $P$ and $T$), the equilibrium curves become somewhat simpler near the points here considered. Such phases are a chemical compound of the two components or pure-substance phases, which always have concentration $x = 0$ (or $x = 1$).
+
+Let us consider the form of the equilibrium curves when there are phases of constant composition, near points where the lines corresponding to these phases terminate. It is evident that such points must be maxima or minima of the equilibrium curves, and thus are among the types of point considered in this section.
+\begin{figure}[htbp]
+  \centering
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig028}\caption{}\label{fig:28}\end{minipage}\hfill%
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig029}\caption{}\label{fig:29}\end{minipage}
+\end{figure}
+\begin{figure}[htbp]
+  \centering\input{figures/fig030}
+  \caption{}\label{fig:30}
+\end{figure}
+If the phase of constant composition is a pure-substance phase with concentration $x = 0$, the corresponding line coincides with the $P$-axis or the $T$-axis and can terminate at a point of the kind shown in Fig.~28. This diagram gives the form of the equilibrium curve near such a point; one of the lines in Fig.~22 coincides with the axis of ordinates.
+
+If one phase is a chemical compound of fixed composition, then near a point of equal concentration the equilibrium curve has the form shown in Fig.~29, i.e.~the inner region in Fig.~21 becomes a vertical line. The hatched region on either side of this line is the region of separation into two phases, one a chemical compound whose composition is given by the vertical line. The curve has no break at the maximum, as in Fig.~21.
+
+Similarly, near a triple point the equilibrium curves have the form shown in Fig.~30. The phase which is a chemical compound is represented by a vertical line, to which region II (Fig.~23) here reduces.
+
+% Source PDF 314
+\origpage{295}%
+\section{Examples of phase diagrams}
+
+In this section we shall enumerate the principal types of equilibrium curve; in contrast to \S{}97, their form will be considered in general, and not only near the singular points. These curves (also called \emph{phase diagrams}) can have many forms, but in most cases they belong to one of the types given below, or are a combination of more than one of these. The hatched regions in all these diagrams are the regions of separation into phases, and the remaining regions are those of homogeneous states. The points of intersection of horizontal lines with the curves bounding the regions of separation into phases determine the composition of the phases into which separation occurs (for given $P$ and $T$). The relative amounts of the two phases are determined by the ``lever rule'' already mentioned in \S{}81.
+\begin{figure}[htbp]
+  \centering\input{figures/fig031}
+  \caption{}\label{fig:31}
+\end{figure}
+In what follows we shall for definiteness discuss $Tx$-diagrams; similar types are possible in the coordinates $P$ and $x$. The concentration $x$ is taken as abscissa, and varies from 0 to 1.
+
+\par\smallskip\noindent\textbf{1.}~There are two phases; each can have any concentration (i.e.~the two components mix in any proportion in both phases). In the simplest case, where the curves have no maxima or minima (apart from the pure-substance point), the phase diagram has the ``cigar'' form shown in Fig.~31.
+
+Let one of the phases be a liquid (the region below the cigar), and the other a vapour (the region above the cigar). Then the upper curve of the cigar is called the \emph{condensation point curve}, and the lower curve the \emph{boiling point curve}.\fn{The laws of boiling and condensation of liquid mixtures were established by D. P. Konovalov (1884).}
+
+If a liquid mixture of given composition is heated, then the liquid will begin to boil at a temperature determined by the intersection $B$ of the vertical line $AD$ (corresponding to the given concentration) with the lower curve of the cigar. Vapour boils off, whose composition is given by the point $C$, i.e.
+% Source PDF 315
+\origpage{296}%
+has a lower concentration than the liquid. The concentration of the remaining liquid is obviously increased, and its boiling point accordingly rises. On further heating, the point which represents the state of the liquid phase will move upwards along the lower curve, and the point which represents the vapour leaving the liquid will move upwards along the upper curve. Boiling ceases at various temperatures, depending on the way in which the process takes place. If boiling occurs in a closed vessel, so that all the vapour generated remains permanently in contact with the liquid, the liquid will obviously boil away completely at a temperature where the concentration of the vapour is equal to the original concentration of the liquid (the point $D$). In this case, therefore, boiling begins and ends at temperatures given by the intersection of the vertical line $AD$ with the lower and upper curves of
+\begin{figure}[htbp]
+  \centering\input{figures/fig032}
+  \caption{}\label{fig:32}
+\end{figure}
+the cigar. If the vapour boiling off is steadily removed (boiling in an open vessel), then only the vapour just evolved will be in equilibrium with the liquid at any given time. In this case, it is evident that boiling will cease at the boiling point $G$ of the pure substance, where the liquid and vapour compositions are the same. The condensation of vapour into liquid occurs in a similar manner.
+
+The situation is exactly analogous when the two phases are a liquid (above the cigar) and a solid (below the cigar).
+
+\par\smallskip\noindent\textbf{2.}~The two components mix in any proportion in both phases (as in case 1), but there is a point of equal concentration. The phase diagram then has the form shown in Fig.~32 (or a similar form with a minimum). At the point of equal concentration, the two curves touch, and both have a maximum or a minimum.
+
+The transition from one phase to another occurs in the same way as described for case 1, except that the process can terminate (if one phase is steadily removed, as for example by boiling a liquid in an open vessel) not only at the pure-substance point but also at the point of equal concentration. At the composition corresponding to this point, the entire process occurs at a single temperature.\fn{A mixture corresponding to the point of equal concentration is also said to be \emph{azeotropic}.}
+
+% Source PDF 316
+\origpage{297}%
+\par\smallskip\noindent\textbf{3.}~There are two phases, liquid and gas, in which the two components mix in any proportion, and there is a critical point. The phase diagram is as shown in Fig.~33 ($K$ being the critical point). The region to the right of the curve corresponds to liquid states, and that to the left to gaseous states. It should be remembered, however, that when there is a critical point the liquid and gaseous phases can, strictly speaking, be distinguished only when they are in equilibrium with each other.
+
+A diagram of this type leads to the following curious effect. If a liquid whose composition is represented by the line $AC$ (passing to the right of the point $K$) is heated in a closed vessel, then, after boiling begins (at the point $B$), the quantity of vapour will gradually increase as heating continues, but after a certain time it begins to decrease again, and the vapour disappears entirely at the point $C$. This is called \emph{retrograde condensation}.
+\begin{figure}[htbp]
+  \centering
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig033}\caption{}\label{fig:33}\end{minipage}\hfill%
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig034}\caption{}\label{fig:34}\end{minipage}
+\end{figure}
+\par\smallskip\noindent\textbf{4.}~Two liquids which mix, but not in all proportions. The phase diagram is as shown in Fig.~34. At temperatures above that of the critical point $K$, the components mix in any proportion. Below this temperature the components do not mix in the proportions represented by points within the hatched region. In this region there is separation into two liquid mixtures whose concentrations are given by the points of intersection of the corresponding horizontal line with the equilibrium curve. Similar diagrams are possible with $K$ a minimum, or with two critical points, an upper and a lower, so that the region of separation into two phases (two solutions) is bounded by a closed curve.
+
+\par\smallskip\noindent\textbf{5.}~In the liquid (or gaseous) state the two components mix in any proportion, but in the solid (or liquid) state they do not mix in all proportions (limited miscibility). In this case there is a triple point. According as the temperature of the triple point lies below the pure-component phase equilibrium temperatures (the points $A$ and $C$) or between them (it obviously cannot lie above them on the assumption made here that the components mix in any proportion in the higher phase), the phase diagram appears as in Fig.~35 or Fig.~36 respectively. For example, let the phase of unlimited
+% Source PDF 317
+\origpage{298}%
+miscibility be a liquid, and that of limited miscibility be a solid. The region above the curve \emph{ABC} (Fig.~35) or \emph{ADC} (Fig.~36) is the region of liquid states; the regions bounded by the curves \emph{ADF} and \emph{CEG} (Fig.~35) or \emph{ABF} and \emph{CEG} (Fig.~36) are the regions of homogeneous solid phases (solid solutions). At the triple point (whose temperature is given by the line \emph{DBE}) the liquid and two solid solutions of different concentrations are in equilibrium. The point \emph{B} in Fig.~35 is called the \emph{eutectic point}. A liquid mixture whose concentration
+\begin{figure}[htbp]
+  \centering
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig035}\caption{}\label{fig:35}\end{minipage}\hfill%
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig036}\caption{}\label{fig:36}\end{minipage}
+\end{figure}
+corresponds to this point freezes completely, without change of concentration, whereas at other concentrations a solid mixture freezes out with a concentration different from that of the liquid. The regions \emph{ADB} and \emph{CBE} (Fig.~35) and \emph{ADB} and \emph{CDE} (Fig.~36) correspond to separation into a liquid phase and one of the solid phases; the regions \emph{DEGF} (Fig.~35) and \emph{BEGF} (Fig.~36) correspond to separation into two solid phases.
+
+If, in a diagram such as Fig.~35, the components do not mix at all in the solid state, the phase diagram takes the form shown in Fig.~37. In the
+\begin{figure}[htbp]
+  \centering
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig037}\caption{}\label{fig:37}\end{minipage}\hfill%
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig038}\caption{}\label{fig:38}\end{minipage}
+\end{figure}
+hatched regions above the line \emph{ABC}, the mixed liquid phase is in equilibrium with the solid phase of one of the pure substances, and below \emph{ABC} we have the two pure solid phases. When the temperature of the liquid mixture decreases, one or the other of the pure substances freezes out according as the concentration of the liquid lies to the right or the left of the eutectic point. As the temperature decreases further, the composition of the liquid varies along the curve \emph{DB} or \emph{EB}, and the liquid freezes completely at the eutectic point \emph{B}.
+
+\par\smallskip\noindent\textbf{6.}~In the liquid state the two components mix in any proportion, but in the solid state they do not mix at all, forming only a chemical compound of
+% Source PDF 318
+\origpage{299}%
+definite composition. The phase diagram is shown in Fig.~38. The straight line \emph{DE} gives the composition of the chemical compound. There are two triple points, \emph{B} and \emph{G}, at which there is equilibrium between the liquid phase, the solid chemical compound, and the solid phase of one of the pure components. Between the points \emph{B} and \emph{G} lies a point of equal concentration, \emph{D} (cf.~Fig.~29). It is easy to see where separation occurs, and which are the resulting phases: in the region \emph{DBE} they are a liquid phase and the solid chemical compound; below the line \emph{CE}, the chemical compound and one of the solid pure substances, and so on. The freezing of the liquid terminates at one of the eutectic points \emph{G} and \emph{B}, according as the concentration of the liquid lies to the right or to the left of the line \emph{DE}.
+\begin{figure}[htbp]
+  \centering
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig039}\caption{}\label{fig:39}\end{minipage}\hfill%
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig040}\caption{}\label{fig:40}\end{minipage}
+\end{figure}
+\par\smallskip\noindent\textbf{7.}~In the liquid state the two components mix in any proportion, but in the solid state they do not mix at all, forming only a chemical compound; this compound, however, decomposes at a certain temperature, before it melts. The straight line defining the composition of this compound cannot terminate at a point of equal concentration as in case 6, since it does not reach the melting point. It can therefore terminate at a triple point of the type shown in Fig.~30, \S{}97 (the point \emph{A} in Fig.~39). In Fig.~39, which shows one possible form of the phase diagram for this case, it is easy to see which phases result from the separation at various points in the hatched region.
+
+\par\smallskip\noindent\textbf{8.}~In the solid state the components do not mix at all, and in the liquid state they mix only in certain proportions. In this case there are two triple points, at which the liquid is in equilibrium with the two solid pure substances (the point \emph{B} in Fig.~40) or one of the pure substances is in equilibrium with two mixed liquid phases of different concentrations (the point \emph{D}). The regions not hatched in Fig.~40, above \emph{ABC} and above \emph{DE}, represent liquid states with various concentrations; the hatched region above \emph{CD} is that of separation into two liquid phases, \emph{DEF} is that of separation into a liquid and one of the solid pure substances, and so on.
+
+% Source PDF 319
+\origpage{300}%
+\section{Intersection of singular curves on the equilibrium surface}
+
+The four kinds of line discussed in \S{}97 (critical lines, three-phase lines, lines of equal concentration and pure-substance lines) all lie on the same surface, the equilibrium surface. They will therefore in general intersect. Some properties of the points of intersection of such lines are described below.
+
+It may be shown that no two critical lines can intersect, nor can two lines of equal concentration. We shall not pause to prove these statements here.
+
+Let us now list (again without proof) the properties of the remaining points of intersection. All these properties follow almost immediately from the general properties of equilibrium curves given in \S{}97. The diagrams will show the projections of the intersecting lines on the \emph{PT}-plane (see \S{}97); their form is, of course, chosen arbitrarily. A dotted line everywhere denotes a critical line; a continuous line, a line of phase equilibrium for a pure substance; a broken line, a line of equal concentration; and a dot-and-dash line, a three-phase line. The letters have the same significance as in Figs.~24 to 27 (\S{}97).
+
+At a point of intersection between a critical line and a pure-substance line (Fig.~41a) both lines terminate, and similarly for a critical line and a three-phase line (Fig.~41b). When a pure-substance line intersects a line of equal concentration, only the latter terminates (Fig.~41c), the two curves touching at the point of intersection. The same occurs when a line of equal concentration meets a critical line (Fig.~41d) or a three-phase line (Fig.~41e). In each case the line of equal concentration terminates at the point of intersection, the two curves touching at this point.
+\begin{figure}[!htbp]
+  \centering\input{figures/fig041}
+  \caption{}\label{fig:41}
+\end{figure}
+The point of intersection of three-phase lines (Fig.~41f) is a quadruple point, i.e.~a point where four phases are in equilibrium. Four three-phase lines meet at this point, corresponding to equilibrium between each three of the four phases.
+
+% Source PDF 320
+\origpage{301}%
+Finally, the point where a pure-substance line intersects a three-phase line (Fig.~41g) must clearly be also a point of intersection between the three-phase line and all three pure-substance phase equilibrium lines (corresponding to equilibrium between each two of the three pure-substance phases).
+
+\section{Gases and liquids}
+
+Let us now consider in more detail the equilibrium of liquid and gaseous phases consisting of two components.
+
+When the temperature is sufficiently high ($T$ large in comparison with the mean interaction energy of the molecules) all substances mix in any proportion. On the other hand, since a substance is a gas at such temperatures, we can say that all substances have unlimited miscibility in the gas phase (although when there are critical lines the difference between the liquid and the gas becomes to some extent arbitrary, and so likewise does the foregoing formulation).
+
+In the liquid state, some substances mix in any proportion, others only in certain proportions (liquids of limited miscibility).
+
+In the former case, when the two components mix in any proportion in both phases, the phase diagrams contain no triple points, since the system cannot consist of more than two phases (all liquid states are one phase, and the same applies to gaseous states). Let us consider the projection of the singular lines of the equilibrium surface on the $PT$-plane. There are two lines of phase equilibrium for the pure substances (i.e.~for concentrations $x = 0$ and $x = 1$ in both phases). One of these lines is itself in the $PT$-plane, and the other is in a plane parallel to it, so that its projection has the same form as the line itself. Each of these lines terminates at a point which is a critical point for phases of the corresponding pure substance. A critical line begins and ends at these points (at a point of intersection of a critical line and a pure-substance line, both terminate; see \S{}99). Thus the projection of these various lines on the $PT$-plane has the form shown in Fig.~42; the notation is the same as in \S{}\S{}97 and 99. The letters $g$ and $\ell $ have a similar significance to $a$, $b$, $c$
+\begin{figure}[htbp]
+  \centering
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig042}\caption{}\label{fig:42}\end{minipage}\hfill%
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig043}\caption{}\label{fig:43}\end{minipage}
+\end{figure}
+
+% Source PDF 321
+\origpage{302}%
+in the diagrams in \S{}\S{}97 and 99: $g$ denotes gas, and $\ell $ liquid. The regions $g$ and $\ell $ contain projections of gaseous and liquid states respectively; the region $g\text{-}\ell$ includes these and also states where separation into liquid and gas occurs; above the critical line, the difference between liquid and gas does not exist.
+
+If there is also a line of equal concentration, the projection on the $PT$-plane is as shown in Fig.~43. The projection of the line of equal concentration lies either above the line from the origin $O$ to $B$ (as in Fig.~43), or below $OC$, but not between them. Only $A$, $B$, $C$ are points of intersection of lines. The point $D$ does not correspond to a true intersection of the pure-substance line with the critical line; these intersect only in projection. The letters $\ell _1$ and $\ell _2$ in the diagram denote liquid phases of different concentrations. Above the line of equal concentration there is only one liquid phase.\fn{Not being concerned with solid phases, we shall conventionally show lines in all the $(P, T)$ diagrams as starting from the origin, as if solidification did not occur.}
+
+All these properties of the projections of the singular lines on the $PT$-plane become obvious if we consider the phase diagrams corresponding to the cross-sections of the equilibrium surface by various planes of constant temperature (or pressure). For example, the cross-sections corresponding to pressures below that at $B$ and to pressures between those of $A$ and $B$ in Fig.~42 give phase diagrams as shown in Figs.~31 and 33 respectively. Figure 44 shows cross-sections for various successive temperature ranges in Fig.~43 ($T_A$, $T_B$, $T_C$ being the temperatures corresponding to the points $A$, $B$, $C$):
+\begin{figure}[htbp]
+  \centering\input{figures/fig044}
+  \caption{}\label{fig:44}
+\end{figure}
+\begin{figure}[htbp]
+  \centering\input{figures/fig045}
+  \caption{}\label{fig:45}
+\end{figure}
+
+% Source PDF 322
+\origpage{303}%
+the region of separation into two phases ``breaks up'' at the point of equal concentration, and two critical points are formed; thereupon, first one and then the other hatched region shrink to a point on the ordinate axis and disappear. Figure 45 shows similar cross-sections for successive pressure ranges.
+
+If the two components have limited miscibility in the liquid state, there is a three-phase line, which terminates at a point where it intersects a critical line starting from that point. Figures 46 and 47 show the two essentially different types of $(P, T)$ projection that can occur in this case. They differ in that in Fig.~46 the projection of the three-phase line lies above both the pure-substance lines, while in Fig.~47 it lies between them; the three-phase line cannot lie below both the pure-substance lines, since in the gaseous state the two components mix in any proportion. In both cases there are two critical lines, one of which runs out towards high pressures.
+\begin{figure}[htbp]
+  \centering
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig046}\caption{}\label{fig:46}\end{minipage}\hfill%
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig047}\caption{}\label{fig:47}\end{minipage}
+\end{figure}
+\begin{figure}[htbp]
+  \centering\input{figures/fig048}
+  \caption{}\label{fig:48}
+\end{figure}
+\begin{figure}[htbp]
+  \centering\input{figures/fig049}
+  \caption{}\label{fig:49}
+\end{figure}
+
+% Source PDF 323
+\origpage{304}%
+Figures 48 and 49 show a number of successive cross-sections by $Px$ and $Tx$ planes for the case shown in Fig.~46.
+
+In conclusion, it should be emphasised that the examples of $(P, T)$ diagrams discussed in this section are only the most typical ones for equilibrium of liquid and gaseous phases; they do not exhaust all theoretically possible forms.

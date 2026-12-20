@@ -1,0 +1,13 @@
+% Cubic isotherms of (152.7). The dashed segments have negative slope.
+\begin{tikzpicture}[mechanics,x=1.35cm,y=1.13cm]
+\draw[Guide] (-3.58,0)--(3.61,0) node[right] {$\eta$}
+ (0,-4.48)--(0,1.65) node[left] {$p$};
+\draw[track] plot[domain=-3.44:3.44,samples=101] (\x,{.024*\x^3});
+\foreach \r/\h/\m/\col in {1.24/1.42/3.055/FieldTeal,1.73205/3.52/3.3/ForceRed}{
+ \foreach \start/\stop/\sty in {-\m/-\r/solid,-\r/\r/dashed,\r/\m/solid}
+  \draw[\col,thick,\sty] plot[domain=\start:\stop,samples=45] (\x,{.085*(\x^3-3*\r^2*\x)-\h});}
+\draw[guide] (-3,0)--(-3,-3.52) (3,0)--(3,-3.52);
+\draw[AngleInk,thick] (-3,-3.52)--(3,-3.52);
+\foreach \x/\y/\n/\dir in {-3/0/\eta_2/above,3/0/\eta_1/above,-3/-3.52/D/below right,3/-3.52/A/below right,-1.73205/-2.6367/C/above,1.73205/-4.4033/B/below}
+ \node[\dir] at (\x,\y) {$\n$};
+\end{tikzpicture}

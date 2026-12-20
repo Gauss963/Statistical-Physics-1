@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics]
+\mixaxes{T}
+\coordinate (B) at (1.88,2.91); \coordinate (C) at (1.88,3.83);
+\coordinate (K) at (1.48,3.95);
+\def\loopline{(0,2.05) .. controls (.39,3.25) and (1,3.95) .. (K)
+ .. controls (1.64,3.95) and (1.78,3.92) .. (C)
+ .. controls (2.16,3.58) and (2.18,3.09) .. (B) -- (0,2.05)}
+\tier{\loopline --cycle}
+\draw[track] \loopline;
+\draw[ForceRed,dashed] (1.88,1.96) node[right] {A} --(1.88,4.6);
+\foreach \p/\dir in {B/below right,C/above right,K/above}
+  \fill (\p) circle(1.2pt) node[\dir] {\p};
+\end{tikzpicture}

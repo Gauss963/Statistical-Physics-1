@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\foreach \x/\lab/\expr/\sign in {0/a/{2at\eta+4B\eta^3}/>,7.5/b/{-2a|t|\eta+4B\eta^3}/<}{
+ \begin{scope}[xshift=\x cm]
+ \draw[Guide,thin] (-2.86,0)--(2.88,0) node[below] {$\eta$}
+ (0,-2.34)--(0,2.34) node[above] {$\expr$};
+ \node at (1.91,-1.88) {$t\sign0$};
+ \node at (0,-2.82) {(\lab)};
+ \end{scope}}
+\draw[track] plot[samples=91,domain=-2.61:2.61] (\x,{.36*\x+.05*\x^3});
+\draw[isotherm,xshift=7.5cm] plot[samples=91,domain=-2.65:2.65] (\x,{.15*\x^3-.68*\x});
+\end{tikzpicture}

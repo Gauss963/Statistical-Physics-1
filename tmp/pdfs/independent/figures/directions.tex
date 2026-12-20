@@ -1,0 +1,9 @@
+% Section 151, numbering the outgoing bonds at a lattice site
+\hypertarget{graph.directions}{}%
+\begin{tikzpicture}[mechanics,baseline=-.5ex]
+  \node[pt] at (0,0) {};
+  \foreach \a/\n in {0/1,90/2,180/3,270/4} {
+    \draw[track,->] (\a:.17)--(\a:.60);
+    \node at (\a:.82) {$\n$};
+  }
+\end{tikzpicture}

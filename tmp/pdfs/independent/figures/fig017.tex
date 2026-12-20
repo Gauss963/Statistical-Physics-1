@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\phaseaxes{5.25}{4.1}{V}{T}
+\def\dome{(.56,.72) .. controls (.94,1.31) and (.94,2.81) .. (1.92,2.81)
+ .. controls (3.04,2.81) and (3.89,1.11) .. (4.55,.72)}
+\begin{scope}
+  \clip \dome --cycle;
+  \foreach \y in {.84,1.1,...,2.7}{\draw[level] (0,\y)--(4.6,\y);}
+\end{scope}
+\draw[guide] (0,2.81) node[left] {$T_c$} -- (1.92,2.81) -- (1.92,0) node[below] {$V_c$};
+\draw[track] \dome;
+\node[pt,label=above:K] at (1.92,2.81) {};
+\end{tikzpicture}

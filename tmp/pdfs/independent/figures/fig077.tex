@@ -1,0 +1,14 @@
+% Liquid on a vertical wall. The first Bezier handle fixes the tangent.
+\begin{tikzpicture}[mechanics]
+\fill[Guide!9] (-1.54,-3.36) rectangle (0,2.79);
+\path[fill=BodyBlue!8] (0,0) .. controls (-60:1.17) and (1.52,-1.54) .. (2.57,-2.02)
+ --(2.57,-3.36)--(0,-3.36)--cycle;
+\draw[track] (0,-3.36)--(0,2.79)
+ (0,0) .. controls (-60:1.17) and (1.52,-1.54) .. (2.57,-2.02);
+\draw[vec] (0,0)--(0,2.38) node[right] {$\alpha_{13}$};
+\draw[vec] (0,0)--(0,-2.94) node[left] {$\alpha_{12}$};
+\draw[vec] (0,0)--(-60:2.53) node[below right] {$\alpha_{23}$};
+\draw[AngleInk] (0,-.86) arc(-90:-60:.86);
+\node[AngleInk] at (-75:1.29) {$\theta$};
+\node at (-.78,0) {1};\node at (1.48,-3.08) {2};\node at (1.96,1.5) {3};
+\end{tikzpicture}

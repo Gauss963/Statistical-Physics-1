@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\mixaxes{P,T}
+\def\waist{(.67,4.04) to[bend right=5] (1.06,2.69) to[bend right=5] (.67,1.32)
+ --(4.21,1.32) to[bend right=5] (3.82,2.69) to[bend right=5] (4.21,4.04)}
+\tier{\waist --cycle}
+\draw[track] (.67,4.04) to[bend right=5] (1.06,2.69) to[bend right=5] (.67,1.32)
+ (4.21,1.32) to[bend right=5] (3.82,2.69) to[bend right=5] (4.21,4.04);
+\draw[isotherm] (2.44,4.04)--(2.44,2.69);
+\draw[level] (1.06,2.69)--(3.82,2.69);
+\end{tikzpicture}

@@ -1,0 +1,605 @@
+% Source PDF 98
+\chapter{The Gibbs Distribution}
+\origpage{79}%
+\section{The Gibbs distribution}
+
+\lead{Let} us now turn to the problem stated in Chapter I of finding the distribution function for a subsystem, i.e.~any macroscopic body which is a small part of some large closed system. The most convenient and general method of approaching the solution of this problem is based on the application of the microcanonical distribution to the whole system.
+
+Distinguishing the body in question from the rest of the closed system, we may consider the system as consisting of these two parts. The rest of the system will be called the ``medium'' in relation to the body.
+
+The microcanonical distribution (6.6) can be written in the form
+\[\dd w = \text{constant} \times \delta(E + E' - E^{(0)}) \dd \Gamma \dd \Gamma',\tag{28.1}\]
+where $E$, $\dd \Gamma$ and $E'$, $\dd \Gamma'$ relate to the body and the medium respectively, and $E^{(0)}$ is the given value of the energy of the closed system, which must be equal to the sum $E + E'$ of the energies of the body and the medium.
+
+Our object is to find the probability $w_n$ of a state of the whole system such that the body concerned is in some definite quantum state (with energy $E_n$), i.e.~a microscopically defined state. The microscopic state of the medium is of no interest, so that we shall suppose this to be in a macroscopically defined state. Let $\Delta\Gamma'$ be the statistical weight of the macroscopic state of the medium and let $\Delta E'$ be the range of values of the energy of the medium corresponding to the range $\Delta\Gamma'$ of quantum states in the sense discussed in \S{}7.
+
+The required probability $w_n$ can be found by taking $\dd \Gamma = 1$ in (28.1), putting $E = E_n$ and integrating with respect to $\Gamma'$:
+\[w_n = \text{constant} \times \int \delta(E_n + E' - E^{(0)}) \dd \Gamma'.\]
+Let $\Gamma'(E')$ be the total number of quantum states of the medium with energy not exceeding $E'$. Since the integrand depends only on $E'$, we can change to integration with respect to $E'$, putting $\dd \Gamma' = (\dd \Gamma'(E')/\dd E')\dd E'$. The derivative $\dd \Gamma'/\dd E'$ is replaced (cf.~\S{}7) by
+\[\dd \Gamma'/\dd E' = e^{S'(E')}/\Delta E',\]
+% Source PDF 99
+\origpage{80}%
+where $S'(E')$ is the entropy of the medium as a function of its energy; $\Delta E'$ is, of course, also a function of $E'$. Thus we have
+\[w_n = \text{constant} \times \int \frac{e^{S'}}{\Delta E'} \delta(E' + E_n - E^{(0)}) \dd E'.\]
+Owing to the presence of the delta function, the result of the integration is simply to replace $E'$ by $E^{(0)} - E_n$:
+\[w_n = \text{constant} \times \left( \frac{e^{S'}}{\Delta E'} \right)_{E' = E^{(0)} - E_n}.\tag{28.2}\]
+We now use the fact that, since the body is small, its energy $E_n$ is small in comparison with $E^{(0)}$. The quantity $\Delta E'$ undergoes only a very small relative change when $E'$ varies slightly, and so in $\Delta E'$ we can simply put $E' = E^{(0)}$; it then becomes a constant independent of $E_n$. In the exponential factor $e^{S'}$, we must expand $S'(E^{(0)} - E_n)$ in powers of $E_n$ as far as the linear term:
+\[S'(E^{(0)} - E_n) = S'(E^{(0)}) - E_n \dd S'(E^{(0)})/\dd E^{(0)}.\]
+The derivative of the entropy $S'$ with respect to energy is just $1/T$, where $T$ is the temperature of the system; the temperatures of the body and the medium are the same, since the system is assumed to be in equilibrium.
+
+Thus we have finally for $w_n$ the expression
+\[w_n = A e^{-E_n/T},\tag{28.3}\]
+where $A$ is a normalisation constant independent of $E_n$. This is one of the most important formulae in statistical physics. It gives the statistical distribution of any macroscopic body which is a comparatively small part of a large closed system. The distribution (28.3) is called the \emph{Gibbs distribution} or \emph{canonical distribution}; it was discovered by J. W. Gibbs for classical statistics in 1901.
+
+The normalisation constant $A$ is given by the condition $\Sigma w_n = 1$, whence
+\[\frac{1}{A} = \sum_n e^{-E_n/T}.\tag{28.4}\]
+The mean value of any physical quantity $f$ pertaining to the body can be calculated by means of the Gibbs distribution, using the formula
+\[\begin{aligned} \bar{f} &= \sum_n w_n f_{nn} \\ &= \sum_n f_{nn} e^{-E_n/T} / \sum_n e^{-E_n/T}. \end{aligned}\tag{28.5}\]
+% Source PDF 100
+\origpage{81}%
+In classical statistics an expression exactly corresponding to (28.3) is obtained for the distribution function in phase space:
+\[\rho(p, q) = A e^{-E(p, q)/T},\tag{28.6}\]
+where $E(p, q)$ is the energy of the body as a function of its coordinates and momenta.\fn{To avoid misunderstanding, let us mention once more that the $w_n$ (or $\rho$) are monotonic functions of energy and need not have maxima for $E = \bar E$. It is the distribution function with respect to energy, obtained by multiplying $w_n$ by $\dd \Gamma(E)/\dd E$, which has a sharp maximum at $E = \bar E$.} The normalisation constant $A$ is given by the condition
+\[\int \rho \, \dd p \, \dd q = A \int e^{-E(p, q)/T} \, \dd p \, \dd q = 1.\tag{28.7}\]
+In practice, cases are frequently encountered where it is not the entire microscopic motion of the particles which is quasi-classical, but only the motion corresponding to some of the degrees of freedom, whereas the motion with respect to the remaining degrees of freedom is quantised (for example, the translational motion of the molecules may be quasi-classical while the motion of the atoms within the molecules is quantised). Then the energy levels of the body may be written as functions of the quasi-classical coordinates and momenta: $E_n = E_n(p, q)$, where $n$ denotes the set of quantum numbers defining the ``quantised part'' of the motion, for which $p$ and $q$ are parameters. The Gibbs distribution formula then becomes
+\[\dd w_n(p, q) = A e^{-E_n(p, q)/T} \, \dd p_{\mathrm{cl}} \, \dd q_{\mathrm{cl}},\tag{28.8}\]
+where $\dd p_{\mathrm{cl}} \, \dd q_{\mathrm{cl}}$ is the product of differentials of the ``quasi-classical'' coordinates and momenta.
+
+Finally, the following comment is necessary concerning the group of problems which may be solved by means of the Gibbs distribution. We have spoken of the latter throughout as the statistical distribution for a subsystem, as in fact it is. It is very important to note, however, that this same distribution can quite successfully be used also to determine the fundamental statistical properties of bodies forming closed systems, since such properties of a body as the values of the thermodynamic quantities or the probability distributions for the coordinates and velocities of its individual particles are clearly independent of whether we regard the body as a closed system or as being placed in an imaginary thermostat (\S{}7). But in the latter case the body becomes a ``subsystem'' and the Gibbs distribution is immediately applicable to it. The difference between bodies forming closed and non-closed systems when the Gibbs distribution is used appears essentially only in the treatment of the fairly unimportant problem of fluctuations in the total energy of the body. The Gibbs distribution gives for the mean fluctuation of this quantity a non%
+% Source PDF 101
+\origpage{82}%
+zero value, which is meaningful for a body in a medium but is entirely spurious for a closed system, since the energy of such a body is by definition constant and does not fluctuate.
+
+The possibility of applying the Gibbs distribution (in the manner described) to closed systems is also seen from the fact that this distribution hardly differs from the microcanonical distribution, while being very much more convenient for practical calculations. For the microcanonical distribution is, roughly speaking, equivalent to regarding as equally probable all microstates of the body which correspond to a given value of its energy. The canonical distribution is ``spread'' over a certain range of energy values, but the width of this range (of the order of the mean fluctuation of energy) is negligible for a macroscopic body.
+
+\section{The Maxwellian distribution}
+
+The energy $E(p, q)$ in the Gibbs distribution formula of classical statistics can always be written as the sum of two parts: the kinetic energy and the potential energy. The first of these is a quadratic function of the momenta of the atoms,\fn{It is assumed that Cartesian coordinates are used.} and the second is a function of their coordinates, the form of which depends on the law of interaction between the particles within the body (and on the external field, if any). If the kinetic and potential energies are denoted by $K(p)$ and $U(q)$ respectively, then $E(p, q) = K(p) + U(q)$, and the probability $\dd w = \rho(p, q) \dd p \dd q$ becomes
+\[\dd w = Ae^{-U(q)/T} e^{-K(p)/T} \dd p \dd q,\]
+i.e.~is the product of two factors, one of which depends only on the coordinates and the other only on the momenta. This means that the probabilities for momenta and coordinates are independent, in the sense that any particular values of the momenta do not influence the probabilities of the various values of the coordinates, and vice versa. Thus the probability of the various values of the momenta can be written
+\[\dd w_p = ae^{-K(p)/T} \dd p,\tag{29.1}\]
+and the probability distribution for the coordinates is
+\[\dd w_q = be^{-U(q)/T} \dd q.\tag{29.2}\]
+Since the sum of the probabilities of all possible values of the momenta must be unity (and the same applies to the coordinates), each of the probabilities $\dd w_p$ and $\dd w_q$ must be normalised, i.e.~their integrals over all possible
+% Source PDF 102
+\origpage{83}%
+values of the momenta and coordinates respectively for the body concerned must be equal to unity. From these conditions we can determine the constants $a$ and $b$ in (29.1) and (29.2).
+
+Let us consider the probability distribution for the momenta, and once again emphasise the very important fact that in classical statistics this distribution does not depend on the nature of the interaction of particles within the system or on the nature of the external field, and so can be expressed in a form applicable to all bodies.\fn{In quantum statistics this statement is not true in general.}
+
+The kinetic energy of the whole body is equal to the sum of the kinetic energies of each of the atoms composing it, and the probability again falls into a product of factors, each depending on the momenta of only one atom. This again shows that the momentum probabilities of different atoms are independent, i.e.~the momentum of one does not affect the probabilities of various momenta of any other. We can therefore write the probability distribution for the momenta of each atom separately.
+
+For an atom of mass $m$ the kinetic energy is $(p_x^2 + p_y^2 + p_z^2)/2m$, where $p_x$, $p_y$, $p_z$ are the Cartesian components of its momentum, and the probability distribution is
+\[\dd w_p = ae^{-(p_x^2 + p_y^2 + p_z^2)/2mT} \dd p_x \dd p_y \dd p_z.\]
+The constant $a$ is given by the normalisation condition. The integrations over $p_x$, $p_y$ and $p_z$ are separate; by means of the formula
+\[\int_{-\infty}^{\infty} e^{-\alpha x^2} \dd x = \sqrt{(\pi/\alpha)}\]
+we find $a = (2\pi mT)^{-3/2}$, and the momentum probability distribution takes the final form
+\[\dd w_p = \frac{1}{(2\pi mT)^{3/2}} e^{-(p_x^2 + p_y^2 + p_z^2)/2mT} \dd p_x \dd p_y \dd p_z.\tag{29.3}\]
+Changing from momenta to velocities ($\mathbf{p} = m\mathbf{v}$), we can write the corresponding velocity distribution as
+\[\dd w_v = \left(\frac{m}{2\pi T}\right)^{3/2} e^{-m(v_x^2 + v_y^2 + v_z^2)/2T} \dd v_x \dd v_y \dd v_z.\tag{29.4}\]
+This is the \emph{Maxwellian distribution} (J. C. Maxwell, 1860). It again consists of a product of three independent factors
+\[\dd w_{v_x} = \sqrt{\frac{m}{2\pi T}} e^{-mv_x^2/2T} \dd v_x, \dots,\tag{29.5}\]
+% Source PDF 103
+\origpage{84}%
+each of which gives the probability distribution for a single velocity component.
+
+If the body consists of molecules (e.g.~a polyatomic gas), then together with the Maxwellian distribution for the individual atoms there is a similar distribution for the translational motion of each molecule as a whole: from the kinetic energy of the molecule we can separate a term which gives the energy of the translational motion, and so the required distribution separates in the form (29.4), where $m$ must now be taken as the total mass of the molecule, and $v_x, v_y, v_z$ as the velocity components of its centre of mass. It should be emphasised that the Maxwellian distribution for the translational motion of molecules can be valid quite independently of the nature of the motion of the atoms within the molecule (and the rotation of the molecule), and in particular when a quantised description of the latter is necessary.\fn{The Maxwellian distribution clearly applies also to the Brownian motion of particles suspended in a liquid.}
+
+The expression (29.4) is written in terms of Cartesian coordinates in ``velocity space''. If we change from Cartesian to spherical polar coordinates, the result is
+\[\dd w_v = \left( \frac{m}{2\pi T} \right)^{3/2} e^{-mv^2/2T} v^2 \sin \theta \, \dd \theta \, \dd \phi \, \dd v,\tag{29.6}\]
+where $v$ is the absolute magnitude of the velocity, and $\theta$ and $\phi$ the polar angle and azimuthal angle which determine the direction of the velocity. Integration with respect to angle gives the probability distribution for the absolute magnitude of the velocity:
+\[\dd w_v = 4\pi \left( \frac{m}{2\pi T} \right)^{3/2} e^{-mv^2/2T} v^2 \, \dd v.\tag{29.7}\]
+It is sometimes convenient to use cylindrical coordinates in velocity space. Then
+\[\dd w_v = \left( \frac{m}{2\pi T} \right)^{3/2} e^{-m(v_z^2 + v_r^2)/2T} v_r \, \dd v_r \, \dd v_z \, \dd \phi,\tag{29.8}\]
+where $v_z$ is the velocity component along the $z$-axis, $v_r$ the component perpendicular to that axis, and $\phi$ the angle which gives the direction of this component.
+
+Let us calculate the mean kinetic energy of an atom. According to the definition of the mean, and using (29.5), we find for any Cartesian velocity com%
+% Source PDF 104
+\origpage{85}%
+ponent\fn{For referencewe shall give the values of the integrals of the form
+\[I_n = \int_0^{\infty} e^{-\alpha x^2} x^n \dd x,\]
+which often occur in applications of the Maxwellian distribution. The substitution $\alpha x^2 = y$ gives
+\[\begin{aligned}I_n &= \frac{1}{2} \alpha^{-(n+1)/2} \int_0^{\infty} e^{-y} y^{(n-1)/2} \dd y \\ &= \frac{1}{2} \alpha^{-(n+1)/2} \Gamma\left(\frac{1}{2} n + \frac{1}{2}\right),\end{aligned}\]
+where $\Gamma(x)$ is the gamma function. In particular, if $n = 2r$ with $r > 0$, then
+\[I_{2r} = \frac{(2r-1)!!}{2^{r+1}} \sqrt{\frac{\pi}{\alpha^{2r+1}}},\]
+where $(2r-1)!! = 1 \cdot 3 \cdot 5 \cdot \dots (2r-1)$. If $r = 0$, then
+\[I_0 = \frac{1}{2} \sqrt{(\pi/\alpha)}.\]
+If $n = 2r+1$, then
+\[I_{2r+1} = r!/2\alpha^{r+1}.\]
+The same integral from $-\infty$ to $+\infty$ is zero if $n = 2r+1$ and twice the integral from 0 to $\infty$ if $n = 2r$.}
+\[\begin{aligned}\overline{v_x^2} &= \sqrt{\frac{m}{2\pi T}} \int_{-\infty}^{\infty} v_x^2 e^{-mv_x^2/2T} \dd v_x \\ &= T/m.\end{aligned}\tag{29.9}\]
+The mean value of the kinetic energy of the atom is therefore $3T/2$. We can thus say that the mean kinetic energy of all the particles in the body in classical statistics is always $3NT/2$, where $N$ is the total number of particles.
+
+\problems
+
+\problem Find the mean value of the $n$th power of the absolute magnitude of the velocity.
+
+\solution Using (29.7), we find
+\[\begin{aligned}\overline{v^n} &= 4\pi \left( \frac{m}{2\pi T} \right)^{3/2} \int_0^{\infty} e^{-mv^2/2T} v^{n+2} \dd v \\ &= \frac{2}{\sqrt{\pi}} \left( \frac{2T}{m} \right)^{n/2} \Gamma\left(\frac{n+3}{2}\right).\end{aligned}\]
+ % Source PDF 105
+\origpage{86}%
+In particular, if $n$ is even ($= 2r$), then
+\[\overline{v^{2r}} = (T/m)^r (2r+1)!!;\]
+if $n = 2r+1$, then
+\[\overline{v^{2r+1}} = \frac{2}{\sqrt{\pi}} \left( \frac{2T}{m} \right)^{(2r+1)/2} (r+1)!.\]
+\problem Find the mean square fluctuation of the velocity.
+
+\solution The result of Problem 1 with $n = 1$ and $n = 2$ gives
+\[\langle (\Delta v)^2 \rangle = \overline{v^2} - \bar{v}^2 = (T/m)(3 - 8/\pi).\]
+\problem Find the mean energy, the mean square energy, and the mean square fluctuation of the kinetic energy of an atom.
+
+\solution From the results of Problem 1 we find
+\[\begin{aligned} \bar{\varepsilon} &= \frac{1}{2} m \overline{v^2} = 3T/2, \\ \overline{\varepsilon^2} &= 15T^2/4, \\ \langle (\Delta \varepsilon)^2 \rangle &= 3T^2/2. \end{aligned}\]
+\problem Find the probability distribution for the kinetic energy of an atom.
+
+\solution 
+\[\dd w_\varepsilon = \frac{2}{\sqrt{(\pi T^3)}} e^{-\varepsilon/T} \sqrt{\varepsilon} \dd \varepsilon.\]
+\problem Find the probability distribution for the angular velocities of rotation of molecules.
+
+\solution Just as for translational motion, we can write the probability distribution for the rotation of each molecule separately (in classical statistics). The kinetic energy of rotation of a molecule regarded as a rigid body (which is permissible, owing to the smallness of the atomic vibrations within the molecule) is
+\[\varepsilon_{\mathrm{rot}} = \frac{1}{2} (I_1 \Omega_1^2 + I_2 \Omega_2^2 + I_3 \Omega_3^2) = \frac{1}{2} \left( \frac{M_1^2}{I_1} + \frac{M_2^2}{I_2} + \frac{M_3^2}{I_3} \right),\]
+where $I_1, I_2, I_3$ are the principal moments of inertia, $\Omega_1, \Omega_2, \Omega_3$ are the components of the angular velocity along the principal axes of inertia, and $M_1 = I_1 \Omega_1, M_2 = I_2 \Omega_2, M_3 = I_3 \Omega_3$ are the components of the angular momentum, which act as generalised momenta with respect to the velocities $\Omega_1, \Omega_2, \Omega_3$. The normalised probability distribution for the angular-momentum components is
+\[\dd w_M = (2\pi T)^{-3/2} (I_1 I_2 I_3)^{-1/2} \exp \left[ -\frac{1}{2T} \left( \frac{M_1^2}{I_1} + \frac{M_2^2}{I_2} + \frac{M_3^2}{I_3} \right) \right] \dd M_1 \dd M_2 \dd M_3\]
+and for the angular velocity
+\[\dd w_\Omega = (2\pi T)^{-3/2} (I_1 I_2 I_3)^{1/2} \exp \left[ -\frac{1}{2T} (I_1 \Omega_1^2 + I_2 \Omega_2^2 + I_3 \Omega_3^2) \right] \dd \Omega_1 \dd \Omega_2 \dd \Omega_3.\]
+
+% Source PDF 106
+\origpage{87}%
+\problem Find the mean squares of the absolute magnitudes of the angular velocity and angular momentum of a molecule.
+
+\solution The above distributions give
+\[\begin{aligned}\overline{\Omega^2} &= T\left(\frac{1}{I_1} + \frac{1}{I_2} + \frac{1}{I_3}\right), \\ \overline{M^2} &= T(I_1 + I_2 + I_3).\end{aligned}\]
+\section{The probability distribution for an oscillator}
+
+Let us consider a body whose atoms are executing small oscillations about some equilibrium positions. They may be atoms in a crystal or in a gas molecule; in the latter case the motion of the molecule as a whole does not affect the oscillations of the atoms within it and so does not influence the results.
+
+As we know from mechanics, the Hamiltonian (the energy) of a system consisting of an arbitrary number of particles executing small oscillations can be written as a sum:
+\[E(p, q) = \frac{1}{2} \sum_{\alpha} (p_{\alpha}^2 + \omega_{\alpha}^2 q_{\alpha}^2),\]
+where $q_{\alpha}$ are what are called the \emph{normal coordinates} of the oscillations (equal to zero at points of equilibrium), $p_{\alpha} = \dot{q}_{\alpha}$ are the corresponding generalised momenta, and $\omega_{\alpha}$ are the oscillation frequencies. In other words, $E(p, q)$ is a sum of independent terms, each corresponding to a separate normal oscillation (or, as we say, to an \emph{oscillator}). In quantum mechanics the same is true of the Hamiltonian operator of the system, so that each oscillator is independently quantised and the energy levels of the system are given by the sums
+\[\sum_{\alpha} \hbar \omega_{\alpha} (n_{\alpha} + \frac{1}{2}),\]
+the $n_{\alpha}$ being integers.
+
+As a result of these facts the Gibbs distribution for the whole system is a product of independent factors, each giving the statistical distribution for a separate oscillator. In consequence we shall consider a single oscillator in what follows.
+
+Let us determine the probability distribution for the coordinate $q$ of an oscillator;\fn{The normal coordinate has the dimensions $\text{cm} \cdot \text{g}^{1/2}$.} the suffix $\alpha$ which gives the number of the oscillator will be omitted henceforward. In classical statistics the solution to this problem would be very simple: since the potential energy of the oscillator is $\frac{1}{2} \omega^2 q^2$, the probability distribution is
+\[\dd w_q = A e^{-\omega^2 q^2/2T} \dd q,\]
+% Source PDF 107
+\origpage{88}%
+or, determining $A$ from the normalisation condition,
+\[\dd w_q = \frac{\omega}{\sqrt{(2\pi T)}} e^{-\omega^2 q^2/2T} \dd q;\tag{30.1}\]
+the integration with respect to $q$ may be taken from $-\infty$ to $+\infty$, since the integral is rapidly convergent.
+
+Let us now consider the solution of this problem in the quantum case. Let $\psi_n(q)$ be the wave functions of the stationary states of the oscillator, corresponding to the energy levels
+\[\varepsilon_n = \hbar\omega(n + \frac{1}{2}).\]
+If the oscillator is in the $n$th state, the quantum probability distribution for its coordinate is given by $\psi_n^2$ (in the present case the functions $\psi_n$ are real, and so we write simply $\psi_n^2$ instead of the squared modulus $|\psi_n|^2$). The required statistical probability distribution is obtained by multiplying $\psi_n^2$ by the probability $w_n$ of finding the oscillator in the $n$th state, and then summing over all possible states.
+
+According to the Gibbs distribution,
+\[w_n = a e^{-\varepsilon_n/T},\]
+where $a$ is a constant. Thus we have the formula
+\[\dd w_q = a \dd q \sum_{n=0}^{\infty} e^{-\varepsilon_n/T} \psi_n^2,\tag{30.2}\]
+which is, of course, entirely in agreement with the general formula (5.8).
+
+To calculate the sum, we can proceed as follows. With the notation $\dd w_q = \rho_q \dd q$, we form the derivative
+\[\frac{\dd \rho_q}{\dd q} = 2a \sum_{n=0}^{\infty} e^{-\varepsilon_n/T} \psi_n \frac{\dd \psi_n}{\dd q}.\]
+Using the momentum operator $\hat{p} = \ii \hbar \dd /\dd q$ and the fact that the oscillator momentum has non-zero matrix elements (see \emph{Quantum Mechanics}, \S{}23) only for transitions with $n \rightarrow n \pm 1$, we can write
+\[\begin{aligned} \frac{\dd \psi_n}{\dd q} &= \frac{\ii}{\hbar} \hat{p}\psi_n \\ &= \frac{\ii}{\hbar} (p_{n-1,n}\psi_{n-1} + p_{n+1,n}\psi_{n+1}) \\ &= \frac{\omega}{\hbar} (q_{n-1,n}\psi_{n-1} - q_{n+1,n}\psi_{n+1}). \end{aligned}\]
+% Source PDF 108
+\origpage{89}%
+Here we have used the relations
+\[p_{n-1,n} = -\ii \omega q_{n-1,n}, \quad p_{n+1,n} = \ii \omega q_{n+1,n}\]
+between the momentum and coordinate matrix elements. Thus
+\[\frac{\dd \rho_q}{\dd q} = \frac{2a\omega}{\hbar} \left\{ \sum_{n=0}^{\infty} q_{n-1,n} \psi_n \psi_{n-1} e^{-\varepsilon_n/T} - \sum_{n=0}^{\infty} q_{n+1,n} \psi_n \psi_{n+1} e^{-\varepsilon_n/T} \right\}.\]
+In the first sum we change the summation suffix from $n$ to $n+1$ and use the relations
+\[\varepsilon_{n+1} = \varepsilon_n + \hbar\omega, \quad q_{n+1,n} = q_{n,n+1}, \quad q_{-1,0} = 0,\]
+obtaining
+\[\frac{\dd \rho_q}{\dd q} = -\frac{2a\omega}{\hbar} (1 - e^{-\hbar\omega/T}) \sum_{n=0}^{\infty} q_{n,n+1} \psi_n \psi_{n+1} e^{-\varepsilon_n/T}.\]
+In an exactly similar manner we can prove that
+\[q\rho_q = a(1 + e^{-\hbar\omega/T}) \sum_{n=0}^{\infty} q_{n,n+1} \psi_n \psi_{n+1} e^{-\varepsilon_n/T}.\]
+A comparison of the two equations gives
+\[\frac{\dd \rho_q}{\dd q} = -\left(\frac{2\omega}{\hbar} \tanh \frac{\hbar\omega}{2T}\right) q\rho_q,\]
+whence
+\[\rho_q = \text{constant} \times \exp \left\{ -q^2 \frac{\omega}{\hbar} \tanh \frac{\hbar\omega}{2T} \right\}.\]
+Determining the constant from the normalisation condition, we finally obtain the formula
+\[\dd w_q = \left( \frac{\omega}{\pi\hbar} \tanh \frac{\hbar\omega}{2T} \right)^{1/2} \exp \left\{ -q^2 \frac{\omega}{\hbar} \tanh \frac{\hbar\omega}{2T} \right\} \dd q\tag{30.3}\]
+(F. Bloch, 1932). Thus in the quantum case also the probabilities of various values of the coordinate of an oscillator are distributed according to a law of the form $\exp(-\alpha q^2)$, but the coefficient $\alpha$ differs from that in the classical case. In the limit $\hbar\omega \ll T$, where the quantisation is unimportant, formula (30.3) becomes (30.1), as we should expect.
+
+In the opposite limiting case $\hbar\omega \gg T$, formula (30.3) becomes
+\[\dd w_q = \sqrt{\frac{\omega}{\pi\hbar}} \exp(-q^2 \omega/\hbar) \dd q,\]
+% Source PDF 109
+\origpage{90}%
+i.e.~the purely quantum probability distribution for the coordinate in the ground state of the oscillator.\fn{This is the squared modulus of the wave function of the ground state of the oscillator.} This corresponds to the fact that when $T \ll \hbar\omega$ the oscillations are hardly excited at all.
+
+The probability distribution for the momentum of the oscillator can be written by analogy with (30.3) without repeating the calculation. The reason is that the problem of quantisation of the oscillator is completely symmetrical as regards the coordinate and the momentum, and the oscillator wave functions in the $p$ representation are the same as its ordinary coordinate wave functions ($q$ being replaced by $p/\omega$; see \emph{Quantum Mechanics}, \S{}23, Problem 1. The required distribution is therefore
+\[\dd w_p = \left( \frac{1}{\pi\hbar\omega} \tanh \frac{\hbar\omega}{2T} \right)^{1/2} \exp \left\{ -\frac{p^2}{\hbar\omega} \tanh \frac{\hbar\omega}{2T} \right\} \dd p.\tag{30.4}\]
+In the limit of classical mechanics ($\hbar\omega \ll T$) this becomes the usual Maxwellian distribution:
+\[\dd w_p = (2\pi T)^{-1/2} e^{-p^2/2T} \dd p.\tag{30.5}\]
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the coordinate density matrix for a harmonic oscillator.
+
+\solution The coordinate density matrix for an oscillator in statistical equilibrium is
+\[\rho(q, q') = a \sum_{n=0}^{\infty} e^{-\varepsilon_n/T} \psi_n(q') \psi_n(q);\]
+see the footnote following (5.4). We put $q = r+s$, $q' = r-s$, and calculate the derivative $(\partial\rho/\partial s)_r$. As in the similar calculation above, we find
+\[\begin{aligned} \frac{\partial\rho}{\partial s} &= \frac{\partial\rho}{\partial q} - \frac{\partial\rho}{\partial q'} \\ &= -\frac{a\omega}{\hbar} (1 + e^{-\hbar\omega/T}) \sum_{n=0}^{\infty} q_{n,n+1} [\psi_{n+1}(q) \psi_n(q') - \psi_n(q) \psi_{n+1}(q')]. \end{aligned}\]
+On calculating $s\rho = \frac{1}{2}(q-q')\rho$ in the same way and comparing it with the derivative, we obtain
+\[(\partial\rho/\partial s)_r = -s\rho(2\omega/\hbar) \coth(\hbar\omega/2T),\]
+whence
+\[\rho(q, q') = A(r) \exp \left( -s^2 \frac{\omega}{\hbar} \coth \frac{\hbar\omega}{2T} \right).\]
+
+% Source PDF 110
+\origpage{91}%
+The function $A(r)$ is determined by the condition that for $s = 0$, i.e.~$q = q' = r$, the ``diagonal elements'' $\rho(q, q)$ of the density matrix agree with (30.3). The final result is
+\[\rho(q, q') = \left( \frac{\omega}{\pi\hbar} \tanh \frac{\hbar\omega}{2T} \right)^{1/2} \exp \left\{ -\frac{\omega(q+q')^2}{4\hbar} \tanh \frac{\hbar\omega}{2T} - \frac{\omega(q-q')^2}{4\hbar} \coth \frac{\hbar\omega}{2T} \right\}.\]
+\section{The free energy in the Gibbs distribution}
+
+According to formula (7.9) the entropy of a body can be calculated as the mean logarithm of its distribution function:
+\[S = -\langle \log w_n \rangle.\]
+Substituting the Gibbs distribution (28.3) gives
+\[S = -\log A + \bar E/T,\]
+whence $\log A = (\bar E - TS)/T$. But the mean energy $\bar E$ is just what is meant by the term ``energy'' in thermodynamics; hence $\bar E - TS = F$ and $\log A = F/T$, i.e.~the normalisation constant of the distribution is directly related to the free energy of the body.
+
+Thus the Gibbs distribution may be written in the form
+\[w_n = e^{(F - E_n)/T},\tag{31.1}\]
+and this is the form most frequently used. The same method gives in the classical case, using (7.12), the expression
+\[\rho = (2\pi\hbar)^{-s} e^{(F - E(p, q))/T}.\tag{31.2}\]
+The normalisation condition for the distribution (31.1) is
+\[\sum_n w_n = e^{F/T} \sum_n e^{-E_n/T} = 1,\]
+or
+\[F = -T \log \sum_n e^{-E_n/T}.\tag{31.3}\]
+This formula is fundamental in thermodynamic applications of the Gibbs distribution. It affords, in principle, the possibility of calculating the thermodynamic functions for any body whose energy spectrum is known.
+
+The sum in the logarithm in (31.3) is usually called the \emph{partition function} (or \emph{sum over states}). It is just the trace of the operator $\exp(-\hat{H}/T)$, where $\hat{H}$ is the Hamiltonian of the body:\fn{In accordance with the general rules, $\exp(-\hat{H}/T)$ denotes an operator whose eigenfunctions are the same as those of the operator $\hat{H}$ and whose eigenvalues are $e^{-E_n/T}$.}
+\[Z \equiv \sum_n e^{-E_n/T} = \tr  \exp(-\hat{H}/T).\tag{31.4}\]
+% Source PDF 111
+\origpage{92}%
+This notation has the advantage that any complete set of wave functions may be used in order to calculate the trace.
+
+A similar formula in classical statistics is obtained from the normalisation condition for the distribution (31.2). First of all, however, we must take account of the following fact, which was unimportant so long as we were discussing the distribution function as such and not relating the normalisation coefficient to a particular quantitative property of the body, viz. its free energy. If, for example, two identical atoms change places, then afterwards the microstate of the body is represented by a different phase point, obtained from the original one by replacing the coordinates and momenta of one atom by those of the other. On the other hand, since the interchanged atoms are identical, the two states of the body are physically identical. Thus a number of points in phase space correspond to one physical microstate of the body. In integrating the distribution (31.2), however, each state must of course be taken only once.\fn{This becomes particularly evident if we consider the classical partition function (integral over states) as the limit of the quantum partition function. In the latter the summation is over all the different quantum states, and there is no problem (remembering that, because of the principle of symmetry of wave functions in quantum mechanics, the quantum state is unaffected by interchanges of identical particles).\par From the purely classical viewpoint the need for this interpretation of the statistical integration arises because otherwise the statistical weight would no longer be multiplicative, and so the entropy and the other thermodynamic quantities would no longer be additive.} In other words, we must integrate only over those regions of phase space which correspond to physically different states of the body. This will be denoted by a prime to the integral sign.
+
+Thus we have the formula
+\[F = -T \log \int' e^{-E(p, q)/T} \dd \Gamma;\tag{31.5}\]
+here and in all similar cases below, $\dd \Gamma$ denotes the volume element in phase space divided by $(2\pi\hbar)^s$:
+\[\dd \Gamma = \dd p \dd q / (2\pi\hbar)^s.\tag{31.6}\]
+Thus the partition function in the quantum formula (31.3) becomes an \emph{integral over states}. As already mentioned in \S{}29, the classical energy $E(p, q)$ can always be written as the sum of the kinetic energy $K(p)$ and the potential energy $U(q)$. The kinetic energy is a quadratic function of the momenta, and the integration with respect to the latter can be effected in a general form. The problem of calculating the partition function therefore actually reduces to that of integrating the function $e^{-U(q)/T}$ with respect to the coordinates.
+
+In the practical calculation of the partition function it is usually convenient to extend the region of integration and include an appropriate correction
+% Source PDF 112
+\origpage{93}%
+factor. For example, let us consider a gas of $N$ identical atoms. Then we can integrate with respect to the coordinates of each atom separately, extending the integration over the whole volume occupied by the gas; but the result must be divided by the number of possible permutations of $N$ atoms, which is $N!$. In other words, the integral $\int'$ can be replaced by the integral over all phase space, divided by $N!$:
+\[\int' \dots \dd \Gamma = \frac{1}{N!} \int \dots \dd \Gamma.\tag{31.7}\]
+Similarly, it is convenient to extend the region of integration for a gas consisting of $N$ identical molecules: the integration with respect to the coordinates of each molecule as a whole (i.e.~the coordinates of its centre of mass) is carried out independently over the whole volume, whilst that with respect to the coordinates of the atoms within the molecule is carried out over the ``volume'' belonging to each molecule (i.e.~over a small region in which there is an appreciable probability of finding the atoms forming the molecule). Then the integral must again be divided by $N!$.
+
+\problems
+
+\problem The potential energy of the interaction between the particles in a body is a homogeneous function of degree $n$ in their coordinates. Using similarity arguments, determine the form of the free energy of such a body in classical statistics.
+
+\solution In the partition function
+\[Z = \int' e^{-[K(p) + U(q)]/T} \dd \Gamma,\]
+we replace each $q$ by $\lambda q$ and each $p$ by $\lambda^{n/2}p$, where $\lambda$ is an arbitrary constant. If at the same time we replace $T$ by $\lambda^n T$, the integrand is unchanged, but the limits of integration with respect to the coordinates are altered: the linear size of the region of integration is multiplied by $1/\lambda$, and so the volume is multiplied by $1/\lambda^3$. In order to restore the limits of integration, we must therefore at the same time replace $V$ by $\lambda^3 V$. The result of these changes is to multiply the integral by $\lambda^{3N(1+n/2)}$ because of the change of variables in $\dd \Gamma$ ($s = 3N$ coordinates and the same number of momenta, $N$ being the number of particles in the body). Thus we conclude that the substitutions $V \rightarrow \lambda^3 V$, $T \rightarrow \lambda^n T$ give
+\[Z \rightarrow \lambda^{3N(1+n/2)} Z.\]
+The most general form of function $Z(V, T)$ having this property is
+\[Z = T^{3N(1/2+1/n)} f(VT^{-3/n}),\]
+where $f$ is an arbitrary function of one variable.
+
+% Source PDF 113
+\origpage{94}%
+Hence we find for the free energy an expression of the form
+\[F = -3\left(\frac{1}{2} + 1/n\right)NT \log T + NT\phi(VT^{-3/n}/N),\tag{1}\]
+which involves only one unknown function of one variable; the number $N$ is included in the second term in (1) so that $F$ shall have the necessary property of additivity.
+
+\problem Derive the virial theorem for a macroscopic body for which the potential energy of interaction of the particles is a homogeneous function of degree $n$ in their coordinates.
+
+\solution Following the derivation of the virial theorem in mechanics (see \emph{Mechanics}, \S{}10), we calculate the time derivative of the sum $\sum \mathbf{r} \cdot \mathbf{p}$, where $\mathbf{r}$ and $\mathbf{p}$ are the radius vectors and momenta of the particles in the body. Since $\mathbf{r} = \partial K(p)/\partial \mathbf{p}$ and $K(p)$ is a homogeneous function of degree two in the momenta, we have
+\[\frac{\dd }{\dd \mathbf{r}} \sum \mathbf{r} \cdot \mathbf{p} = \sum \mathbf{p} \cdot \frac{\partial K(p)}{\partial \mathbf{p}} + \sum \mathbf{r} \cdot \dot{\mathbf{p}} = 2K(p) + \sum \mathbf{r} \cdot \dot{\mathbf{p}}.\]
+The particles in the body execute a motion in a finite region of space with velocities which do not become infinite. The quantity $\sum \mathbf{r} \cdot \mathbf{p}$ is therefore bounded and the mean value of its time derivative is zero, so that
+\[2K + \langle \sum \mathbf{r} \cdot \dot{\mathbf{p}} \rangle = 0,\]
+where $K = \overline{K(p)}$. The derivatives $\dot{\mathbf{p}}$ are determined by the forces acting on the particles in the body. In summing over all particles we must take into account not only the forces of interaction between the particles but also the forces exerted on the surface of the body by surrounding bodies:
+\[\langle \sum \mathbf{r} \cdot \dot{\mathbf{p}} \rangle = -\left\langle \sum \mathbf{r} \cdot \frac{\partial U(q)}{\partial \mathbf{r}} \right\rangle - P \oint \mathbf{r} \cdot \dd \mathbf{f} = -nU - 3PV;\]
+the surface integral is transformed to a volume integral and we use the fact that $\nabla\cdot \mathbf{r} = 3$. Thus we have $2K - nU - 3PV = 0$ or, in terms of the total energy $E = U + K$,
+\[(n+2)K = nE + 3PV.\tag{2}\]
+This is the required theorem. It is valid in both classical and quantum theory. In the classical case, the mean kinetic energy $K = 3NT/2$, and (2) gives
+\[E + (3/n)PV = 3\left(\frac{1}{2} + 1/n\right)NT.\tag{3}\]
+This formula could also be derived from the expression (1) for the free energy (Problem 1).
+
+When the particles interact by Coulomb's law ($n = -1$), we have from (2)
+\[K = -E + 3PV.\]
+This is the limiting case of the relativistic relation
+\[E - 3PV = \sum mc^2 \sqrt{(1 - v^2/c^2)},\]
+in which the energy $E$ includes the rest energy of the particles in the body; see \emph{Fields}, \S{}35.
+
+% Source PDF 114
+\origpage{95}%
+\section{Thermodynamic perturbation theory}
+
+In the actual calculation of thermodynamic quantities there occur cases where the energy $E(p, q)$ of a body contains relatively small terms which may be neglected to a first approximation. These may be, for instance, the potential energy of the particles of the body in an external field. The conditions under which such terms may be regarded as small are discussed below.
+
+In these cases a kind of ``perturbation theory'' may be employed for the calculation of the thermodynamic quantities (R. E. Peierls, 1932). We shall first show how this is to be done when the classical Gibbs distribution is applicable.
+
+We write the energy $E(p, q)$ in the form
+\[E(p, q) = E_0(p, q) + V(p, q),\tag{32.1}\]
+where $V$ represents the small terms. To calculate the free energy of the body, we put
+\[\begin{aligned} e^{-F/T} &= \int' e^{-[E_0(p, q) + V(p, q)]/T} \dd \Gamma \\ &\cong \int' e^{-E_0/T} \left(1 - \frac{V}{T} + \frac{V^2}{2T^2}\right) \dd \Gamma; \end{aligned}\tag{32.2}\]
+in the expansion in powers of $V$ we shall always omit terms above the second order, in order to calculate the corrections only to the first and second orders of approximation. Taking logarithms and again expanding in series, we have to the same accuracy
+\[\begin{aligned} F &= F_0 + \int' \left( V - \frac{V^2}{2T} \right) e^{[F_0 - E_0(p, q)]/T} \dd \Gamma \\ &\quad + \frac{1}{2T} \left[ \int' V e^{[F_0 - E_0(p, q)]/T} \dd \Gamma \right]^2, \end{aligned}\]
+where $F_0$ denotes the ``unperturbed'' free energy, calculated for $V = 0$.
+
+The resulting integrals are the mean values of the corresponding quantities over the ``unperturbed'' Gibbs distribution. Taking the averaging in this sense and noticing that $\overline{V^2} - \bar V^2 = \langle (V - \bar V)^2 \rangle$, we have finally
+\[F = F_0 + \bar V - \frac{1}{2T} \langle (V - \bar V)^2 \rangle.\tag{32.3}\]
+Thus the first-order correction to the free energy is just the mean value of the energy perturbation $V$. The second-order correction is always negative, and is determined by the mean square of the deviation of $V$ from its mean value. In particular, if the mean value $\bar V$ is zero, the perturbation reduces the free energy.
+
+% Source PDF 115
+\origpage{96}%
+A comparison of the terms of the second and first orders in (32.3) enables us to ascertain the condition for this perturbation method to be applicable. Here it must be remembered that both the mean value $\bar V$ and the mean square $\langle (V - \bar V)^2 \rangle$ are roughly proportional to the number of particles; cf.~the discussion in \S{}2 concerning r.m.s. fluctuations of the thermodynamic quantities for macroscopic bodies. We can therefore formulate the desired condition by requiring that the perturbation energy per particle should be small in comparison with $T$.\fn{In expanding the integrand in (32.2) we have, strictly speaking, expanded in terms of a quantity $V/T$, which is proportional to the number of particles and is therefore certainly not small, but the further expansion of the logarithm causes the large terms to cancel, and so a series in powers of a small quantity is obtained.}
+
+Let us now carry out the corresponding calculations for the quantum case. Instead of (32.1) we must now use the analogous expression for the Hamiltonian operator:
+\[\hat{H} = \hat{H}_0 + \hat{V}.\]
+According to the quantum perturbation theory (see \emph{Quantum Mechanics}, \S{}38), the energy levels of the perturbed system are given, correct to the second-order terms, by
+\[E_n = E_n^{(0)} + V_{nn} + \sum_m' \frac{|V_{nm}|^2}{E_n^{(0)} - E_m^{(0)}},\tag{32.4}\]
+where the $E_n^{(0)}$ are the unperturbed energy levels (assumed non-degenerate); the prime to the sum signifies that the term with $m = n$ must be omitted.
+
+This expression is to be substituted in the formula
+\[e^{-F/T} = \sum_n e^{-E_n/T}\]
+and expanded in the same way as above. We thus easily obtain
+\[\begin{aligned} F = & F_0 + \sum_n V_{nn} w_n + \sum_n \sum_m' \frac{|V_{nm}|^2 w_n}{E_n^{(0)} - E_m^{(0)}} \\ & - \frac{1}{2T} \sum_n V_{nn}^2 w_n + \frac{1}{2T} \left( \sum_n V_{nn} w_n \right)^2, \end{aligned}\tag{32.5}\]
+where $w_n = \exp [(F_0 - E_n^{(0)})/T]$ is the unperturbed Gibbs distribution.
+
+The diagonal matrix element $V_{nn}$ is just the mean value of the perturbation energy $V$ in the given ($n$th) quantum state. The sum
+\[\sum_n V_{nn} w_n \equiv \bar V_{nn}\]
+is therefore the value of $V$ averaged both over the quantum state of the body and over the (unperturbed) statistical distribution with respect to the vari%
+% Source PDF 116
+\origpage{97}%
+ous quantum states. This value gives the correction to the free energy in the first-order approximation, formally the same as the classical result above.
+
+Formula (32.5) may be rewritten as
+\[F = F_0 + \bar V_{nn} - \frac{1}{2} \sum_n \sum_m' \frac{|V_{nm}|^2 (w_m - w_n)}{E_n^{(0)} - E_m^{(0)}} - \frac{1}{2T} \langle (V_{nn} - \bar V_{nn})^2 \rangle.\tag{32.6}\]
+All the second-order terms in this expression are negative, since $w_m - w_n$ has the same sign as $E_n^{(0)} - E_m^{(0)}$. Thus the correction to the free energy in the second-order approximation is negative in the quantum case also.
+
+As in the classical case, the condition for this method to be applicable is that the perturbation energy per particle should be small compared with $T$. On the other hand, the condition for the applicability of the ordinary quantum perturbation theory (leading to the expression (32.4) for $E_n$) is, as we know, that the matrix elements of the perturbation should be small compared with the separations of the corresponding energy levels; roughly speaking, the perturbation energy must be small compared with the separations of the energy levels between which allowed transitions can take place.\fn{These are in general the transitions in which the states of only a small number of particles in the body are changed.}
+
+These two conditions are not the same, since the temperature is unrelated to the energy levels of the body. It may happen that the perturbation energy is small compared with $T$, but is not small, or indeed is even large, compared with the significant separations between energy levels. In such cases the ``perturbation theory'' for thermodynamic quantities, i.e.~formula (32.6), will be applicable while the perturbation theory for the energy levels themselves, i.e.~formula (32.4), is not; that is, the limits of convergence of the expansion represented by formula (32.6) may be wider than those of (32.4), from which the former expansion has been derived.
+
+The converse case is, of course, also possible (at sufficiently low temperatures).
+
+Formula (32.6) is considerably simplified if not only the perturbation energy but also the differences between energy levels are small in comparison with $T$. Expanding the difference $w_m - w_n$ in (32.6) in powers of $(E_n^{(0)} - E_m^{(0)})/T$, we find in this case
+\[F = F_0 + \bar V_{nn} - \frac{1}{2T} \left\{ \sum_m' \langle |V_{nm}|^2 \rangle + \langle (V_{nn} - \bar V_{nn})^2 \rangle \right\}.\]
+The rule of matrix multiplication gives
+\[\sum_m' |V_{nm}|^2 + V_{nn}^2 = \sum_m |V_{nm}|^2 = \sum_m V_{nm} V_{mn} = (V^2)_{nn},\]
+% Source PDF 117
+\origpage{98}%
+and we obtain an expression which is formally exactly the same as formula (32.3). Thus in this case the quantum formula is in formal agreement with the classical formula.\fn{The more powerful methods of the ``diagram technique'', allowing the whole perturbation theory series to be considered for thermodynamic quantities, will be described in Part 2.}
+
+\section{Expansion in powers of \texorpdfstring{$\hbar$}{ℏ}}
+
+Formula (31.5) is essentially the first and principal term in an expansion of the quantum formula (31.3) for the free energy in powers of $\hbar$ in the quasi-classical case. It is of considerable interest to derive the next non-vanishing term in this expansion (E. P. Wigner, G. E. Uhlenbeck and L. Gropper, 1932).
+
+The problem of calculating the free energy amounts to that of calculating the partition function. For this purpose we use the fact that the latter is the trace of the operator $\exp(-\beta\hat{H})$ (see (31.4)), with the notation $\beta = 1/T$ in order to simplify the writing of the involved expressions. The trace of an operator may be calculated by means of any complete set of orthonormal wave functions. For these it is convenient to use the wave functions of free motion of a system of $N$ non-interacting particles in a large but finite volume $V$. These functions are
+\[\psi_p = \frac{1}{\sqrt{V^N}} \exp \left[ (\ii/\hbar) \sum_i p_i q_i \right],\tag{33.1}\]
+where the $q_i$ are the Cartesian coordinates of the particles and the $p_i$ the corresponding momenta, labelled by the suffix $i$, which takes the values 1, 2, ..., $s$, where $s = 3N$ is the number of degrees of freedom of the system of $N$ particles.
+
+The subsequent calculations apply equally to systems containing identical particles (atoms) and to those where the particles are different. In order to allow in a general manner for a possible difference between the particles, we shall add to the particle mass a suffix indicating the degree of freedom: $m_i$. Of course the three $m_i$ corresponding to any one particle are always equal.
+
+The existence of identical particles in a body means that, in the quantum theory, exchange effects must be taken into account. This means, first of all, that the wave functions (33.1) must be made symmetrical or antisymmetrical in the particle coordinates, depending on the statistics obeyed by the particles. It is found, however, that this effect leads only to exponentially small terms in the free energy, and so is of no interest. Secondly, the identity of particles in quantum mechanics affects the manner in which the summation
+% Source PDF 118
+\origpage{99}%
+over different values of the particle momenta must be carried out. We shall meet this later, for example in calculating partition functions for an ideal quantum gas. The effect produces a term of the third order in $\hbar$ in the free energy (as shown later) and so again does not affect the terms of order $\hbar^2$ which we shall calculate here. Thus the exchange effects can be ignored in the calculation.
+
+In each of the wave functions (33.1) the momenta $p_i$ have definite constant values. The possible values of each $p_i$ form a dense discrete set (the distances between neighbouring values being inversely proportional to the linear dimensions of the volume occupied by the system). The summation of the matrix elements $\exp(-\beta\hat{H})_{pp}$ with respect to all possible values of the momenta may therefore be replaced by integration with respect to $p$ ($\dd p = \dd p_1 \dd p_2 \dots \dd p_s$), bearing in mind that the number of quantum states ``belonging'' to the volume $V^N \dd p$ of phase space (all values of the coordinates of each particle in the volume $V$ and values of the momenta in $\dd p$) is
+\[V^N \dd p/(2\pi\hbar)^s.\]
+We shall use the notation
+\[I = \exp \left[ -(\ii/\hbar) \sum_i p_i q_i \right] \exp(-\beta\hat{H}) \exp \left[ (\ii/\hbar) \sum_i p_i q_i \right].\tag{33.2}\]
+The required matrix elements are obtained by integrating with respect to all the coordinates:
+\[\exp(-\beta\hat{H})_{pp} = \frac{1}{V^N} \int I \dd q.\tag{33.3}\]
+The partition function is then obtained by integration with respect to the momenta.
+
+Altogether, therefore, we must integrate $I$ over all phase space, or more precisely over those of its regions which correspond to physically different states of the body, as explained in \S{}31. This is again denoted by a prime to the integral sign:
+\[Z \equiv \sum_n e^{-\beta E_n} = \int' I \dd \Gamma.\tag{33.4}\]
+Let us first calculate $I$ by means of the following procedure. We take the derivative
+\[\frac{\partial I}{\partial \beta} = -\exp [-(\ii/\hbar) \sum p_i q_i] \hat{H} \{ \exp [(\ii/\hbar) \sum p_i q_i] I \},\]
+% Source PDF 119
+\origpage{100}%
+the operator $\hat{H}$ acting on all factors to its right, and expand the right-hand side, using the explicit expression for the Hamiltonian of the body:
+\[\hat{H} = \sum_i \frac{\hat{p}_i^2}{2m_i} + U = -\frac{1}{2} \hbar^2 \sum_i \frac{1}{m_i} \frac{\partial^2}{\partial q_i^2} + U,\tag{33.5}\]
+where $U = U(q_1, q_2, \dots, q_s)$ is the potential energy of interaction between all particles in the body. By means of (33.5) we obtain after a straightforward calculation the following equation for $I$:
+\[\frac{\partial I}{\partial \beta} = -E(p, q)I + \sum_i \frac{\hbar^2}{2m_i} \left( \frac{2i}{\hbar} p_i \frac{\partial I}{\partial q_i} + \frac{\partial^2 I}{\partial q_i^2} \right),\]
+where
+\[E(p, q) = \sum_i \frac{p_i^2}{2m_i} + U\tag{33.6}\]
+is the usual classical expression for the energy of the body.
+
+This equation is to be solved with the obvious condition that $I = 1$ when $\beta = 0$. The substitution
+\[I = e^{-\beta E(p, q)} \chi\tag{33.7}\]
+gives
+\[\begin{aligned} \frac{\partial \chi}{\partial \beta} = & \sum_i \frac{\hbar^2}{2m_i} \left[ -\frac{2\ii \beta p_i}{\hbar} \frac{\partial U}{\partial q_i} \chi + \frac{2\ii p_i}{\hbar} \frac{\partial \chi}{\partial q_i} - \beta \chi \frac{\partial^2 U}{\partial q_i^2} + \beta^2 \chi \left( \frac{\partial U}{\partial q_i} \right)^2 \right. \\ & \left. - 2\beta \frac{\partial \chi}{\partial q_i} \frac{\partial U}{\partial q_i} + \frac{\partial^2 \chi}{\partial q_i^2} \right] \end{aligned}\tag{33.8}\]
+with the boundary condition $\chi = 1$ for $\beta = 0$.
+
+In order to obtain an expansion in powers of $\hbar$, we solve equation (33.8) by successive approximations, putting
+\[\chi = 1 + \hbar \chi_1 + \hbar^2 \chi_2 + \dots,\tag{33.9}\]
+with $\chi_1 = 0$, $\chi_2 = 0$, $\dots$ for $\beta = 0$. Substituting this expansion in equation (33.8) and separating terms in different powers of $\hbar$, we obtain the equations
+\[\begin{aligned} \frac{\partial \chi_1}{\partial \beta} &= -\ii \beta \sum_i \frac{p_i}{m_i} \frac{\partial U}{\partial q_i}, \\ \frac{\partial \chi_2}{\partial \beta} &= \sum_i \frac{1}{2m_i} \left[ -2\ii \beta p_i \frac{\partial U}{\partial q_i} \chi_1 + 2\ii p_i \frac{\partial \chi_1}{\partial q_i} - \beta \frac{\partial^2 U}{\partial q_i^2} + \beta^2 \left( \frac{\partial U}{\partial q_i} \right)^2 \right]. \end{aligned}\]
+% Source PDF 120
+\origpage{101}%
+The first equation gives $\chi_1$, and then the second equation gives $\chi_2$. A simple calculation leads to the results
+\[\begin{aligned}\chi_1 &= -\frac{1}{2} \ii \beta^2 \sum_i \frac{p_i}{m_i} \frac{\partial U}{\partial q_i}, \\ \chi_2 &= -\frac{1}{8} \beta^4 \left( \sum_i \frac{p_i}{m_i} \frac{\partial U}{\partial q_i} \right)^2 + \frac{1}{6} \beta^3 \sum_i \sum_k \frac{p_i}{m_i} \frac{p_k}{m_k} \frac{\partial^2 U}{\partial q_i \partial q_k} \\ &\quad + \frac{1}{6} \beta^3 \sum_i \frac{1}{m_i} \left( \frac{\partial U}{\partial q_i} \right)^2 - \frac{1}{4} \beta^2 \sum_i \frac{1}{m_i} \frac{\partial^2 U}{\partial q_i^2}.\end{aligned}\tag{33.10}\]
+The required partition function (33.4) is
+\[Z = \int' (1 + \hbar \chi_1 + \hbar^2 \chi_2) e^{-\beta E(p, q)} \dd \Gamma.\tag{33.11}\]
+The term of the first order in $\hbar$ in this integral is easily seen to be zero, since the integrand $\chi_1 e^{-\beta E(p, q)}$ in that term is an odd function of the momenta $(E(p, q))$ being quadratic in the momenta and $\chi_1$, by (33.10), linear), and so the result on integrating with respect to momenta is zero. Thus we can write (33.11) as
+\[Z = (1 + \hbar^2 \bar{\chi}_2) \int' e^{-\beta E(p, q)} \dd \Gamma,\]
+where $\bar{\chi}_2$ is the value of $\chi_2$ averaged over the classical Gibbs distribution:
+\[\bar{\chi}_2 = \frac{\int' \chi_2 e^{-\beta E(p, q)} \dd \Gamma}{\int' e^{-\beta E(p, q)} \dd \Gamma}.\]
+Substituting this expression for the partition function in formula (31.3), we have for the free energy
+\[F = F_{\mathrm{cl}} - \frac{1}{\beta} \log(1 + \hbar^2 \bar{\chi}_2),\]
+or, to the same accuracy,
+\[F = F_{\mathrm{cl}} - \hbar^2 \bar{\chi}_2 / \beta.\tag{33.12}\]
+Here $F_{\mathrm{cl}}$ is the free energy in classical statistics (formula (31.5)).
+
+Thus the next term after the classical expression in the expansion of the free energy is of the second order in $\hbar$. This is not accidental: in equation (33.8), solved here by the method of successive approximations, the quantum constant appears only as $\ii \hbar$, and so the resulting expansion is one in powers of $\ii \hbar$; but the free energy, being a real quantity, can contain only powers of $\ii \hbar$ which are real. Thus this expansion of the free energy (ignoring exchange effects) is an expansion in even powers of $\hbar$.
+
+It remains to calculate the mean value $\bar{\chi}_2$. We have seen in \S{}29 that in classical statistics the probability distributions for the coordinates and
+% Source PDF 121
+\origpage{102}%
+momenta are independent. The averaging over momenta and over coordinates can therefore be made separately.
+
+The mean value of the product of two different momenta is clearly zero. The mean value of the square $p_i^2$ is $m_i/\beta$. We can therefore write
+\[\langle p_i p_k \rangle = (m_i/\beta) \delta_{ik},\]
+where $\delta_{ik} = 1$ for $i = k$ and 0 for $i \neq k$. Having averaged with respect to momenta by means of this formula, we obtain
+\[\bar{\chi}_2 = \frac{\beta^3}{24} \sum_i \frac{1}{m_i} \overline{\left( \frac{\partial U}{\partial q_i} \right)^2} - \frac{\beta^2}{12} \sum_i \frac{1}{m_i} \overline{\frac{\partial^2 U}{\partial q_i^2}}.\tag{33.13}\]
+The two terms here may be combined, since the mean values are related by the formula
+\[\overline{\frac{\partial^2 U}{\partial q_i^2}} = \beta \overline{\left( \frac{\partial U}{\partial q_i} \right)^2}.\tag{33.14}\]
+This is easily seen by noticing that
+\[\int \frac{\partial^2 U}{\partial q_i^2} e^{-\beta U} \dd q_i = \frac{\partial U}{\partial q_i} e^{-\beta U} + \beta \int \left( \frac{\partial U}{\partial q_i} \right)^2 e^{-\beta U} \dd q_i.\]
+The first term on the right-hand side gives only a surface effect, and since the body is macroscopic this effect may be neglected in comparison with the second term.
+
+Substituting the resulting expression for $\bar{\chi}_2$ in formula (33.12), and replacing $\beta$ by $1/T$, we find the following final expression for the free energy:
+\[F = F_{\mathrm{cl}} + \frac{\hbar^2}{24T^2} \sum_i \frac{1}{m_i} \overline{\left( \frac{\partial U}{\partial q_i} \right)^2}.\tag{33.15}\]
+We see that the correction to the classical value is always positive, and is determined by the mean squares of the forces acting on the particles. This correction decreases with increasing particle mass and increasing temperature.
+
+According to the above discussion, the next term in the expansion given here would be of the fourth order. This enables us to calculate quite independently the term of order $\hbar^3$ which occurs in the free energy because of the peculiarities of the summation over momenta resulting from the identity of particles in quantum mechanics. The term in question is formally the same as the correction term which appears in a similar calculation for an ideal gas, and is given by formula (56.14):
+\[F^{(3)} = \pm \frac{\pi^{3/2}}{2g} \frac{N^2 \hbar^3}{V T^{1/2} m^{3/2}}\tag{33.16}\]
+% Source PDF 122
+\origpage{103}%
+for a body consisting of $N$ identical particles. The upper sign applies for Fermi statistics and the lower sign for Bose statistics; $g$ is the total degree of degeneracy with respect to the directions of the electron and nuclear angular momenta.
+
+From these formulae we can also obtain the correction terms in the probability distribution functions for the coordinates and momenta of the atoms of the body. According to the general results in \S{}5, the momentum probability distribution is given by the integral of $I$ with respect to $q$ (see (5.10)):
+\[\dd w_p = \text{constant} \times \dd p \int I \dd q.\]
+The term $\chi_1 e^{-\beta E(p, q)}$ in $I$ contains a total derivative with respect to the coordinates, and the integral of it gives a surface effect which can be neglected. Thus we have
+\[\dd w_p = \text{constant} \times \exp \left( -\beta \sum_i p_i^2 / 2m_i \right) \dd p \int (1 + \hbar^2 \chi_2) e^{-\beta U} \dd q.\]
+The third and fourth terms in the expression (33.10) for $\chi_2$ give a small constant (not involving the momenta) on integration, and this can be neglected in the same approximation. Taking out also the factor $\int e^{-\beta U} \dd q$ and including it in the constant coefficient, we have
+\[\begin{aligned}\dd w_p &= \text{constant} \times \exp \left( -\beta \sum_i p_i^2 / 2m_i \right) \\ &\quad{}\times\left[ 1 - \hbar^2 \frac{\beta^4}{8} \sum_i \sum_k \frac{p_i p_k}{m_i m_k} \overline{\frac{\partial U}{\partial q_i} \frac{\partial U}{\partial q_k}} + \hbar^2 \frac{\beta^3}{6} \sum_i \sum_k \frac{p_i p_k}{m_i m_k} \overline{\frac{\partial^2 U}{\partial q_i \partial q_k}} \right] \dd p.\end{aligned}\]
+The mean values which appear here are related by
+\[\overline{\frac{\partial^2 U}{\partial q_i \partial q_k}} = \beta \overline{\frac{\partial U}{\partial q_i} \frac{\partial U}{\partial q_k}},\]
+similarly to (33.14). Hence
+\[\dd w_p = \text{constant} \times \exp \left( -\beta \sum_i p_i^2 / 2m_i \right) \left[ 1 + \frac{\hbar^2 \beta^4}{24} \sum \sum_k \frac{p_i p_k}{m_i m_k} \overline{\frac{\partial U}{\partial q_i} \frac{\partial U}{\partial q_k}} \right] \dd p.\tag{33.17}\]
+This expression can be conveniently rewritten in the following final form:
+\[\dd w_p = \text{constant} \times \exp \left\{ -\frac{1}{T} \left[ \sum_i \frac{p_i^2}{2m_i} - \frac{\hbar^2}{24T^3} \sum_i \sum_k \frac{p_i p_k}{m_i m_k} \overline{\frac{\partial U}{\partial q_i} \frac{\partial U}{\partial q_k}} \right] \right\} \dd p,\tag{33.18}\]
+the bracket in (33.17) being replaced by an exponential function to the same degree of accuracy.
+
+% Source PDF 123
+\origpage{104}%
+Thus we see that the correction to the classical distribution function for the momenta is equivalent to adding to the kinetic energy in the exponent an expression quadratic in the momenta, with coefficients depending on the law of interaction between the particles in the body.
+
+If it is desired to find the probability distribution for any one momentum $p_i$, then (33.17) must be integrated with respect to all the other momenta. All the terms involving the squares $p_k^2$ ($k \neq i$) will then give constants negligible compared with unity, while the terms containing products of different momenta give zero. The result is, again in exponential form,
+\[\dd w_{p_i} = \text{constant} \times \exp \left\{ -\frac{p_i^2}{2m_i T} \left[ 1 - \frac{\hbar^2}{12T^3 m_i} \overline{\left( \frac{\partial U}{\partial q_i} \right)^2} \right] \right\} \dd p_i.\tag{33.19}\]
+Thus the distribution obtained differs from the Maxwellian only in that the true temperature $T$ is replaced by a somewhat higher ``effective temperature'':
+\[T_{\text{eff}} = T + \frac{\hbar^2}{12T^2 m_i} \overline{\left( \frac{\partial U}{\partial q_i} \right)^2}.\]
+Similarly we can calculate the corrected coordinate distribution function by integrating $I$ with respect to the momenta:
+\[\dd w_q = \text{constant} \times \dd q \int I \dd p.\]
+The same calculations as led to (33.13) give
+\[\dd w_q = \text{constant} \times \exp \left\{ -\frac{1}{T} \left[ U - \frac{\hbar^2}{24T^2} \sum_i \frac{1}{m_i} \left( \frac{\partial U}{\partial q_i} \right)^2 + \frac{\hbar^2}{12T} \sum_i \frac{1}{m_i} \frac{\partial^2 U}{\partial q_i^2} \right] \right\} \dd q.\tag{33.20}\]
+\section{The Gibbs distribution for rotating bodies}
+
+The problem of the thermodynamic relations for rotating bodies has already been considered in \S{}26. Let us now see how the Gibbs distribution is to be formulated for rotating bodies. This will complete the investigation of their statistical properties. As regards the uniform translational motion, Galileo's relativity principle shows that, as already mentioned in \S{}26, this motion has only a trivial effect on the statistical properties and so needs no special consideration.
+
+In a system of coordinates rotating with the body, the usual Gibbs distribution is valid; in classical statistics,
+\[\rho = (2\pi\hbar)^{-s} e^{(F' - E'(p, q))/T},\tag{34.1}\]
+% Source PDF 124
+\origpage{105}%
+where $E'(p, q)$ is the energy of the body in this system, as a function of the coordinates and momenta of its particles, and $F'$ the free energy in the same system (which, of course, is not the same as the free energy of the body when at rest). The energy $E'(p, q)$ is related to the energy $E(p, q)$ in a fixed system by
+\[E'(p, q) = E(p, q) - \bm{\Omega} \cdot \mathbf{M}(p, q),\tag{34.2}\]
+where $\bm{\Omega}$ is the angular velocity of rotation and $\mathbf{M}(p, q)$ the angular momentum of the body (see \S{}26). Substituting (34.2) in (34.1), we find the Gibbs distribution for a rotating body in the form\fn{The distribution (34.3), like the ordinary Gibbs distribution, is fully in agreement with the result (4.2) derived in \S{}4 from Liouville's theorem: the logarithm of the distribution function is a linear function of the energy and angular momentum of the body.}
+\[\rho = (2\pi\hbar)^{-s} e^{(F' - E(p, q) + \bm{\Omega} \cdot \mathbf{M}(p, q))/T}.\tag{34.3}\]
+In classical statistics the Gibbs distribution for a rotating body can also be represented in another form. To obtain this, we use the following expression for the energy of the body in the rotating coordinate system:
+\[E' = \sum \frac{1}{2} m v^{\prime 2} - \frac{1}{2} \sum m (\bm{\Omega} \times \mathbf{r})^2 + U,\tag{34.4}\]
+where the $\mathbf{v}'$ are the velocities of the particles relative to the rotating system, and the $\mathbf{r}$ their radius vectors (see \emph{Mechanics}, \S{}39). Denoting by
+\[E_0(\mathbf{v}', \mathbf{r}) = \sum \frac{1}{2} m v^{\prime 2} + U\tag{34.5}\]
+the part of the energy which is independent of $\bm{\Omega}$, we obtain the Gibbs distribution in the form
+\[\rho = (2\pi\hbar)^{-s} \exp \left\{ \frac{1}{T} \left[ F' - E_0(\mathbf{v}', \mathbf{r}) + \frac{1}{2} \sum m (\bm{\Omega} \times \mathbf{r})^2 \right] \right\}.\]
+The function $\rho$ determines the probability corresponding to the element of phase space $\dd x_1 \dd y_1 \dd z_1 \dots \dd p'_{1x} \dd p'_{1y} \dd p'_{1z} \dots$, where $\mathbf{p}' = m\mathbf{v}' + m\bm{\Omega} \times \mathbf{r}$ (see \emph{Mechanics}, \S{}39). Since, in obtaining the differentials of the momenta, we must regard the coordinates as constant, $\dd \mathbf{p}' = m \dd \mathbf{v}'$, and the probability distribution expressed in terms of the coordinates and velocities of the particle is
+\[\begin{gathered} \dd w = C \exp \left\{ \frac{F'}{T} - \frac{1}{T} \left[ E_0(\mathbf{v}', \mathbf{r}) - \sum \frac{1}{2} m (\bm{\Omega} \times \mathbf{r})^2 \right] \right\} \\ \times \dd x_1 \dd y_1 \dd z_1 \dots \dd v'_{1x} \dd v'_{1y} \dd v'_{1z} \dots, \end{gathered}\tag{34.6}\]
+where $C$ denotes for brevity the factor $(2\pi\hbar)^{-s}$ together with the product of the particle masses which appears when we go from the momentum differentials to the velocity differentials.
+
+% Source PDF 125
+\origpage{106}%
+For a body at rest we have
+\[\dd w = Ce^{(F-E_0(\mathbf{v}, \mathbf{r}))/T} \dd x_1 \dd y_1 \dd z_1 \dots \dd v_{1x} \dd v_{1y} \dd v_{1z} \dots,\tag{34.7}\]
+with the same expression (34.5) for $E_0(\mathbf{v}, \mathbf{r})$, now a function of the velocities in the fixed coordinate system. Thus we see that the Gibbs distribution for the coordinates and velocities for a rotating body differs from that for a body at rest only by the additional potential energy $-\frac{1}{2}\sum m(\bm{\Omega} \times \mathbf{r})^2$. In other words, as regards the statistical properties of the body, the rotation is equivalent to the existence of an external field corresponding to the centrifugal force. The statistical properties are not affected by the Coriolis force.
+
+It should be emphasised, however, that this last result applies only to classical statistics. In the quantum case the expression
+\[\hat{w} = \exp [(F' - \hat{H} + \bm{\Omega} \cdot \hat{\mathbf{M}})/T]\tag{34.8}\]
+gives the statistical operator corresponding to (34.3) for a rotating body. Formally we can reduce this operator to a form analogous to (34.6), the velocities $\mathbf{v}'$ being replaced by the operators $\hat{\mathbf{v}}' = \hat{\mathbf{p}}'/m - \bm{\Omega} \times \mathbf{r}$, but the components of this vector operator do not commute, unlike those of the operator $\hat{\mathbf{v}}$ in the fixed system. The statistical operators corresponding to the expressions (34.6) and (34.7) will therefore in general be markedly different from each other, quite apart from the fact that one of them contains the centrifugal energy.
+
+\section{The Gibbs distribution for a variable number of particles}
+
+So far we have always tacitly assumed that the number of particles in a body is some given constant, and have deliberately passed over the fact that in reality particles may be exchanged between different subsystems. In other words, the number $N$ of particles in a subsystem will necessarily fluctuate about its mean value. In order to formulate precisely what we mean by the number of particles, we shall use the term \emph{subsystem} to refer to a part of the system which is enclosed in a fixed volume. Then $N$ will denote the number of particles within that volume.\fn{In deriving the Gibbs distribution in \S{}28 we have in essence already understood subsystems in this sense; in going from (28.2) to (28.3) we differentiated the entropy whilst regarding the volume of the body (and therefore of the medium) as constant.}
+
+Thus the problem arises of generalising the Gibbs distribution to bodies with a variable number of particles. Here we shall write the formulae for bodies consisting of identical particles; the further generalisation to systems containing different particles is obvious (\S{}85).
+
+% Source PDF 126
+\origpage{107}%
+The distribution function now depends not only on the energy of the quantum state but also on the number $N$ of particles in the body, and the energy levels $E_{nN}$ are of course themselves different for different $N$ (as indicated by the suffix $N$). The probability that the body contains $N$ particles and is in the $n$th state will be denoted by $w_{nN}$.
+
+The form of this function can be determined in exactly the same way as the function $w_n$ in \S{}28. The only difference is that the entropy of the medium is now a function not only of its energy $E'$ but also of the number $N'$ of particles in it: $S' = S'(E', N')$. Writing $E' = E^{(0)} - E_{nN}$ and $N' = N^{(0)} - N$ (where $N$ is the number of particles in the body, and $N^{(0)}$ the given total number of particles in the entire closed system, which is large compared with $N$), we have in accordance with (28.2)
+\[w_{nN} = \text{constant} \times \exp \{S'(E^{(0)} - E_{nN}, N^{(0)} - N)\};\]
+the quantity $\Delta E'$ is regarded as constant, as in \S{}28.
+
+Next, we expand $S'$ in powers of $E_{nN}$ and $N$, again taking only the linear terms. Equation (24.5), in the form
+\[\dd S = \frac{\dd E}{T} + \frac{P}{T} \dd V - \frac{\mu}{T} \dd N,\]
+shows that $(\partial S / \partial E)_{V,N} = 1/T$, $(\partial S / \partial N)_{E,V} = -\mu/T$. Hence
+\[S'(E^{(0)} - E_{nN}, N^{(0)} - N) \cong S'(E^{(0)}, N^{(0)}) - \frac{E_{nN}}{T} + \frac{\mu N}{T},\]
+the chemical potential $\mu$ (and the temperature) being the same for the body and the medium, from the conditions of equilibrium.
+
+Thus we obtain for the distribution function the expression
+\[w_{nN} = A e^{(\mu N - E_{nN})/T}.\tag{35.1}\]
+The normalisation constant $A$ can be expressed in terms of the thermodynamic quantities in the same way as in \S{}31. The entropy of the body is
+\[S = -\langle \log w_{nN} \rangle = -\log A - \frac{\mu \bar{N}}{T} + \frac{\bar E}{T},\]
+and so
+\[T \log A = \bar E - TS - \mu \bar{N}.\]
+But $\bar E - TS = F$, and the difference $F - \mu \bar{N}$ is the thermodynamic potential $\Omega$. Thus $T \log A = \Omega$, and (35.1) may be rewritten as
+\[w_{nN} = e^{(\Omega + \mu N - E_{nN})/T}.\tag{35.2}\]
+% Source PDF 127
+\origpage{108}%
+This is the final formula for the Gibbs distribution for a variable number of particles.\fn{This distribution is sometimes called the \emph{grand canonical ensemble}.}
+
+The normalisation condition for the distribution (35.2) requires that the result of summing the $w_{nN}$ first over all quantum states (for a given $N$) and then over all values of $N$ should be equal to unity:
+\[\sum_N \sum_n w_{nN} = e^{\Omega/T} \sum_N \left( e^{\mu N/T} \sum_n e^{-E_{nN}/T} \right) = 1.\]
+Hence we obtain the following expression for the thermodynamic potential $\Omega$:
+\[\Omega = -T \log \sum_N \left[ e^{\mu N/T} \sum_n e^{-E_{nN}/T} \right].\tag{35.3}\]
+This formula together with (31.3) can be used to calculate the thermodynamic quantities for specific bodies. Formula (31.3) gives the free energy of the body as a function of $T$, $N$ and $V$, and (35.3) gives the potential $\Omega$ as a function of $T$, $\mu$ and $V$.
+
+In classical statistics the probability distribution has the form
+\[\dd w_N = \rho_N \dd p^{(N)} \dd q^{(N)},\]
+where
+\[\rho_N = (2\pi\hbar)^{-s} e^{[\Omega + \mu N - E_N(p, q)]/T}.\tag{35.4}\]
+The variable $N$ is written as a subscript to the distribution function, and the same letter is written as a superscript to the element of phase volume in order to emphasise that a different phase space (of $2s$ dimensions) corresponds to each value of $N$. The formula for $\Omega$ correspondingly becomes
+\[\Omega = -T \log \left\{ \sum_N e^{\mu N/T} \int' e^{-E_N(p, q)/T} \dd \Gamma_N \right\}.\tag{35.5}\]
+Finally, we may say a few words concerning the relation between the Gibbs distribution (35.2) for a variable number of particles derived here and the previous distribution (31.1). First of all, it is clear that, for the determination of all the statistical properties of the body except the fluctuations of the total number of particles in it, these two distributions are entirely equivalent. On neglecting the fluctuations of the number $N$, we obtain $\Omega + \mu N = F$, and the distribution (35.2) is identical with (31.1).
+
+The relation between the distributions (31.1) and (35.2) is to a certain extent analogous to that between the microcanonical and canonical distributions. The description of a subsystem by means of the microcanonical distribution is equivalent to neglecting the fluctuations of its total energy; the canonical distribution in its usual form (31.1) takes into account these fluc%
+% Source PDF 128
+\origpage{109}%
+tuations. The latter form in turn neglects the fluctuations in the number of particles, and may be said to be ``microcanonical with respect to the number of particles''; the distribution (35.2) is ``canonical'' with respect to both the energy and the number of particles.
+
+Thus all three distributions, the microcanonical and the two forms of the Gibbs distribution, are in principle suitable for determining the thermodynamic properties of the body. The only difference from this point of view lies in the degree of mathematical convenience. In practice the microcanonical distribution is the least convenient and is never used for this purpose. The Gibbs distribution for a variable number of particles is usually the most convenient.
+
+\section{The derivation of the thermodynamic relations from the Gibbs distribution}
+
+The Gibbs distribution plays a fundamental part throughout statistical physics. We shall therefore give here another justification of it. This distribution has essentially been derived in \S{}\S{}4 and 6 directly from Liouville's theorem. We have seen that the application of Liouville's theorem (together with considerations of the multiplicativity of distribution functions for subsystems) enables us to deduce that the logarithm of the distribution function of a subsystem must be a linear function of its energy:
+\[\log w_n = \alpha + \beta E_n,\tag{36.1}\]
+the coefficients $\beta$ being the same for all subsystems in a given closed system (see (6.4), and the corresponding relation (4.5) for the classical case). Hence
+\[w_n = e^{\alpha + \beta E_n};\]
+using the purely formal notation $\beta = -1/T$, $\alpha = F/T$, we have an expression of the same form as the Gibbs distribution (31.1). It remains to show that the fundamental thermodynamic relations can be derived from the Gibbs distribution itself, i.e.~in a purely statistical manner.
+
+We have already seen that the quantity $\beta$, and therefore $T$, must be the same for all parts of a system in equilibrium. It is also evident that $\beta < 0$, i.e.~$T > 0$, since otherwise the normalisation sum $\sum w_n$ must diverge: owing to the presence of the kinetic energy of the particles, the energy $E_n$ can take arbitrarily large values. All these properties agree with the fundamental properties of the thermodynamic temperature.
+
+To derive a quantitative relation, we start from the normalisation condition
+\[\sum_n e^{(F-E_n)/T} = 1.\]
+
+% Source PDF 129
+\origpage{110}%
+We differentiate this equation, regarding the left-hand side as a function of $T$ and of various quantities $\lambda_1, \lambda_2, \dots$ which represent the external conditions to which the body considered is subject; these quantities may, for example, determine the shape and size of the volume occupied by the body. The energy levels $E_n$ depend on $\lambda_1, \lambda_2, \dots$ as parameters.
+
+Differentiation gives
+\[\sum_n \frac{w_n}{T} \left[ \dd F - \frac{\partial E_n}{\partial \lambda} \dd \lambda - \frac{F - E_n}{T} \dd T \right] = 0,\]
+where for simplicity only one external parameter is used. Hence
+\[\dd F \sum_n w_n = \dd \lambda \sum_n w_n \frac{\partial E_n}{\partial \lambda} + \frac{\dd T}{T} \left( F - \sum_n w_n E_n \right).\]
+On the left-hand side $\sum w_n = 1$, and on the right-hand side
+\[\sum_n w_n E_n = \bar{E}, \quad \sum_n w_n \frac{\partial E_n}{\partial \lambda} = \frac{\overline{\partial E_n}}{\partial \lambda}.\]
+Using also the formulae $F - \bar{E} = -TS$ and\fn{If the Hamiltonian $\hat{H}$ (and therefore its eigenvalues $E_n$) depends on a parameter $\lambda$, then
+\[\partial E_n / \partial \lambda = (\partial \hat{H} / \partial \lambda)_{nn};\]
+see \emph{Quantum Mechanics}, (11.16). On statistical averaging this gives (36.2).}
+\[\overline{\partial E_n / \partial \lambda} = \overline{\partial \hat{H} / \partial \lambda},\tag{36.2}\]
+we have finally
+\[\dd F = -S \dd T + \overline{\partial \hat{H} / \partial \lambda} \cdot \dd \lambda.\]
+This is the general form for the differential of the free energy.
+
+In the same way we can derive the Gibbs distribution for a variable number of particles. If the number of particles is regarded as a dynamical variable, it is clear that it will be an ``integral of the motion'', and additive, for a closed system. We must therefore write
+\[\log w_{nN} = \alpha + \beta E_n + \gamma N,\tag{36.3}\]
+where $\lambda$, like $\beta$, must be the same for all parts of a system in equilibrium. Putting $\alpha = \Omega/T$, $\beta = -1/T$, $\gamma = \mu/T$, we obtain a distribution of the form (35.2), and then by the same method as above we can deduce an expression for the differential of the potential $\Omega$.

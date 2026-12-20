@@ -1,0 +1,9 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(6.6,0) node[right] {$E$};
+\draw[axisline] (0,0)--(0,3.65) node[above] {$S$};
+\draw[guide] (2.8,0) node[below,black] {$T=\pm\infty$} --(2.8,2.85);
+\draw[track] (1,0) node[below,black] {$T=0+$} .. controls (1.05,1.04) and (1.7,2.85) .. (2.8,2.85);
+\draw[ForceRed,thick] (2.8,2.85) .. controls (3.9,2.85) and (5.55,1.23) .. (5.65,0) node[below,black] {$T=0-$};
+\node[BodyBlue] at (2.12,1.24) {$T>0$};
+\node[ForceRed] at (3.66,1.24) {$T<0$};
+\end{tikzpicture}

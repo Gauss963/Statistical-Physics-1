@@ -1,0 +1,225 @@
+% Source PDF 324
+\chapter{Chemical Reactions}
+\origpage{305}%
+\section{The condition for chemical equilibrium}
+
+\lead{A chemical} reaction occurring in a mixture of reacting substances ultimately leads to the establishment of an equilibrium state in which the quantity of each of the substances that take part in the reaction no longer changes. This case of thermodynamic equilibrium is called \emph{chemical equilibrium}. Any chemical reaction can take place, in general, in either direction; until equilibrium is reached, one direction predominates, but in equilibrium the two opposite reactions occur at rates such that the total numbers of particles of each of the reacting substances remain constant. The object of thermodynamics as applied to chemical reactions is to study only the chemical equilibrium, not the course of the reaction leading to that equilibrium.
+
+It is important to note that the state of chemical equilibrium is independent of how and under what conditions the reaction occurred;\fn{In particular, it is independent of whether a catalyst took part in the reaction.} it depends only on the conditions under which the mixture of reacting substances exists in equilibrium. In deriving the condition for chemical equilibrium, we can therefore make any desired assumptions concerning the course of the reaction.
+
+First of all, we shall describe the method to be used for expressing the reaction. Chemical reactions are commonly written as symbolic equations, which, if all the terms are taken to one side, have the form
+\[\sum_i \nu_i A_i = 0,\tag{101.1}\]
+where the $A_i$ are the chemical symbols of the reacting substances, and the coefficients $\nu_i$ are positive or negative integers. For example, in the reaction $2\mathrm{H}_2 + \mathrm{O}_2 = 2\mathrm{H}_2\mathrm{O}$ or $2\mathrm{H}_2 + \mathrm{O}_2 - 2\mathrm{H}_2\mathrm{O} = 0$ the coefficients are $\nu_{\mathrm{H}_2} = 2$, $\nu_{\mathrm{O}_2} = 1$, $\nu_{\mathrm{H}_2\mathrm{O}} = -2$.
+
+Let us assume that the reaction occurs at constant temperature and pressure. In such processes the thermodynamic potential of the system tends to a minimum. In equilibrium, therefore, the potential $\Phi$ must have its least
+% Source PDF 325
+\origpage{306}%
+possible value (for given $P$ and $T$). Let $N_1, N_2, \dots$ be the numbers of particles of the various substances taking part in the reaction. Then the necessary condition for $\Phi$ to be a minimum can be written as the vanishing of the total derivative of $\Phi$ (for given $P$ and $T$) with respect to one of the $N_i$, say $N_i$:
+\[\frac{\partial \Phi}{\partial N_1} + \frac{\partial \Phi}{\partial N_2} \frac{\dd N_2}{\dd N_1} + \frac{\partial \Phi}{\partial N_3} \frac{\dd N_3}{\dd N_1} + \dots = 0.\]
+The changes in the numbers $N_i$ during the reaction are related by the reaction equation: it is clear that, if $N_1$ changes by $\nu_1$, each of the other $N_i$ will change by $\nu_i$, so that $\dd N_i = (\nu_i/\nu_1) \dd N_1$, $\dd N_i/\dd N_1 = \nu_i/\nu_1$. The foregoing equation may therefore be written
+\[\sum_i \frac{\partial \Phi}{\partial N_i} \frac{\nu_i}{\nu_1} = 0.\]
+Finally, putting $\partial \Phi / \partial N_i = \mu_i$ and multiplying by $\nu_1$, we have
+\[\sum_i \nu_i \mu_i = 0.\tag{101.2}\]
+This is the required condition for chemical equilibrium. In order to obtain it, therefore, we must replace the symbols $A_i$ by the corresponding chemical potentials $\mu_i$ in the equation of the chemical reaction. When several different reactions can occur in the mixture, the equilibrium condition will be a set of several equations such as (101.2), each obtained by the above method from the equation of the corresponding reaction.
+
+It may be noted that the condition (101.2) retains its form even when the reacting substances are distributed in the form of solutes in two different phases in contact. This follows from the fact that in equilibrium the chemical potentials of each substance in either phase must be equal, in accordance with the conditions for phase equilibrium.
+
+\section{The law of mass action}
+
+Let us apply the general condition for chemical equilibrium, derived in \S{}101, to reactions taking place in a gas mixture, assuming that the gas may be regarded as an ideal one.
+
+The chemical potential of each gas in the mixture is (see \S{}93)
+\[\mu_i = T \log P_i + \chi_i(T),\tag{102.1}\]
+where $P_i$ is the partial pressure of the $i$th gas in the mixture; $P_i = c_i P$ if $P$ is the total pressure of the mixture and $c_i = N_i/N$ is the concentration of the gas in question, defined as the ratio of the number $N_i$ of molecules of that gas to the total number $N = \sum N_i$ of molecules in the mixture.
+
+% Source PDF 326
+\origpage{307}%
+It is now easy to write down the condition of chemical equilibrium for reactions in a mixture of gases. Substitution of (102.1) in (101.2) gives
+\[\sum_i \nu_i \mu_i = T \sum_i \nu_i \log P_{0i} + \sum_i \nu_i \chi_i = 0,\]
+where the $P_{0i}$ are the partial pressures of the gases in a state of chemical equilibrium.
+
+Using the notation
+\[K_p(T) = e^{-\sum \nu_i \chi_i / T},\tag{102.2}\]
+we thus have
+\[\prod_i P_{0i}^{\nu_i} = K_p(T).\tag{102.3}\]
+Instead of $P_{0i}$ we can substitute $P c_{0i}$, where the $c_{0i}$ are the concentrations of the gases in chemical equilibrium. Then
+\[\prod_i c_{0i}^{\nu_i} = P^{-\sum \nu_i} K_p(T) \equiv K_c(P, T).\tag{102.4}\]
+The quantity on the right of (102.3) or (102.4) is a function only of temperature and pressure, and does not depend on the initial amounts of the reacting gases: this quantity is called the \emph{chemical equilibrium constant}, and the law expressed by formula (102.3) or (102.4) is called the \emph{law of mass action}.
+
+The dependence of the gas reaction equilibrium constant on the pressure is entirely determined by the factor $P^{-\sum \nu_i}$ on the right-hand side of equation (102.4); if the quantities of reacting substances are expressed in terms of their partial pressures, the equilibrium constant is independent of pressure. The determination of its dependence on temperature, however, requires further assumptions concerning the properties of the gases.
+
+For example, if the gases have constant specific heats, a comparison of the expression (102.1) with formula (43.3) for the thermodynamic potential of such a gas shows that the functions $\chi_i(T)$ are of the form
+\[\chi_i(T) = \varepsilon_{0i} - c_{pi} T \log T - T \zeta_i,\tag{102.5}\]
+where $c_{pi}$ is the specific heat and $\zeta_i$, the chemical constant of the gas. Substituting this expression in (102.2), we obtain for the equilibrium constant the formula
+\[K_p(T) = e^{\sum \nu_i \zeta_i} T^{\sum c_{pi} \nu_i} e^{-\sum \nu_i \varepsilon_{0i} / T},\tag{102.6}\]
+which is essentially an exponential function of temperature.
+
+The law of mass action is valid also for reactions between solutes, provided that the solution may be regarded as weak. For the chemical potential of each solute has the form
+\[\mu_i = T \log c_i + \psi_i(P, T).\tag{102.7}\]
+% Source PDF 327
+\origpage{308}%
+The concentration $c_i$ is here defined as the ratio of the number of particles of the solute in question to the number of solvent particles ($c_i = n_i/N$). Substituting (102.7) in the equilibrium condition (101.2), we find in the same way
+\[\prod_i c_{0i}^{\nu_i} = K(P, T),\tag{102.8}\]
+with the equilibrium constant
+\[K(P, T) = e^{-\sum \nu_i \psi_i/T}.\tag{102.9}\]
+Unlike the case of gas reactions, the dependence of the equilibrium constant on the pressure here remains indeterminate.
+
+If the reaction involves, as well as gases or solutes, substances in a pure condensed phase (i.e.~not mixed with other substances), e.g.~pure solids, then the equilibrium condition again leads to the law of mass action. Here, however, since the chemical potential of the pure phases depends only on the pressure and temperature, the left-hand side of the equation for the law of mass action will not involve the quantities of the pure phases, i.e.~the product of the concentrations of the gases (or solutes) must be written as if the solids were absent. The latter affect only the dependence of the equilibrium constant on pressure and temperature.
+
+If only gases and solids take part in the reaction, then, since the pressure of the gases is comparatively small, the chemical potential of the solids may be regarded as independent of the pressure, and the dependence of the equilibrium constant on the pressure remains the same as in (102.4). The sum $\sum \nu_i$ in the exponent must of course denote only the sum of the coefficients of the gaseous substances in the reaction equation.
+
+Finally, the law of mass action is valid also for reactions in weak solutions where the solvent as well as the solutes takes part in the reactions. For, when its chemical potential is substituted in the condition for chemical equilibrium, the small terms which contain the concentration may be omitted, and the potential then reduces to a quantity which depends only on temperature and pressure. Thus we again obtain the equation of the law of mass action, and its left-hand side again involves only the concentrations of the reacting solutes, not that of the solvent.
+
+\problems
+
+\problem Find the degree of dissociation of a diatomic gas at high temperatures, if the gas molecule consists of identical atoms and has no spin or orbital angular momentum in the ground state.
+
+\solution The reaction has the form $\mathrm A_2 = 2\mathrm A$. In these Problems, we shall use the suffixes 1 and 2 to denote quantities relating respectively to the atomic (A)
+% Source PDF 328
+\origpage{309}%
+and molecular ($\mathrm A_2$) components of the mixture. The degree of dissociation is defined as the ratio $\alpha = N_1/2N_0$ of the number $\frac{1}{2}N_1$ of dissociated molecules to the total number of molecules (that would exist in a non-dissociating gas) $N_0 = N_2 + \frac{1}{2}N_1$. In accordance with the law of mass action (102.3), we have
+\[\frac{P_2}{P_1^2} = \frac{N_2(N_1 + N_2)}{PN_1^2} = \frac{1 - \alpha^2}{4\alpha^2 P} = K_P(T),\tag{1}\]
+whence
+\[\alpha = [1 + 4PK_P(T)]^{-1/2}.\]
+The equilibrium constant $K_P$ is found by substituting in (102.6) the specific heats $c_{p1} = \frac{5}{2}$, $c_{p2} = \frac{9}{2}$ and the chemical constants
+\[\zeta_1 = \log [g_1(m/2\pi\hbar^2)^{3/2}], \quad \zeta_2 = \log [(I/\hbar^6\omega)(m/\pi)^{3/2}]\]
+(see (45.4), (46.4), (49.8)), where $m$ is the mass of the atom A, and $g_1$ the statistical weight of the ground state of the atom A; at sufficiently high temperatures $g_1 = (2S+1)(2L+1)$, where $S$ and $L$ are the spin and orbital angular momentum of the atom.\fn{See the footnote to \S{}104.}
+
+The result is
+\[K_P(T) = \frac{8I\pi^{3/2}}{g_1^2\omega m^{3/2}T^{1/2}} e^{\varepsilon_0/T},\tag{2}\]
+where $\varepsilon = 2\varepsilon_{01} - \varepsilon_{02}$ is the dissociation energy of the molecule.
+
+\problem The same as Problem 1, but to find the specific heat.
+
+\solution The entropy of the gas may be calculated as the sum
+\[\begin{aligned} S &= N_1 \left( c_{p1} + \frac{\varepsilon_{01} - \mu_1}{T} \right) + N_2 \left( c_{p2} + \frac{\varepsilon_{02} - \mu_2}{T} \right) \\ &= N_1 \left( c_{p1} + \frac{\varepsilon_{01}}{T} \right) + N_2 \left( c_{p2} + \frac{\varepsilon_{02}}{T} \right) - (N_1 + 2N_2) \frac{\mu_1}{T}; \end{aligned}\]
+the entropy of each component is expressed in terms of its chemical potential according to (43.6) and (43.3), and the equilibrium equation $\mu_2 = 2\mu_1$ is used. Expressing $N_1$ and $N_2$ in terms of $N_0$ and $\alpha$, writing the chemical potential as
+\[\mu_1 = \varepsilon_{01} + T \log P_1 - c_{p1} T \log T - \zeta_1 T, \quad P_1 = 2\alpha P/(1+\alpha),\]
+and substituting the values of $c_{p1}$ and $c_{p2}$, we obtain
+\[S = N_0 \left[ -\frac{1-\alpha}{T} \varepsilon_0 + 5 \log T + \frac{1}{2} \alpha - 2 \log \frac{\alpha}{1+\alpha} + \text{constant} \right],\tag{3}\]
+where the dissociation energy $\varepsilon_0$ is again used, and the constant represents the temperature-independent terms, which do not influence the required specific
+% Source PDF 329
+\origpage{310}%
+heat $C_P = T(\partial S/\partial T)_P$. From (1) we calculate the derivative
+\[\begin{aligned} \left( \frac{\partial \alpha}{\partial T} \right)_P &= -\frac{1}{2} (1-\alpha^2) \alpha \frac{\dd \log K_P}{\dd T} \\ &= \frac{(1-\alpha)^2 \alpha}{2T} \left( \frac{\varepsilon_0}{T} + \frac{1}{2} \right), \end{aligned}\]
+with $K_P$ from (2). Now differentiating the entropy (3), we have finally
+\[C_P = \frac{1}{2} N_0 \left[ 9 + \alpha + \alpha(1-\alpha^2) \left( \frac{\varepsilon_0}{T} + \frac{1}{2} \right)^2 \right].\]
+\problem Determine the dependence of the concentration of hydrogen dissolved as H atoms in a metal on the pressure of $\mathrm H_2$ gas over the metal.
+
+\solution Regarding the process as a chemical reaction $\mathrm H_2 = 2\mathrm H$, we can write the equilibrium condition as $\mu_{\mathrm H_2} = 2\mu_{\mathrm H}$; $\mu_{\mathrm H_2}$ is written as the chemical potential of an ideal gas, $\mu_{\mathrm H_2} = T \log P + \chi(T)$, and $\mu_{\mathrm H}$ as that of the solute in a solution, $\mu_{\mathrm H} = T \log c + \psi$. Since $\psi$ depends only slightly on the pressure (cf.~\S{}90), we find $c = \text{constant} \times \sqrt{P}$.
+
+\section{Heat of reaction}
+
+A chemical reaction is accompanied by the absorption or evolution of heat. In the former case the reaction is said to be \emph{endothermic}, and in the latter case \emph{exothermic}. It is evident that, if any particular reaction is exothermic, the reverse reaction will be endothermic, and vice versa.
+
+The amount of heat involved in a reaction depends on the conditions under which the reaction occurs. Hence, for instance, we must distinguish the heats of reaction at constant volume and at constant pressure (although the difference is usually quite small).
+
+As in calculating the heat of solution (\S{}91), we first find the maximum work which can be obtained by means of the chemical reaction. We call a reaction between one group of molecules as shown by the reaction equation an ``elementary reaction'', and calculate the change in the thermodynamic potential of a mixture of reacting substances when a small number $\delta n$ of elementary reactions take place, assuming that the reaction occurs at constant temperature and pressure. We have
+\[\delta \Phi = \sum_i \frac{\partial \Phi}{\partial N_i} \delta N_i = \sum_i \mu_i \delta N_i.\]
+The change in the number of molecules of the $i$th substance after $\delta n$ elementary reactions is clearly $\delta N_i = -\nu_i \delta n$. Thus
+\[\delta \Phi = -\delta n \sum_i \nu_i \mu_i.\tag{103.1}\]
+In equilibrium $\delta \Phi / \delta n$ is zero, as we should expect.
+
+% Source PDF 330
+\origpage{311}%
+Formula (103.1) is the general expression for the minimum work which must be done in order to bring about $\delta n$ elementary reactions. It is also the maximum work which can be obtained from that number of reactions occurring in the reverse direction.
+
+Let us first suppose that the reaction is between gases. Using the expression (102.1) for $\mu_i$, we find
+\[\delta\Phi = -\delta n \left( T \sum_i \nu_i \log P_i + \sum_i \nu_i \chi_i \right),\]
+or, in terms of the equilibrium constant,
+\[\begin{aligned} \delta\Phi &= T \delta n \left[ - \sum_i \nu_i \log P_i + \log K_p(T) \right] \\ &= T \delta n \left[ - \sum_i \nu_i \log c_i + \log K_c(P, T) \right]. \end{aligned}\tag{103.2}\]
+For reactions in solution we similarly find, using the expressions (102.7) and (102.9),
+\[\delta\Phi = T \delta n \left[ - \sum_i \nu_i \log c_i + \log K(P, T) \right].\tag{103.3}\]
+The sign of $\delta\Phi$ determines the direction in which the reaction takes place: since $\Phi$ tends to a minimum, for $\delta\Phi < 0$ the reaction occurs in the forward direction (i.e.~``from left to right'' in the equation of the chemical reaction), while if $\delta\Phi > 0$ the reaction will actually go in the opposite direction in the mixture concerned. It may be noted, however, that the direction of the reaction is also evident directly from the law of mass action: we form the product $\prod P_i^{\nu_i}$ for the mixture in question and compare it with the value of the equilibrium constant for the reaction. If, for instance, we find that $\prod P_i^{\nu_i} > K_p$, this means that the reaction will occur in the forward direction, so as to reduce the partial pressures of the original substances (which have positive $\nu_i$ in the reaction equation), and increase those of the reaction products (for which $\nu_i < 0$).
+
+We can now determine also the heat absorbed (or evolved, according to sign), again for $\delta n$ elementary reactions. Formula (91.4) shows that this heat $\delta Q_p$ is, for a reaction at constant temperature and pressure,
+\[\delta Q_p = -T^2 \left( \frac{\partial}{\partial T} \frac{\delta \Phi}{T} \right)_P.\]
+For reactions between gases we have, substituting (103.2),
+\[\delta Q_p = -T^2 \delta n \frac{\partial \log K_p(T)}{\partial T}.\tag{103.4}\]
+% Source PDF 331
+\origpage{312}%
+Similarly, for solutions
+\[\delta Q_p = -T^2 \delta n \frac{\partial \log K(P, T)}{\partial T}.\tag{103.5}\]
+We may note that $\delta Q_p$ is simply proportional to $\delta n$ and does not depend on the values of the concentrations at any instant. These formulae are therefore valid for any $\delta n$, whether small or not.
+
+If $Q_p > 0$, i.e.~the reaction is endothermic, $\partial \log K/\partial T < 0$, and the equilibrium constant decreases with increasing temperature. On the other hand, for an exothermic reaction ($Q_p < 0$) the equilibrium constant increases with temperature. An increase in the equilibrium constant signifies that the chemical equilibrium is shifted back towards the re-formation of the initial substances---the reaction goes ``from right to left'', so as to increase the product $\prod c_{0i}^{\nu_i}$. Conversely, a decrease in the equilibrium constant signifies a shift of the equilibrium towards formation of the reaction products. In other words, we can formulate the following rule: heating shifts the equilibrium in the direction of the endothermic process, and cooling in the direction of the exothermic process. This rule is entirely in agreement with Le Chatelier's principle.
+
+For reactions between gases the heat of reaction at constant volume (and temperature) is also of interest. This quantity $\delta Q_v$ is related in a simple manner to $\delta Q_p$. The quantity of heat absorbed in a process at constant volume is equal to the change in the energy of the system, whereas $\delta Q_p$ is equal to the change in the heat function. Since $E = W - PV$, it is clear that $\delta Q_v = \delta Q_p - \delta(PV)$, or, substituting $PV = T \sum N_i$ and $\delta N_i = -\nu_i \delta n$,
+\[\delta Q_v = \delta Q_p + T \delta n \sum_i \nu_i.\tag{103.6}\]
+Finally, let us determine the change in volume of a mixture of reacting substances as a result of a reaction occurring at constant pressure (and temperature). For gases, the problem is trivial:
+\[\delta V = (T/P) \delta N = -(T/P) \delta n \sum_i \nu_i.\tag{103.7}\]
+In particular, reactions in which the total number of particles is unchanged ($\sum \nu_i = 0$) occur without change of volume.
+
+For reactions in weak solutions we use the formula $\delta V = \partial \delta \Phi / \partial P$ and, substituting (103.3), we obtain
+\[\delta V = T \delta n \frac{\partial \log K(P, T)}{\partial P}.\tag{103.8}\]
+Thus a change in volume in the reaction is due to a pressure dependence of the equilibrium constant. In a similar way to the previous discussion of the
+% Source PDF 332
+\origpage{313}%
+temperature dependence, we easily deduce that an increase in pressure favours reactions in which the volume decreases (i.e.~shifts the equilibrium in the direction of such reactions), and a decrease in pressure favours reactions which lead to an increase in volume, again in complete agreement with Le Chatelier's principle.
+
+\section{Ionisation equilibrium}
+
+At sufficiently high temperatures, collisions between gas particles may cause their ionisation. The existence of such \emph{thermal ionisation} leads to the establishment of an equilibrium in which certain fractions of the total number of gas particles are in various stages of ionisation. Let us consider thermal ionisation of a monatomic gas; this is the most interesting case, since chemical compounds are usually completely dissociated before the onset of thermal ionisation.
+
+Thermodynamically, ionisation equilibrium is a particular case of chemical equilibrium corresponding to a series of simultaneously occurring ``ionisation reactions'', which may be written
+\[A_0 = A_1 + e^-, \quad A_1 = A_2 + e^-, \dots,\tag{104.1}\]
+where the symbol $A_0$ denotes the neutral atom, $A_1, A_2, \dots$ the singly, doubly, etc., ionised atoms and $e^-$ the electron. For these reactions the application of the law of mass action gives the set of equations
+\[c_{n-1}/c_n c = PK_p^{(n)}(T) \quad (n = 1, 2, \dots),\tag{104.2}\]
+where $c_0$ is the concentration of neutral atoms, $c_1, c_2, \dots$ the concentrations of the various ions, and $c$ the concentration of electrons (each defined as the ratio of the number of particles of the kind in question to the total number of particles, including electrons). To these equations we must add one which expresses the electrical neutrality of the gas as a whole:
+\[c = c_1 + 2c_2 + 3c_3 + \dots\tag{104.3}\]
+Equations (104.2) and (104.3) determine the concentrations of the various ions in ionisation equilibrium.
+
+The equilibrium constants $K_p^{(n)}$ can be calculated without difficulty. All gases which take part in ``reactions'' (gases of neutral atoms, ions, or electrons) are monatomic and have constant specific heat $c_p = \frac{5}{2}$, and their chemical constants are $\zeta = \log [g(m/2\pi\hbar^2)^{3/2}]$, where $m$ is the mass of a particle of the gas considered, and $g$ the statistical weight of its ground state; for electrons, $g = 2$, while for atoms and ions $g = (2L+1)(2S+1)$, where
+% Source PDF 333
+\origpage{314}%
+$L$ and $S$ are the orbital angular momentum and spin of the atom or ion.\fn{For reasons given below we may assume that all atoms and ions are in the ground state, even in a considerably ionised gas. If the atom (or ion) ground state has a fine structure, we assume that $T$ is large compared with the intervals in this structure.} Substituting these values in formula (102.6), we obtain the following expression for the required equilibrium constants:
+\[K_p^{(n)}(T) = \frac{g_{n-1}}{2g_n} \left( \frac{2\pi}{m} \right)^{3/2} \frac{\hbar^3}{T^{5/2}} e^{I_n/T}\tag{104.4}\]
+(M. N. Saha, 1921) where $m$ is the electron mass and $I_n = \varepsilon_{0n} - \varepsilon_{0, n-1}$ the energy of the $n$th ionisation ($n$th ionisation potential) of the atom.
+
+The degree of $n$-fold ionisation of the gas becomes of the order of unity as the temperature increases and the equilibrium constant $K_c^{(n)} = PK_p^{(n)}$ decreases to a value of the order of unity. It is very important to note that, despite the exponential dependence of the equilibrium constant on temperature, this stage is reached not when $T \sim I_n$ but at considerably lower temperatures. The reason is that the coefficient of the exponential $e^{I_n/T}$ is small: the quantity $(P/T)(\hbar^2/mT)^{3/2} = (N/V)(\hbar^2/mT)^{3/2}$ is in general very small, being for $T \sim I$ of the order of the ratio of the atomic volume to the volume $V/N$ per atom in the gas.
+
+Thus the gas will be considerably ionised even at temperatures which are small compared with the ionisation energy, but the number of excited atoms in the gas will still be small, since the excitation energy of the atom is in general of the same order as the ionisation energy.
+
+When $T$ becomes comparable with the ionisation energy, the gas is almost completely ionised. At temperatures of the order of the binding energy of the last electron in the atom, the gas may be regarded as consisting of electrons and bare nuclei only.
+
+The binding energy $I_1$ of the first electron is usually much less than the subsequent ones $I_n$; there is therefore a range of temperatures in which the gas may be supposed to include only neutral atoms and singly charged ions. Defining the \emph{degree of ionisation} $\alpha$ of the gas as the ratio of the number of ionised atoms to the total number of atoms, we have
+\[c = c_1 = \alpha/(1+\alpha), \quad c_0 = (1-\alpha)/(1+\alpha),\]
+and equation (104.2) gives $(1-\alpha^2)/\alpha^2 = PK_p^{(1)}$, whence
+\[\alpha = 1/\sqrt{(1+PK_p^{(1)})}.\tag{104.5}\]
+This entirely determines the degree of ionisation as a function of pressure and temperature (in the temperature range considered).
+
+% Source PDF 334
+\origpage{315}%
+\section{Equilibrium with respect to pair production}
+
+At extremely high temperatures, comparable with the rest energy\fn{The energy $mc^2 = 0.51 \times 10^6$ eV, so that the temperature $mc^2/k = 6 \times 10^9$ degrees.} $mc^2$ of the electron, collisions of particles in matter may be accompanied by the formation of electron-positron pairs. The number of particles itself then ceases to be a given quantity, and depends on the conditions of thermal equilibrium.
+
+Pair production (and the reverse process, annihilation) can be regarded thermodynamically as a ``chemical reaction'' $e^+ + e^- = \gamma$, where the symbols $e^+$ and $e^-$ denote a positron and an electron, and $\gamma$ denotes one or more photons. The chemical potential of the photon gas is zero (\S{}63). The condition of equilibrium for pair production is therefore
+\[\mu^- + \mu^+ = 0,\tag{105.1}\]
+where $\mu^-$ and $\mu^+$ are the chemical potentials of the electron and positron gases. It should be emphasised that $\mu$ here denotes the relativistic expression for the chemical potential, including the rest energy of the particles (cf.~\S{}27), which plays an important part in pair production.
+
+Even at temperatures $T \sim mc^2$, the number of pairs formed per unit volume is very large in comparison with the atomic electron density (see the next footnote). We can therefore suppose with sufficient accuracy that the number of electrons is equal to the number of positrons. Then $\mu^- = \mu^+$, and the condition (105.1) gives $\mu^- = \mu^+ = 0$, i.e.~in equilibrium the chemical potentials of the electrons and positrons must be zero.
+
+Electrons and positrons obey Fermi statistics; their number is therefore obtained by integrating the distribution (56.3) with $\mu = 0$:
+\[N^+ = N^- = \frac{V}{\pi^2 \hbar^3} \int_0^\infty \frac{p^2 \dd p}{e^{\varepsilon/T} + 1},\tag{105.2}\]
+where $\varepsilon$ is determined from the relativistic expression $\varepsilon = c \sqrt{(p^2 + m^2 c^2)}$.
+
+For $T \ll mc^2$, this number is exponentially small ($\propto e^{-mc^2/T}$). In the opposite case ($T \gg mc^2$) we can put $\varepsilon = cp$, and formula (105.2) gives
+\[N^+ = N^- = \frac{V}{\pi^2} \left( \frac{T}{\hbar c} \right)^3 \int_0^\infty \frac{x^2 \dd x}{e^x + 1}.\]
+
+% Source PDF 335
+\origpage{316}%
+The integral in this formula can be expressed in terms of the $\zeta$ function (see the second footnote to \S{}58), giving\fn{For $T \sim mc^2$ the volume per pair formed is $\sim (\hbar/mc)^3$. This volume is very small in comparison with the atomic volume (the cube of the Bohr radius, $(\hbar^2/me^2)^3$).}
+\[N^+ = N^- = \frac{3\zeta(3)}{2\pi^2} \left(\frac{T}{\hbar c}\right)^3 V = 0.183(T/\hbar c)^3 V.\tag{105.3}\]
+The energy of the positron and electron gases is similarly
+\[E^+ = E^- = \frac{VT}{\pi^2} \left(\frac{T}{\hbar c}\right)^3 \int_0^\infty \frac{x^3 \dd x}{e^x + 1} = 7\pi^2 V T^4 / 120(\hbar c)^3.\tag{105.4}\]
+This quantity is $\frac{7}{8}$ of the energy of black-body radiation in the same volume.
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the equilibrium density of electrons and positrons for $T \ll mc^2$.
+
+\solution Using the expression (46.1a) for the chemical potential (to which $mc^2$ must be added), we obtain
+\[n^+ n^- = 4(mT/2\pi\hbar^2)^3 e^{-2mc^2/T},\]
+where $n^- = N^-/V$ and $n^+ = N^+/V$ are the electron and positron densities. If $n_0$ is the initial electron density (in the absence of pair production), then $n^- = n^+ + n_0$, and we find
+\[n^+ = n^- - n_0 = -\frac{1}{2}n_0 + \left[\frac{1}{4}n_0^2 + \frac{1}{2}(mc/\hbar)^6 (T/\pi mc^2)^3 e^{-2mc^2/T}\right]^{1/2}.\]

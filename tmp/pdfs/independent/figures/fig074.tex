@@ -1,0 +1,22 @@
+\begin{tikzpicture}[mechanics]
+\def\boundary{(-3.23,-2.85) .. controls (-2.61,-1.47) and (-1.39,0) .. (0,0)
+ .. controls (1.39,0) and (2.61,-1.47) .. (3.23,-2.85)}
+\begin{scope}
+ \clip \boundary --cycle;
+ \fill[FieldTeal!6] (-3.3,-2.9) rectangle (3.3,0);
+ \foreach \y in {1,...,8} \draw[level] (-3.4,-.355*\y)--(3.4,-.355*\y);
+\end{scope}
+\draw[track] \boundary;
+\draw[Guide] (-4.65,0)--(4.65,0) node[right] {$\eta$} (0,-3.54)--(0,3.37) node[left] {$t$};
+\foreach \s in {-1,1}{
+ \draw[FieldTeal,densely dashed] (0,0) .. controls (1.2*\s,.02) and (2.28*\s,.41) .. (3.13*\s,1.08)
+ (0,0) .. controls (1.17*\s,-.05) and (2.25*\s,-.69) .. (3.07*\s,-1.51);
+ \node[rotate=90,fill=white,inner sep=1.6pt] at (4.04*\s,0) {$|t|\ll|\eta|^{1/\beta}$};}
+\draw[ForceRed,dash pattern=on 6pt off 2pt] (-3.43,-1.13)
+ .. controls (-2.54,-.55) and (-.91,0) .. (0,0)
+ .. controls (1.12,0) and (2.17,.21) .. (3.18,.83);
+\node[ForceRed,rotate=19,font=\footnotesize] at (2.98,.31) {$p=0$};
+\node at (1.67,2.29) {$t\gg|\eta|^{1/\beta}$};
+\node[below] at (-3.23,-2.87) {$\eta_2\propto-|t|^\beta$};
+\node[below] at (3.23,-2.87) {$\eta_1\propto|t|^\beta$};
+\end{tikzpicture}

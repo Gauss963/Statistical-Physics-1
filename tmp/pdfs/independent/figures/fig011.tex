@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline] (0,0)--(5.65,0) node[above] {$r$};
+\draw[axisline] (0,-1.26)--(0,4.85) node[left] {$U_{12}$};
+\draw[track] (.54,4.65) .. controls (.71,2.25) and (.92,.86) .. (1.36,0)
+ .. controls (1.58,-.43) and (2.02,-.96) .. (2.6,-.96)
+ .. controls (3.22,-.96) and (3.46,-.12) .. (5.38,-.055);
+\draw[guide] (1.36,0)--(1.36,-.58);
+\draw[dim] (0,-.29)--node[below] {$2r_0$}(1.36,-.29);
+\draw[dim,ForceRed] (2.6,0)--node[right] {$U_0$}(2.6,-.96);
+\end{tikzpicture}

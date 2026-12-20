@@ -1207,31 +1207,32 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 
 
 ]
-[6] [7] [8])
+[6] [7])
 \tf@toc=\write5
 \openout5 = `main.toc'.
 
- (parttwo [9] [10
-
-] [11] [12] [13
-
-]) (preface [14
+ [8] (parttwo [9
 
 
-]) (notation
-[15
+] [10] [11] [12
+
+]) (preface [13
+
+
+]) (notation [14
 
 ]
 LaTeX Font Info:    Trying to load font information for U+euf on input line 33.
 
- (ueuf.fd
+
+(ueuf.fd
 File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
 ) (mt-euf.cfg
 File: mt-euf.cfg 2006/07/03 v1.1 microtype config. file: AMS Euler Fraktur (RS)
 
-) [16
+) [15
 
-] [17
+] [16
 
 ]) (chapter1
 Chapter I.
@@ -1352,4 +1353,4 @@ Chapter XV.
 Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: 6F1ED86BA02B6AA9BFA57EB7A8FB768A;41982.
  )
-Output written on main.xdv (420 pages, 12957144 bytes).
+Output written on main.xdv (419 pages, 12956952 bytes).

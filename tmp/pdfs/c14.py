@@ -103,4 +103,6 @@ edit(533,(r'x \propto t^{1/',r'x \propto t/t^{1/'),(r'c_3x^{-2',r'c_3x^{-3'),(r'
 edit(534,(r'\dd v',r'd\nu'),(r'\mu/v',r'\mu/\nu'))
 edit(535,(r'\eta^2 t$ would',r'\eta^3 t$ would'))
 
+for i in (510,511):
+ page(i,lambda s:s.replace(r'h^{d\mu}',r'h^{{d}\mu}'))
 save()

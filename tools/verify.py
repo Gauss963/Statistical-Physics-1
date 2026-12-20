@@ -37,6 +37,13 @@ def verify():
     check(len(idx)==603 and Counter(refs)==Counter(idx), 'Index referrals')
     check(read('index.tex').count(r'\entry{') == 448, 'Index entries')
     check([ns[f'original.{i}']['page']+1 for i in range(1,539)] == [int(r['anchor_pdf']) for r in load('pages')[19:557]], 'Original page anchors')
+    pages = load('pages')
+    check([int(x['scan']) for x in pages] == list(range(1,564)), 'Original scan order')
+    check({i for x in pages for i in range(int(x['first_pdf']),int(x['last_pdf'])+1)} == set(range(1,len(d)+1)), 'Page coverage')
+    for x in pages:
+        check(int(x['first_pdf']) <= int(x['anchor_pdf']) <= int(x['last_pdf']), x['scan'])
+    for x in load('chapters'):
+        check(ns['chapter.'+x['chapter']]['page']+1 == int(x['first_pdf']), x['title'])
     chapters = [f'chapter{i}.tex' for i in range(1,16)]
     src = '\n'.join(read(f) for f in chapters)
     check(list(map(int,re.findall(r'% Source PDF (\d+)',src))) == list(range(20,558)), 'Source page order')
@@ -47,6 +54,17 @@ def verify():
     ams = sorted((int(k[4:]),v) for k,v in ns.items() if k.startswith('AMS.'))
     eq = load('equations')
     check(len(tags) == len(ams) == len(eq) == 1336, 'Equation count')
+    check(len({t for t in tags if '.' in t}) == 1317, 'Numbered equations')
+    lines = {name: read(name).splitlines() for name in chapters + ['publication.tex']}
+    for table in (eq, load('figures')):
+        for row in table:
+            txt = lines[row.get('parent', row['file'])][int(row['line'])-1]
+            marker = (r'\tag{'+row['tag']+'}' if 'tag' in row else r'\input{'+row['file'][:-4]+'}')
+            check(marker in txt, marker)
+            page = pages[int(row['scan'])-1]
+            check(int(page['first_pdf']) <= int(row['pdf']) <= int(page['last_pdf']), marker)
+            if row['folio']:
+                check(int(row['scan'])-19==int(row['folio']),marker)
     words = [p.get_text('words') for p in d]
     for tag,(_,target),row in zip(tags,ams,eq):
         j = target['page']

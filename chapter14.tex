@@ -988,13 +988,13 @@ both sides contain the sum over all single loops, but $\sum W_r$ contains each l
 % Source PDF 522
 \origpage{503}%
 From the definition of $W_r(k, l, v)$ we have the recurrence relations
-\[\left. \begin{aligned} W_{r+1}(k, l, 1) &= W_r(k-1, l, 1) + e^{-kln} W_r(k, l-1, 2) \\ &\quad + 0 + e^{kln} W_r(k, l+1, 4), \\ W_{r+1}(k, l, 2) &= e^{kln} W_r(k-1, l, 1) + W_r(k, l-1, 2) \\ &\quad + e^{-kln} W_r(k+1, l, 3) + 0, \\ W_{r+1}(k, l, 3) &= 0 + e^{kln} W_r(k, l-1, 2) \\ &\quad + W_r(k+1, l, 3) + e^{-kln} W_r(k, l+1, 4), \\ W_{r+1}(k, l, 4) &= e^{-kln} W_r(k-1, l, 1) + 0 \\ &\quad + e^{kln} W_r(k+1, l, 3) + W_r(k, l+1, 4). \end{aligned} \right\}\tag{151.8}\]
-The method of constructing these relations is evident: for example, the point $k, l, 1$ can be reached by taking the last $(r+1)$th step from the left, from below or from above, but not from the right; the coefficients of $W_r$ arise from the factors $e^{kl\theta}$.
+\[\left. \begin{aligned} W_{r+1}(k, l, 1) &= W_r(k-1, l, 1) + \e^{-\frac14\ii\pi} W_r(k, l-1, 2) \\ &\quad + 0 + \e^{\frac14\ii\pi} W_r(k, l+1, 4), \\ W_{r+1}(k, l, 2) &= \e^{\frac14\ii\pi} W_r(k-1, l, 1) + W_r(k, l-1, 2) \\ &\quad + \e^{-\frac14\ii\pi} W_r(k+1, l, 3) + 0, \\ W_{r+1}(k, l, 3) &= 0 + \e^{\frac14\ii\pi} W_r(k, l-1, 2) \\ &\quad + W_r(k+1, l, 3) + \e^{-\frac14\ii\pi} W_r(k, l+1, 4), \\ W_{r+1}(k, l, 4) &= \e^{-\frac14\ii\pi} W_r(k-1, l, 1) + 0 \\ &\quad + \e^{\frac14\ii\pi} W_r(k+1, l, 3) + W_r(k, l+1, 4). \end{aligned} \right\}\tag{151.8}\]
+The method of constructing these relations is evident: for example, the point $k, l, 1$ can be reached by taking the last $(r+1)$th step from the left, from below or from above, but not from the right; the coefficients of $W_r$ arise from the factors $\e^{\frac12\ii\phi}$.
 
 Let $\Lambda$ denote the matrix of the coefficients in equations (151.8) (with all $k, l$), written in the form
-\[W_{r+1}(k, l, v) = \sum_{k', l', v'} \Lambda(klv | k'l'v') W_r(k', l', v').\]
-The method of constructing these equations enables us to associate with this matrix an intuitive picture of a point moving step by step through the lattice with a ``transition probability'' per step from one point to another which is equal to the corresponding element of the matrix $\Lambda$; its elements are in fact zero except when either $k$ or $l$ changes by $\pm 1$ and the other remains constant, i.e.~the point traverses only one bond per step. It is evident that the ``probability'' of traversing a length $r$ will be given by the matrix $\Lambda^r$. In particular the diagonal elements of this matrix give the ``probability'' that the point will return to its original position after traversing a loop of length $r$, i.e.~they are equal to $W_r(k_0, l_0, v_0)$. Hence
-\[\tr  \Lambda^r = \sum_{k_0, l_0, r_0} W_r(k_0, l_0, v_0).\]
+\[W_{r+1}(k, l, \nu ) = \sum_{k', l', \nu '} \Lambda(kl\nu  | k'l'\nu ') W_r(k', l', \nu ').\]
+The method of constructing these equations enables us to associate with this matrix an intuitive picture of a point moving step by step through the lattice with a ``transition probability'' per step from one point to another which is equal to the corresponding element of the matrix $\Lambda$; its elements are in fact zero except when either $k$ or $l$ changes by $\pm 1$ and the other remains constant, i.e.~the point traverses only one bond per step. It is evident that the ``probability'' of traversing a length $r$ will be given by the matrix $\Lambda^r$. In particular the diagonal elements of this matrix give the ``probability'' that the point will return to its original position after traversing a loop of length $r$, i.e.~they are equal to $W_r(k_0, l_0, \nu_0)$. Hence
+\[\tr  \Lambda^r = \sum_{k_0, l_0, \nu_0} W_r(k_0, l_0, \nu_0).\]
 Comparison with (151.7) shows that
 \[f_r = \frac{1}{2r} \tr  \Lambda^r = \frac{1}{2r} \sum_i \lambda_i^r,\]
 where the $\lambda_i$ are the eigenvalues of the matrix $\Lambda$. Substituting this expression in (151.6) and interchanging the order of summation over $i$ and $r$, we obtain
@@ -1002,13 +1002,13 @@ where the $\lambda_i$ are the eigenvalues of the matrix $\Lambda$. Substituting 
 % Source PDF 523
 \origpage{504}%
 The matrix $\Lambda$ is easily diagonalised with respect to the suffixes $k$ and $l$ by using a Fourier transformation:
-\[W_r(p, q, \nu) = \sum_{k,l=0}^L e^{-2\pi i(pk+ql)/L} W_r(k, l, \nu).\tag{151.10}\]
+\[W_r(p, q, \nu) = \sum_{k,l=0}^L \e^{-2\pi\ii (pk+ql)/L} W_r(k, l, \nu).\tag{151.10}\]
 Taking Fourier components on both sides of equations (151.8), we find that each equation contains only $W_r(p, q, \nu)$ with the same $p, q$, so that the matrix $\Lambda$ is diagonal with respect to $p$ and $q$. For given $p, q$ its elements are
 \[\Lambda(pq\nu | pq\nu') = \begin{bmatrix} \varepsilon^{-p} & \alpha^{-1}\varepsilon^{-q} & 0 & \alpha\varepsilon^q \\ \alpha\varepsilon^{-p} & \varepsilon^{-q} & \alpha^{-1}\varepsilon^p & 0 \\ 0 & \alpha\varepsilon^{-q} & \varepsilon^p & \alpha^{-1}\varepsilon^q \\ \alpha^{-1}\varepsilon^{-p} & 0 & \alpha\varepsilon^p & \varepsilon^q \end{bmatrix},\]
-where $\alpha = \e^{\ii t_N}$, $\varepsilon = e^{2\pi i/L}$.
+where $\alpha = \e^{\frac14\ii\pi}$, $\varepsilon = \e^{2\pi\ii /L}$.
 
 For given $p, q$ a simple calculation shows that
-\[\begin{aligned} \prod_{l=1}^4 (1 - x\lambda_l) &= \det(\delta_{\nu\nu'} - x\Lambda_{\nu\nu'}) \\ &= (1 + x^2)^2 - 2x(1 - x^2) \left( \cos \frac{2\pi p}{L} + \cos \frac{2\pi q}{L} \right). \end{aligned}\]
+\[\begin{aligned} \prod_{i=1}^4 (1 - x\lambda_i) &= \det(\delta_{\nu\nu'} - x\Lambda_{\nu\nu'}) \\ &= (1 + x^2)^2 - 2x(1 - x^2) \left( \cos \frac{2\pi p}{L} + \cos \frac{2\pi q}{L} \right). \end{aligned}\]
 Hence, from (151.3) and (151.9), we finally obtain the partition function
 \[\begin{aligned} Z &= 2^N (1 - x^2)^{-N} \prod_{p,q=0}^L \left[ (1 + x^2)^2 \right. \\ &\quad \left. - 2x(1 - x^2) \left( \cos \frac{2\pi p}{L} + \cos \frac{2\pi q}{L} \right) \right]^{1/2}. \end{aligned}\tag{151.11}\]
 The thermodynamic potential is\fn{In the model under discussion the temperature affects only the ordering of dipole orientations, not the distances between dipoles (the ``thermal expansion coefficient'' of the lattice is zero). It is then immaterial whether we consider the free energy or the thermodynamic potential.}
@@ -1019,7 +1019,7 @@ or, changing from summation to integration,
 \[\begin{aligned}\Phi &= -NT \log 2 + NT \log (1 - x^2)\\ &\quad{}- \frac{NT}{2(2\pi)^2} \int_0^{2\pi} \int_0^{2\pi} \log [(1 + x^2)^2 - 2x(1 - x^2)(\cos \omega_1 + \cos \omega_2)] \dd \omega_1 \dd \omega_2\end{aligned}\tag{151.12}\]
 (remembering that $x = \tanh(J/T)$).
 
-Let us now examine this expression. The function $\Phi(T)$ has a singularity at the value of $x$ for which the argument of the logarithm in the integrand can vanish. As a function of $\omega_1$ and $\omega_2$, this argument is a minimum for $\cos \omega_1 = \cos \omega_2 = 1$, when it equals $(1 + x^2)^2 - 4x(1 - x^2) = (x^2 + 2x - 1)^2$. This expression has a minimum value of zero for only one (positive) value of $x$, $x_c = \sqrt{2-1}$; the corresponding temperature $T_c$ ($\tanh(J/T_c) = x_c$) is the phase transition point.
+Let us now examine this expression. The function $\Phi(T)$ has a singularity at the value of $x$ for which the argument of the logarithm in the integrand can vanish. As a function of $\omega_1$ and $\omega_2$, this argument is a minimum for $\cos \omega_1 = \cos \omega_2 = 1$, when it equals $(1 + x^2)^2 - 4x(1 - x^2) = (x^2 + 2x - 1)^2$. This expression has a minimum value of zero for only one (positive) value of $x$, $x_c = \sqrt{2}-1$; the corresponding temperature $T_c$ ($\tanh(J/T_c) = x_c$) is the phase transition point.
 
 The expansion of $\Phi(t)$ in powers of $t = T - T_c$ near the transition point includes a singular term as well as the regular part. Here we are interested only in the singular term, the regular part being simply replaced by its value at $t = 0$. To find the form of the singular term, we expand the argument of the logarithm in (151.12) in powers of $\omega_1$, $\omega_2$ and $t$ about the minimum; the integral then becomes
 \[\int_0^{2\pi} \int_0^{2\pi} \log [c_1 t^2 + c_2(\omega_1^2 + \omega_2^2)] \dd \omega_1 \dd \omega_2,\]
@@ -1090,7 +1090,7 @@ we can write the condition as
 \origpage{509}%
 According to (158.8), the integrand in (152.10) is an odd function of $\eta$. It means that $\eta_1 = -\eta_2$. Taking to account that $p_1 = p_2$ one gets then from (152.7) the following values for the densities of two phases in equilibrium:
 \[\eta_1 = -\eta_2 = \sqrt{(-at/2B)}.\tag{152.11}\]
-The densities $\eta'_1$ and $\eta'_2$ corresponding to the limits of the metastable regions (points $B$ and $C$ in Fig.~73) are given by the condition $(\partial p/\partial \eta)_p$, whence\fn{In a theory which takes account of the singularity of the thermodynamic quantities at the boundary of the metastable states, there is no curve $BC$.}
+The densities $\eta'_1$ and $\eta'_2$ corresponding to the limits of the metastable regions (points $B$ and $C$ in Fig.~73) are given by the condition $(\partial p/\partial \eta)_t$, whence\fn{In a theory which takes account of the singularity of the thermodynamic quantities at the boundary of the metastable states, there is no curve $BC$.}
 \[\eta'_1 = -\eta'_2 = \sqrt{(-at/6B)}.\tag{152.12}\]
 Substitution of (152.11) makes the sum of the last two terms in (152.7) zero. Hence
 \[p = bt \quad (t < 0)\tag{152.13}\]
@@ -1105,8 +1105,8 @@ In particular, for states on the equilibrium curve, $\eta \propto \sqrt{-t}$, an
 Lastly, let us consider in this theory the density fluctuations near the critical point. The necessary formulae have already been derived in \S{}116, and to apply them we need only establish the specific form of $\Delta F_t$, the change in the total free energy of the body in a deviation from equilibrium.
 
 We write
-\[\Delta F_t = \int (F - F) \dd V,\]
-where $F$ is the free energy per unit volume and $F$ its mean value, which is constant through the body, and expand $F - F$ in powers of the density fluctuation $\Delta n = n - \bar{n}$ (or, equivalently, $\Delta \eta = \eta - \bar{\eta}$) at constant temperature. The first term in the expansion is proportional to $\Delta n$, and on integration
+\[\Delta F_t = \int (F - \bar F) \dd V,\]
+where $F$ is the free energy per unit volume and $\bar F$ its mean value, which is constant through the body, and expand $F - \bar F$ in powers of the density fluctuation $\Delta n = n - \bar{n}$ (or, equivalently, $\Delta \eta = \eta - \bar{\eta}$) at constant temperature. The first term in the expansion is proportional to $\Delta n$, and on integration
 % Source PDF 529
 \origpage{510}%
 over the volume it vanishes, since the total number of particles in the body remains unchanged. The second term is\fn{Since the free energy $F$ is referred to a fixed (unit) volume of substance, not to a fixed number of particles in it, $(\partial F/\partial n)_T = \mu$. The second derivative is
@@ -1114,7 +1114,7 @@ over the volume it vanishes, since the total number of particles in the body rem
 since, for $T = \text{constant}$, $\dd \mu = v \dd P$, where $v = 1/n$ is the molecular volume.}
 \[\frac{1}{2} \left( \frac{\partial^2 F}{\partial n^2} \right)_T (\Delta n)^2 = \frac{1}{2n_c} \left( \frac{\partial P}{\partial \eta} \right)_t (\Delta n)^2.\]
 Together with this term, which vanishes at the critical point itself, we must also include another term quadratic in $\Delta n$, due to the inhomogeneity of a body with fluctuating density. Without repeating here the arguments given in \S{}146, we can state at once that this term is quadratic in the first derivatives of $\Delta n$ with respect to the coordinates; in an isotropic medium, such a term must be the square of the gradient. Thus we arrive at an expression of the form\fn{The fact that $\Delta F_t$ is expressed as an integral of a function of a point in the body (not of two points as in the general expression (116.8)) results from the assumption that $\Delta n$ varies slowly; the long-wavelength components of the density fluctuations are considered.}
-\[\Delta F_t = \int \left\{ \frac{1}{2n_c} \left( \frac{\partial p}{\partial \eta} \right)_t (\Delta n)^2 + g \left( \frac{\partial \Delta n}{\partial r} \right)^2 \right\} \dd V.\tag{152.17}\]
+\[\Delta F_t = \int \left\{ \frac{1}{2n_c} \left( \frac{\partial p}{\partial \eta} \right)_t (\Delta n)^2 + g \left( \frac{\partial \Delta n}{\partial \mathbf{r}} \right)^2 \right\} \dd V.\tag{152.17}\]
 Now expressing $\Delta n$ as a Fourier series (116.9), we can bring this to the form (116.10), with the function
 \[\begin{aligned} \phi(k) &= \frac{1}{n_c} \left( \frac{\partial p}{\partial \eta} \right)_t + 2gk^2 \\ &= \frac{2}{n_c} (at + 6B\bar{\eta}^2) + 2gk^2, \end{aligned}\]
 and then, using (116.14), find the Fourier transform of the required correlation function:
@@ -1145,7 +1145,7 @@ Hamiltonian (147.6), there is an exact symmetry with respect to the transformati
 In the theory of phase transitions with $t > 0$ and $h = 0$, we have $\eta = 0$; with $t < 0$ and $h \rightarrow 0$, two phases are in equilibrium which have non-zero values $\eta_1$ and $\eta_2$ of the order parameter, where $\eta_1 = -\eta_2$ (the points $A$ and $A'$ in Fig.~64b, \S{}144); this equation is an exact consequence of the above-mentioned symmetry of the effective Hamiltonian. For a critical point, the corresponding equation is
 \[p - bt = 0,\tag{153.3}\]
 which determines the critical isochore ($\eta = 0$, i.e.~$n = n_c$) for $t > 0$, and the liquid/vapour equilibrium line for $t < 0$. The equation $\eta_2 = -\eta_1$ here signifies the symmetry of the phase equilibrium line in the $t\eta$-plane, and an extension of the analogy shows that these values tend to zero as $t \rightarrow 0$ according to
-\[\eta_1 = -\eta_2 \propto (-t)^\theta,\tag{153.4}\]
+\[\eta_1 = -\eta_2 \propto (-t)^\beta,\tag{153.4}\]
 with the same exponent as in (148.5).\fn{Here and in the rest of \S{}153, when referring to the critical indices for transitions of the second kind, we mean specifically the values of these indices for transitions described by only one order parameter, with an effective Hamiltonian of the form (147.6). The van der Waals theory of the critical point corresponds to the values of the indices given for the Landau theory in the footnote to (148.11).} But, since the invariance of the effective Hamiltonian under a change in the sign of $\eta$ (when $h = 0$) is only approximate, the question arises of the limiting temperature dependence of the sum $\eta_1 + \eta_2$. From the foregoing discussion we can say only that it is of a higher order of smallness than $\eta_1$ and $\eta_2$ themselves; we shall return to this at the end of the section.
 
 Figure 74 shows the phase diagram in the $\eta t$-plane. The region of separation into two phases is hatched, and its boundary is a symmetrical curve, in accordance with (153.4).
@@ -1159,40 +1159,40 @@ Figure 74 shows the phase diagram in the $\eta t$-plane. The region of separatio
 The heat of evaporation is related to the difference $\eta_1 - \eta_2$ by (152.14). It therefore tends to zero as $|t| \rightarrow 0$, by the same law
 \[q \propto (-t)^\beta.\tag{153.5}\]
 The general equation of state of a homogeneous substance throughout the neighbourhood of the critical point (in the $\eta T$-plane) may be written
-\[p - bt = \pm |\eta|^\theta f(t/|\eta|^{1/\beta}),\tag{153.6}\]
+\[p - bt = \pm |\eta|^\delta f(t/|\eta|^{1/\beta}),\tag{153.6}\]
 where the two signs correspond to $\eta > 0$ and $\eta < 0$ (B. Widom, 1965). This formula corresponds to equation (148.18) in the theory of phase transitions (when solved for $h$).
 
 The same considerations of analyticity apply to $f(x)$ in (153.6) as were discussed in \S{}149 for transitions of the second kind.
 
 For example, with a given non-zero value of $\eta$, a change in the sign of $t$ nowhere causes a passage through the critical point; hence $t = 0$ is not a singularity of (153.6). This function may therefore be expanded in integral powers of $t$. Thus $f(x)$ is expanded in integral powers of $x$. The first two terms of this expansion are $1 + c_1 x$, so that the equation of state becomes
-\[p - bt \propto \pm |\eta|^\theta \left[ 1 + c_1 \frac{t}{|\eta|^{1/\beta}} + \dots \right] \quad \text{for } |t| \ll |\eta|^{1/\beta};\tag{153.7}\]
+\[p - bt \propto \pm |\eta|^\delta \left[ 1 + c_1 \frac{t}{|\eta|^{1/\beta}} + \dots \right] \quad \text{for } |t| \ll |\eta|^{1/\beta};\tag{153.7}\]
 the first term in the expansion corresponds to the definition (148.10) for a strong field in the theory of phase transitions. In Fig.~74 the dotted lines show diagrammatically the boundaries of the region to which this equation of state applies. In this region, two further limiting cases may be distinguished. If $t \ll p$ (in particular, on the critical isotherm, i.e.~on the line $t = 0$), then
-\[p \propto \pm |\eta|^\theta.\tag{153.8}\]
+\[p \propto \pm |\eta|^\delta.\tag{153.8}\]
 If $t \gg p$ (in particular, on the critical isobar, i.e.~on the line $p = 0$), then
-\[t \propto \pm |\eta|^\theta.\tag{153.9}\]
+\[t \propto \pm |\eta|^\delta.\tag{153.9}\]
 % Source PDF 533
 \origpage{514}%
-A comparison of (153.8) and (153.9) shows that there is symmetry between $p$ and $t$, as there should be.\fn{For $t \propto \eta^\delta$, the argument of $f(x)$ in (153.6) is $x \propto t^{1/\beta\delta} \ll 1$, since in practice $\beta\delta = \beta + \gamma > 1$. This proves that the case $t \gg p$ is in fact possible in the equation of state (153.7).}
+A comparison of (153.8) and (153.9) shows that there is symmetry between $p$ and $t$, as there should be.\fn{For $t \propto \eta^\delta$, the argument of $f(x)$ in (153.6) is $x \propto t/t^{1/\beta\delta} \ll 1$, since in practice $\beta\delta = \beta + \gamma > 1$. This proves that the case $t \gg p$ is in fact possible in the equation of state (153.7).}
 
 Similarly, for a given non-zero value of $t$, the value $\eta = 0$ is not a singularity. Hence, for $t > 0$ and $\eta \rightarrow 0$, the function (153.6) can be expanded in integral powers of $\eta$, and the expansion can contain only odd powers, again because of the symmetry of the effective Hamiltonian under a simultaneous change of sign of $\eta$ and $h$. From this it follows that\fn{The case $x \rightarrow -\infty$ is not realistic, since values of $|\eta|^{1/\beta} \ll |t|$ with $t < 0$ are in the region of separation.}
-\[f(x) \propto x^{\beta\delta}(c_1x^{-\beta} + c_3x^{-2\beta} + \dots) \quad \text{for } x \rightarrow \infty;\]
+\[f(x) \propto x^{\beta\delta}(c_1x^{-\beta} + c_3x^{-3\beta} + \dots) \quad \text{for } x \rightarrow \infty;\]
 the factor $x^{\beta\delta}$ cancels the non-integral power $\eta^\delta$, and the expansion variable $x^{-\beta} \propto \eta$. Thus the equation of state becomes
-\[p - bt \propto r[c_1\eta + c_3\eta^3t^{-2\beta} + \dots] \quad \text{for } t \gg |\eta|^{1/\beta},\tag{153.10}\]
-where we have used the equation $\beta\delta = \beta + \gamma$, (148.14). The region where this equation is valid is also shown diagrammatically in Fig.~74. The first term of the expansion (153.10) corresponds to the relation $\eta = \gamma h \propto ht^{-\gamma}$ in the theory of phase transitions in a weak field.
+\[p - bt \propto t^\gamma[c_1\eta + c_3\eta^3t^{-2\beta} + \dots] \quad \text{for } t \gg |\eta|^{1/\beta},\tag{153.10}\]
+where we have used the equation $\beta\delta = \beta + \gamma$, (148.14). The region where this equation is valid is also shown diagrammatically in Fig.~74. The first term of the expansion (153.10) corresponds to the relation $\eta = \chi h \propto ht^{-\gamma}$ in the theory of phase transitions in a weak field.
 
 The behaviour of the derivatives of $p$ of various orders with respect to $\eta$ (with $t$ constant) depends on the direction in the $\eta t$-plane along which the critical point is approached. If the approach is along the critical isotherm ($t = 0$), the function $p(\eta)$ is given by (153.8). In practice, the value of $\delta$ lies between 4 and 5. Hence not only $(\partial p / \partial \eta)_t$, but the derivatives of several higher orders tend to zero along the critical isotherm.
 
 If the critical point is approached in any other direction (lying outside the region of separation into two phases, i.e.~along a radial line $t = \text{constant} \times |\eta|$ with the constant positive), the inequality $t \gg |\eta|^{1/\beta}$ holds, since in practice $1/\beta > 1$. The equation of state then gives
-\[(\partial p / \partial \eta)_t \propto r^\gamma \rightarrow 0,\]
+\[(\partial p / \partial \eta)_t \propto t^\gamma \rightarrow 0,\]
 and the second derivative is
-\[(\partial^2 p / \partial \eta^2)_t \propto \eta r^{\gamma-2\beta} = r^{\gamma-\beta} \eta / t^\beta.\]
-The factor $\eta / t^\beta \ll 1$, and $r^{\gamma-\beta} \rightarrow 0$, since in practice $\gamma > \beta$. Thus the derivative $(\partial^2 p / \partial \eta^2)_t$ also tends to zero.
+\[(\partial^2 p / \partial \eta^2)_t \propto \eta t^{\gamma-2\beta} = t^{\gamma-\beta} \eta / t^\beta.\]
+The factor $\eta / t^\beta \ll 1$, and $t^{\gamma-\beta} \rightarrow 0$, since in practice $\gamma > \beta$. Thus the derivative $(\partial^2 p / \partial \eta^2)_t$ also tends to zero.
 
 % Source PDF 534
 \origpage{515}%
 The behaviour of the specific heat of the substance in the critical region can be ascertained from the expression for the thermodynamic potential,
 \[\Phi(p, t) = |h|^{2-\alpha} \phi(t/|h|^{1/(\beta+\gamma)}), \quad h = p - bt,\tag{153.11}\]
-which is written down immediately by analogy with (149.7) in the theory of phase transitions, with the identical substitution of indices $\dd v = 2 - \alpha$, $\mu/v = 1/(\beta + \gamma)$. Without repeating the whole argument, we can put down at once, by analogy with (149.9) and (149.10), the necessary limiting expressions:\fn{It may be recalled that $\Phi$ here denotes (as in \S{}149) the singular part of the thermodynamic potential. While it is a small correction to the principal (non-singular) part, it also gives a similar correction to the other thermodynamic potentials. On the phase equilibrium curve, the characteristic magnitude of this correction is $\propto t^{2-\alpha}$, a point that will be made use of in \S{}154.}
+which is written down immediately by analogy with (149.7) in the theory of phase transitions, with the identical substitution of indices $d\nu = 2 - \alpha$, $\mu/\nu = 1/(\beta + \gamma)$. Without repeating the whole argument, we can put down at once, by analogy with (149.9) and (149.10), the necessary limiting expressions:\fn{It may be recalled that $\Phi$ here denotes (as in \S{}149) the singular part of the thermodynamic potential. While it is a small correction to the principal (non-singular) part, it also gives a similar correction to the other thermodynamic potentials. On the phase equilibrium curve, the characteristic magnitude of this correction is $\propto t^{2-\alpha}$, a point that will be made use of in \S{}154.}
 \[\Phi(p, t) \propto t^{2-\alpha} \quad \text{for } t > 0, \quad h \rightarrow 0,\tag{153.12}\]
 \[\Phi(p, t) \propto (-t)^{2-\alpha} [1 + c_1 |h|/(-t)^{\beta+\gamma}] \quad \text{for } t < 0, \quad h \rightarrow 0.\tag{153.13}\]
 By twice differentiating (153.12), we find the specific heat on the critical isochore $p - bt = 0$, $t > 0$:
@@ -1208,7 +1208,7 @@ The divergence of this expression as the critical point is approached is stronge
 Lastly, let us consider the asymmetry of the curve of coexistence of phases near the critical point (V. L. Pokrovskiĭ, 1972). As already mentioned, this asymmetry can occur only when terms are taken into account in the effective Hamiltonian which make it no longer symmetrical under the transformation
 % Source PDF 535
 \origpage{516}%
-$h \rightarrow -h$, $\eta \rightarrow -\eta$. The first such term is\fn{The inclusion in the effective Hamiltonian of a term $\sim \eta^2 t$ would not destroy the symmetry, since such a term could be eliminated by simply applying a transformation $\eta \rightarrow \eta + \text{constant} \times t$. In this connection it may be recalled (cf.~the footnote following (149.7)) that $\eta$ in the effective Hamiltonian is only a continuum integration variable, and therefore the transformation mentioned does not affect the integral over states.} $\sim \eta^2 h$; its occurrence may be formally regarded as resulting from the replacement of $t$ in the effective Hamiltonian by $t + \text{constant} \times h$, so that
+$h \rightarrow -h$, $\eta \rightarrow -\eta$. The first such term is\fn{The inclusion in the effective Hamiltonian of a term $\sim \eta^3 t$ would not destroy the symmetry, since such a term could be eliminated by simply applying a transformation $\eta \rightarrow \eta + \text{constant} \times t$. In this connection it may be recalled (cf.~the footnote following (149.7)) that $\eta$ in the effective Hamiltonian is only a continuum integration variable, and therefore the transformation mentioned does not affect the integral over states.} $\sim \eta^2 h$; its occurrence may be formally regarded as resulting from the replacement of $t$ in the effective Hamiltonian by $t + \text{constant} \times h$, so that
 \[a\eta^2 t \rightarrow a\eta^2(t + \text{constant} \times h).\]
 This change in the effective Hamiltonian causes a similar change in the thermodynamic potential expressed as a function of $h$ and $t$:
 \[\Phi(h, t) \rightarrow \Phi(h, t + \text{constant} \times h).\]

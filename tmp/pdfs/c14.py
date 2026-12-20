@@ -90,4 +90,17 @@ block='\n'.join(raw.splitlines()[885:889])
 edit(515,(block,''),('The region I', '\n'+block.replace('[htbp]','[H]')+'\nThe region I'))
 edit(521,(r'\e^{it\phi}',r'\e^{\frac12\ii\phi}'),('say, as follows:',r'say, as follows:'+'\n'+r'\[\input{figures/directions}\]'))
 
+
+edit(522,('e^{-kln}',r'\e^{-\frac14\ii\pi}'),('e^{kln}',r'\e^{\frac14\ii\pi}'),(r'e^{kl\theta}',r'\e^{\frac12\ii\phi}'),('v_0',r'\nu_0'),('r_0',r'\nu_0'))
+line(1001,lambda s:s.replace('v',r'\nu '))
+edit(523,(r'\e^{it_N}',r'\e^{\frac14\ii\pi}'),(r'e^{-2\pi i',r'\e^{-2\pi\ii '),(r'e^{2\pi i',r'\e^{2\pi\ii '),('l=1}^4','i=1}^4'),('lambda_l','lambda_i'))
+edit(524,(r'\sqrt{2-1}',r'\sqrt{2}-1'))
+edit(528,(r'\eta)_p',r'\eta)_t'),('F - F',r'F - \bar F'),('and $F$ its mean',r'and $\bar F$ its mean'))
+edit(529,(r'\partial r}',r'\partial \mathbf{r}}'))
+edit(531,(r'\theta',r'\beta'))
+edit(532,(r'\theta',r'\delta'))
+edit(533,(r'x \propto t^{1/',r'x \propto t/t^{1/'),(r'c_3x^{-2',r'c_3x^{-3'),(r'\propto r[',r'\propto t^\gamma['),(r'= \gamma h',r'= \chi h'),(r'r^\gamma',r't^\gamma'),(r'r^{\gamma',r't^{\gamma'))
+edit(534,(r'\dd v',r'd\nu'),(r'\mu/v',r'\mu/\nu'))
+edit(535,(r'\eta^2 t$ would',r'\eta^3 t$ would'))
+
 save()

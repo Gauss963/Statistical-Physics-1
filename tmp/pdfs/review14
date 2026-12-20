@@ -56,11 +56,7 @@ math 518 Z = \sum_{(\sigma)} e^{-E(\sigma)/T} = \sum_{(\sigma)} \exp \left\{ \th
 520 dimensional lattice jrjft | 
 521 phase transitions second kind critical phenomena | 
 522 dimensional poin | aligned
-math 522 \left. \begin{aligned} W_{r+1}(k, l, 1) &= W_r(k-1, l, 1) + e^{-kln} W_r(k, l-1, 2) \
-math 522 e^{kl\theta}
 523 phase transitions second kind critical phenomena mwrik cosnr ntlog ivtlog | bmatrix aligned
-math 523 W_r(p, q, \nu) = \sum_{k,l=0}^L e^{-2\pi i(pk+ql)/L} W_r(k, l, \nu).\tag{151.10}
-math 523 \varepsilon = e^{2\pi i/L}
 524 dimensional ntlog tanh constantx | aligned
 525 aaklaamn | aligned
 526 waals theory dvds dvdsj havet ofthe | 

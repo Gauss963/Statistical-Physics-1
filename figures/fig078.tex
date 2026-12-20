@@ -1,0 +1,15 @@
+% Both tangent vectors and arcs use the angles of the Bezier handles.
+\begin{tikzpicture}[mechanics]
+\path[fill=BodyBlue!7] (0,0) .. controls (55:1.21) and (1.65,1.68) .. (2.88,2.08)
+ --(2.88,-1.93) .. controls (1.58,-1.54) and (-53:1.19) .. (0,0);
+\draw[track] (-3.13,0)--(0,0) .. controls (55:1.21) and (1.65,1.68) .. (2.88,2.08)
+ (0,0) .. controls (-53:1.19) and (1.58,-1.54) .. (2.88,-1.93);
+\draw[guide] (0,0)--(4.04,0) node[right] {3};
+\draw[vec] (0,0)--(-2.32,0) node[below] {$\alpha_{12}$};
+\draw[vec] (0,0)--(55:2.92) node[above right] {$\alpha_{23}$};
+\draw[vec] (0,0)--(-53:2.98) node[below right] {$\alpha_{13}$};
+\draw[AngleInk] (.85,0) arc (0:55:.85) (1.03,0) arc(0:-53:1.03);
+\node[AngleInk] at (26:1.32) {$\theta_2$};
+\node[AngleInk] at (-25:1.52) {$\theta_1$};
+\node at (-1.63,1.67) {2};\node at (-1.63,-1.63) {1};
+\end{tikzpicture}

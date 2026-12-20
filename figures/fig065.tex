@@ -1,0 +1,30 @@
+% Fractional coordinates listed in section 145. Full and half grid sites
+% are distinguished from the quarter-coordinate sites of the inner cube.
+\begin{tikzpicture}[mechanics,
+ Aatom/.style={circle,draw=BodyBlue,inner sep=1.8pt,fill=white,thick},
+ Batom/.style={circle,draw=ForceRed,inner sep=1.8pt,fill=ForceRed},
+ Catom/.style={circle,draw=FieldTeal,inner sep=1.8pt,fill=white,
+ path picture={\fill[FieldTeal] (path picture bounding box.center) circle (.88pt);}}]
+\foreach \off/\p in {0/a,6.22/b}{
+ \begin{scope}[xshift=\off cm]
+ \node at (2.56,-.6) {(\p)};
+ \begin{scope}[x={(1.92cm,0cm)},y={(.63cm,.44cm)},z={(0cm,1.92cm)}]
+  \foreach \i in {0,1,2} \foreach \j in {0,1,2}{
+   \draw[Guide,thin] (\i,\j,0)--(\i,\j,2) (0,\i,\j)--(2,\i,\j)
+    (\i,0,\j)--(\i,2,\j);}
+  \foreach \i in {.5,1.5} \foreach \j in {.5,1.5}{
+   \draw[diagonal] (\i,\j,.5)--(\i,\j,1.5) (.5,\i,\j)--(1.5,\i,\j)
+    (\i,.5,\j)--(\i,1.5,\j);}
+  \foreach \i in {0,1,2} \foreach \j in {0,1,2} \foreach \k in {0,1,2}{
+   \ifodd\numexpr\i+\j+\k\relax
+    \node[Batom] at (\i,\j,\k) {};
+   \else \node[Aatom] at (\i,\j,\k) {};\fi}
+  \foreach \i in {0,1} \foreach \j in {0,1} \foreach \k in {0,1}{
+   \ifdim\off pt=0pt \def\atom{Catom}
+   \else\ifodd\numexpr\i+\j+\k\relax \def\atom{Batom}\else\def\atom{Aatom}\fi\fi
+   \node[\atom] at (\i+.5,\j+.5,\k+.5) {};}
+ \end{scope}
+ \end{scope}}
+\foreach \a/\y in {A/4,B/3.33,C/2.66}
+ \node[\a atom,label=right:\a] at (12.24,\y) {};
+\end{tikzpicture}

@@ -1,0 +1,18 @@
+\begin{tikzpicture}[mechanics]
+\draw[track] (-2.02,1.04) .. controls (-1.41,.8) and (-.6,.43) .. (0,0) node[above right]{$O$}
+ .. controls (.6,-.43) and (1.39,-1.11) .. (1.83,-1.84)
+ (0,0) .. controls (-.85,-.8) and (-1.42,-1.63) .. (-1.8,-2.34);
+\node at (.29,1.32){I};\node at (-1.44,-.13){II};\node at (0,-1.56){III};
+\node at (0,-3.19){(a)};
+\begin{scope}[shift={(7,-.89)}]
+\draw[track] (-1.1,1.98) .. controls (-.88,1.2) and (-.52,.54) .. (0,0)
+ .. controls (.52,-.54) and (1.14,-1.86) .. (1.42,-2.18)
+ (-1.77,1.26) .. controls (-.98,.89) and (-.38,.39) .. (0,0)
+ .. controls (.38,-.39) and (1.36,-1.16) .. (2.21,-1.49)
+ (0,0) .. controls (-1.18,-.64) and (-2.32,-1.47) .. (-2.83,-2.53);
+\node[above right] at (0,0){$O$};
+\node at (.59,1.29){I};\node at (-1.83,1.77){II};
+\node at (1.91,-2.05){III};\node at (-1.16,.07){IV};
+\node at (-.65,-1.92){V};\node at (0,-3.15){(b)};
+\end{scope}
+\end{tikzpicture}

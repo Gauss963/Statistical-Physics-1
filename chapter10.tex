@@ -3,23 +3,23 @@
 \origpage{305}%
 \section{The condition for chemical equilibrium}
 
-A CHEMICAL reaction occurring in a mixture of reacting substances ultimately leads to the establishment of an equilibrium state in which the quantity of each of the substances that take part in the reaction no longer changes. This case of thermodynamic equilibrium is called \emph{chemical equilibrium}. Any chemical reaction can take place, in general, in either direction; until equilibrium is reached, one direction predominates, but in equilibrium the two opposite reactions occur at rates such that the total numbers of particles of each of the reacting substances remain constant. The object of thermodynamics as applied to chemical reactions is to study only the chemical equilibrium, not the course of the reaction leading to that equilibrium.
+\lead{A chemical} reaction occurring in a mixture of reacting substances ultimately leads to the establishment of an equilibrium state in which the quantity of each of the substances that take part in the reaction no longer changes. This case of thermodynamic equilibrium is called \emph{chemical equilibrium}. Any chemical reaction can take place, in general, in either direction; until equilibrium is reached, one direction predominates, but in equilibrium the two opposite reactions occur at rates such that the total numbers of particles of each of the reacting substances remain constant. The object of thermodynamics as applied to chemical reactions is to study only the chemical equilibrium, not the course of the reaction leading to that equilibrium.
 
 It is important to note that the state of chemical equilibrium is independent of how and under what conditions the reaction occurred;\fn{In particular, it is independent of whether a catalyst took part in the reaction.} it depends only on the conditions under which the mixture of reacting substances exists in equilibrium. In deriving the condition for chemical equilibrium, we can therefore make any desired assumptions concerning the course of the reaction.
 
 First of all, we shall describe the method to be used for expressing the reaction. Chemical reactions are commonly written as symbolic equations, which, if all the terms are taken to one side, have the form
-\[\sum_i v_i A_i = 0,\tag{101.1}\]
-where the $A_i$ are the chemical symbols of the reacting substances, and the coefficients $v_i$ are positive or negative integers. For example, in the reaction $2H_2 + O_2 = 2H_2O$ or $2H_2 + O_2 - 2H_2O = 0$ the coefficients are $v_{H_2} = 2$, $v_{O_2} = 1$, $v_{H_2O} = -2$.
+\[\sum_i \nu_i A_i = 0,\tag{101.1}\]
+where the $A_i$ are the chemical symbols of the reacting substances, and the coefficients $\nu_i$ are positive or negative integers. For example, in the reaction $2\mathrm{H}_2 + \mathrm{O}_2 = 2\mathrm{H}_2\mathrm{O}$ or $2\mathrm{H}_2 + \mathrm{O}_2 - 2\mathrm{H}_2\mathrm{O} = 0$ the coefficients are $\nu_{\mathrm{H}_2} = 2$, $\nu_{\mathrm{O}_2} = 1$, $\nu_{\mathrm{H}_2\mathrm{O}} = -2$.
 
 Let us assume that the reaction occurs at constant temperature and pressure. In such processes the thermodynamic potential of the system tends to a minimum. In equilibrium, therefore, the potential $\Phi$ must have its least
 % Source PDF 325
 \origpage{306}%
 possible value (for given $P$ and $T$). Let $N_1, N_2, \dots$ be the numbers of particles of the various substances taking part in the reaction. Then the necessary condition for $\Phi$ to be a minimum can be written as the vanishing of the total derivative of $\Phi$ (for given $P$ and $T$) with respect to one of the $N_i$, say $N_i$:
 \[\frac{\partial \Phi}{\partial N_1} + \frac{\partial \Phi}{\partial N_2} \frac{\dd N_2}{\dd N_1} + \frac{\partial \Phi}{\partial N_3} \frac{\dd N_3}{\dd N_1} + \dots = 0.\]
-The changes in the numbers $N_i$ during the reaction are related by the reaction equation: it is clear that, if $N_1$ changes by $v_1$, each of the other $N_i$ will change by $v_i$, so that $\dd N_i = (v_i/v_1) \dd N_1$, $\dd N_i/\dd N_1 = v_i/v_1$. The foregoing equation may therefore be written
-\[\sum_i \frac{\partial \Phi}{\partial N_i} \frac{v_i}{v_1} = 0.\]
-Finally, putting $\partial \Phi / \partial N_i = \mu_i$ and multiplying by $v_1$, we have
-\[\sum_i v_i \mu_i = 0.\tag{101.2}\]
+The changes in the numbers $N_i$ during the reaction are related by the reaction equation: it is clear that, if $N_1$ changes by $\nu_1$, each of the other $N_i$ will change by $\nu_i$, so that $\dd N_i = (\nu_i/\nu_1) \dd N_1$, $\dd N_i/\dd N_1 = \nu_i/\nu_1$. The foregoing equation may therefore be written
+\[\sum_i \frac{\partial \Phi}{\partial N_i} \frac{\nu_i}{\nu_1} = 0.\]
+Finally, putting $\partial \Phi / \partial N_i = \mu_i$ and multiplying by $\nu_1$, we have
+\[\sum_i \nu_i \mu_i = 0.\tag{101.2}\]
 This is the required condition for chemical equilibrium. In order to obtain it, therefore, we must replace the symbols $A_i$ by the corresponding chemical potentials $\mu_i$ in the equation of the chemical reaction. When several different reactions can occur in the mixture, the equilibrium condition will be a set of several equations such as (101.2), each obtained by the above method from the equation of the corresponding reaction.
 
 It may be noted that the condition (101.2) retains its form even when the reacting substances are distributed in the form of solutes in two different phases in contact. This follows from the fact that in equilibrium the chemical potentials of each substance in either phase must be equal, in accordance with the conditions for phase equilibrium.
@@ -35,23 +35,23 @@ where $P_i$ is the partial pressure of the $i$th gas in the mixture; $P_i = c_i 
 % Source PDF 326
 \origpage{307}%
 It is now easy to write down the condition of chemical equilibrium for reactions in a mixture of gases. Substitution of (102.1) in (101.2) gives
-\[\sum_i v_i \mu_i = T \sum_i v_i \log P_{0i} + \sum_i v_i \zeta_i = 0,\]
+\[\sum_i \nu_i \mu_i = T \sum_i \nu_i \log P_{0i} + \sum_i \nu_i \chi_i = 0,\]
 where the $P_{0i}$ are the partial pressures of the gases in a state of chemical equilibrium.
 
 Using the notation
-\[K_p(T) = e^{-\sum v_i \zeta_i / T},\tag{102.2}\]
+\[K_p(T) = e^{-\sum \nu_i \chi_i / T},\tag{102.2}\]
 we thus have
-\[\prod_i P_{0i}^{\zeta_i} = K_p(T).\tag{102.3}\]
-Instead of $P_{0i}$ we can substitute $P_{c_{0i}}$, where the $c_{0i}$ are the concentrations of the gases in chemical equilibrium. Then
-\[\prod_i c_{0i}^{\zeta_i} = P^{-\sum v_i \zeta_i} K_p(T) \equiv K_c(P, T).\tag{102.4}\]
+\[\prod_i P_{0i}^{\nu_i} = K_p(T).\tag{102.3}\]
+Instead of $P_{0i}$ we can substitute $P c_{0i}$, where the $c_{0i}$ are the concentrations of the gases in chemical equilibrium. Then
+\[\prod_i c_{0i}^{\nu_i} = P^{-\sum \nu_i} K_p(T) \equiv K_c(P, T).\tag{102.4}\]
 The quantity on the right of (102.3) or (102.4) is a function only of temperature and pressure, and does not depend on the initial amounts of the reacting gases: this quantity is called the \emph{chemical equilibrium constant}, and the law expressed by formula (102.3) or (102.4) is called the \emph{law of mass action}.
 
-The dependence of the gas reaction equilibrium constant on the pressure is entirely determined by the factor $P^{-\sum v_i \zeta_i}$ on the right-hand side of equation (102.4); if the quantities of reacting substances are expressed in terms of their partial pressures, the equilibrium constant is independent of pressure. The determination of its dependence on temperature, however, requires further assumptions concerning the properties of the gases.
+The dependence of the gas reaction equilibrium constant on the pressure is entirely determined by the factor $P^{-\sum \nu_i}$ on the right-hand side of equation (102.4); if the quantities of reacting substances are expressed in terms of their partial pressures, the equilibrium constant is independent of pressure. The determination of its dependence on temperature, however, requires further assumptions concerning the properties of the gases.
 
-For example, if the gases have constant specific heats, a comparison of the expression (102.1) with formula (43.3) for the thermodynamic potential of such a gas shows that the functions $\zeta_i(T)$ are of the form
-\[\zeta_i(T) = \varepsilon_{0i} - c_{pi} T \log T - T \zeta_i,\tag{102.5}\]
+For example, if the gases have constant specific heats, a comparison of the expression (102.1) with formula (43.3) for the thermodynamic potential of such a gas shows that the functions $\chi_i(T)$ are of the form
+\[\chi_i(T) = \varepsilon_{0i} - c_{pi} T \log T - T \zeta_i,\tag{102.5}\]
 where $c_{pi}$ is the specific heat and $\zeta_i$, the chemical constant of the gas. Substituting this expression in (102.2), we obtain for the equilibrium constant the formula
-\[K_p(T) = e^{\sum v_i \zeta_i / T} T^{\sum c_{pi} v_i / T} e^{-\sum v_i \varepsilon_{0i} / T},\tag{102.6}\]
+\[K_p(T) = e^{\sum \nu_i \zeta_i} T^{\sum c_{pi} \nu_i} e^{-\sum \nu_i \varepsilon_{0i} / T},\tag{102.6}\]
 which is essentially an exponential function of temperature.
 
 The law of mass action is valid also for reactions between solutes, provided that the solution may be regarded as weak. For the chemical potential of each solute has the form
@@ -59,14 +59,14 @@ The law of mass action is valid also for reactions between solutes, provided tha
 % Source PDF 327
 \origpage{308}%
 The concentration $c_i$ is here defined as the ratio of the number of particles of the solute in question to the number of solvent particles ($c_i = n_i/N$). Substituting (102.7) in the equilibrium condition (101.2), we find in the same way
-\[\prod_i c_{0i}^b = K(P, T),\tag{102.8}\]
+\[\prod_i c_{0i}^{\nu_i} = K(P, T),\tag{102.8}\]
 with the equilibrium constant
-\[K(P, T) = e^{-\Sigma v_i n_i/T}.\tag{102.9}\]
+\[K(P, T) = e^{-\sum \nu_i \psi_i/T}.\tag{102.9}\]
 Unlike the case of gas reactions, the dependence of the equilibrium constant on the pressure here remains indeterminate.
 
 If the reaction involves, as well as gases or solutes, substances in a pure condensed phase (i.e.~not mixed with other substances), e.g.~pure solids, then the equilibrium condition again leads to the law of mass action. Here, however, since the chemical potential of the pure phases depends only on the pressure and temperature, the left-hand side of the equation for the law of mass action will not involve the quantities of the pure phases, i.e.~the product of the concentrations of the gases (or solutes) must be written as if the solids were absent. The latter affect only the dependence of the equilibrium constant on pressure and temperature.
 
-If only gases and solids take part in the reaction, then, since the pressure of the gases is comparatively small, the chemical potential of the solids may be regarded as independent of the pressure, and the dependence of the equilibrium constant on the pressure remains the same as in (102.4). The sum $\Sigma v_i$ in the exponent must of course denote only the sum of the coefficients of the gaseous substances in the reaction equation.
+If only gases and solids take part in the reaction, then, since the pressure of the gases is comparatively small, the chemical potential of the solids may be regarded as independent of the pressure, and the dependence of the equilibrium constant on the pressure remains the same as in (102.4). The sum $\sum \nu_i$ in the exponent must of course denote only the sum of the coefficients of the gaseous substances in the reaction equation.
 
 Finally, the law of mass action is valid also for reactions in weak solutions where the solvent as well as the solutes takes part in the reactions. For, when its chemical potential is substituted in the condition for chemical equilibrium, the small terms which contain the concentration may be omitted, and the potential then reduces to a quantity which depends only on temperature and pressure. Thus we again obtain the equation of the law of mass action, and its left-hand side again involves only the concentrations of the reacting solutes, not that of the solvent.
 
@@ -74,10 +74,10 @@ Finally, the law of mass action is valid also for reactions in weak solutions wh
 
 \problem Find the degree of dissociation of a diatomic gas at high temperatures, if the gas molecule consists of identical atoms and has no spin or orbital angular momentum in the ground state.
 
-\solution The reaction has the form $A_2 = 2A$. In these Problems, we shall use the suffixes 1 and 2 to denote quantities relating respectively to the atomic (A)
+\solution The reaction has the form $\mathrm A_2 = 2\mathrm A$. In these Problems, we shall use the suffixes 1 and 2 to denote quantities relating respectively to the atomic (A)
 % Source PDF 328
 \origpage{309}%
-and molecular ($A_2$) components of the mixture. The degree of dissociation is defined as the ratio $\alpha = N_1/2N_0$ of the number $\frac{1}{2}N_1$ of dissociated molecules to the total number of molecules (that would exist in a non-dissociating gas) $N_0 = N_2 + \frac{1}{2}N_1$. In accordance with the law of mass action (102.3), we have
+and molecular ($\mathrm A_2$) components of the mixture. The degree of dissociation is defined as the ratio $\alpha = N_1/2N_0$ of the number $\frac{1}{2}N_1$ of dissociated molecules to the total number of molecules (that would exist in a non-dissociating gas) $N_0 = N_2 + \frac{1}{2}N_1$. In accordance with the law of mass action (102.3), we have
 \[\frac{P_2}{P_1^2} = \frac{N_2(N_1 + N_2)}{PN_1^2} = \frac{1 - \alpha^2}{4\alpha^2 P} = K_P(T),\tag{1}\]
 whence
 \[\alpha = [1 + 4PK_P(T)]^{-1/2}.\]
@@ -100,13 +100,13 @@ and substituting the values of $c_{p1}$ and $c_{p2}$, we obtain
 where the dissociation energy $\varepsilon_0$ is again used, and the constant represents the temperature-independent terms, which do not influence the required specific
 % Source PDF 329
 \origpage{310}%
-heat $C_p = T(\partial S/\partial T)_p$. From (1) we calculate the derivative
-\[\begin{aligned} \left( \frac{\partial \alpha}{\partial T} \right)_p &= -\frac{1}{2} (1-\alpha^2) \alpha \frac{\dd \log K_p}{\dd T} \\ &= \frac{(1-\alpha)^2 \alpha}{2T} \left( \frac{\varepsilon_0}{T} + \frac{1}{2} \right), \end{aligned}\]
-with $K_p$ from (2). Now differentiating the entropy (3), we have finally
-\[C_p = \frac{1}{2} N_0 \left[ 9 + \alpha + \alpha(1-\alpha^2) \left( \frac{\varepsilon_0}{T} + \frac{1}{2} \right)^2 \right].\]
-\problem Determine the dependence of the concentration of hydrogen dissolved as H atoms in a metal on the pressure of $H_2$ gas over the metal.
+heat $C_P = T(\partial S/\partial T)_P$. From (1) we calculate the derivative
+\[\begin{aligned} \left( \frac{\partial \alpha}{\partial T} \right)_P &= -\frac{1}{2} (1-\alpha^2) \alpha \frac{\dd \log K_P}{\dd T} \\ &= \frac{(1-\alpha)^2 \alpha}{2T} \left( \frac{\varepsilon_0}{T} + \frac{1}{2} \right), \end{aligned}\]
+with $K_P$ from (2). Now differentiating the entropy (3), we have finally
+\[C_P = \frac{1}{2} N_0 \left[ 9 + \alpha + \alpha(1-\alpha^2) \left( \frac{\varepsilon_0}{T} + \frac{1}{2} \right)^2 \right].\]
+\problem Determine the dependence of the concentration of hydrogen dissolved as H atoms in a metal on the pressure of $\mathrm H_2$ gas over the metal.
 
-\solution Regarding the process as a chemical reaction $H_2 = 2H$, we can write the equilibrium condition as $\mu_{H_2} = 2\mu_H$; $\mu_{H_2}$ is written as the chemical potential of an ideal gas, $\mu_{H_2} = T \log P + \chi(T)$, and $\mu_H$ as that of the solute in a solution, $\mu_H = T \log c + \psi$. Since $\psi$ depends only slightly on the pressure (cf.~\S{}90), we find $c = \text{constant} \times \sqrt{P}$.
+\solution Regarding the process as a chemical reaction $\mathrm H_2 = 2\mathrm H$, we can write the equilibrium condition as $\mu_{\mathrm H_2} = 2\mu_{\mathrm H}$; $\mu_{\mathrm H_2}$ is written as the chemical potential of an ideal gas, $\mu_{\mathrm H_2} = T \log P + \chi(T)$, and $\mu_{\mathrm H}$ as that of the solute in a solution, $\mu_{\mathrm H} = T \log c + \psi$. Since $\psi$ depends only slightly on the pressure (cf.~\S{}90), we find $c = \text{constant} \times \sqrt{P}$.
 
 \section{Heat of reaction}
 
@@ -116,8 +116,8 @@ The amount of heat involved in a reaction depends on the conditions under which 
 
 As in calculating the heat of solution (\S{}91), we first find the maximum work which can be obtained by means of the chemical reaction. We call a reaction between one group of molecules as shown by the reaction equation an ``elementary reaction'', and calculate the change in the thermodynamic potential of a mixture of reacting substances when a small number $\delta n$ of elementary reactions take place, assuming that the reaction occurs at constant temperature and pressure. We have
 \[\delta \Phi = \sum_i \frac{\partial \Phi}{\partial N_i} \delta N_i = \sum_i \mu_i \delta N_i.\]
-The change in the number of molecules of the $i$th substance after $\delta n$ elementary reactions is clearly $\delta N_i = -v_i \delta n$. Thus
-\[\delta \Phi = -\delta n \sum_i v_i \mu_i.\tag{103.1}\]
+The change in the number of molecules of the $i$th substance after $\delta n$ elementary reactions is clearly $\delta N_i = -\nu_i \delta n$. Thus
+\[\delta \Phi = -\delta n \sum_i \nu_i \mu_i.\tag{103.1}\]
 In equilibrium $\delta \Phi / \delta n$ is zero, as we should expect.
 
 % Source PDF 330
@@ -125,12 +125,12 @@ In equilibrium $\delta \Phi / \delta n$ is zero, as we should expect.
 Formula (103.1) is the general expression for the minimum work which must be done in order to bring about $\delta n$ elementary reactions. It is also the maximum work which can be obtained from that number of reactions occurring in the reverse direction.
 
 Let us first suppose that the reaction is between gases. Using the expression (102.1) for $\mu_i$, we find
-\[\delta\Phi = -\delta n \left( T \sum_i v_i \log P_i + \sum_i v_i \chi_i \right),\]
+\[\delta\Phi = -\delta n \left( T \sum_i \nu_i \log P_i + \sum_i \nu_i \chi_i \right),\]
 or, in terms of the equilibrium constant,
-\[\begin{aligned} \delta\Phi &= T \delta n \left[ - \sum_i v_i \log P_i + \log K_p(T) \right] \\ &= T \delta n \left[ - \sum_i v_i \log c_i + \log K_c(P, T) \right]. \end{aligned}\tag{103.2}\]
+\[\begin{aligned} \delta\Phi &= T \delta n \left[ - \sum_i \nu_i \log P_i + \log K_p(T) \right] \\ &= T \delta n \left[ - \sum_i \nu_i \log c_i + \log K_c(P, T) \right]. \end{aligned}\tag{103.2}\]
 For reactions in solution we similarly find, using the expressions (102.7) and (102.9),
-\[\delta\Phi = T \delta n \left[ - \sum_i v_i \log c_i + \log K(P, T) \right].\tag{103.3}\]
-The sign of $\delta\Phi$ determines the direction in which the reaction takes place: since $\Phi$ tends to a minimum, for $\delta\Phi < 0$ the reaction occurs in the forward direction (i.e.~``from left to right'' in the equation of the chemical reaction), while if $\delta\Phi > 0$ the reaction will actually go in the opposite direction in the mixture concerned. It may be noted, however, that the direction of the reaction is also evident directly from the law of mass action: we form the product $\Pi P_i''$ for the mixture in question and compare it with the value of the equilibrium constant for the reaction. If, for instance, we find that $\Pi P_i'' > K_p$, this means that the reaction will occur in the forward direction, so as to reduce the partial pressures of the original substances (which have positive $v_i$ in the reaction equation), and increase those of the reaction products (for which $v_i < 0$).
+\[\delta\Phi = T \delta n \left[ - \sum_i \nu_i \log c_i + \log K(P, T) \right].\tag{103.3}\]
+The sign of $\delta\Phi$ determines the direction in which the reaction takes place: since $\Phi$ tends to a minimum, for $\delta\Phi < 0$ the reaction occurs in the forward direction (i.e.~``from left to right'' in the equation of the chemical reaction), while if $\delta\Phi > 0$ the reaction will actually go in the opposite direction in the mixture concerned. It may be noted, however, that the direction of the reaction is also evident directly from the law of mass action: we form the product $\prod P_i^{\nu_i}$ for the mixture in question and compare it with the value of the equilibrium constant for the reaction. If, for instance, we find that $\prod P_i^{\nu_i} > K_p$, this means that the reaction will occur in the forward direction, so as to reduce the partial pressures of the original substances (which have positive $\nu_i$ in the reaction equation), and increase those of the reaction products (for which $\nu_i < 0$).
 
 We can now determine also the heat absorbed (or evolved, according to sign), again for $\delta n$ elementary reactions. Formula (91.4) shows that this heat $\delta Q_p$ is, for a reaction at constant temperature and pressure,
 \[\delta Q_p = -T^2 \left( \frac{\partial}{\partial T} \frac{\delta \Phi}{T} \right)_P.\]
@@ -142,13 +142,13 @@ Similarly, for solutions
 \[\delta Q_p = -T^2 \delta n \frac{\partial \log K(P, T)}{\partial T}.\tag{103.5}\]
 We may note that $\delta Q_p$ is simply proportional to $\delta n$ and does not depend on the values of the concentrations at any instant. These formulae are therefore valid for any $\delta n$, whether small or not.
 
-If $Q_p > 0$, i.e.~the reaction is endothermic, $\partial \log K/\partial T < 0$, and the equilibrium constant decreases with increasing temperature. On the other hand, for an exothermic reaction ($Q_p < 0$) the equilibrium constant increases with temperature. An increase in the equilibrium constant signifies that the chemical equilibrium is shifted back towards the re-formation of the initial substances---the reaction goes ``from right to left'', so as to increase the product $\Pi c_0^*$. Conversely, a decrease in the equilibrium constant signifies a shift of the equilibrium towards formation of the reaction products. In other words, we can formulate the following rule: heating shifts the equilibrium in the direction of the endothermic process, and cooling in the direction of the exothermic process. This rule is entirely in agreement with Le Chatelier's principle.
+If $Q_p > 0$, i.e.~the reaction is endothermic, $\partial \log K/\partial T < 0$, and the equilibrium constant decreases with increasing temperature. On the other hand, for an exothermic reaction ($Q_p < 0$) the equilibrium constant increases with temperature. An increase in the equilibrium constant signifies that the chemical equilibrium is shifted back towards the re-formation of the initial substances---the reaction goes ``from right to left'', so as to increase the product $\prod c_{0i}^{\nu_i}$. Conversely, a decrease in the equilibrium constant signifies a shift of the equilibrium towards formation of the reaction products. In other words, we can formulate the following rule: heating shifts the equilibrium in the direction of the endothermic process, and cooling in the direction of the exothermic process. This rule is entirely in agreement with Le Chatelier's principle.
 
-For reactions between gases the heat of reaction at constant volume (and temperature) is also of interest. This quantity $\delta Q_v$ is related in a simple manner to $\delta Q_p$. The quantity of heat absorbed in a process at constant volume is equal to the change in the energy of the system, whereas $\delta Q_p$ is equal to the change in the heat function. Since $E = W - PV$, it is clear that $\delta Q_v = -\delta Q_p - \delta(PV)$, or, substituting $PV = T \Sigma N_i$ and $\delta N_i = -v_i \delta n$,
-\[\delta Q_v = \delta Q_p + T \delta n \sum_i v_i.\tag{103.6}\]
+For reactions between gases the heat of reaction at constant volume (and temperature) is also of interest. This quantity $\delta Q_v$ is related in a simple manner to $\delta Q_p$. The quantity of heat absorbed in a process at constant volume is equal to the change in the energy of the system, whereas $\delta Q_p$ is equal to the change in the heat function. Since $E = W - PV$, it is clear that $\delta Q_v = \delta Q_p - \delta(PV)$, or, substituting $PV = T \sum N_i$ and $\delta N_i = -\nu_i \delta n$,
+\[\delta Q_v = \delta Q_p + T \delta n \sum_i \nu_i.\tag{103.6}\]
 Finally, let us determine the change in volume of a mixture of reacting substances as a result of a reaction occurring at constant pressure (and temperature). For gases, the problem is trivial:
-\[\delta V = (T/P) \delta N = -(T/P) \delta n \sum_i v_i.\tag{103.7}\]
-In particular, reactions in which the total number of particles is unchanged ($\Sigma v_i = 0$) occur without change of volume.
+\[\delta V = (T/P) \delta N = -(T/P) \delta n \sum_i \nu_i.\tag{103.7}\]
+In particular, reactions in which the total number of particles is unchanged ($\sum \nu_i = 0$) occur without change of volume.
 
 For reactions in weak solutions we use the formula $\delta V = \partial \delta \Phi / \partial P$ and, substituting (103.3), we obtain
 \[\delta V = T \delta n \frac{\partial \log K(P, T)}{\partial P}.\tag{103.8}\]
@@ -192,7 +192,7 @@ This entirely determines the degree of ionisation as a function of pressure and 
 \origpage{315}%
 \section{Equilibrium with respect to pair production}
 
-At extremely high temperatures, comparable with the rest energy\fn{The energy $mc^2 = 0.51 \times 10^6$ eV, so that the temperature $mc^2/k = 6 \times 10^6$ degrees.} $mc^2$ of the electron, collisions of particles in matter may be accompanied by the formation of electron-positron pairs. The number of particles itself then ceases to be a given quantity, and depends on the conditions of thermal equilibrium.
+At extremely high temperatures, comparable with the rest energy\fn{The energy $mc^2 = 0.51 \times 10^6$ eV, so that the temperature $mc^2/k = 6 \times 10^9$ degrees.} $mc^2$ of the electron, collisions of particles in matter may be accompanied by the formation of electron-positron pairs. The number of particles itself then ceases to be a given quantity, and depends on the conditions of thermal equilibrium.
 
 Pair production (and the reverse process, annihilation) can be regarded thermodynamically as a ``chemical reaction'' $e^+ + e^- = \gamma$, where the symbols $e^+$ and $e^-$ denote a positron and an electron, and $\gamma$ denotes one or more photons. The chemical potential of the photon gas is zero (\S{}63). The condition of equilibrium for pair production is therefore
 \[\mu^- + \mu^+ = 0,\tag{105.1}\]

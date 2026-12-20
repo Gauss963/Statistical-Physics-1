@@ -3,11 +3,12 @@
 422 glidereflection rotaryreflection coeificients | coefficients
 423 symmetry crystals | 
 424  | aligned
-425 crystals | problem
-426 crystal andrj | problem
-427 crystals | 
-430 tetartohedral | tetratohedral
-431 crystals | 
+425 crystals | 
+426 crystal andrj | 
+427 crystals | minipage
+429  | center tabular
+430  | tabular center
+431 crystals | center tabular
 432 lyubarskil | lyubarskii
 433 symmetry crystals rcaixa aixa latticey latticed infjv | aligned
 434 jattices pibi pzbz ziai nzpz pipipz majpu mazlpz | 
@@ -53,4 +54,4 @@ math 444 e^{2\pi i(\kappa x + \lambda y)} e^{\pm in\pi} \quad \text{and} \quad e
 math 462 \Delta F_i = \frac{1}{2} \int \{a_1(\nabla\cdot \nu)^2 + a_2(\nabla\times _x \nu)^2 +
 463 symmetry crystals alxa | 
 464 woviio | 
-13 464 56 tags 14 sections 7 problems 0 solutions
+13 464 56 tags 14 sections 0 problems 0 solutions

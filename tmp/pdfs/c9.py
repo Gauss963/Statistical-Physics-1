@@ -1,2 +1,25 @@
 from base import *
+edit(282,(r'_P, \tau.','_{P,T}.'))
+edit(283,('nN_iN_2','nN_1N_2'))
+line(44,r'\[\left.\begin{array}{ccccccc}\mu_1^{\mathrm I}&=&\mu_1^{\mathrm{II}}&=&\cdots&=&\mu_1^r,\\\mu_2^{\mathrm I}&=&\mu_2^{\mathrm{II}}&=&\cdots&=&\mu_2^r,\\\cdots&&\cdots&&\cdots&&\cdots\\\mu_n^{\mathrm I}&=&\mu_n^{\mathrm{II}}&=&\cdots&=&\mu_n^r.\end{array}\right\}\tag{86.1}\]')
+line(125,r'\[\frac{\partial \mu_0^I}{\partial T} \Delta T + \frac{\partial \mu_0^I}{\partial P} \Delta P - c_I T = \frac{\partial \mu_0^H}{\partial T} \Delta T + \frac{\partial \mu_0^H}{\partial P} \Delta P - c_{II} T.\]')
+for n in (287,288,289):
+ page(n,lambda s:s.replace('^H',r'^{\mathrm{II}}').replace('^I',r'^{\mathrm I}').replace('_H',r'_{\mathrm{II}}').replace('_{II}',r'_{\mathrm{II}}').replace('_I',r'_{\mathrm I}'))
+edit(290,(r'\psi_1 - \psi_2',r'\psi_2 - \psi_1'))
+edit(291,('$H_2$',r'$\mathrm{H}_2$'))
+edit(295,(r'-T \partial n',r'-T \delta n'))
+for l,at in [(291,r'- \frac{2e^3}'),(297,r'+ \frac{2e^3}'),(311,r'- \frac{e^3}')]:
+ line(l,lambda s:s.replace(r'\[',r'\[\begin{aligned} ').replace(' = ',' &= ',1).replace(at,r'\\ &\qquad {}'+at).replace(r'\tag',r'\end{aligned}\tag'))
+for i in (296,297,298):edit(i,('e^{3/2}',r'\varepsilon^{3/2}'))
+edit(302,(r'\mu_{el}',r'\mu_{cl}'),(r'\bar{F}^2',r'\overline{F^2}'))
+edit(303,(r'\mu_{1s}',r'\mu_{1g}'),(r'\mu_{2s}',r'\mu_{2g}'))
+edit(306,(r'\quad (96.3) \end{aligned}',r'\end{aligned}\tag{96.3}'))
+edit(312,('and pure%','and pure-%'))
+for i,line_no in enumerate([630,647,653,664,666,691,703,705],1):
+ line(line_no,lambda s:s.replace(r'\problem ',r'\par\smallskip\noindent\textbf{%d.}~'%i))
+edit(314,('C$, i.e.\n\n','C$, i.e.\n'))
+for n in (320,321):page(n,lambda s:s.replace('$l',r'$\ell ').replace('$g-l$',r'$g\text{-}\ell$'))
+edit(322,('of (P, T) projection','of $(P, T)$ projection'))
+for n,fig in [(309,20),(311,22),(312,24),(312,26),(313,28),(316,33),(317,35),(317,37),(318,39),(320,42),(322,46)]:together(n,fig,fig+1)
+edit(319,(r'\begin{figure}[htbp]',r'\begin{figure}[!htbp]'))
 save()

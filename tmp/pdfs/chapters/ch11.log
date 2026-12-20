@@ -1091,8 +1091,8 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <7> on input line 86.
 ) [5] [6]
-(figures/fig051) [7] [8] [9] [10] (figures/fig052)) [11] [12] (ch11.aux)
+(figures/fig051) [7] [8] [9] [10] [11] (figures/fig052)) [12] (ch11.aux)
 Package rerunfilecheck Info: File `ch11.out' has not changed.
 (rerunfilecheck)             Checksum: C5A7C940E03CB31EFBB3E6507DF2DA88;1290.
  )
-Output written on ch11.xdv (12 pages, 382648 bytes).
+Output written on ch11.xdv (12 pages, 382644 bytes).

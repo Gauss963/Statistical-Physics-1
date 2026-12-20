@@ -1088,13 +1088,13 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 
 
 ] (figures/fig013)
-(figures/fig014) [2] [3] (figures/fig015) [4]
+(figures/fig014) [2] (figures/fig015) [3]
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <9> on input line 99.
- [5] (figures/fig016)
-(figures/fig017) [6] [7] (figures/fig018) [8] (figures/fig019) [9]) [10]
-[11] (ch8.aux)
+(Font)              <9> on input line 96.
+ [4] [5] (figures/fig016)
+(figures/fig017) [6] (figures/fig018) [7] (figures/fig019) [8]) [9] [10]
+(ch8.aux)
 Package rerunfilecheck Info: File `ch8.out' has not changed.
 (rerunfilecheck)             Checksum: 3CE6F4CFA0EF242978C52A92CD7E8B16;934.
  )
-Output written on ch8.xdv (11 pages, 324904 bytes).
+Output written on ch8.xdv (10 pages, 323964 bytes).

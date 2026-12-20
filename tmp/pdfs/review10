@@ -1,9 +1,9 @@
 325 vrfi ogpt | 
 326 vtxi cpitlog tzwe tlogct | 
-math 326 K_p(T) = e^{-\sum v_i \zeta_i / T},\tag{102.2}
-math 326 K_p(T) = e^{\sum v_i \zeta_i / T} T^{\sum c_{pi} v_i / T} e^{-\sum v_i \varepsilon_{0
+math 326 K_p(T) = e^{-\sum \nu_i \chi_i / T},\tag{102.2}
+math 326 K_p(T) = e^{\sum \nu_i \zeta_i} T^{\sum c_{pi} \nu_i} e^{-\sum \nu_i \varepsilon_{0i}
 327 aflfect | affect
-math 327 K(P, T) = e^{-\Sigma v_i n_i/T}.\tag{102.9}
+math 327 K(P, T) = e^{-\sum \nu_i \psi_i/T}.\tag{102.9}
 328 logpi riogr | aligned
 math 328 K_P(T) = \frac{8I\pi^{3/2}}{g_1^2\omega m^{3/2}T^{1/2}} e^{\varepsilon_0/T},\tag{2}
 329 dsldt ntropy | aligned

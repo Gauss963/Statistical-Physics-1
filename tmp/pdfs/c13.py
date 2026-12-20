@@ -59,4 +59,81 @@ A displacement along the spatial diagonal of the cubic cell gives the vector $\m
  E & 2C_3 & 3\sigma' &\\
  3 & 0 & 1 & {}=E+A_1,
 \end{array}\]''')
+edit(420,('j(x,',r'\mathbf j(x,'))
+for j,l in enumerate([85,89,97,99,101,103,105],1):
+ line(l,lambda s:s.replace(r'\problem ',r'\par\smallskip\noindent\textbf{%d.}~'%j))
+edit(425,(r'\Gamma_r$',r'\Gamma_t$'))
+edit(426,(r'base-centred lattice $(\Gamma_b^b',r'base-centred lattice $(\Gamma_o^b'),('Gamma_b^b','Gamma_o^v'),('Gamma_f^f','Gamma_o^f'),('Gamma_q^b','Gamma_q^v'),('Gamma_c^b)$ and','Gamma_c^v)$ and'),('Gamma_c^b','Gamma_c^f'),('Gamma_{rh}',r'Gamma_{\mathrm{rh}}'))
+edit(427,('Gamma_c^V','Gamma_c^f'),('Gamma_c^b','Gamma_c^v'),('v_b = 2v$,','v_v = 2v$,'))
+together(427,57,58)
+edit(428,('group $C_1$', 'group $C_i$'))
+edit(429,('class $C_1$', 'class $C_i$'))
+pages[429]=pages[429].split('\nSystem\n')[0]+r'''
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}l*{7}{c}@{}}
+\toprule
+System & \multicolumn{7}{c}{Classes}\\
+\midrule
+Triclinic & $C_1$ & $C_i$\\
+Monoclinic & $C_s$ & $C_2$ & $C_{2h}$\\
+'''
+pages[430]=pages[430].split('System\n')[0]+r'''Orthorhombic & $C_{2v}$ & $D_2$ & $D_{2h}$\\
+Tetragonal & $S_4$ & $D_{2d}$ & $C_4$ & $C_{4h}$ & $C_{4v}$ & $D_4$ & $D_{4h}$\\
+Rhombohedral & $C_3$ & $S_6$ & $C_{3v}$ & $D_3$ & $D_{3d}$\\
+Hexagonal & $C_{3h}$ & $D_{3h}$ & $C_6$ & $C_{6h}$ & $C_{6v}$ & $D_6$ & $D_{6h}$\\
+Cubic & $T$ & $T_h$ & $T_d$ & $O$ & $O_h$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+In each of these sets'''+pages[430].split('In each of these sets')[1].replace('tetratohedral','tetartohedral')
+pages[431]=pages[431].split('\nClass\n')[0]+r'''
+\begin{center}
+\emph{Table 1}\par\smallskip
+\small
+\renewcommand{\arraystretch}{1.07}
+\begin{tabular}{@{}lc@{\qquad\qquad}lc@{}}
+\toprule
+Class & Number of groups & Class & Number of groups\\
+\midrule
+$C_1$ & 1 & $S_6$ & 2\\
+$C_i$ & 1 & $C_{3v}$ & 6\\
+$C_s$ & 4 & $D_3$ & 7\\
+$C_2$ & 3 & $D_{3d}$ & 6\\
+$C_{2h}$ & 6 & $C_{3h}$ & 1\\
+$C_{2v}$ & 22 & $C_6$ & 6\\
+$D_2$ & 9 & $C_{6h}$ & 2\\
+$D_{2h}$ & 28 & $D_{3h}$ & 4\\
+$S_4$ & 2 & $C_{6v}$ & 4\\
+$C_4$ & 6 & $D_6$ & 6\\
+$C_{4h}$ & 6 & $D_{6h}$ & 4\\
+$D_{2d}$ & 12 & $T$ & 5\\
+$C_{4v}$ & 12 & $T_h$ & 7\\
+$D_4$ & 10 & $T_d$ & 6\\
+$D_{4h}$ & 20 & $O$ & 8\\
+$C_3$ & 4 & $O_h$ & 10\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+'''
+assert sum(map(int,re.findall(r'& (\d+)',pages[431])))==230
+for n in [431,440,441]:
+ edit(n,(r'\emph{Table ',r'\begin{minipage}{\linewidth}\centering\emph{Table '),(r'\end{center}',r'\end{minipage}\end{center}'))
+edit(434,('8/v_b','8/v_v'),(r'e^{\mathbf{b}',r'\e^{\ii \mathbf{b}'))
+for j in (422,423,424,425,426):
+ line(j,lambda s:re.sub(r"(?<![a-z\\])([tr])(?=\W)",r"\\mathbf{\1}",s))
+line(433,r'\[\phi_{\mathbf k\alpha}=u_{\mathbf k\alpha}\e^{\ii\mathbf k\cdot\mathbf r},\tag{134.3}\]')
+for n in (436,437,439):
+ page(n,lambda s:re.sub(r'(?<!\\bm\{)\\tau',r'\\bm{\\tau}',s))
+edit(438,(r'e^{\mathbf{k}',r'\e^{\ii \mathbf{k}'))
+edit(439,('prystallographic','crystallographic'),('boluprovodnikakh','poluprovodnikakh'),(r'}_\alpha}',r'}\alpha}'),(r"}'_\alpha}",r"}'\alpha}"))
+edit(438,(r'will be multiplied by $\e^{\ii \mathbf{k}\cdot\mathbf{r}}',r'will be multiplied by $\e^{\ii \mathbf{k}\cdot\bm{\tau}}'))
+edit(442,(r'\mathbf{C}_2','C_2'))
+edit(443,('{ccc} E &','{ccc} & E &'),(r'2\pi i \kappa z',r'2\pi\ii \varkappa z'),(r'2 \cos 2\pi x',r'2 \cos 2\pi \varkappa'))
+edit(444,(r'\sum_{\sigma} \chi',r'\sum_{G} \chi'),(r'in\pi',r'\ii \pi z'),(r'2\pi i(',r'2\pi\ii('))
+for n in (444,445):
+ edit(n,(r'\tau',r'\bm{\tau}'))
 save()

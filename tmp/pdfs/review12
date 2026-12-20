@@ -10,20 +10,21 @@ math 355 w = Ae^{-\frac{1}{2}\beta_{ik}x_ix_k}.\tag{111.2}
 356 gaussian distribution more than variable xtxk xfiklxt jfiikxixk diflferentiating xfxk xixk dsldxi idxk diafc xtaxt | differentiating
 357 xijt xexp iaikkk kioikf yxieikwlk aikalk | aligned
 358 fundamental rrsun rtab rmin toas poav pavx | 
-math 358 e^{\Delta S_i}
+math 358 e^{S_t}
+math 358 e^{\Delta S_t}
 math 358 w \propto e^{-R_{\min}/T_0}.\tag{112.1}
 359  | aligned
 360 fundamental dpds siart iasf asap xixk | aligned
 361 wrin dvldp | aligned
-math 361 \bar{N} = e^{\Omega/T} \sum_N N e^{\mu N/T} \sum_\pi e^{-E_{\pi N}/T}.
+math 361 \bar{N} = e^{\Omega/T} \sum_N N e^{\mu N/T} \sum_n e^{-E_{nN}/T}.
 math 361 \frac{\partial \bar{N}}{\partial \mu} = \frac{1}{T} e^{\Omega/T} \sum_N \left( N^2 + 
 362 fundamental avxf problems | 
 math 362 w \propto e^{-Mv^2/2T}.\tag{112.15}
 363 fluctuations kand jszik fand vldt zlszlr rmin rtrdn tlmgl fits fdxo | 
 364 fcth ankf | 
 365 anjf gjtij njgj acoj vcojacoj fitoj | 
-math 365 \overline{n_k} = \frac{1}{e^{(\varepsilon_b - \mu)/T} + 1}.
-math 365 \overline{n_k} = e^{(\mu - \varepsilon_b)/T}
+math 365 \overline{n_k} = \frac{1}{e^{(\varepsilon_k - \mu)/T} + 1}.
+math 365 \overline{n_k} = e^{(\mu - \varepsilon_k)/T}
 366 poissoris lexp valued bxxtnovivo | value
 367 poissori ivgas eqit | poisson aligned
 math 367 \lim_{n \rightarrow \infty} \left(1 - \frac{x}{n}\right)^n = e^{-x},
@@ -36,23 +37,23 @@ math 367 w_N = \frac{e^{\Omega/T}}{N!} \left( \sum_k e^{(\mu - \varepsilon_k)/T}
 math 368 e^{-\bar{N}}
 369 rmin | 
 370 uvia udcra | 
-math 371 w \propto e^{-\Delta F_i/T}.\tag{116.7}
+math 371 w \propto e^{-\Delta F_t/T}.\tag{116.7}
 372 spatial density diflferent | different
 373  | aligned
 math 373 \nu(r) = \bar{n}[e^{-U(r)/T} - 1],
-math 373 \begin{aligned} E &= E_{kd} + \frac{N^2}{2V^2} V \int U\left(1 + \frac{\nu}{\bar{n}}\
+math 373 \begin{aligned} E &= E_{id} + \frac{N^2}{2V^2} V \int U\left(1 + \frac{\nu}{\bar{n}}\
 374 correlation fluctuations degenerate averraging sufl rtpa | aligned averaging suffixes
 375 rozf wnrw boseeinstein | einstein
 math 375 \overline{n_{\mathbf{p}\sigma}} \equiv \overline{n_{\mathbf{p}}} = [e^{(\varepsilon-\
-math 375 \nu(r) = \mp \frac{g}{\bar{n}} \left| \int \frac{\e^{\ii \mathbf{p} \cdot r/\hbar}}{e
+math 375 \nu(r) = \mp \frac{g}{\bar{n}} \left| \int \frac{\e^{\ii \mathbf{p} \cdot \mathbf{r}/
 math 375 \nu(r) = \mp \frac{g}{4\pi^4 \bar{n} r^2 \hbar^4} \left| \int_0^{\infty} \frac{\sin(p
 376 degenerate ijihf jpsinf thatp problems pfik | aligned
-377 fluctuations ppllm pfrl isinhtrar wsmh efit nmtr ftly | aligned
-math 377 I = \int_0^{\infty} \frac{p \sin(pr/\hbar) \dd p}{e^{(\varepsilon-\varepsilon_F)/T+1}
+377 fluctuations ppllm pfrl isinhtrar wsmh efit nmtr ftly | aligned differential equation multiplying integrating space twofold first term obtain required result
+math 377 I = \int_0^{\infty} \frac{p \sin(pr/\hbar) \dd p}{e^{(\varepsilon-\varepsilon_F)/T}+1
 math 377 \begin{aligned} I &= -\hbar^2 \frac{\partial}{\partial r} \frac{1}{r} \int_{-\infty}^
-math 377 \int \frac{e^{-\kappa r}}{r} \e^{-\ii k \cdot r} \dd V = \frac{4\pi}{x^2 + k^2}, \qua
+math 377 \int \frac{e^{-\kappa r}}{r} \e^{-\ii \mathbf{k} \cdot \mathbf{r}} \dd V = \frac{4\pi
 math 377 \phi = e^{-\kappa r}/r
-378 gntt mtno nnfpr overall | over
+378 gntt mtno nnfpr differential equation multiplying this integrating overall space twofold parts obtain required result | 
 math 378 \bar{n} = [e^{\varepsilon/T} - 1]^{-1}.
 379 fluctuations stated | 
 380 correlations | 
@@ -79,7 +80,7 @@ math 382 x(t) = e^{-\lambda t} \int_{-\infty}^t y(\tau) e^{\lambda \tau} \dd \ta
 397 ofit | 
 398 generalised dispussion | discussion aligned
 math 398 e^{\pm 2\ii \omega t}
-399 fluctuations metaan | melman
+399 fluctuations metaan | 
 400 generalised susceptibility | semi circle
 401 fluctuations | 
 402 generalised susceptibility | 
@@ -87,12 +88,12 @@ math 398 e^{\pm 2\ii \omega t}
 404 fluctuation dissipation theorem ftft comn wmnh ixnmi | 
 405 envt conm coth | aligned
 math 405 \rho_n = e^{(F-E_n)/T}
-math 405 \begin{aligned} (x^2)_w &= \pi \sum_{m,n} (\rho_n + \rho_m) |x_{nm}|^2 \delta(\omega 
-math 405 (x^2)_w = \pi(1 + e^{-\hbar\omega/T}) \sum_{m,n} \rho_n |x_{nm}|^2 \delta(\omega + \o
+math 405 \begin{aligned} (x^2)_\omega &= \pi \sum_{m,n} (\rho_n + \rho_m) |x_{nm}|^2 \delta(\o
+math 405 (x^2)_\omega = \pi(1 + e^{-\hbar\omega/T}) \sum_{m,n} \rho_n |x_{nm}|^2 \delta(\omega
 math 405 \alpha'' = \frac{\pi}{\hbar} (1 - e^{-\hbar\omega/T}) \sum_{m,n} \rho_n |x_{nm}|^2 \d
-math 405 (x^2)_w = \hbar\alpha'' \coth \frac{\hbar\omega}{2T} = 2\hbar\alpha'' \left\{ \frac{1
-406 dissipation theorem coth itihco hencef dqdp | aligned hence
-407 itot | 
+math 405 (x^2)_\omega = \hbar\alpha'' \coth \frac{\hbar\omega}{2T} = 2\hbar\alpha'' \left\{ \f
+406 dissipation theorem coth itihco hencef dqdp | aligned hence find free depends derivative disappears
+407 itot find free energy depends term derivative disappears | 
 408 xijck | 
 409 xixkx ytfo yfoifok xixk coth xito ikfka ikxka fifk jbrt vkork | aligned
 410 fluctuation dissipation theorem more than variable ccik acki | 
@@ -103,10 +104,10 @@ math 405 (x^2)_w = \hbar\alpha'' \coth \frac{\hbar\omega}{2T} = 2\hbar\alpha'' \
 415 wefind | find
 416 fluctuations long | 
 417 fluctuations alql | 
-math 417 w \propto e^{-\Delta F_l/T}
+math 417 w \propto e^{-\Delta F_t/T}
 418 long molecules cosflaaxcosfl lfrd | aligned
 math 418 \langle \cos \theta \rangle = e^{-lT/a},\tag{127.6}
 math 418 \langle R^2 \rangle = \int_0^L \int_0^L \mathbf{t}(l_1) \cdot \mathbf{t}(l_2) \dd l_1
 419 fluctuations | 
 math 419 \langle R^2 \rangle = 2 \left( \frac{a}{T} \right)^2 \left( \frac{LT}{a} - 1 + e^{-LT
-12 419 230 tags 18 sections 12 problems 17 solutions
+12 419 230 tags 18 sections 13 problems 17 solutions

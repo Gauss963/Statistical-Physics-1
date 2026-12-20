@@ -72,3 +72,14 @@ def common(s):
  s=s.replace(r'_\ii ',r'_i').replace(r'_{\ii ',r'_{i').replace(r'_{cl}',r'_{\mathrm{cl}}')
  s=re.sub(r'(?<![\\A-Za-z])d *(?=\\(?:log|arctan|arcsin|tau|mu|varphi|phi|theta|omega|psi|epsilon|alpha|beta|chi)\b)',r'\\dd ',s)
  return s
+def together(n,*ids):
+ a=pages[n]
+ t=''
+ for i in ids:
+  t+=r'''\begin{figure}[htbp]
+  \centering\input{figures/fig%03d}
+  \caption{}\label{fig:%d}
+\end{figure}
+'''%(i,i)
+ r1='\\begin{figure}[htbp]\n  \\centering\n'+'\\hfill%\n'.join(r'\begin{minipage}[b]{%.3f\linewidth}\centering\input{figures/fig%03d}\caption{}\label{fig:%d}\end{minipage}'%(.985/len(ids),i,i) for i in ids)+'\n\\end{figure}\n'
+ edit(n,(t,r1))

@@ -1088,29 +1088,21 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <5> on input line 64.
  [3] [4] [5] [6] [7] [8] [9] [10]
-[11]
-Overfull \hbox (4.31813pt too wide) detected at line 297
-\OML/lmm/m/it/10.95 W \OT1/lmr/m/n/10.95 = \OMS/lmsy/m/n/10.95 ^^@\OML/lmm/m/it
-/10.95 T[] [][] \OT1/lmr/m/n/10.95 = \OML/lmm/m/it/10.95 Nw[] \OMS/lmsy/m/n/10.
-95 ^^@ \OML/lmm/m/it/10.95 T[] [] n[][][] \OT1/lmr/m/n/10.95 + [] [][] ([] \OML
-/lmm/m/it/10.95 n[]z[]\OT1/lmr/m/n/10.95 )[]\OML/lmm/m/it/10.95 T[][] [] :
- []
-
-[12] [13] [14] [15] [16] [17] [18] [19] (figures/fig020
+[11] [12] [13] [14] [15] [16] [17] [18] [19] [20] (figures/fig020
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <10> on input line 2.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <7> on input line 2.
-) (figures/fig021)
-[20] [21] (figures/fig022) (figures/fig023) (figures/fig024) (figures/fig025)
-(figures/fig026) (figures/fig027) [22] [23] (figures/fig028) (figures/fig029)
-(figures/fig030) [24] [25] (figures/fig031) (figures/fig032) [26]
-(figures/fig033) (figures/fig034) [27] [28] (figures/fig035) (figures/fig036)
-[29] (figures/fig037) (figures/fig038) (figures/fig039) (figures/fig040)
-[30] [31] (figures/fig041) [32] (figures/fig042) (figures/fig043) [33]
-(figures/fig044) (figures/fig045) [34] (figures/fig046) (figures/fig047)
-(figures/fig048) (figures/fig049)) [35] [36] (ch9.aux)
+)
+(figures/fig021) [21] (figures/fig022) (figures/fig023) (figures/fig024)
+(figures/fig025) (figures/fig026) (figures/fig027) [22] [23] (figures/fig028)
+(figures/fig029) (figures/fig030) (figures/fig031) [24] (figures/fig032)
+[25] (figures/fig033) (figures/fig034) (figures/fig035) (figures/fig036)
+[26] (figures/fig037) (figures/fig038) (figures/fig039) (figures/fig040)
+[27] [28] (figures/fig041) [29] (figures/fig042) (figures/fig043)
+(figures/fig044) (figures/fig045) [30] (figures/fig046) (figures/fig047)
+(figures/fig048) (figures/fig049)) [31] [32] (ch9.aux)
 Package rerunfilecheck Info: File `ch9.out' has not changed.
 (rerunfilecheck)             Checksum: D4608D0E8E0B11F3D232B2C3F1CD3E87;3505.
  )
-Output written on ch9.xdv (36 pages, 1218720 bytes).
+Output written on ch9.xdv (32 pages, 1215048 bytes).

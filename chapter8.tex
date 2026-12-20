@@ -35,14 +35,11 @@ If the common values of the pressure and temperature of the three phases are aga
 \[\mu_1(P, T) = \mu_2(P, T) = \mu_3(P, T).\tag{81.3}\]
 These give two equations in the two unknowns $P$ and $T$, and their solutions are specific pairs of values of $P$ and $T$. The states in which three phases are simultaneously present (called \emph{triple points}) in the $(P, T)$ diagram are represented by isolated points which are the points of intersection of the equilibrium curves of each pair of phases (Fig.~13, where regions I, II, III are those of the three homogeneous phases). The equilibrium of more than three phases of the same substance is clearly impossible.
 \begin{figure}[htbp]
-  \centering\input{figures/fig013}
-  \caption{}\label{fig:13}
+  \centering
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig013}\caption{}\label{fig:13}\end{minipage}\hfill%
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig014}\caption{}\label{fig:14}\end{minipage}
 \end{figure}
-\begin{figure}[htbp]
-  \centering\input{figures/fig014}
-  \caption{}\label{fig:14}
-\end{figure}
-In the $(T, V)$ diagram the neighbourhood of the triple point has the appearance shown in Fig.~14, where the hatched areas are those of equilibrium of two phases; the specific volumes of the three phases in equilibrium at the triple point (at the temperature $T_{tr}$) are given by the abscissae of the points 1, 2, 3.
+In the $(T, V)$ diagram the neighbourhood of the triple point has the appearance shown in Fig.~14, where the hatched areas are those of equilibrium of two phases; the specific volumes of the three phases in equilibrium at the triple point (at the temperature $T_{\mathrm{tr}}$) are given by the abscissae of the points 1, 2, 3.
 
 The change from one phase to another is accompanied by the evolution or absorption of a certain quantity of heat, called the \emph{latent heat of transition} or simply the \emph{heat of transition}. According to the conditions of equilibrium such a transition occurs at constant pressure and temperature. But in a process occurring at constant pressure the quantity of heat absorbed by the body is equal to the change in its heat function. The heat of transition $q$ per molecule is therefore
 \[q = w_2 - w_1,\tag{81.4}\]
@@ -70,16 +67,16 @@ Let the two curves in Fig.~15 represent the chemical potentials of the two phase
 % Source PDF 274
 \origpage{255}%
 the quantity $PV$ may be neglected for the solid, and $\Phi$ taken as equal to $F$. Equating the two expressions, we find
-\[P = \text{constant} \times T^{(c_{p1} - c_1)e^{(\varepsilon_{01} - \varepsilon_{01})/T}}\]
+\[P = \text{constant} \times T^{(c_{p2}-c_1)} e^{(\varepsilon_{01}-\varepsilon_{02})/T}\]
 where the suffix 1 refers to the solid and 2 to the vapour.
 
 In the same approximation, the heat function of the solid may be taken as equal to its energy; the heat of transition (heat of sublimation) $q = w_2 - w_1$ is
 \[q = (c_{p2} - c_1)T + (\varepsilon_{02} - \varepsilon_{01}).\]
 In particular, for $T = 0$ the heat of transition is $q_0 = \varepsilon_{02} - \varepsilon_{01}$, so that we can write
-\[P = \text{constant} \times T^{(c_{p1} - c_1)e^{-q_0/T}}.\]
+\[P = \text{constant} \times T^{(c_{p2}-c_1)} e^{-q_0/T}.\]
 \problem Determine the rate of evaporation from a condensed state into a vacuum.
 
-\solution The rate of evaporation into a vacuum is determined by the number of particles which leave unit surface area of the body per unit time. Let us consider a body in equilibrium with its saturated vapour. Then the number of particles leaving the surface is equal to the number which strike and ``adhere to'' this surface in the same time, i.e.~$P_0(1-R)/\sqrt{(2\pi mT)}$, where $P_0 = P_0(T)$ is the saturated vapour pressure, and $R$ a mean reflection coefficient for gas particles colliding with the surface (see (39.2)). If $P_0$ is not too large, the number of particles leaving the surface of the body is independent of whether there is vapour in the surrounding space, so that the above expression gives the required rate of evaporation into a vacuum.
+\solution The rate of evaporation into a vacuum is determined by the number of particles which leave unit surface area of the body per unit time. Let us consider a body in equilibrium with its saturated vapour. Then the number of particles leaving the surface is equal to the number which strike and ``adhere to'' this surface in the same time, i.e.~$P_0(1-R)/\sqrt{2\pi mT}$, where $P_0 = P_0(T)$ is the saturated vapour pressure, and $R$ a mean reflection coefficient for gas particles colliding with the surface (see (39.2)). If $P_0$ is not too large, the number of particles leaving the surface of the body is independent of whether there is vapour in the surrounding space, so that the above expression gives the required rate of evaporation into a vacuum.
 
 \section{The Clapeyron-Clausius formula}
 
@@ -103,7 +100,7 @@ All these consequences of formula (82.2) are in full agreement with Le Chatelier
 Let us consider the particular case of formula (82.2) which relates to equilibrium between a solid or liquid and its vapour. Then formula (82.2) determines the change in the saturated vapour pressure with temperature.
 
 The volume of a gas is usually much greater than that of a liquid or solid containing the same number of particles. We can therefore neglect the volume $v_1$ in (82.2) in comparison with $v_2$ (the second phase being taken to be a gas), i.e.~write $\dd P/\dd T = q/Tv_2$. Regarding the vapour as an ideal gas, we can express its volume in terms of the pressure and temperature by $v_2 = T/P$; then $\dd P/\dd T = qP/T^2$, or
-\[d \log P/\dd T = q/T^2.\tag{82.3}\]
+\[\dd \log P/\dd T = q/T^2.\tag{82.3}\]
 We may note that, in temperature intervals over which the heat of transition may be regarded as constant, the saturated vapour pressure varies exponentially with the temperature ($\propto e^{-q/T}$).
 
 % Source PDF 276
@@ -134,12 +131,9 @@ The phase equilibrium curve (in the $PT$-plane) may terminate at a certain point
 \origpage{258}%
 In the coordinates $T$, $V$, when there is a critical point, the equilibrium diagram appears as in Fig.~17. As the temperature approaches its critical value, the specific volumes of the phases in equilibrium become closer, and at the critical point ($K$ in Fig.~17) they coincide. The diagram in the coordinates $P$, $V$ has a similar form.
 \begin{figure}[htbp]
-  \centering\input{figures/fig016}
-  \caption{}\label{fig:16}
-\end{figure}
-\begin{figure}[htbp]
-  \centering\input{figures/fig017}
-  \caption{}\label{fig:17}
+  \centering
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig016}\caption{}\label{fig:16}\end{minipage}\hfill%
+\begin{minipage}[b]{0.492\linewidth}\centering\input{figures/fig017}\caption{}\label{fig:17}\end{minipage}
 \end{figure}
 When there is a critical point, a continuous transition can be effected between any two states of the substance without its ever separating into two phases. To achieve this, the state must be varied along a curve which passes round the critical point and nowhere intersects the equilibrium curve. In this sense, when there is a critical point, the concept of different phases is itself arbitrary, and it is not possible to say in every case which states have one phase and which have the other. Strictly speaking, there can be said to be two phases only when they exist simultaneously and in contact---that is, at points lying on the equilibrium curve.
 
@@ -200,7 +194,7 @@ which determine the point of inflexion on the isotherm. These equations with (84
 We now use the \emph{reduced} temperature, pressure and volume,
 \[T' = T/T_c, \quad P' = P/P_c, \quad V' = V/V_c.\tag{84.4}\]
 In terms of these quantities, van der Waals' equation becomes
-\[\left( P' + \frac{3}{V^{\prime 2}} \right) (3V' - 1) = 8T'.\tag{84.5}\]
+\[\left( P' + \frac{3}{{V'}^2} \right) (3V' - 1) = 8T'.\tag{84.5}\]
 It contains only $V'$, $P'$ and $T'$, and not quantities pertaining to a given substance. Equation (84.5) is therefore the equation of state for all bodies to which van der Waals' equation is applicable. The states of two bodies for which their values of $T'$, $P'$, $V'$ are equal are called \emph{corresponding states} (clearly the critical states of all bodies are corresponding states). It follows from (84.5) that, if two bodies have equal values of two of the three quantities $T'$, $P'$, $V'$, then the values of the third quantity are also equal, i.e.~they are in corresponding states (the \emph{law of corresponding states}).
 
 The ``reduced'' isotherms $P' = P'(V')$ given by equation (84.5) are the same for all substances. The positions of the straight segments which give the liquid-gas transition points are therefore also the same. We can therefore conclude that for equal reduced temperatures the following quantities must be the same for all substances: (1) the reduced saturated vapour pressure, (2) the reduced specific volume of the saturated vapour, (3) the reduced specific volume of the liquid in equilibrium with the saturated vapour.

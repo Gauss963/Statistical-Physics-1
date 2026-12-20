@@ -1,11 +1,13 @@
 270 viii kand | 
+272  | minipage
 273 problems | 
 274 constantx ieot fqlt jwit | 
-math 274 P = \text{constant} \times T^{(c_{p1} - c_1)e^{(\varepsilon_{01} - \varepsilon_{01})/
-math 274 P = \text{constant} \times T^{(c_{p1} - c_1)e^{-q_0/T}}.
+math 274 P = \text{constant} \times T^{(c_{p2}-c_1)} e^{(\varepsilon_{01}-\varepsilon_{02})/T}
+math 274 P = \text{constant} \times T^{(c_{p2}-c_1)} e^{-q_0/T}.
 275 dlogp | 
 math 275 \propto e^{-q/T}
 276 problems dtjp diflference | difference
+277  | minipage
 278 critical liquidgas | 
 279 ofbv jbpjdv | 
 280 corresponding jvdp | aligned

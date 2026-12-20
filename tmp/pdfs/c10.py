@@ -1,2 +1,13 @@
 from base import *
+edit(324,('A CHEMICAL reaction',r'\lead{A chemical} reaction'),('H_2O',r'\mathrm{H}_2\mathrm{O}'),('H_2',r'\mathrm{H}_2'),('O_2',r'\mathrm{O}_2'))
+for i in (38,42,51,52):line(i,lambda s:s.replace(r'\zeta_i',r'\chi_i',1))
+line(54,r'\[K_p(T) = e^{\sum v_i \zeta_i} T^{\sum c_{pi} v_i} e^{-\sum v_i \varepsilon_{0i} / T},\tag{102.6}\]')
+edit(326,(r'^{\zeta_i}','^{v_i}'),(r'P^{-\sum v_i \zeta_i}',r'P^{-\sum v_i}'),('P_{c_{0i}}','P c_{0i}'))
+edit(327,('c_{0i}^b','c_{0i}^{v_i}'),(r'\Sigma v_i n_i',r'\sum v_i \psi_i'),('$A_2 = 2A$',r'$\mathrm A_2 = 2\mathrm A$'))
+edit(328,('$A_2$',r'$\mathrm A_2$'))
+edit(329,(')_p',')_P'),(r'K_p',r'K_P'),('C_p = ', 'C_P = '),('$H_2',r'$\mathrm H_2'),('2H$',r'2\mathrm H$'),('_{H_2}',r'_{\mathrm H_2}'),('_H',r'_{\mathrm H}'))
+edit(330,(r"\Pi P_i''",r'\prod P_i^{v_i}'))
+edit(331,(r'\Pi c_0^*',r'\prod c_{0i}^{v_i}'),(r'= -\delta Q_p',r'= \delta Q_p'))
+edit(334,(r'6 \times 10^6',r'6 \times 10^9'))
+for i in pages:page(i,lambda s:re.sub(r'(?<![a-zA-Z\\])v_',r'\\nu_',s).replace(r'\Sigma ',r'\sum '))
 save()

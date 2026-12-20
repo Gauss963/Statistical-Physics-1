@@ -47,7 +47,7 @@ for c in range(1,16):
     method={4:'Sampled curve',5:'Calculated curve',7:'Calculated curve',8:'Calculated curve',19:'Maxwell construction',50:'Lane–Emden',51:'Interpolated',52:'Interpolated',77:'Tangent forces',78:'Tangent forces'}.get(i,'TikZ')
    else:
     p=target('graph.'+x);m=n;label=x;method='TikZ'
-   fig.append([label,m,m-14,p,'figures/'+x+'.tex',file,j,method])
+   fig.append([label,m,m-19,p,'figures/'+x+'.tex',file,j,method])
    drawings[m].append([label,p])
  assert parsed==list(range(starts[c],starts[c+1]))
  nch=len(eq)-ne;ng=len(fig)-nf

@@ -9,7 +9,7 @@ class Preview: NSObject, WKNavigationDelegate {
   DispatchQueue.main.asyncAfter(deadline:.now()+0.45){self.test()}
  }
  func test(){
-  let steps=["el('next').click()", "el('tag').value='(73.13)';el('search').requestSubmit()", "el('graph').value='586/464';el('graph').onchange({target:el('graph')})","el('plus').click();jump(666)","jump(14)","jump(1,1)",""]
+  let steps=["el('next').click()", "el('tag').value='(149.12)';el('search').requestSubmit()", "el('graph').value='552/409';el('graph').onchange({target:el('graph')})","el('plus').click();jump(563)","jump(14)","jump(1,1)",""]
   let script="(()=>{let answer=[n,p,el('old').naturalWidth,el('new').naturalWidth,el('info').textContent,el('hits').innerText,document.documentElement.scrollWidth];"+steps[num]+";return answer})()"
   web.evaluateJavaScript(script) { result, error in
    print(self.num,result ?? "null",error ?? "")

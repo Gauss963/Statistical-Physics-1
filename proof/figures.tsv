@@ -1,83 +1,83 @@
 label	scan	folio	pdf	file	parent	line	method
 Imprint	4		5	figures/imprint.tex	publication.tex	50	TikZ
 Bookaid	5		6	figures/bookaid.tex	publication.tex	88	TikZ
-Fig. 1	50	36	40	figures/fig001.tex	chapter1.tex	465	TikZ
-Fig. 2	75	61	57	figures/fig002.tex	chapter2.tex	412	TikZ
-Fig. 3	81	67	62	figures/fig003.tex	chapter2.tex	521	TikZ
-Fig. 4	160	146	120	figures/fig004.tex	chapter4.tex	586	Sampled curve
-Fig. 5	163	149	123	figures/fig005.tex	chapter4.tex	654	Calculated curve
-urns	180	166	135	figures/urns.tex	chapter5.tex	70	TikZ
-Fig. 6	186	172	139	figures/fig006.tex	chapter5.tex	186	TikZ
-Fig. 7	204	190	153	figures/fig007.tex	chapter5.tex	540	Calculated curve
-Fig. 8	219	205	163	figures/fig008.tex	chapter6.tex	171	Calculated curve
-Fig. 9	233	219	173	figures/fig009.tex	chapter6.tex	414	TikZ
-Fig. 10	242	228	180	figures/fig010.tex	chapter6.tex	581	TikZ
-Fig. 11	247	233	184	figures/fig011.tex	chapter7.tex	56	TikZ
-Fig. 12	271	257	202	figures/fig012.tex	chapter8.tex	25	TikZ
-Fig. 13	272	258	203	figures/fig013.tex	chapter8.tex	39	TikZ
-Fig. 14	272	258	203	figures/fig014.tex	chapter8.tex	40	TikZ
-Fig. 15	273	259	203	figures/fig015.tex	chapter8.tex	57	TikZ
-Fig. 16	277	263	206	figures/fig016.tex	chapter8.tex	135	TikZ
-Fig. 17	277	263	206	figures/fig017.tex	chapter8.tex	136	TikZ
-Fig. 18	278	264	207	figures/fig018.tex	chapter8.tex	151	TikZ
-Fig. 19	280	266	209	figures/fig019.tex	chapter8.tex	179	Maxwell construction
-Fig. 20	309	295	231	figures/fig020.tex	chapter9.tex	530	TikZ
-Fig. 21	309	295	231	figures/fig021.tex	chapter9.tex	531	TikZ
-Fig. 22	311	297	232	figures/fig022.tex	chapter9.tex	558	TikZ
-Fig. 23	311	297	232	figures/fig023.tex	chapter9.tex	559	TikZ
-Fig. 24	312	298	233	figures/fig024.tex	chapter9.tex	569	TikZ
-Fig. 25	312	298	233	figures/fig025.tex	chapter9.tex	570	TikZ
-Fig. 26	312	298	233	figures/fig026.tex	chapter9.tex	574	TikZ
-Fig. 27	312	298	233	figures/fig027.tex	chapter9.tex	575	TikZ
-Fig. 28	313	299	234	figures/fig028.tex	chapter9.tex	591	TikZ
-Fig. 29	313	299	234	figures/fig029.tex	chapter9.tex	592	TikZ
-Fig. 30	313	299	234	figures/fig030.tex	chapter9.tex	595	TikZ
-Fig. 31	314	300	235	figures/fig031.tex	chapter9.tex	610	TikZ
-Fig. 32	315	301	236	figures/fig032.tex	chapter9.tex	624	TikZ
-Fig. 33	316	302	237	figures/fig033.tex	chapter9.tex	642	TikZ
-Fig. 34	316	302	237	figures/fig034.tex	chapter9.tex	643	TikZ
-Fig. 35	317	303	237	figures/fig035.tex	chapter9.tex	653	TikZ
-Fig. 36	317	303	237	figures/fig036.tex	chapter9.tex	654	TikZ
-Fig. 37	317	303	238	figures/fig037.tex	chapter9.tex	661	TikZ
-Fig. 38	317	303	238	figures/fig038.tex	chapter9.tex	662	TikZ
-Fig. 39	318	304	238	figures/fig039.tex	chapter9.tex	672	TikZ
-Fig. 40	318	304	238	figures/fig040.tex	chapter9.tex	673	TikZ
-Fig. 41	319	305	239	figures/fig041.tex	chapter9.tex	691	TikZ
-Fig. 42	320	306	240	figures/fig042.tex	chapter9.tex	711	TikZ
-Fig. 43	320	306	240	figures/fig043.tex	chapter9.tex	712	TikZ
-Fig. 44	321	307	241	figures/fig044.tex	chapter9.tex	723	TikZ
-Fig. 45	321	307	241	figures/fig045.tex	chapter9.tex	727	TikZ
-Fig. 46	322	308	242	figures/fig046.tex	chapter9.tex	738	TikZ
-Fig. 47	322	308	242	figures/fig047.tex	chapter9.tex	739	TikZ
-Fig. 48	322	308	242	figures/fig048.tex	chapter9.tex	742	TikZ
-Fig. 49	322	308	242	figures/fig049.tex	chapter9.tex	746	TikZ
-Fig. 50	343	329	257	figures/fig050.tex	chapter11.tex	115	Lane–Emden
-Fig. 51	345	331	259	figures/fig051.tex	chapter11.tex	149	Interpolated
-Fig. 52	351	337	263	figures/fig052.tex	chapter11.tex	238	Interpolated
-Fig. 53	399	385	299	figures/fig053.tex	chapter12.tex	922	TikZ
-Fig. 54	400	386	300	figures/fig054.tex	chapter12.tex	939	TikZ
-Fig. 55	424	410	317	figures/fig055.tex	chapter13.tex	71	TikZ
-Fig. 56	425	411	318	figures/fig056.tex	chapter13.tex	91	TikZ
-Fig. 57	427	413	319	figures/fig057.tex	chapter13.tex	115	TikZ
-Fig. 58	427	413	319	figures/fig058.tex	chapter13.tex	116	TikZ
-Fig. 59	427	413	320	figures/fig059.tex	chapter13.tex	119	TikZ
-Fig. 60	465	451	346	figures/fig060.tex	chapter14.tex	12	TikZ
-Fig. 61	467	453	348	figures/fig061.tex	chapter14.tex	31	TikZ
-Fig. 62	471	457	350	figures/fig062.tex	chapter14.tex	89	TikZ
-Fig. 63	476	462	354	figures/fig063.tex	chapter14.tex	190	TikZ
-Fig. 64	476	462	354	figures/fig064.tex	chapter14.tex	194	TikZ
-Fig. 65	489	475	363	figures/fig065.tex	chapter14.tex	396	TikZ
-Fig. 66	512	498	379	figures/fig066.tex	chapter14.tex	811	TikZ
-Fig. 67	515	501	382	figures/fig067.tex	chapter14.tex	871	TikZ
-Fig. 68	516	502	382	figures/fig068.tex	chapter14.tex	883	TikZ
-Fig. 69	517	503	383	figures/fig069.tex	chapter14.tex	897	TikZ
-Fig. 70	519	505	385	figures/fig070.tex	chapter14.tex	942	TikZ
-Fig. 71	519	505	385	figures/fig071.tex	chapter14.tex	953	TikZ
-Fig. 72	520	506	385	figures/fig072.tex	chapter14.tex	961	TikZ
-directions	521	507	386	figures/directions.tex	chapter14.tex	982	TikZ
-Fig. 73	527	513	391	figures/fig073.tex	chapter14.tex	1082	TikZ
-Fig. 74	532	518	394	figures/fig074.tex	chapter14.tex	1156	TikZ
-Fig. 75	535	521	397	figures/fig075.tex	chapter14.tex	1221	TikZ
-Fig. 76	549	535	407	figures/fig076.tex	chapter15.tex	240	TikZ
-Fig. 77	551	537	408	figures/fig077.tex	chapter15.tex	264	Tangent forces
-Fig. 78	552	538	409	figures/fig078.tex	chapter15.tex	281	Tangent forces
+Fig. 1	50	31	40	figures/fig001.tex	chapter1.tex	465	TikZ
+Fig. 2	75	56	57	figures/fig002.tex	chapter2.tex	412	TikZ
+Fig. 3	81	62	62	figures/fig003.tex	chapter2.tex	521	TikZ
+Fig. 4	160	141	120	figures/fig004.tex	chapter4.tex	586	Sampled curve
+Fig. 5	163	144	123	figures/fig005.tex	chapter4.tex	654	Calculated curve
+urns	180	161	135	figures/urns.tex	chapter5.tex	70	TikZ
+Fig. 6	186	167	139	figures/fig006.tex	chapter5.tex	186	TikZ
+Fig. 7	204	185	153	figures/fig007.tex	chapter5.tex	540	Calculated curve
+Fig. 8	219	200	163	figures/fig008.tex	chapter6.tex	171	Calculated curve
+Fig. 9	233	214	173	figures/fig009.tex	chapter6.tex	414	TikZ
+Fig. 10	242	223	180	figures/fig010.tex	chapter6.tex	581	TikZ
+Fig. 11	247	228	184	figures/fig011.tex	chapter7.tex	56	TikZ
+Fig. 12	271	252	202	figures/fig012.tex	chapter8.tex	25	TikZ
+Fig. 13	272	253	203	figures/fig013.tex	chapter8.tex	39	TikZ
+Fig. 14	272	253	203	figures/fig014.tex	chapter8.tex	40	TikZ
+Fig. 15	273	254	203	figures/fig015.tex	chapter8.tex	57	TikZ
+Fig. 16	277	258	206	figures/fig016.tex	chapter8.tex	135	TikZ
+Fig. 17	277	258	206	figures/fig017.tex	chapter8.tex	136	TikZ
+Fig. 18	278	259	207	figures/fig018.tex	chapter8.tex	151	TikZ
+Fig. 19	280	261	209	figures/fig019.tex	chapter8.tex	179	Maxwell construction
+Fig. 20	309	290	231	figures/fig020.tex	chapter9.tex	530	TikZ
+Fig. 21	309	290	231	figures/fig021.tex	chapter9.tex	531	TikZ
+Fig. 22	311	292	232	figures/fig022.tex	chapter9.tex	558	TikZ
+Fig. 23	311	292	232	figures/fig023.tex	chapter9.tex	559	TikZ
+Fig. 24	312	293	233	figures/fig024.tex	chapter9.tex	569	TikZ
+Fig. 25	312	293	233	figures/fig025.tex	chapter9.tex	570	TikZ
+Fig. 26	312	293	233	figures/fig026.tex	chapter9.tex	574	TikZ
+Fig. 27	312	293	233	figures/fig027.tex	chapter9.tex	575	TikZ
+Fig. 28	313	294	234	figures/fig028.tex	chapter9.tex	591	TikZ
+Fig. 29	313	294	234	figures/fig029.tex	chapter9.tex	592	TikZ
+Fig. 30	313	294	234	figures/fig030.tex	chapter9.tex	595	TikZ
+Fig. 31	314	295	235	figures/fig031.tex	chapter9.tex	610	TikZ
+Fig. 32	315	296	236	figures/fig032.tex	chapter9.tex	624	TikZ
+Fig. 33	316	297	237	figures/fig033.tex	chapter9.tex	642	TikZ
+Fig. 34	316	297	237	figures/fig034.tex	chapter9.tex	643	TikZ
+Fig. 35	317	298	237	figures/fig035.tex	chapter9.tex	653	TikZ
+Fig. 36	317	298	237	figures/fig036.tex	chapter9.tex	654	TikZ
+Fig. 37	317	298	238	figures/fig037.tex	chapter9.tex	661	TikZ
+Fig. 38	317	298	238	figures/fig038.tex	chapter9.tex	662	TikZ
+Fig. 39	318	299	238	figures/fig039.tex	chapter9.tex	672	TikZ
+Fig. 40	318	299	238	figures/fig040.tex	chapter9.tex	673	TikZ
+Fig. 41	319	300	239	figures/fig041.tex	chapter9.tex	691	TikZ
+Fig. 42	320	301	240	figures/fig042.tex	chapter9.tex	711	TikZ
+Fig. 43	320	301	240	figures/fig043.tex	chapter9.tex	712	TikZ
+Fig. 44	321	302	241	figures/fig044.tex	chapter9.tex	723	TikZ
+Fig. 45	321	302	241	figures/fig045.tex	chapter9.tex	727	TikZ
+Fig. 46	322	303	242	figures/fig046.tex	chapter9.tex	738	TikZ
+Fig. 47	322	303	242	figures/fig047.tex	chapter9.tex	739	TikZ
+Fig. 48	322	303	242	figures/fig048.tex	chapter9.tex	742	TikZ
+Fig. 49	322	303	242	figures/fig049.tex	chapter9.tex	746	TikZ
+Fig. 50	343	324	257	figures/fig050.tex	chapter11.tex	115	Lane–Emden
+Fig. 51	345	326	259	figures/fig051.tex	chapter11.tex	149	Interpolated
+Fig. 52	351	332	263	figures/fig052.tex	chapter11.tex	238	Interpolated
+Fig. 53	399	380	299	figures/fig053.tex	chapter12.tex	922	TikZ
+Fig. 54	400	381	300	figures/fig054.tex	chapter12.tex	939	TikZ
+Fig. 55	424	405	317	figures/fig055.tex	chapter13.tex	71	TikZ
+Fig. 56	425	406	318	figures/fig056.tex	chapter13.tex	91	TikZ
+Fig. 57	427	408	319	figures/fig057.tex	chapter13.tex	115	TikZ
+Fig. 58	427	408	319	figures/fig058.tex	chapter13.tex	116	TikZ
+Fig. 59	427	408	320	figures/fig059.tex	chapter13.tex	119	TikZ
+Fig. 60	465	446	346	figures/fig060.tex	chapter14.tex	12	TikZ
+Fig. 61	467	448	348	figures/fig061.tex	chapter14.tex	31	TikZ
+Fig. 62	471	452	350	figures/fig062.tex	chapter14.tex	89	TikZ
+Fig. 63	476	457	354	figures/fig063.tex	chapter14.tex	190	TikZ
+Fig. 64	476	457	354	figures/fig064.tex	chapter14.tex	194	TikZ
+Fig. 65	489	470	363	figures/fig065.tex	chapter14.tex	396	TikZ
+Fig. 66	512	493	379	figures/fig066.tex	chapter14.tex	811	TikZ
+Fig. 67	515	496	382	figures/fig067.tex	chapter14.tex	871	TikZ
+Fig. 68	516	497	382	figures/fig068.tex	chapter14.tex	883	TikZ
+Fig. 69	517	498	383	figures/fig069.tex	chapter14.tex	897	TikZ
+Fig. 70	519	500	385	figures/fig070.tex	chapter14.tex	942	TikZ
+Fig. 71	519	500	385	figures/fig071.tex	chapter14.tex	953	TikZ
+Fig. 72	520	501	385	figures/fig072.tex	chapter14.tex	961	TikZ
+directions	521	502	386	figures/directions.tex	chapter14.tex	982	TikZ
+Fig. 73	527	508	391	figures/fig073.tex	chapter14.tex	1082	TikZ
+Fig. 74	532	513	394	figures/fig074.tex	chapter14.tex	1156	TikZ
+Fig. 75	535	516	397	figures/fig075.tex	chapter14.tex	1221	TikZ
+Fig. 76	549	530	407	figures/fig076.tex	chapter15.tex	240	TikZ
+Fig. 77	551	532	408	figures/fig077.tex	chapter15.tex	264	Tangent forces
+Fig. 78	552	533	409	figures/fig078.tex	chapter15.tex	281	Tangent forces

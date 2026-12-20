@@ -6,17 +6,17 @@
 543 surfaces tlog olvilrt lfns | 
 544 solutions hoffs | hoff
 545 surfaces wadx eflfect | effect
-math 545 e^{-w_a T} \cong 1 - w_a/T
 math 545 w_a = \frac{\varepsilon - 1}{\varepsilon(\varepsilon + 1)} \frac{e^2 z_a^2}{4x} + e z
 546 yjza | 
 math 546 \dd \alpha = \frac{(\varepsilon-1)e^2}{4\varepsilon(\varepsilon+1)v} \sum_a \log \fra
 math 546 \alpha - \alpha_0 = \frac{(\varepsilon-1)e^2}{8\varepsilon(\varepsilon+1)v} \sum_a c_
 547 surfaces rmin twodimensional | 
-549 surfaces thoretically | theretically
+549 surfaces | 
 550 andef ocas | 
 551 surfaces ocis | 
 553 surfaces kmin vyibpyy | 
 554 transitions swfy ocexp clapeyronclausius jmox | clapeyron clausius
 555 surfaces problems atrrkl coefi cient rnaa rttun | coefficient
 556 ntlog riog | 
+557  | empty
 15 557 54 tags 10 sections 2 problems 2 solutions

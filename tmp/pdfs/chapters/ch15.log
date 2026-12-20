@@ -1081,19 +1081,26 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <9> on input line 6.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <5> on input line 6.
- [1
+LaTeX Font Info:    Trying to load font information for U+euf on input line 8.
+ (ueuf.fd
+File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
+) (mt-euf.cfg
+File: mt-euf.cfg 2006/07/03 v1.1 microtype config. file: AMS Euler Fraktur (RS)
+
+) [1
 
 
 
-] [2] [3] [4] [5] [6] [7] [8] [9]
-(figures/fig076) [10] (figures/fig077
+] [2] [3] [4]
+[5] [6] [7] [8] [9] (figures/fig076) [10] (figures/fig077
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <10> on input line 8.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <7> on input line 8.
-) [11] (figures/fig078) [12] [13] [14]
-[15]) [16] (ch15.aux)
+) [11] (figures/fig078) [12] [13] [14] [15] [16] [17
+
+]) (ch15.aux)
 Package rerunfilecheck Info: File `ch15.out' has not changed.
 (rerunfilecheck)             Checksum: 5FF1BC5C509EBD93995CFD91EE0F797D;2133.
  )
-Output written on ch15.xdv (16 pages, 487128 bytes).
+Output written on ch15.xdv (17 pages, 487324 bytes).

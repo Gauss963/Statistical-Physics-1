@@ -4,11 +4,11 @@ math 177 \Omega_k = -T \log (1 + e^{(\mu - \varepsilon_k)/T}).
 178 tlog | 
 math 178 \overline{n}_k = -\frac{\partial \Omega_k}{\partial \mu} = \frac{e^{(\mu-\varepsilon_
 math 178 \overline{n}_k = \frac{1}{e^{(\varepsilon_k-\mu)/T} + 1}.\tag{53.2}
-math 178 e^{(\mu-\varepsilon_b)/T} \ll 1
+math 178 e^{(\mu-\varepsilon_k)/T} \ll 1
 math 178 \sum_k \frac{1}{e^{(\varepsilon_k-\mu)/T} + 1} = N,\tag{53.3}
-math 178 \Omega = -T \sum_k \log(1 + e^{(\mu-\varepsilon_b)/T}).\tag{53.4}
-math 178 \Omega_k = -T \log \sum_{n_k=0}^{\infty} (e^{(\mu-\varepsilon_b)/T})^{n_k}.
-math 178 e^{(\mu-\varepsilon_b)/T} < 1
+math 178 \Omega = -T \sum_k \log(1 + e^{(\mu-\varepsilon_k)/T}).\tag{53.4}
+math 178 \Omega_k = -T \log \sum_{n_k=0}^{\infty} (e^{(\mu-\varepsilon_k)/T})^{n_k}.
+math 178 e^{(\mu-\varepsilon_k)/T} < 1
 179 distributions gjllnjwbj zigjloggj njlognj logigj | 
 math 179 \Omega_k = T \log (1 - e^{(\mu - \varepsilon_k)/T}).
 math 179 \bar{n}_k = \frac{1}{e^{(\varepsilon_k - \mu)/T} - 1}.\tag{54.2}
@@ -16,7 +16,7 @@ math 179 e^{(\mu - \varepsilon_k)/T} \ll 1
 math 179 N = \sum_k \frac{1}{e^{(\varepsilon_k - \mu)/T} - 1},\tag{54.3}
 math 179 \Omega = T \sum_k \log (1 - e^{(\mu - \varepsilon_k)/T}).\tag{54.4}
 180 gases njgj ognj oggj | 
-math 180 \bar{n}_j = 1/(e^{\alpha + \beta \bar{n}_j} + 1),
+math 180 \bar{n}_j = 1/(e^{\alpha + \beta \varepsilon_j} + 1),
 181 distributions nflgj njgr lkgj enjlgj | 
 math 181 \dd N = \frac{g \dd \tau}{e^{(s-\mu)/T} \pm 1}.\tag{56.2}
 182 fermi bose gases elementary yzdz gvmtm | vgtm
@@ -33,7 +33,7 @@ math 183 e^{\mu/T} \ll 1
 184 bose gases elementary efxlt wttn | aligned
 math 184 e^{\mu/T} \ll 1
 math 184 e^{\mu/T-z}
-math 184 \begin{aligned} \int_0^\infty \frac{z^{3/2} \dd z}{e^{z^2-\mu/T} \pm 1} &\cong \int_0
+math 184 \begin{aligned} \int_0^\infty \frac{z^{3/2} \dd z}{e^{z-\mu/T} \pm 1} &\cong \int_0^\
 math 184 \Omega = -PV = -\frac{gVm^{3/2}T^{5/2}}{(2\pi)^{3/2}\hbar^3} e^{\mu/T} \left( 1 \mp \
 math 184 \Omega = \Omega_{\text{Bol}} \pm \frac{gVm^{3/2}T^{5/2}}{16\pi^{3/2}\hbar^3} e^{2\mu/
 185 distributions spinal | aligned
@@ -45,25 +45,22 @@ math 187 Ze^2/a \ll \varepsilon_F
 math 187 N/V \gg (e^2 m / \hbar^2)^3 Z^2.\tag{57.9}
 math 187 (e^2 m / \hbar^2)^3 Z^2
 188 specific heat degenerate electron oode | aligned
-math 188 I := \int_0^{\infty} \frac{f(\varepsilon) \dd \varepsilon}{e^{(\varepsilon-\mu)/T} + 
+math 188 I = \int_0^{\infty} \frac{f(\varepsilon) \dd \varepsilon}{e^{(\varepsilon-\mu)/T} + 1
 math 188 \begin{aligned} I &= \int_{-\mu/T}^{\infty} \frac{f(\mu+Tz)}{e^z + 1} T \dd z \\ &= T
+math 188 1/(e^{-z} + 1) = 1 - 1/(e^z + 1)
 189 fermi bose distributions | aligned
 math 189 \begin{aligned} \int_0^{\infty} \frac{z^{x-1} \dd z}{e^z + 1} &= \int_0^{\infty} z^{x
-190 finthy heatf fint yiny yinf thir fault | aligned
-math 190 f = e^{3/2}
-191 fermi bose distributions | pars
+190 finthy heatf fint yiny yinf thir fault | aligned thus
+191 fermi bose distributions | para
 192 magnetism weak fields ppfm ltfff | para
 193 fermi bose distributions jcdia | aligned
-194  | nikx
-math 194 \sum_{n=-\infty}^{\infty} \delta(x-n) = \sum_{k=-\infty}^{\infty} e^{2nikx};
-math 194 \frac{1}{2} F(0) + \sum_{n=1}^{\infty} F(n) = \int_0^{\infty} F(x) \dd x + 2 \operato
+math 193 \chi_{\mathrm{dia}} = \frac{\beta^2}{3V} \frac{\partial^2 \Omega_0}{\partial \mu^2} =
 195 fermi bose distributions rthdem cmtf linkp ijtkt intku | 
-math 195 I_k = -2\beta H \int_{-\infty}^{\infty} \int_{\delta}^{\infty} \log \left[ 1 + \exp \
-math 195 I_k = -\e^{-\ii \pi/4} \sqrt{\frac{2m\beta H}{k}} \int_{\delta}^{\infty} \log [1 + e^
-math 195 I_k = \frac{\sqrt{(2m)(\beta H)^{5/2}}}{T\pi^2 k^{5/2}} \exp \left( \frac{\ii \pi k \
+math 195 \tilde I_k = -\e^{-\ii \pi/4} \sqrt{\frac{2m\beta H}{k}} \int_0^{\infty} \log [1 + e^
+math 195 \tilde I_k = \frac{\sqrt{2m}(\beta H)^{5/2}}{T\pi^2 k^{5/2}} \exp \left( \frac{\ii \p
 196 magnetism electron strong fields sinhjra mfih sinh kttfh htrpvptt sinnz | 
-math 196 u = 1/(e^{\varepsilon} + 1)
-math 196 \int_{-\infty}^{\infty} \frac{e^{\varepsilon}}{(e^{\varepsilon} + 1)^2} \e^{\ii \alph
+math 196 u = 1/(e^{\xi} + 1)
+math 196 \int_{-\infty}^{\infty} \frac{e^{\xi}}{(e^{\xi} + 1)^2} \e^{\ii \alpha\xi} \dd \xi = 
 197 fermi bose distributions relatiristic hciyx fori | 
 math 197 \Omega = -\frac{TV}{\pi^2 c^3 \hbar^3} \int_0^{\infty} \varepsilon^2 \log(1 + e^{(\mu
 198 problems kdifvt zcfi | 
@@ -83,6 +80,7 @@ math 204 \dd E_\lambda = \frac{16\pi^2 c^2 \hbar V}{\lambda^5} \frac{\dd \lambda
 math 204 \dd E_\omega = V(\hbar/\pi^2 c^3)\omega^3 e^{-\hbar\omega/T} \dd \omega.\tag{63.8}
 205 fermi bose distributions pnergy znwc ficf rthcltxm | aligned
 math 205 F = T \frac{V}{\pi^2 c^3} \int_0^\infty \omega^2 \log(1 - e^{-\hbar\omega/T}) \dd \om
+math 205 \begin{aligned} \sigma &= \pi^2 k^4 / 60 \hbar^3 c^2 \\ &= 5.67 \times 10^{-5} \text{
 math 206 N = \frac{V}{\pi^2 c^3} \int_0^\infty \frac{\omega^2 \dd \omega}{e^{\hbar\omega/T} - 
 math 206 e_0(\omega) = \frac{1}{4\pi V} \frac{\dd E_\omega}{\dd \omega} = \frac{\hbar\omega^3}
 207 fermi bose distributions kirchhqff kirchhofts kirchhoffs walk | kirchhoff

@@ -1,0 +1,16 @@
+chapter	title	file	first_section	last_section	first_scan	last_scan	first_pdf	last_pdf	tags	figures	solutions	standalone_pages
+1	The Fundamental Principles of Statistical Physics	chapter1.tex	1	8	20	52	19	41	55	1	0	23
+2	Thermodynamic Quantities	chapter2.tex	9	27	53	97	42	73	135	2	2	32
+3	The Gibbs Distribution	chapter3.tex	28	36	98	129	74	97	74	0	9	24
+4	Ideal Gases	chapter4.tex	37	52	130	176	98	132	121	2	33	35
+5	The Fermi and Bose Distributions	chapter5.tex	53	63	177	209	133	156	115	3	5	24
+6	Solids	chapter6.tex	64	73	210	243	157	181	99	3	2	25
+7	Non-ideal Gases	chapter7.tex	74	80	244	269	182	200	71	1	7	19
+8	Phase Equilibrium	chapter8.tex	81	84	270	281	201	210	17	8	4	10
+9	Solutions	chapter9.tex	85	100	282	323	211	242	72	30	6	32
+10	Chemical Reactions	chapter10.tex	101	105	324	335	243	251	31	0	4	9
+11	Properties of Matter at Very High Density	chapter11.tex	106	109	336	351	252	263	41	3	0	12
+12	Fluctuations	chapter12.tex	110	127	352	419	264	313	232	2	17	50
+13	The Symmetry of Crystals	chapter13.tex	128	141	420	464	314	345	56	5	0	32
+14	Phase Transitions of the Second Kind and Critical Phenomena	chapter14.tex	142	153	465	535	346	397	161	17	5	52
+15	Surfaces	chapter15.tex	154	163	536	557	398	414	56	3	2	17

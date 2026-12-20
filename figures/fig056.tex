@@ -1,0 +1,79 @@
+% All fourteen Bravais lattices, in the order of the original plate.
+\begin{tikzpicture}[mechanics,font=\footnotesize]
+\begin{scope}[shift={(1.15,.78)}]
+ \cellframe{(1.66,-.78)}{(.58,.62)}{(.13,2.06)}
+ \bravaiscell{0}
+ \draw[AngleInk] (D) ++(-133:.38) arc(-133:-25:.38)
+ (D) ++(-25:.58) arc(-25:86:.58)
+ (D) ++(86:.4) arc(86:227:.4);
+ \node[AngleInk] at (.7,-.08) {$\gamma$};
+ \node[AngleInk] at (1.28,1.08) {$\alpha$};
+ \node[AngleInk] at (-.14,.89) {$\beta$};
+ \node at (.86,-.69) {$b$};\node at (2.24,-.65) {$a$};
+ \node at (.32,1.53) {$c$};
+ \node at (1.15,-1.29) {$\Gamma_t$};
+\end{scope}
+\foreach \x/\kind/\lab in {5.22/0/m,9.04/1/m^b}{
+ \begin{scope}[xshift=\x cm]
+ \cellframe{(1.44,0)}{(.62,1.04)}{(.12,2.46)}
+ \bravaiscell{\kind}
+ \node at (1.09,-.51) {$\Gamma_{\lab}$};
+ \ifnum\kind=0
+  \draw[AngleInk] (59:.82) arc(59:87:.82);
+  \node[AngleInk] at (1.25,1.87) {$\beta$};
+  \draw[AngleInk,thin] (.23,.77)--(.35,1.27)--(1.05,1.65);
+  \node at (1.06,.73) {$b$};\node at (2.05,.36) {$a$};
+  \node at (.42,1.98) {$c$};
+ \fi
+ \end{scope}}
+\foreach \x/\kind/\lab in {0/0/o,3.25/1/o^b,6.5/2/o^v,9.75/3/o^f}{
+ \begin{scope}[shift={(\x,-4.92)}]
+ \cellframe{(1.44,0)}{(.79,.92)}{(0,3)}
+ \bravaiscell{\kind}
+ \node at (1.1,-.57) {$\Gamma_{\lab}$};
+ \ifnum\kind=0
+  \node at (.95,-.24) {$b$};\node at (2.22,.31) {$a$};
+  \node at (1.04,2.12) {$c$};
+ \fi
+ \end{scope}}
+\begin{scope}[shift={(1.15,-9.33)}]
+ \foreach \h in {0,2.78}{
+  \begin{scope}[yshift=\h cm]
+   \draw[lattice] (1.15,0)--(.57,.42)--(-.57,.42)--(-1.15,0)--(-.57,-.42)--(.57,-.42)--cycle;
+   \draw[diagonal] (-.57,-.42)--(0,0)--(.57,.42);
+   \node[centre] at (0,0) {};
+  \end{scope}}
+ \draw[diagonal] (0,0)--(0,2.78);
+ \foreach \x/\y in {1.15/0,.57/.42,-.57/.42,-1.15/0,-.57/-.42,.57/-.42}
+  \draw[lattice] (\x,\y) node[site]{}--++(0,2.78) node[site]{};
+ \node at (0,-.65) {$a$};\node at (1.02,-.49) {$a$};\node at (.83,1.54) {$c$};
+ \node at (0,-1.08) {$\Gamma_h$};
+\end{scope}
+\begin{scope}[shift={(4.23,-9.75)}]
+ \cellframe{(1.03,1.04)}{(-.9,1.1)}{(.15,.89)}
+ \bravaiscell{0}
+ \draw[AngleInk] (G) ++(224:.6) arc(224:309:.6);
+ \node[AngleInk] at (-.48,2.19) {$\alpha$};
+ \node at (-.65,2.7) {$a$};\node at (.96,2.61) {$a$};
+ \node at (.43,.56) {$a$};
+ \node at (.06,-.66) {$\Gamma_{\rm rh}$};
+\end{scope}
+\foreach \x/\kind/\lab in {6.5/0/q,9.75/2/q^v}{
+ \begin{scope}[shift={(\x,-9.75)}]
+ \cellframe{(1.39,0)}{(.58,.57)}{(0,3.02)}
+ \bravaiscell{\kind}
+ \node at (1,-.66) {$\Gamma_{\lab}$};
+ \ifnum\kind=0
+  \node at (1.02,.85) {$a$};\node at (1.95,.17) {$a$};\node at (.91,1.87) {$c$};
+ \fi
+ \end{scope}}
+\foreach \x/\kind/\lab in {.63/0/c,4.67/2/c^v,8.71/3/c^f}{
+ \begin{scope}[shift={(\x,-14.3)}]
+ \cellframe{(2.11,0)}{(.68,.97)}{(0,2.11)}
+ \bravaiscell{\kind}
+ \node at (1.4,-.52) {$\Gamma_{\lab}$};
+ \ifnum\kind=0
+  \node at (1.51,1.28) {$a$};\node at (.62,.32) {$a$};\node at (.39,1.48) {$a$};
+ \fi
+ \end{scope}}
+\end{tikzpicture}

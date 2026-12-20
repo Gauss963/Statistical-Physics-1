@@ -9,9 +9,9 @@
 \draw[critical] (B) .. controls (3.32,4.19) and (2.58,3.87) .. (A)
  .. controls (2.26,3.06) and (2.59,2.73) .. (D)
  .. controls (3.32,2.31) and (4.71,1.86) .. (C);
-\foreach \p/\dir in {A/above left,B/above right,C/right,D/above right}
+\foreach \p/\dir in {A/above left,B/above right,C/right}
  \node[\dir] at (\p){\p};
-\node at (.84,2.26){$\ell$};\node at (2.86,1.33){$\ell_1{-}g$};\node at (5.26,1){$g$};
+\node[right=6pt] at (D) {D};\node at (.84,2.26){$\ell$};\node at (2.86,1.33){$\ell_1{-}g$};\node at (5.26,1){$g$};
 \node[rotate=49,font=\footnotesize] at (1.81,2.04){$\ell_1{-}g{-}\ell_2$};
 \node[rotate=49,font=\footnotesize] at (3.24,3.64){$g\ell_1{-}\ell_2$};
 \end{tikzpicture}

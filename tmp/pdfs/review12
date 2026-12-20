@@ -1,0 +1,112 @@
+352 constantx | 
+math 352 e^{S(x)}
+math 352 w(x) = \text{constant} \times e^{S(x)}.\tag{110.1}
+353 timef hxft | 
+math 353 w(x) \dd x = A e^{-\frac{1}{2} \beta x^2} \dd x.
+math 353 w(x) \dd x = \sqrt{(\beta/2\pi)} e^{-\frac{1}{2} \beta x^2} \dd x.\tag{110.4}
+354 fifkxixk fiik fikt ifiikx | 
+355 fluctuations jwdxi aikxk fitkxixk xixi xixk fiik fexp | 
+math 355 w = Ae^{-\frac{1}{2}\beta_{ik}x_ix_k}.\tag{111.2}
+356 gaussian distribution more than variable xtxk xfiklxt jfiikxixk diflferentiating xfxk xixk dsldxi idxk diafc xtaxt | differentiating
+357 xijt xexp iaikkk kioikf yxieikwlk aikalk | aligned
+358 fundamental rrsun rtab rmin toas poav pavx | 
+math 358 e^{\Delta S_i}
+math 358 w \propto e^{-R_{\min}/T_0}.\tag{112.1}
+359  | aligned
+360 fundamental dpds siart iasf asap xixk | aligned
+361 wrin dvldp | aligned
+math 361 \bar{N} = e^{\Omega/T} \sum_N N e^{\mu N/T} \sum_\pi e^{-E_{\pi N}/T}.
+math 361 \frac{\partial \bar{N}}{\partial \mu} = \frac{1}{T} e^{\Omega/T} \sum_N \left( N^2 + 
+362 fundamental avxf problems | 
+math 362 w \propto e^{-Mv^2/2T}.\tag{112.15}
+363 fluctuations kand jszik fand vldt zlszlr rmin rtrdn tlmgl fits fdxo | 
+364 fcth ankf | 
+365 anjf gjtij njgj acoj vcojacoj fitoj | 
+math 365 \overline{n_k} = \frac{1}{e^{(\varepsilon_b - \mu)/T} + 1}.
+math 365 \overline{n_k} = e^{(\mu - \varepsilon_b)/T}
+366 poissoris lexp valued bxxtnovivo | value
+367 poissori ivgas eqit | poisson aligned
+math 367 \lim_{n \rightarrow \infty} \left(1 - \frac{x}{n}\right)^n = e^{-x},
+math 367 e^{-\bar{N}}
+math 367 N! = \sqrt{(2\pi N) \cdot N^N e^{-N}}
+math 367 w_N = \frac{\bar{N}^N e^{-\bar{N}}}{N!}.\tag{114.3}
+math 367 \begin{aligned} \langle N^2 \rangle &= \sum_{N=0}^{\infty} N^2 w_N = e^{-\bar{N}} \su
+math 367 w_N = \frac{e^{\Omega/T}}{N!} \left( \sum_k e^{(\mu - \varepsilon_k)/T} \right)^N = \
+368 acap thena | 
+math 368 e^{-\bar{N}}
+369 rmin | 
+370 uvia udcra | 
+math 371 w \propto e^{-\Delta F_i/T}.\tag{116.7}
+372 spatial density diflferent | different
+373  | aligned
+math 373 \nu(r) = \bar{n}[e^{-U(r)/T} - 1],
+math 373 \begin{aligned} E &= E_{kd} + \frac{N^2}{2V^2} V \int U\left(1 + \frac{\nu}{\bar{n}}\
+374 correlation fluctuations degenerate averraging sufl rtpa | aligned averaging suffixes
+375 rozf wnrw boseeinstein | einstein
+math 375 \overline{n_{\mathbf{p}\sigma}} \equiv \overline{n_{\mathbf{p}}} = [e^{(\varepsilon-\
+math 375 \nu(r) = \mp \frac{g}{\bar{n}} \left| \int \frac{\e^{\ii \mathbf{p} \cdot r/\hbar}}{e
+math 375 \nu(r) = \mp \frac{g}{4\pi^4 \bar{n} r^2 \hbar^4} \left| \int_0^{\infty} \frac{\sin(p
+376 degenerate ijihf jpsinf thatp problems pfik | aligned
+377 fluctuations ppllm pfrl isinhtrar wsmh efit nmtr ftly | aligned
+math 377 I = \int_0^{\infty} \frac{p \sin(pr/\hbar) \dd p}{e^{(\varepsilon-\varepsilon_F)/T+1}
+math 377 \begin{aligned} I &= -\hbar^2 \frac{\partial}{\partial r} \frac{1}{r} \int_{-\infty}^
+math 377 \int \frac{e^{-\kappa r}}{r} \e^{-\ii k \cdot r} \dd V = \frac{4\pi}{x^2 + k^2}, \qua
+math 377 \phi = e^{-\kappa r}/r
+378 gntt mtno nnfpr overall | over
+math 378 \bar{n} = [e^{\varepsilon/T} - 1]^{-1}.
+379 fluctuations stated | 
+380 correlations | 
+381 duwt quasistationary | quasi stationary
+math 381 \xi_x(t) = xe^{-\lambda t},
+math 381 \phi(t) = \langle x^2 \rangle e^{-\lambda t}
+math 381 \phi(t) = \langle x^2 \rangle e^{-\lambda|t|} = (1/\beta) e^{-\lambda|t|},\tag{118.8}
+382 tthe whlole | whole
+math 382 x(t) = e^{-\lambda t} \int_{-\infty}^t y(\tau) e^{\lambda \tau} \dd \tau,
+383 hkxk xjlfi | 
+384 xixk xtxk likxk asyajc | 
+385 yikxk xieit xixk xixi xtxk | 
+386 tikxk hikxixk dxdxi xixt | 
+387 fluctuations rnnn rmin taan | than
+388 dkipd | 
+389 fluctuations drmin drnjdpi iyikdpk | 
+390 diflfers | differs
+391 ande | aligned
+392 quasistationary eiait xeitot xuoxkj xixk wheno | when aligned
+393 xixku xixk undertime xtxk quasistationary faixixif xikixkxif icofii dixkxdtm fctfrlf xixkx xkxd | quasi stationary
+394 toft tikxk yffku fiik xtxk | 
+395 fractional mcolq | frictional
+396 quasistationary generalisedforce eioit | quasi stationary
+397 ofit | 
+398 generalised dispussion | discussion aligned
+math 398 e^{\pm 2\ii \omega t}
+399 fluctuations metaan | melman
+400 generalised susceptibility | semi circle
+401 fluctuations | 
+402 generalised susceptibility | 
+403 xtox xcojmnjy cumn | aligned
+404 fluctuation dissipation theorem ftft comn wmnh ixnmi | 
+405 envt conm coth | aligned
+math 405 \rho_n = e^{(F-E_n)/T}
+math 405 \begin{aligned} (x^2)_w &= \pi \sum_{m,n} (\rho_n + \rho_m) |x_{nm}|^2 \delta(\omega 
+math 405 (x^2)_w = \pi(1 + e^{-\hbar\omega/T}) \sum_{m,n} \rho_n |x_{nm}|^2 \delta(\omega + \o
+math 405 \alpha'' = \frac{\pi}{\hbar} (1 - e^{-\hbar\omega/T}) \sum_{m,n} \rho_n |x_{nm}|^2 \d
+math 405 (x^2)_w = \hbar\alpha'' \coth \frac{\hbar\omega}{2T} = 2\hbar\alpha'' \left\{ \frac{1
+406 dissipation theorem coth itihco hencef dqdp | aligned hence
+407 itot | 
+408 xijck | 
+409 xixkx ytfo yfoifok xixk coth xito ikfka ikxka fifk jbrt vkork | aligned
+410 fluctuation dissipation theorem more than variable ccik acki | 
+411 unaflfected quasistationary ifei tkfk fiujci | unaffected stationary
+412 itoxximfom yimfom iaxxim sjdxi yikfk owoc coth rtanh | 
+413 fluctuations iait comn xflmnxnihr qmnxmn fcomplex froma | aligned complex
+414 operator form generalised susceptibility izixnm | cases aligned
+415 wefind | find
+416 fluctuations long | 
+417 fluctuations alql | 
+math 417 w \propto e^{-\Delta F_l/T}
+418 long molecules cosflaaxcosfl lfrd | aligned
+math 418 \langle \cos \theta \rangle = e^{-lT/a},\tag{127.6}
+math 418 \langle R^2 \rangle = \int_0^L \int_0^L \mathbf{t}(l_1) \cdot \mathbf{t}(l_2) \dd l_1
+419 fluctuations | 
+math 419 \langle R^2 \rangle = 2 \left( \frac{a}{T} \right)^2 \left( \frac{LT}{a} - 1 + e^{-LT
+12 419 230 tags 18 sections 12 problems 17 solutions

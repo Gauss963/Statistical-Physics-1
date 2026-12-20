@@ -1,0 +1,14 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide] (-3.2,0) node[below] {$-\infty$} -- (3.2,0) node[below] {$+\infty$}
+  (0,0)--(0,3.2);
+\draw[track,motion=.19] (3.2,0) arc (0:90:3.2);
+\draw[track,motion=.74] (0,3.2) arc (90:180:3.2);
+\draw[track,motion=.69] (-3.2,0)--(-.36,0);
+\draw[track] (.36,0)--(1.36,0);
+\draw[track,motion=.49] (2.08,0)--(3.2,0);
+\foreach \x/\lab in {0/O,1.72/\omega_0}{
+ \draw[coex] (\x-.36,0) arc(180:0:.36);
+ \fill[ForceRed] (\x,0) circle (1.85pt) node[below=2pt] {$\lab$};}
+\node[BodyBlue] at (-1.98,3.05) {$C$};
+\node[circle,draw=Guide,inner sep=1pt] at (2.74,3.12) {$\omega$};
+\end{tikzpicture}

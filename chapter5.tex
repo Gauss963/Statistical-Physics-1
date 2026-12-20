@@ -1,0 +1,622 @@
+% Source PDF 177
+\chapter{The Fermi and Bose Distributions}
+\origpage{158}%
+\section{The Fermi distribution}
+
+\lead{If} THE temperature of an ideal gas (at a given density) is sufficiently low, Boltzmann statistics becomes inapplicable, and a different statistics must be devised, in which the mean occupation numbers of the various quantum states of particles are not assumed small.
+
+This statistics, however, differs according to the type of wave functions by which the gas is described when regarded as a system of $N$ identical particles. These functions must be either antisymmetrical or symmetrical with respect to interchanges of any pair of particles, the former case occurring for particles with half-integral spin, and the latter case for those with integral spin.
+
+For a system of particles described by antisymmetrical wave functions, \emph{Pauli's principle} applies: in each quantum state there cannot simultaneously be more than one particle. The statistics based on this principle is called \emph{Fermi statistics}, or Fermi-Dirac statistics.\fn{It was proposed by E. Fermi (1926) for electrons, and its relation to quantum mechanics was elucidated by P. A. M. Dirac (1926).}
+
+As in \S{}37, we shall apply the Gibbs distribution to the set of all particles in the gas which are in a given quantum state; as already mentioned in \S{}37, this may be done even if there is an exchange interaction between the particles. We again denote by $\Omega_k$ the thermodynamic potential of this set of particles; by the general formula (35.3),
+\[\Omega_k = -T \log \sum_{n_k} (e^{(\mu - \varepsilon_k)/T})^{n_k},\tag{53.1}\]
+since the energy of $n_k$ particles in the $k$th state is just $n_k \varepsilon_k$. According to Pauli's principle, the occupation numbers of each state can take only the values 0 and 1. Hence
+\[\Omega_k = -T \log (1 + e^{(\mu - \varepsilon_k)/T}).\]
+Since the mean number of particles in the system is equal to minus the derivative of the potential $\Omega$ with respect to the chemical potential $\mu$, the
+% Source PDF 178
+\origpage{159}%
+required mean number of particles in the $k$th quantum state is here obtained as the derivative
+\[\overline{n}_k = -\frac{\partial \Omega_k}{\partial \mu} = \frac{e^{(\mu-\varepsilon_b)T}}{1 + e^{(\mu-\varepsilon_b)/T}},\]
+or finally
+\[\overline{n}_k = \frac{1}{e^{(\varepsilon_k-\mu)/T} + 1}.\tag{53.2}\]
+This is the distribution function for an ideal gas obeying Fermi statistics, or in short a \emph{Fermi gas}. All the $\overline{n}_k \ll 1$, as is to be expected. When $e^{(\mu-\varepsilon_b)/T} \ll 1$, formula (53.2) tends to the Boltzmann distribution function, as it should.
+
+The Fermi distribution is normalised by the condition
+\[\sum_k \frac{1}{e^{(\varepsilon_k-\mu)/T} + 1} = N,\tag{53.3}\]
+where $N$ is the total number of particles in the gas. This equation implicitly determines the chemical potential as a function of $T$ and $N$.
+
+The thermodynamic potential $\Omega$ of the gas as a whole is obtained by summation of $\Omega_k$ over all quantum states:
+\[\Omega = -T \sum_k \log(1 + e^{(\mu-\varepsilon_b)/T}).\tag{53.4}\]
+\section{The Bose distribution}
+
+Let us now consider the statistics obeyed by an ideal gas consisting of particles described by symmetrical wave functions, namely \emph{Bose statistics} or Bose-Einstein statistics.\fn{This was introduced by S. N. Bose (1924) for light quanta, and generalised by Einstein.}
+
+The occupation numbers of the quantum states when the wave functions are symmetrical are unrestricted and can take any values. The distribution function may be derived as in \S{}53; we put
+\[\Omega_k = -T \log \sum_{n_k=0}^{\infty} (e^{(\mu-\varepsilon_b)/T})^{n_k}.\]
+This geometric progression is convergent only if $e^{(\mu-\varepsilon_b)/T} < 1$. Since this condition must be satisfied for all $\varepsilon_k$, including $\varepsilon_k = 0$, it is clear that we must certainly have
+\[\mu < 0.\tag{54.1}\]
+% Source PDF 179
+\origpage{160}%
+In this connection it may be recalled that for a Boltzmann gas the chemical potential always has large negative values; for a Fermi gas $\mu$ may be either negative or positive.
+
+Summation of the geometric progression gives
+\[\Omega_k = T \log (1 - e^{(\mu - \varepsilon_k)/T}).\]
+Hence we find the mean occupation numbers $\bar{n}_k = -\partial \Omega_k / \partial \mu$:
+\[\bar{n}_k = \frac{1}{e^{(\varepsilon_k - \mu)/T} - 1}.\tag{54.2}\]
+This is the distribution function for an ideal gas which obeys Bose statistics (or, as it is called for brevity, a \emph{Bose gas}). It differs from the Fermi distribution function in the sign of unity in the denominator. Like that function, it tends of course to the Boltzmann distribution function when $e^{(\mu - \varepsilon_k)/T} \ll 1$. The total number of particles in the gas is given by the formula
+\[N = \sum_k \frac{1}{e^{(\varepsilon_k - \mu)/T} - 1},\tag{54.3}\]
+and the thermodynamic potential $\Omega$ of the gas as a whole is obtained by summation of $\Omega_k$ over all quantum states:
+\[\Omega = T \sum_k \log (1 - e^{(\mu - \varepsilon_k)/T}).\tag{54.4}\]
+\section{Fermi and Bose gases not in equilibrium}
+
+As in \S{}40, we can calculate the entropy also for Fermi and Bose gases not in equilibrium, and again derive the Fermi and Bose distribution functions from the condition that the entropy be a maximum.
+
+In the Fermi case there can be no more than one particle in each quantum state, but the numbers $N_j$ are not small, and are in general of the same order of magnitude as the numbers $G_j$. (The notation is as in \S{}40.)
+
+The number of possible ways of distributing $N_j$ identical particles among $G_j$ states with not more than one particle in each is just the number of ways of selecting $N_j$ of the $G_j$ states, i.e.~the number of combinations of $G_j$ things $N_j$ at a time. Thus
+\[\Delta \Gamma_j = G_j! / N_j! (G_j - N_j)!.\tag{55.1}\]
+Taking the logarithm of this expression and using for the logarithm of each factorial the formula (40.3), we find
+\[S = \sum_j \{G_j \log G_j - N_j \log N_j - (G_j - N_j) \log (G_j - N_j)\}.\tag{55.2}\]
+% Source PDF 180
+\origpage{161}%
+Again using the mean occupation numbers of the quantum states, $\bar{n}_j = N_j/G_j$, we finally have the following expression for the entropy of a Fermi gas not in equilibrium:
+\[S = -\sum_j G_j[\bar{n}_j \log \bar{n}_j + (1 - \bar{n}_j) \log (1 - \bar{n}_j)].\tag{55.3}\]
+From the condition for this expression to be a maximum according to (40.8) we easily find that the equilibrium distribution is given by the formula
+\[\bar{n}_j = 1/(e^{\alpha + \beta \bar{n}_j} + 1),\]
+which is the Fermi distribution, as it should be.
+
+Finally, for Bose statistics, each quantum state may contain any number of particles, so that the statistical weight $\Delta\Gamma_j$ is the total number of ways of distributing $N_j$ particles among $G_j$ states. This number is\fn{The problem is to find the number of ways of distributing $N_j$ identical balls among $G_j$ urns. Let us imagine the balls as a line of $N_j$ points, and number the urns; let us then imagine the latter to be separated by $G_j - 1$ vertical strokes placed at intervals along the line of points. For example, the diagram
+\[\dots | \dots | \dots | \dots |\]
+represents ten balls distributed among five urns: one in the first, three in the second, none in the third, four in the fourth and two in the fifth. The total number of places (occupied by points and strokes) in the line is $G_j + N_j - 1$. The required number of distributions of the balls among the urns is the number of ways of choosing $G_j - 1$ positions for the strokes, i.e.~the number of combinations of $N + G_j - 1$ things $G_j - 1$ at a time, and this gives the result (55.4).}
+\[\Delta\Gamma_j = (G_j + N_j - 1)!/(G_j - 1)! N_j!.\tag{55.4}\]
+Taking the logarithm of this expression and neglecting unity in comparison with the very large numbers $G_j + N_j$ and $G_j$, we obtain
+\[S = \sum_j \{(G_j + N_j) \log (G_j + N_j) - N_j \log N_j - G_j \log G_j\}.\tag{55.5}\]
+In terms of the numbers $\bar{n}_j$ we can write the entropy of a Bose gas not in equilibrium as
+\[S = \sum_j G_j[(1 + \bar{n}_j) \log (1 + \bar{n}_j) - \bar{n}_j \log \bar{n}_j].\tag{55.6}\]
+It is easily seen that the condition for this expression to be a maximum in fact gives the Bose distribution.
+
+The two formulae (55.2) and (55.5) for the entropy naturally tend, in the limiting case $N_j \ll G_j$, to the Boltzmann formula (40.4), and the statistical weights (55.1) and (55.4) for Fermi and Bose statistics tend to the Boltzmann expression (40.2); to see this, we must put $G_j! \cong (G_j - N_j)! G_j^N$, $(G_j + N_j - 1)!$
+% Source PDF 181
+\origpage{162}%
+$\cong (G_j - 1)! G_j^{N_j}$. It must be remembered, however, that, in going to the limit, terms of order $N_j^2/G_j$ are neglected in the statistical weights, and these terms are not in general small; but when the logarithm is taken these terms give a correction to the entropy which is of the relatively small order $N_j/G_j$.
+
+Finally, we shall give a formula for the entropy of a Bose gas in the important limiting case where the number of particles in each quantum state is large (so that $N_j \gg G_j, \bar{n}_j \gg 1$). We know from quantum mechanics that this case corresponds to the classical wave picture of the field. The statistical weight (55.4) becomes
+\[\Delta \Gamma_j = N_j^{G_j-1}/(G_j - 1)!\tag{55.7}\]
+and the entropy is
+\[S = \sum_j G_j \log (eN_j/G_j).\tag{55.8}\]
+We shall make use of this formula in \S{}71.
+
+\section{Fermi and Bose gases of elementary particles}
+
+Let us consider a gas consisting of elementary particles, or of particles which under certain conditions may be regarded as elementary. As has already been mentioned, the Fermi or Bose distribution need not be used for ordinary atomic or molecular gases, since these gases are in practice always described with sufficient accuracy by the Boltzmann distribution.
+
+All the formulae derived in the present section are exactly similar in form for both Fermi and Bose statistics, differing only as regards one sign. The upper sign will always correspond to Fermi statistics and the lower sign to Bose statistics.
+
+The energy of an elementary particle is just the kinetic energy of its translational motion, which is always quasi-classical. We therefore have
+\[\varepsilon = (p_x^2 + p_y^2 + p_z^2)/2m,\tag{56.1}\]
+and in the distribution function we make the usual change to the distribution in the phase space of the particle. Here it must be borne in mind that, for a given value of the momentum, the state of the particle still depends on the orientation of its spin. Hence the number of particles in a volume element $\dd p_x \dd p_y \dd p_z \dd V$ in phase space is found by multiplying the distribution (53.2) or (54.2) by
+\[g \dd \tau = g \dd p_x \dd p_y \dd p_z \dd V/(2\pi\hbar)^3,\]
+where $g = 2s + 1$ ($s$ being the spin of the particle), giving
+\[\dd N = \frac{g \dd \tau}{e^{(s-\mu)/T} \pm 1}.\tag{56.2}\]
+% Source PDF 182
+\origpage{163}%
+Integrating over $V$ (which simply involves replacing $\dd V$ by the total volume $V$ of the gas) we find the distribution for the components of the particle momentum; using spherical polar coordinates in momentum space and integrating over angles, we find the distribution for the absolute magnitude of the momentum:
+\[\dd N_p = \frac{gVp^2 \dd p}{2\pi^2\hbar^3(e^{(\varepsilon-\mu)/T} \pm 1)},\tag{56.3}\]
+where $\varepsilon = p^2/2m$, or the energy distribution
+\[\dd N_\varepsilon = \frac{gVm^{3/2}}{2^{1/2}\pi^2\hbar^3} \frac{\sqrt{\varepsilon} \dd \varepsilon}{e^{(\varepsilon-\mu)/T} \pm 1}.\tag{56.4}\]
+These formulae take the place of the classical Maxwellian distribution.
+
+Integrating (56.4) with respect to $\varepsilon$, we obtain the total number of particles in the gas
+\[N = \frac{gVm^{3/2}}{2^{1/2}\pi^2\hbar^3} \int_0^\infty \frac{\sqrt{\varepsilon} \dd \varepsilon}{e^{(\varepsilon-\mu)/T} \pm 1}.\]
+In terms of a new variable of integration $z = \varepsilon/T$, this equation can be written
+\[\frac{N}{V} = \frac{g(mT)^{3/2}}{2^{1/2}\pi^2\hbar^3} \int_0^\infty \frac{\sqrt{z} \dd z}{e^{z-\mu/T} \pm 1}.\tag{56.5}\]
+This formula implicitly determines the chemical potential $\mu$ of the gas as a function of its temperature $T$ and density $N/V$.
+
+With the same change from summation to integration in formulae (53.4), (54.4), we find for the potential $\Omega$ the expression
+\[\Omega = \mp \frac{VgTm^{3/2}}{2^{1/2}\pi^2\hbar^3} \int_0^\infty \sqrt{\varepsilon} \log(1 \pm e^{(\mu-\varepsilon)/T}) \dd \varepsilon.\]
+Integration by parts gives
+\[\Omega = -\frac{2}{3} \frac{gVm^{3/2}}{2^{1/2}\pi^2\hbar^3} \int_0^\infty \frac{\varepsilon^{3/2} \dd \varepsilon}{e^{(\varepsilon-\mu)/T} \pm 1}.\tag{56.6}\]
+This expression is the same, apart from the factor $-\frac{2}{3}$, as the total energy of the gas,
+\[E = \int_0^\infty \varepsilon \dd N_\varepsilon = \frac{gVm^{3/2}}{2^{1/2}\pi^2\hbar^3} \int_0^\infty \frac{\varepsilon^{3/2} \dd \varepsilon}{e^{(\varepsilon-\mu)/T} \pm 1}.\tag{56.7}\]
+% Source PDF 183
+\origpage{164}%
+Since $\Omega = -PV$, we have therefore
+\[PV = \frac{2}{3}E.\tag{56.8}\]
+This result is exact, and so must hold good in the limiting case of a Boltzmann gas also; and in fact, on substituting the Boltzmann value $E = 3NT/2$, we obtain Clapeyron's equation.
+
+From formula (56.6), substituting $\varepsilon/T = z$, we obtain
+\[\Omega = -PV = VT^{5/2}f(\mu/T),\tag{56.9}\]
+where $f$ is a function of a single variable, i.e.~$\Omega/V$ is a homogeneous function of order $\frac{5}{2}$ in $\mu$ and $T$.\fn{If the energy is calculated from (56.9) as
+\[E = N\mu + TS - PV = -\mu \partial \Omega / \partial \mu - T \partial \Omega / \partial T + \Omega,\]
+we again obtain (56.8).} Hence
+\[\frac{S}{V} = -\frac{1}{V} \left( \frac{\partial \Omega}{\partial T} \right)_{\nu, \mu} \quad \text{and} \quad \frac{N}{V} = -\frac{1}{V} \left( \frac{\partial \Omega}{\partial \mu} \right)_{\tau, \nu}\]
+are homogeneous functions of order $\frac{3}{2}$ in $\mu$ and $T$, and their ratio $S/N$ is a homogeneous function of order zero, i.e.~$S/N = \phi(\mu/T)$. Hence we see that in an adiabatic process ($S = \text{constant}$) the ratio $\mu/T$ remains constant, and since $N/VT^{3/2}$ is also a function of $\mu/T$ only we have
+\[VT^{3/2} = \text{constant}.\tag{56.10}\]
+Then (56.9) shows that
+\[PV^{5/3} = \text{constant},\tag{56.11}\]
+and also $T^{5/2}/P = \text{constant}$. These equations are the same as that of the Poisson adiabatic (43.9) for an ordinary monatomic gas, but it must be emphasised that the exponents in (56.10), (56.11) are here unrelated to the ratio of specific heats, since the relations $c_p/c_r = \frac{5}{3}$ and $c_p - c_n = 1$ are not valid.
+
+Formula (56.6), in the form
+\[P = \frac{g \cdot 2^{1/2} m^{3/2} T^{5/2}}{3\pi^2 \hbar^3} \int_0^\infty \frac{z^{3/2} \dd z}{e^{z-\mu/T} \pm 1},\tag{56.12}\]
+together with (56.5) determines the equation of state of the gas (in parametric form, with parameter $\mu$), i.e.~the relation between $P$, $V$ and $T$. In the limiting case of a Boltzmann gas ($e^{\mu/T} \ll 1$) these formulae give Clapeyron's equa%
+% Source PDF 184
+\origpage{165}%
+tion, as they should. We shall show this by means of a calculation which also gives the first correction term in the expansion in the equation of state.
+
+For $e^{\mu/T} \ll 1$ we expand the integrand in (56.12) as a series of powers of $e^{\mu/T-z}$ and, retaining only the first two terms, obtain
+\[\begin{aligned} \int_0^\infty \frac{z^{3/2} \dd z}{e^{z^2-\mu/T} \pm 1} &\cong \int_0^\infty z^{3/2} e^{\mu/T-z} (1 \mp e^{\mu/T-z}) \dd z \\ &= \frac{3}{4} \sqrt{\pi} e^{\mu/T} \left( 1 \mp \frac{1}{2^{5/2}} e^{\mu/T} \right). \end{aligned}\]
+Substitution in (56.12) gives
+\[\Omega = -PV = -\frac{gVm^{3/2}T^{5/2}}{(2\pi)^{3/2}\hbar^3} e^{\mu/T} \left( 1 \mp \frac{1}{2^{5/2}} e^{\mu/T} \right).\]
+If only the first term of the expansion is retained, we obtain precisely the Boltzmann value of the chemical potential of a monatomic gas (formula (46.1a)). The next term gives the required correction, so that we can put
+\[\Omega = \Omega_{\text{Bol}} \pm \frac{gVm^{3/2}T^{5/2}}{16\pi^{3/2}\hbar^3} e^{2\mu/T}.\tag{56.13}\]
+But the small additions to all the thermodynamic potentials (expressed in terms of the appropriate variables; see (24.16)) are the same. Hence, expressing the correction term in $\Omega$ in terms of $T$ and $V$ (which can be done to the same accuracy by means of the Boltzmann expressions), we obtain the correction to the free energy:
+\[F = F_{\text{Bol}} \pm \frac{\pi^{3/2}}{2g} \cdot \frac{N^2\hbar^3}{VT^{1/2}m^{3/2}}.\tag{56.14}\]
+Finally, differentiating with respect to volume, we obtain the required equation of state:
+\[PV = NT \left[ 1 \pm \frac{\pi^{3/2}}{2g} \frac{N\hbar^3}{V(mT)^{3/2}} \right].\tag{56.15}\]
+The condition for the correction term in this formula to be small is naturally the same as the condition (45.6) for Boltzmann statistics to be applicable. Thus we see that the deviations of an ideal gas from classical properties, occurring when the temperature is lowered at constant density (the gas then being said to become \emph{degenerate}), cause in Fermi statistics an increase in pressure as compared with its value in an ordinary gas; we may say that in this case the quantum exchange effects lead to the occurrence of an additional effective repulsion between the particles.
+
+% Source PDF 185
+\origpage{166}%
+In Bose statistics, on the other hand, the value of the gas pressure changes in the opposite direction, becoming less than the classical value; we may say that here there is an effective attraction between the particles.
+
+\section{A degenerate electron gas}
+
+The study of the properties of a Fermi gas at sufficiently low temperatures is of fundamental significance. As we shall see below, the temperatures concerned may in practice be very high in other respects.
+
+In what follows we shall discuss an electron gas, with a view to the most important applications of Fermi statistics, and accordingly put $g = 2$ (the spin $s = \frac{1}{2}$).
+
+Let us first consider an electron gas at a temperature of absolute zero (a \emph{completely degenerate} Fermi gas). In such a gas, the electrons will be distributed among the the various quantum states so that the total energy of the gas has its least possible value. Since no more than one electron can be in each quantum state, the electrons occupy all states with energies from the least value (zero) to some greatest value which depends on the number of electrons in the gas.
+
+With the twofold ($g = 2$) spin degeneracy of the levels, the number of quantum states of an electron moving in a volume $V$ with absolute magnitude of momentum in the interval from $p$ to $p + \dd p$ is
+\[2 \cdot \frac{4\pi p^2 \dd p \cdot V}{(2\pi\hbar)^3} = V \frac{p^2 \dd p}{\pi^2 \hbar^3}.\tag{57.1}\]
+The electrons occupy all states with momenta from zero to a limit $p = p_F$, called the radius of the \emph{Fermi sphere} in momentum space. The total number of electrons in these states is
+\[N = \frac{V}{\pi^2 \hbar^3} \int_0^{p_F} p^2 \dd p = \frac{V p_F^3}{3\pi^2 \hbar^3},\]
+whence the limiting momentum is given by
+\[p_F = (3\pi^2)^{1/3} (N/V)^{1/3} \hbar,\tag{57.2}\]
+and the limiting energy by
+\[\begin{aligned} \varepsilon_F &= p_F^3/2m \\ &= (3\pi^2)^{2/3} (\hbar^2/2m) (N/V)^{2/3}. \end{aligned}\tag{57.3}\]
+This energy has a simple thermodynamic significance. In accordance with the foregoing discussion, the Fermi distribution function over quantum
+% Source PDF 186
+\origpage{167}%
+states (with fixed values of the momentum $\mathbf{p}$ and the spin component) is
+\[\bar{n}_{\mathbf{p}} = \frac{1}{e^{(\varepsilon - \mu)/T} + 1},\tag{57.4}\]
+and in the limit $T \rightarrow 0$ it becomes a step function, equal to unity for $\varepsilon < \mu$ and zero for $\varepsilon > \mu$ (the continuous line in Fig.~6). Hence we see that the
+\begin{figure}[htbp]
+  \centering\input{figures/fig006}
+  \caption{}\label{fig:6}
+\end{figure}
+chemical potential of the gas for $T = 0$ is the same as the limiting energy of the electrons:
+\[\mu = \varepsilon_F.\tag{57.5}\]
+The total energy of the gas is obtained by multiplying the number of states (57.1) by $p^2/2m$ and integrating over all momenta:
+\[E = \frac{V}{2m\pi^2\hbar^3} \int_0^{p_F} p^4 \dd p = \frac{Vp_F^5}{10m\pi^2\hbar^3},\]
+or, substituting (57.2),
+\[E = \frac{3(3\pi^2)^{2/3}}{10} \frac{\hbar^2}{m} \left(\frac{N}{V}\right)^{2/3} N.\tag{57.6}\]
+Finally, from the general relation (56.8), we find the equation of state of the gas:
+\[P = \frac{(3\pi^2)^{2/3}}{5} \frac{\hbar^2}{m} \left(\frac{N}{V}\right)^{5/3}.\tag{57.7}\]
+Thus the pressure of a Fermi gas at absolute zero is proportional to the $\frac{5}{3}$ power of its density.
+
+Formulae (57.6), (57.7) are approximately valid also at temperatures which are sufficiently close to absolute zero (for a given gas density). The condition for them to be applicable (for the gas to be ``strongly degenerate'') is clearly that $T$ should be small in comparison with the limiting energy $\varepsilon_F$:
+\[T \ll (\hbar^2/m)(N/V)^{2/3}.\tag{57.8}\]
+% Source PDF 187
+\origpage{168}%
+This condition is, as we should expect, the opposite of the condition (45.6) for Boltzmann statistics to be valid. The temperature defined by the relation $T_F \cong \varepsilon_F$ is called the \emph{degeneracy temperature}.
+
+A degenerate electron gas has the peculiar property that it increasingly approaches the ideal gas state as its density increases. This is easily seen as follows.
+
+Let us consider a \emph{plasma}, i.e.~a gas consisting of electrons and a corresponding number of positively charged nuclei which balance the charge on the electrons; a gas composed of electrons alone would obviously be entirely unstable, but we have not mentioned the nuclei hitherto, because the assumption of ideal-gas properties means that the presence of the nuclei does not affect the thermodynamic quantities for the electron gas. The energy (per electron) of the Coulomb interaction between the electrons and the nuclei is of the order of $Ze^2/a$, where $Ze$ is the nuclear charge and $a \sim (ZV/N)^{1/3}$ is the mean distance between the electrons and the nuclei. The condition for an ideal gas is that this energy should be small compared with the mean kinetic energy of the electrons, which in order of magnitude is equal to the limiting energy $\varepsilon_F$. The inequality $Ze^2/a \ll \varepsilon_F$, after the substitution of $a \sim (ZV/N)^{1/3}$ and the expression (57.3) for $\varepsilon_F$, gives the condition
+\[N/V \gg (e^2 m / \hbar^2)^3 Z^2.\tag{57.9}\]
+We see that this condition is more nearly met as the density $N/V$ of the gas increases.\fn{The degeneracy temperature corresponding to the electron gas density $(e^2 m / \hbar^2)^3 Z^2$ is $40Z^{4/3} \text{ eV} \cong 0.5 \times 10^6 Z^{4/3}$ degrees.}
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the number of collisions with a wall in an electron gas at absolute zero.
+
+\solution The number of electrons per unit volume with momenta in the interval $\dd p$ at an angle $\theta$ to the normal to the wall in the interval $\dd \theta$ is $2 \cdot 2\pi \sin \theta \dd \theta p^2 \dd p / (2\pi\hbar)^3$. The required number of collisions $\nu$ (per unit area of wall) is obtained by multiplying by $\nu \cos \theta$ ($\nu = p/m$) and integrating with respect to $\theta$ from 0 to $\frac{1}{2}\pi$ and with respect to $p$ from 0 to $p_F$. The result is
+\[\nu = \frac{3(3\pi^2)^{1/3}}{16} \frac{\hbar}{m} \left( \frac{N}{V} \right)^{4/3}.\]
+\section{The specific heat of a degenerate electron gas}
+
+At temperatures which are low compared with the degeneracy temperature $T_F$, the distribution function (57.4) has the form shown by the broken line in Fig.~6: it is appreciably different from unity or zero only in a narrow range of
+% Source PDF 188
+\origpage{169}%
+values of the energy $\varepsilon$ close to the limiting energy $\varepsilon_F$. The width of this ``transition zone'' of the Fermi distribution is of the order of $T$.
+
+The expressions (57.6), (57.7) are the first terms in the expansions of the corresponding quantities in powers of the small ratio $T/T_F$. Let us now determine the next terms in the expansions.
+
+Formula (56.6) involves an integral of the form
+\[I := \int_0^{\infty} \frac{f(\varepsilon) \dd \varepsilon}{e^{(\varepsilon-\mu)/T} + 1},\]
+where $f(\varepsilon)$ is a function such that the integral converges; in (56.6), $f(\varepsilon) = \varepsilon^{3/2}$. We transform this integral by the substitution $\varepsilon - \mu = Tz$:
+\[\begin{aligned} I &= \int_{-\mu/T}^{\infty} \frac{f(\mu+Tz)}{e^z + 1} T \dd z \\ &= T \int_0^{\mu/T} \frac{f(\mu-Tz)}{e^{-z} + 1} \dd z + T \int_0^{\infty} \frac{f(\mu+Tz)}{e^z + 1} \dd z. \end{aligned}\]
+In the first integral we put $1/(e_{3,1}^{-z} + 1) = 1 - 1/(e^z + 1)$, obtaining
+\[I := \int_0^{\mu} f(\varepsilon) \dd \varepsilon - T \int_0^{\mu/T} \frac{f(\mu-Tz)}{e^z + 1} \dd z + T \int_0^{\infty} \frac{f(\mu+Tz)}{e^z + 1} \dd z.\]
+In the second of these integrals we replace the upper limit by infinity, since $\mu/T \gg 1$ and the integral is rapidly convergent.\fn{This amounts to neglecting exponentially small terms. It must be remembered that the expansion (58.1) derived below is an asymptotic, not a convergent, series.} This gives
+\[I = \int_0^{\mu} f(\varepsilon) \dd \varepsilon + T \int_0^{\infty} \frac{f(\mu+Tz) - f(\mu-Tz)}{e^z + 1} \dd z.\]
+We now expand the numerator of the second integrand as a Taylor series of powers of $z$ and integrate term by term:
+\[\begin{aligned} I &= \int_0^{\mu} f(\varepsilon) \dd \varepsilon + 2T^2 f'(\mu) \int_0^{\infty} \frac{z \dd z}{e^z + 1} \\ &\quad + \frac{1}{3} T^4 f'''(\mu) \int_0^{\infty} \frac{z^3 \dd z}{e^z + 1} + \dots . \end{aligned}\]
+% Source PDF 189
+\origpage{170}%
+Substituting the values of the integrals, we have finally
+\[I = \int_0^{\mu} f(\varepsilon) \dd \varepsilon + \frac{\pi^2}{6} T^2 f''(\mu) + \frac{7\pi^4}{360} T^4 f'''(\mu) + \dots\tag{58.1}\]
+ Integrals of this type are calculated as follows:
+\[\begin{aligned} \int_0^{\infty} \frac{z^{x-1} \dd z}{e^z + 1} &= \int_0^{\infty} z^{x-1} e^{-z} \sum_{n=0}^{\infty} (-)^n e^{-nx} \dd z = \Gamma(x) \sum_{n=1}^{\infty} (-)^{n+1} \frac{1}{n^x} \\ &= (1-2^{1-x}) \Gamma(x) \sum_{n=1}^{\infty} \frac{1}{n^x}, \end{aligned}\]
+or
+\[\int_0^{\infty} \frac{z^{x-1} \dd z}{e^z + 1} = (1-2^{1-x}) \Gamma(x) \zeta(x) \quad (x > 0),\]
+where $\zeta(x) = \sum_{n=1}^{\infty} 1/n^x$ is the Riemann zeta function.
+
+For $x = 1$, the expression becomes indeterminate; the value of the integral is
+\[\int_0^{\infty} \frac{\dd z}{e^z + 1} = \log 2.\]
+For $x$ an even integer ($= 2n$) the zeta function can be expressed in terms of the Bernoulli numbers $B_n$:
+\[\int_0^{\infty} \frac{z^{2n-1} \dd z}{e^z + 1} = \frac{2^{2n-1} - 1}{2n} \pi^{2n} B_n.\]
+The following integrals are calculated similarly:
+\[\int_0^{\infty} \frac{z^{x-1} \dd z}{e^z - 1} = \Gamma(x) \zeta(x) \quad (x > 1).\]
+For $x$ an even integer ($= 2n$),
+\[\int_0^{\infty} \frac{z^{2n-1} \dd z}{e^z - 1} = \frac{(2\pi)^{2n} B_n}{4n}.\]
+For reference we shall give the values of the first few Bernoulli numbers and of some zeta and gamma functions:
+\[\begin{aligned} B_1 &= \frac{1}{6}, & B_2 &= \frac{1}{30}, & B_3 &= \frac{1}{42}, & B_4 &= \frac{1}{30}; \\ \zeta(\frac{3}{2}) &= 2.612, & \zeta(\frac{5}{2}) &= 1.341, & \zeta(3) &= 1.202, \\ \zeta(5) &= 1.037, & \Gamma(\frac{3}{2}) &= \frac{1}{2} \sqrt{\pi}, & \Gamma(\frac{5}{2}) &= \frac{3}{4} \sqrt{\pi}. \end{aligned}\]
+% Source PDF 190
+\origpage{171}%
+The third term in the expansion is given for reference; it will not needed here.
+
+Putting $f = e^{3/2}$ in formula (58.1) and substituting in (56.6), we obtain the required next term in the expansion of the potential $\Omega$ at low temperatures:
+\[\Omega = \Omega_0 - VT^2 \frac{\sqrt{(2\mu)m^{3/2}}}{6\hbar^3},\tag{58.2}\]
+where $\Omega_0$ denotes the value of $\Omega$ at absolute zero.
+
+Regarding the second term as a small correction to $\Omega_0$ and expressing $\mu$ in it in terms of $T$ and $V$ by means of the ``zero-order approximation'' (57.5), we can immediately write down an expression for the free energy (according to the theorem of small increments (24.16)):
+\[F = F_0 - \frac{1}{2}\beta NT^2(V/N)^{2/3},\tag{58.3}\]
+using for brevity the notation
+\[\beta = \left(\frac{\pi}{3}\right)^{2/3} \frac{m}{\hbar^2}.\tag{58.4}\]
+Hence we find the entropy
+\[S = \beta NT(V/N)^{2/3},\tag{58.5}\]
+specific heat\fn{The suffix $v$ or $p$ to the specific heat is omitted, since $C_v$ and $C_p$ are the same in this approximation. We have seen in \S{}23 that, if $S$ tends to zero as $T^n$ when $T \rightarrow 0$, the difference $C_p - C_v$ tends to zero as $T^{2n+1}$, and so in this case $C_p - C_v \propto T^3$.}
+\[C = \beta NT(V/N)^{2/3},\tag{58.6}\]
+and energy of the gas:
+\[\begin{aligned} E &= E_0 + \frac{1}{2}\beta NT^2(V/N)^{2/3} \\ &= E_0[1 + 0.18(mT/\hbar^2)^2(V/N)^{4/3}]. \end{aligned}\tag{58.7}\]
+Thu: the specific heat of a degenerate Fermi gas at low temperatures is proportional to the temperature.
+
+\section{Magnetism of an electron gas. Weak fields}
+
+The magnetisation of an electron gas in weak magnetic fields is made up of two independent parts: a paramagnetic part due to the intrinsic (spin) magnetic moment of the electrons (the \emph{Pauli paramagnetism}: W. Pauli, 1927) and a diamagnetic part due to the quantisation of the orbital motion of the electrons in the magnetic field (the \emph{Landau diamagnetism}: L. D.
+
+% Source PDF 191
+\origpage{172}%
+Landau, 1930). Let us calculate the corresponding magnetic susceptibilities, assuming the gas to be degenerate (the temperature $T \ll \varepsilon_F$). The condition for the magnetic field to be weak is (see below) $\beta H \ll T$, where $\beta = |e|\hbar/2mc$ is the Bohr magneton.\fn{In the opposite case of high temperatures ($T \gg \varepsilon_F$), the electrons form a Boltzmann gas, and the paramagnetic part of the susceptibility per unit volume is $\chi_{\text{pars}} = N\beta^2/VT$ (formula (52.8) with $g = 2$, $J = \frac{1}{2}$).}
+
+For a degenerate gas, the thermodynamic calculations are more conveniently performed with $T, V$ and $\mu$ as independent variables (instead of $T, V$ and $N$). Accordingly, in place of (52.1) for the magnetic moment of a Boltzmann gas we shall use the derivative
+\[\mathfrak{M} = -(\partial \Omega / \partial \mathbf{H})_{T, V, \mu}\tag{59.1}\]
+of the thermodynamic potential $\Omega$.
+
+Let us first find the paramagnetic part of the susceptibility. The additional (spin) energy of the electron in the magnetic field is $\pm \beta H$, the two signs corresponding to the two values $\pm \frac{1}{2}$ of the spin component along the field. The statistical distribution of electrons in the magnetic field consequently differs from that in the absence of the field in that the energy $\varepsilon = p^2/2m$ is replaced by $\varepsilon = p^2/2m \pm \beta H$. But, since $\varepsilon$ appears in the distribution together with the chemical potential in the combination $\varepsilon - \mu$, this change is equivalent to replacing $\mu$ by $\mu \mp \beta H$. The potential $\Omega$ of an electron gas in a magnetic field may therefore be written
+\[\Omega(\mu) = \frac{1}{2} \Omega_0(\mu + \beta H) + \frac{1}{2} \Omega_0(\mu - \beta H),\tag{59.2}\]
+where $\Omega_0(\mu)$ is the potential in the absence of the field (the arguments $T$ and $V$ are omitted, for brevity); the two terms in (59.2) correspond to the sets of electrons with different spin components, and the factors $\frac{1}{2}$ take account of the halving of the number of quantum states of the electron when the value of its spin component is fixed.
+
+Expanding (59.2) in powers of $\beta H$, we have
+\[\Omega(\mu) \cong \Omega_0(\mu) + \frac{1}{2} \beta^2 H^2 \partial^2 \Omega_0(\mu) / \partial \mu^2,\tag{59.3}\]
+and the magnetic moment is therefore $\mathfrak{M} = -\mathbf{H}\beta^2 \partial^2 \Omega_0 / \partial \mu^2$. The derivative $\partial \Omega_0 / \partial \mu = -N$, and the paramagnetic susceptibility, which in this section is taken relative to unit volume of the gas, is
+\[\chi_{\text{pars}} = -\frac{\beta^2}{V} \frac{\partial^2 \Omega_0}{\partial \mu^2} = \frac{\beta^2}{V} \left( \frac{\partial N}{\partial \mu} \right)_{T, V}.\tag{59.4}\]
+% Source PDF 192
+\origpage{173}%
+Neglecting the temperature effect, which is small when $T \ll \mu$, i.e.~assuming the gas to be completely degenerate, we have from (57.3)
+\[N = V \frac{(2m\mu)^{3/2}}{3\pi^2\hbar^3},\]
+and differentiation gives
+\[\chi_{\text{para}} = \frac{\beta^2(2m)^{3/2}\sqrt{\mu}}{2\pi^2\hbar^3} = \frac{\beta^2 p_{\text{FM}}}{\pi^2\hbar^3}.\tag{59.5}\]
+Let us now calculate the diamagnetic susceptibility. The energy levels of the orbital motion of an electron in a magnetic field are
+\[\varepsilon = \frac{p_z^2}{2m} + (2n+1)\beta H,\tag{59.6}\]
+where $n = 0, 1, 2, \dots$, and $p_z$ is the momentum in the direction of the field, taking a continuous range of values from $-\infty$ to $\infty$ (see \emph{Quantum Mechanics}, \S{}112). The number of states in the interval $\dd p_z$ for any given value of $n$ is
+\[2 \frac{V|e|H}{(2\pi\hbar)^2 c} \dd p_z,\tag{59.7}\]
+the factor 2 taking account of the two directions of the spin. The expression (53.4) for the potential $\Omega$ is
+\[\Omega = 2\beta H \sum_{n=0}^{\infty} f[\mu - (2n+1)\beta H],\tag{59.8}\]
+\[f(\mu) = -\frac{TmV}{2\pi^2\hbar^3} \int_{-\infty}^{\infty} \log \left[ 1 + \exp \left( \frac{\mu}{T} - \frac{p_z^2}{2mT} \right) \right] \dd p_z.\tag{59.9}\]
+The sum (59.8) can be calculated to the necessary accuracy by means of the formula\fn{According to the familiar Euler--Maclaurin sum formula,
+\[\frac{1}{2} F(a) + \sum_{n=1}^{\infty} F(a+n) \cong \int_a^{\infty} F(x) \dd x - \frac{1}{12} F'(a).\tag{59.10a}\]
+Formula (59.10) is obtained from this by putting $a = \frac{1}{2}$ and representing the function $F(x)$ in the range $0 \leq x \leq \frac{1}{2}$ by $F(x) \cong F(0) + xF'(0)$.}
+\[\sum_{n=0}^{\infty} F(n + \frac{1}{2}) \cong \int_0^{\infty} F(x) \dd x + \frac{1}{24} F'(0).\tag{59.10}\]
+% Source PDF 193
+\origpage{174}%
+The condition for this to be applicable is that the relative change of $F$ in one step ($n \rightarrow n+1$) is small. In respect of the function (59.9), the condition is $\beta H \ll T$.\fn{Otherwise, the condition is violated in the ``dangerous'' range of values of $n$ where $\mu - (2n+1)\beta H$ is close to zero. This range causes (see \S{}60) the occurrence in $\Omega$ of terms that oscillate rapidly as functions of $H$. These terms disappear if the series (59.8) is averaged over a range $\Delta H$ such that the change of the argument $\mu - 2n\beta H$ near the point where it is zero is much greater than the difference of its two neighbouring values:
+\[\beta H \ll n\beta \Delta H \sim \mu \Delta H/H, \quad \text{or} \quad \Delta H/H \gg \beta H/\mu.\]
+Formula (59.10) then becomes again valid, and the result given by it is subject only to the condition $\beta H \ll \mu$.}
+
+Applying (59.10) to the sum (59.8), we have
+\[\begin{aligned} \Omega &= 2\beta H \int_0^\infty f(\mu - 2\beta H x) \dd x + \frac{2\beta H}{24} \left[ \frac{\partial f(\mu - 2n\beta H)}{\partial n} \right]_{x=0} \\ &= \int_{-\infty}^{\mu} f(x) \dd x - \frac{(2\beta H)^2}{24} \frac{\partial f(\mu)}{\partial \mu}. \end{aligned}\]
+The first term does not contain $H$, i.e.~it is the potential $\Omega_0(\mu)$ of the gas in the absence of the field. Thus
+\[\Omega = \Omega_0(\mu) - \frac{1}{6} \beta^2 H^2 \frac{\partial^2 \Omega_0(\mu)}{\partial \mu^2},\tag{59.11}\]
+and hence the susceptibility is\fn{This relation is valid for any degree of degeneracy of the gas.}
+\[\chi_{\text{\dd ia}} = \frac{\beta^2}{3V} \frac{\partial^2 \Omega_0}{\partial \mu^2} = -\frac{1}{3} \chi_{\text{para}}.\tag{59.12}\]
+Altogether, the gas is paramagnetic, with susceptibility $\chi = 2\chi_{\text{para}}/3$. Here we have calculated its two parts separately in order to clarify their origin. It would, of course, be possible to calculate the total susceptibility $\chi$ directly. To do so, we should have to write the electron energy levels in the form $\varepsilon = p_z^2/2m + (2n+1)\beta H \pm \beta H$, obtained by adding the spin magnetic energy $\pm \beta H$ to (59.6). This set of values of $\varepsilon$ may also be written
+\[\varepsilon = \frac{p_z^2}{2m} + 2n\beta H, \quad n = 0, 1, 2, \dots,\tag{59.13}\]
+each value with $n \neq 0$ occurring twice, and that with $n = 0$ once; in other words, the number density of states with $n \neq 0$ is given by the same formula
+% Source PDF 194
+\origpage{175}%
+(59.7), and that with $n = 0$ by half the amount. The potential $\Omega$ is then given by the sum
+\[\Omega = 2\beta H \left\{ \frac{1}{2} f(\mu) + \sum_{n=1}^{\infty} f(\mu - 2\beta Hn) \right\},\tag{59.14}\]
+and is calculated by means of the formula\fn{Obtained from the Euler-Maclaurin formula by putting $a = 0$.}
+\[\frac{1}{2} F(0) + \sum_{n=1}^{\infty} F(n) = \int_0^{\infty} F(x) \dd x - \frac{1}{13} F'(0).\tag{59.15}\]
+\section{Magnetism of an electron gas. Strong fields}
+
+Let us now consider fields for which $\beta H$ is again small in comparison with $\mu$, but need not be small in comparison with $T$:
+\[T \lesssim \beta H \ll \mu.\tag{60.1}\]
+Under these conditions, the effects of the quantisation of orbital motion cannot be separated from the spin effects, and both must be considered together; thus we must start from (59.14) in calculating $\Omega$.
+
+We shall see that the magnetisation of the electron gas for $\beta H \gtrsim T$ contains a part which oscillates with a large amplitude as a function of $H$, and it is this oscillatory part of the magnetisation that will concern us here.
+
+To separate the oscillatory parts of the thermodynamic quantities, it is convenient to transform the sum (59.14) by means of Poisson's formula:\fn{This formula follows from the equation
+\[\sum_{n=-\infty}^{\infty} \delta(x-n) = \sum_{k=-\infty}^{\infty} e^{2nikx};\]
+the sum of the delta functions on the left is a periodic function of $x$ with unit period, and the sum on the right is the expansion of this function as a Fourier series. On multiplying the equation by any function $F(x)$ and integrating over $x$ from 0 to $\infty$, we get equation (60.2); the integral $\int F(x) \delta(x) \dd x$, which is the term with $n = 0$, extended only over the region on one side of $x = 0$, gives $\frac{1}{2} F(0)$.}
+\[\frac{1}{2} F(0) + \sum_{n=1}^{\infty} F(n) = \int_0^{\infty} F(x) \dd x + 2 \operatorname{re} \sum_{k=1}^{\infty} \int_0^{\infty} F(x) e^{2nikx} \dd x,\tag{60.2}\]
+after which it becomes
+\[\Omega = \Omega_0(\mu) + \frac{TmV}{\pi^2 \hbar^3} \operatorname{re} \sum_{k=1}^{\infty} I_k,\tag{60.3}\]
+% Source PDF 195
+\origpage{176}%
+where
+\[I_k = -2\beta H \int_{-\infty}^{\infty} \int_{\delta}^{\infty} \log \left[ 1 + \exp \left( \frac{\mu}{T} - \frac{p_z^2}{2mT} - \frac{2x\beta H}{T} \right) \right] e^{2\pi i k x} \dd x \dd p_z,\tag{60.4}\]
+and $\Omega_0(\mu)$ is the thermodynamic potential in the absence of the field.
+
+In the integrals $I_k$, we replace the variable $x$ by $\varepsilon = p_z^2/2m + 2x\beta H$. For the required oscillatory part of the integrals, denoted by $I_k$, we have
+\[I_k = - \int_{-\infty}^{\infty} \int_{\delta}^{\infty} \log \left[ 1 + \exp \left( \frac{\mu - \varepsilon}{T} \right) \right] \exp \left( \frac{\ii \pi k \varepsilon}{\beta H} \right) \exp \left( -\frac{\ii \pi k p_z^2}{2m\beta H} \right) \dd \varepsilon \dd p_z.\]
+In the integral over $p_z$, the important values are $p_z^2/2m \sim \beta H$. The oscillatory part of the integral, however, comes from the range of values of $\varepsilon$ near $\mu$ (see below); the lower limit of integration over $\varepsilon$ is therefore taken as zero instead of $p_z^2/2m$.
+
+The integration over $p_z$ is separable and is effected by means of the formula\fn{This is derived by rotating the path of integration in the complex $p$-plane: we put $p = \e^{-\ii \pi/4}u$ and integrate over real $u$ from $-\infty$ to $\infty$.}
+\[\int_{-\infty}^{\infty} \e^{-\ii \alpha p^4} \dd p = \e^{-\ii \pi/4} \sqrt{\frac{\pi}{\alpha}},\]
+leaving
+\[I_k = -\e^{-\ii \pi/4} \sqrt{\frac{2m\beta H}{k}} \int_{\delta}^{\infty} \log [1 + e^{(\mu-\varepsilon)/T}] \e^{\ii \pi k \varepsilon/\beta H} \dd \varepsilon.\]
+In this integral, we integrate twice by parts, and in the remaining integral make the change of variable $(\varepsilon - \mu)/T = \xi$. Omitting the non-oscillatory part, we have
+\[I_k = \frac{\sqrt{(2m)(\beta H)^{5/2}}}{T\pi^2 k^{5/2}} \exp \left( \frac{\ii \pi k \mu}{\beta H} - \frac{\ii \pi}{4} \right) \int_{-\infty}^{\infty} \frac{e^{\xi}}{(e^{\xi} + 1)^2} \exp \left( \frac{\ii \pi k T}{\beta H} \xi \right) \dd \xi.\]
+The lower limit $-\mu/T$ of the integral over $\xi$ is replaced by $-\infty$, since $\mu \gg T$. When $\beta H \gtrsim T$, the range $\xi \sim 1$ predominates in the integral, i.e.~the range
+% Source PDF 196
+\origpage{177}%
+of $\varepsilon$ values near $\mu$ ($\varepsilon - \mu \sim T$). The integral is calculated from the formula\fn{By the substitution $u = 1/(e^{\varepsilon} + 1)$, the integral is reduced to a beta function:
+\[\int_0^1 (1-u)^{\ii \alpha} u^{-\ii \alpha} \dd u = \Gamma(1+\ii \alpha) \Gamma(1-\ii \alpha) / \Gamma\tag{2}\]
+and the result given in the text follows, since
+\[\Gamma(1-z) \Gamma(1+z) = \pi z / \sin \pi z.\]}
+\[\int_{-\infty}^{\infty} \frac{e^{\varepsilon}}{(e^{\varepsilon} + 1)^2} \e^{\ii \alpha\varepsilon} \dd \varepsilon = \frac{\pi\alpha}{\sinh \pi\alpha}.\]
+We finally have for the oscillatory part of $\Omega$
+\[\Omega = \frac{\sqrt{2(m\beta H)^{3/2} TV}}{\pi^2 \hbar^3} \sum_{k=1}^{\infty} \frac{\cos(\pi\mu k/\beta H - \frac{1}{4}\pi)}{k^{3/2} \sinh(\pi^2 kT/\beta H)}.\tag{60.5}\]
+In calculating the magnetic moment as the derivative of (60.5), only the most rapidly varying factors need be differentiated, namely the cosines in the numerators. This gives
+\[\tilde{\mathfrak{M}} = - \frac{\sqrt{(2\beta)m^{3/2}\mu TV}}{\pi \hbar^3 \sqrt{H}} \sum_{k=1}^{\infty} \frac{\sin(\pi\mu k/\beta H - \frac{1}{4}\pi)}{\sqrt{k} \sinh(\pi^2 kT/\beta H)}\tag{60.6}\]
+(L. D. Landau, 1939). This function oscillates with high frequency. Its ``period'' in the variable $1/H$ is constant,
+\[\Delta(1/H) = 2\beta/\mu,\tag{60.7}\]
+independent of the temperature. Here $\Delta H/H \sim \beta H/\mu \ll 1$.\fn{The oscillations of the magnetisation were qualitatively predicted by Landau (1930). In metals, this phenomenon is called the \emph{de Haas-van Alphen effect}.}
+
+When $\beta H \sim T$, the amplitude of oscillation of the magnetic moment $\tilde{\mathfrak{M}} \sim V\mu H^{1/2}(m\beta)^{3/2} \hbar^{-3}$. The ``monotonic'' part $\overline{\mathfrak{M}}$ of the magnetisation, determined from the susceptibility calculated in \S{}59, is $\overline{\mathfrak{M}} \sim V\mu^{1/2} H m^{3/2} \beta^2 \hbar^{-3}$. Hence $\overline{\mathfrak{M}}/\overline{\mathfrak{M}} \sim (\mu/\beta H)^{1/2}$; the amplitude of the oscillating part is large compared with the monotonic part. However, if $\beta H \ll T$, this amplitude is exponentially small, as $\exp(-\pi^2 T/\beta H)$, and becomes negligible.
+
+% Source PDF 197
+\origpage{178}%
+\section{A relativistic degenerate electron gas}
+
+As the gas is compressed, the mean energy of the electrons increases ($\varepsilon_F$ increases); when it becomes comparable with $mc^2$, relativistic effects begin to be important. Here we shall discuss in detail a completely degenerate extreme relativistic electron gas, the energy of whose particles is large compared with $mc^2$. In this case the relation between the energy and momentum of a particle is
+\[\varepsilon = cp.\tag{61.1}\]
+The previous formulae (57.1) and (57.2) give the number of quantum states and hence the limiting momentum. The limiting energy (i.e.~the chemical potential of the gas) is now
+\[\varepsilon_F = cp_F = (3\pi^2)^{1/3} \hbar c \left(\frac{N}{V}\right)^{1/3}.\tag{61.2}\]
+The total energy of the gas is
+\[E = \frac{cV}{\pi^2 \hbar^3} \int_0^{p_F} p^3 \dd p = \frac{cp_F^4}{4\pi^2 \hbar^3} V,\]
+or
+\[E = \frac{3}{4} (3\pi^2)^{1/3} \hbar c N \left(\frac{N}{V}\right)^{1/3}.\tag{61.3}\]
+The gas pressure can be obtained by differentiating the energy with respect to the volume at constant entropy (equal to zero). This gives
+\[P = \frac{E}{3V} = \frac{1}{4} (3\pi^2)^{1/3} \hbar c \left(\frac{N}{V}\right)^{4/3}.\tag{61.4}\]
+The pressure of an extreme relativistic electron gas is proportional to the 4/3 power of the density.
+
+It should be mentioned that the relation
+\[PV = \frac{1}{3}E\tag{61.5}\]
+is actually valid for an extreme relativistic gas not only at absolute zero but at all temperatures. This is easily seen by exactly the same method as that used to derive the relation (56.8), with the energy given by $\varepsilon = cp$ instead of $\varepsilon = p^2/2m$. With $\varepsilon = cp$, formula (53.4) leads to the following expression for $\Omega$:
+\[\Omega = -\frac{TV}{\pi^2 c^3 \hbar^3} \int_0^{\infty} \varepsilon^2 \log(1 + e^{(\mu-\varepsilon)/T}) \dd \varepsilon,\]
+% Source PDF 198
+\origpage{179}%
+or, integrating by parts,
+\[\Omega = -\frac{1}{3} \frac{V}{\pi^2 c^3 \hbar^3} \int_0^{\infty} \frac{e^3 \dd \varepsilon}{e^{(\varepsilon-\mu)/T} + 1} = -\frac{1}{3} E.\tag{61.6}\]
+Thus the limiting value that the pressure of any macroscopic body can have for a given $E$ (see \S{}27) is reached for an extreme relativistic Fermi gas.
+
+Using the variable of integration $z = \varepsilon/T$, we have
+\[\Omega = -\frac{VT^4}{3\pi^2 c^3 \hbar^3} \int_0^{\infty} \frac{z^3 \dd z}{e^{z-\mu/T} + 1}.\]
+This shows that
+\[\Omega = VT^4 f(\mu/T).\tag{61.7}\]
+Hence, as in \S{}56, we find that in an adiabatic process the volume, pressure and temperature of an extreme relativistic Fermi gas are related by
+\[PV^{4/3} = \text{constant}, \quad VT^3 = \text{constant}, \quad T^4/P = \text{constant}.\tag{61.8}\]
+These are the same as the usual equation of the Poisson adiabatic with $\gamma = \frac{4}{3}$; but it must be emphasised that $\gamma$ here is not the ratio of the specific heats of the gas.
+
+\problems
+
+\problem Determine the number of collisions with a wall in an extreme relativistic completely degenerate electron gas.
+
+\solution The calculation is as in \S{}57, Problem; it must be remembered that the electron velocity $v \cong c$. The result is $v = \frac{1}{4} cN/V$.
+
+\problem Determine the specific heat of a degenerate extreme relativistic electron gas.
+
+\solution Applying the formula (58.1) to the integral in (61.6), we find
+\[\Omega = \Omega_0 - \frac{(\mu T)^2}{6(c\hbar)^3} V.\]
+Hence the entropy
+\[S = \frac{\mu^2}{3(c\hbar)^3} VT = N \frac{(3\pi^2)^{2/3}}{3c\hbar} T \left( \frac{V}{N} \right)^{1/3}\]
+and the specific heat
+\[C = N \frac{(3\pi^2)^{2/3}}{3c\hbar} \left( \frac{V}{N} \right)^{1/3} T.\]
+\problem Determine the equation of state of a relativistic completely degenerate electron gas (the electron energy and momentum being related by $\varepsilon^2 = c^3 p^3 + m^2 c^4$).
+
+% Source PDF 199
+\origpage{180}%
+\solution The previous formulae (57.1) and (57.2) give the number of states and the limiting momentum, and the total energy is
+\[E = \frac{Vc}{\pi^2 \hbar^3} \int_0^{p_F} p^2 \sqrt{(m^2 c^2 + p^2)} \dd p,\]
+whence
+\[E = \frac{cV}{8\pi^2 \hbar^3} \left\{ p_F (2p_F^2 + m^2 c^2) \sqrt{(p_F^2 + m^2 c^2) - (mc)^4 \sinh^{-1}(p_F/mc)} \right\}.\]
+The pressure $P = -(\partial E / \partial V)_{S=0}$ is
+\[P = \frac{c}{8\pi^2 \hbar^3} \left\{ p_F \left( \frac{2}{3} p_F^2 - m^2 c^2 \right) \sqrt{(p_F^2 + m^2 c^2) + (mc)^4 \sinh^{-1}(p_F/mc)} \right\}.\]
+These formulae are conveniently put in parametric form, using as parameter the quantity $\xi := 4 \sinh^{-1}(p_F/mc)$. Then
+\[\begin{aligned} N/V &= (mc/\hbar)^3 \cdot (1/3\pi^2) \sinh^3 \frac{1}{4} \xi, \\ P &= (m^4 c^5 / 32\pi^2 \hbar^3) \left( \frac{1}{3} \sinh \xi - \frac{8}{3} \sinh \frac{1}{2} \xi + \xi \right), \\ E/V &= (m^4 c^5 / 32\pi^2 \hbar^3) (\sinh \xi - \xi). \end{aligned}\]
+The chemical potential $\mu$ of the gas (including the rest energy of the particle) is equal to the limiting energy $\varepsilon_F = \varepsilon(p_F)$. It is related to the density by
+\[\frac{N}{V} = \frac{1}{3\pi^2 \hbar^3} \left( \frac{\mu^2}{c^2} - m^2 c^2 \right)^{3/2}\]
+\section{A degenerate Bose gas}
+
+At low temperatures the properties of a Bose gas bear no resemblance to those of a Fermi gas. This is evident from the fact that for a Bose gas the state of lowest energy, occupied by the gas at $T = 0$, must be that with $E = 0$ (all the particles being in the quantum state with $\varepsilon = 0$), whereas a Fermi gas has a non-zero energy at absolute zero.
+
+If the temperature of the gas is lowered at constant density $N/V$, the chemical potential $\mu$ given by equation (56.5) (with the lower sign) will increase, i.e.~its absolute magnitude will decrease (since $\mu$ is negative). It reaches the value $\mu = 0$ at a temperature determined by the equation
+\[\frac{N}{V} = \frac{g(mT)^{3/2}}{2^{1/2} \pi^2 \hbar^3} \int_0^\infty \frac{\sqrt{z} \dd z}{e^z - 1}.\tag{62.1}\]
+% Source PDF 200
+\origpage{181}%
+The integral in (62.1) can be expressed in terms of the zeta function; see the second footnote to \S{}58. Denoting the required temperature by $T_0$, we obtain
+\[T_0 = \frac{3.31}{g^{2/3}} \frac{\hbar^2}{m} \left( \frac{N}{V} \right)^{2/3}\tag{62.2}\]
+For $T < T_0$, equation (56.5) has no negative solutions, whereas in Bose statistics the chemical potential must be negative at all temperatures.
+
+This apparent contradiction arises because under the conditions in question it is not legitimate to go from the summation in formula (54.3) to the integration in (56.5): in this process the first term in the sum (with $\varepsilon_k = 0$) is multiplied by $\sqrt{\varepsilon} = 0$ and so disappears from the sum; but, as the temperature decreases, more and more particles must occupy that state of lowest energy, until at $T = 0$ they are all in it. The mathematical effect of this is that, when the limit $\mu \rightarrow 0$ is taken in the sum (54.3), the sum of all the terms in the series except the first tends to a finite limit given by the integral (56.5), but the first term (with $\varepsilon_k = 0$) tends to infinity. Consequently, by letting $\mu$ tend not to zero but to some small finite value, we can make this first term in the sum take the desired finite value.
+
+In reality, therefore, the situation for $T < T_0$ is as follows. Particles with energy $\varepsilon > 0$ are distributed according to formula (56.4) with $\mu = 0$:
+\[\dd N_\varepsilon = \frac{gm^{3/2}V}{2^{1/2}\pi^2\hbar^3} \frac{\sqrt{\varepsilon} \dd \varepsilon}{e^{\varepsilon/T} - 1}.\tag{62.3}\]
+The total number of particles with energies $\varepsilon > 0$ will thus be
+\[N_{\varepsilon > 0} = \int \dd N_\varepsilon = \frac{gV(mT)^{3/2}}{2^{1/2}\pi^2\hbar^3} \int_0^\infty \frac{\sqrt{z} \dd z}{e^z - 1} = N(T/T_0)^{3/2}.\]
+The remaining
+\[N_{\varepsilon=0} = N[1 - (T/T_0)^{3/2}]\tag{62.4}\]
+particles are in the lowest state, i.e.~have energy $\varepsilon = 0$.\fn{The steady increase of particles in the state with $\varepsilon = 0$ is called \emph{Bose-Einstein condensation}. It should be emphasised that this refers only to ``condensation'' in momentum space; no condensation actually occurs in the gas, of course.} The energy of the gas for $T < T_0$ is, of course, determined only by the particles with $\varepsilon > 0$; putting $\mu = 0$ in (56.7), we have
+\[E = \frac{gV(mT)^{3/2}T}{2^{1/2}\pi^2\hbar^3} \int_0^\infty \frac{z^{3/2} \dd z}{e^z - 1}.\]
+
+% Source PDF 201
+\origpage{182}%
+This integral reduces to $\zeta(\frac{5}{2})$ (see the second footnote to \S{}58), and we obtain
+\[\begin{aligned} E &= 0.770NT(T/T_0)^{3/2} \\ &= 0.128g(m^{3/2}T^{5/2}/\hbar^3)V. \end{aligned}\tag{62.5}\]
+The specific heat is therefore
+\[C_v = 5E/2T,\tag{62.6}\]
+i.e.~is proportional to $T^{3/2}$. Integration of the specific heat gives the entropy:
+\[S = 5E/3T,\tag{62.7}\]
+and the free energy is
+\[F = E - TS = -\frac{2}{3}E.\tag{62.8}\]
+This is obvious, since for $\mu = 0$
+\[F = \Phi - PV = N\mu + \Omega = \Omega.\]
+The pressure is
+\[P = -(\partial F / \partial V)_T = 0.0851gm^{3/2}T^{5/2}/\hbar^3.\tag{62.9}\]
+We see that for $T < T_0$ the pressure is proportional to $T^{5/2}$ and is independent of the volume. This is the natural consequence of the fact that particles in a state with $\varepsilon = 0$ have no momentum and make no contribution to the pressure.
+
+At the point $T = T_0$ itself, all the above-mentioned thermodynamic quantities are continuous, but it may be shown that the derivative of the specific heat with respect to temperature is discontinuous there (see the Problem). The curve of the specific heat itself as a function of temperature has a change in slope at $T = T_0$, and the specific heat has its maximum value there (equal to $1.28 \times 3N/2$).\fn{Note, however, that this behaviour of the specific heat is the result of entirely neglecting the interaction of the gas particles; even a weak interaction changes the situation.}
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the discontinuity of the derivative $(\partial C_v / \partial T)_V$ at $T = T_0$.
+
+\solution To solve this problem we must determine the energy of the gas for small positive $T - T_0$. The equation (56.5) is identical with
+\[N = N_0(T) + \frac{gVm^{3/2}}{2^{1/2}\pi^2\hbar^3} \int_0^\infty \left[ \frac{1}{e^{(\varepsilon - \mu)/T - 1}} - \frac{1}{e^{\varepsilon/T - 1}} \right] \sqrt{\varepsilon} \dd \varepsilon,\]
+% Source PDF 202
+\origpage{183}%
+where $N_0(T)$ is given by (62.1). Expanding the integrand and using the fact that $\mu$ is small near the point $T = T_0$, and therefore the important part of the integral arises from the region where $\varepsilon$ is small, we find that the integral is equal to
+\[T\mu \int_0^\infty \frac{\dd \varepsilon}{\sqrt{\varepsilon(\varepsilon+|\mu|)}} = -\pi T \sqrt{|\mu|}.\tag{1}\]
+Substituting this value and then expressing $\mu$ in terms of $N - N_0$, we have
+\[-\mu = \frac{2\pi^2 \hbar^0}{g^2 m^3} \left( \frac{N_0 - N}{TV} \right)^2.\]
+To the same accuracy we can write
+\[\frac{\partial E}{\partial \mu} = -\frac{3}{2} \frac{\partial \mathcal{L}}{\partial \mu} = \frac{3}{2} N \cong \frac{3}{2} N_0,\]
+whence
+\[E = E_0 + \frac{3}{2} N_0 \mu = E_0 - \frac{3\pi^2 \hbar^0}{g^2 m^3} N_0 \left( \frac{N_0 - N}{TV} \right)^2,\]
+where $E_0 = E_0(T)$ denotes the energy for $\mu = 0$, i.e.~the function (62.5). The second derivative of the second term with respect to temperature will clearly give the required discontinuity. The result of the calculation is
+\[\mathcal{A} \left( \frac{\partial C_v}{\partial T} \right)_\nu = -\frac{6\pi^2 \hbar^0}{g^2 m^3 V^2} \left[ N_0 \left( \frac{1}{T} \frac{\partial N_0}{\partial T} \right)^2 \right]_{T=T_0} = -3.66 N/T_0.\tag{2}\]
+The value of the derivative $(\partial C_v / \partial T)_\nu$ for $T = T_0 - 0$ is, from (62.5), $+2.89 N/T_0$, and for $T = T_0 + 0$ it is therefore $-0.77 N/T_0$.
+
+\section{Black-body radiation}
+
+The most important application of Bose statistics relates to electromagnetic radiation which is in thermal equilibrium---called \emph{black-body radiation}. Such radiation may be regarded as a gas consisting of photons. The linearity of the equations of electrodynamics expresses the fact that photons do not interact with one another (the principle of superposition for the electromagnetic field), so that the photon gas is an ideal gas. Because the angular momentum of the photons is integral, this gas obeys Bose statistics.
+
+If the radiation is not in a vacuum but in a material medium, the condition for an ideal photon gas requires also that the interaction between radiation and matter should be small. This condition is satisfied in gases throughout the radiation spectrum except for frequencies in the neighbourhood of absorption lines of the material, but at high densities of matter it may be violated except at very high temperatures.
+
+% Source PDF 203
+\origpage{184}%
+It should be remembered that at least a small amount of matter must be present if thermal equilibrium is to be reached in the radiation, since the interaction between the photons themselves may be regarded as completely absent.\fn{Apart from the entirely negligible interaction (the scattering of light by light) which is due to the possible production of virtual electron-positron pairs.} The mechanism by which equilibrium can be established consists in the absorption and emission of photons by matter. This results in an important specific property of the photon gas: the number of photons $N$ in it is variable, and not a given constant as in an ordinary gas. Thus $N$ itself must be determined from the conditions of thermal equilibrium. From the condition that the free energy of the gas should be a minimum (for given $T$ and $V$), we obtain as one of the necessary conditions $\partial F/\partial N = 0$. Since $(\partial F/\partial N)_{T,V} = \mu$, this gives
+\[\mu = 0,\tag{63.1}\]
+i.e.~the chemical potential of the photon gas is zero.
+
+The distribution of photons among the various quantum states with definite values of the momentum $\hbar\mathbf{k}$ and energies $\varepsilon = \hbar\omega = \hbar ck$ (and definite polarisations) is therefore given by formula (54.2) with $\mu = 0$:
+\[\bar{n}_{\mathbf{k}} = 1/(e^{\hbar\omega/T} - 1).\tag{63.2}\]
+This is called \emph{Planck's distribution}.
+
+Assuming that the volume is sufficiently large, we can make the usual change (see \emph{Fields},\S{}52) from the discrete to the continuous distribution of eigenfrequencies of the radiation. The number of modes of oscillation for which the components of the wave vector $\mathbf{k}$ lie in the intervals $\dd^3k = \dd k_x \dd k_y \dd k_z$ is $V \dd^3k/(2\pi)^3$, and the number of modes for which the absolute magnitude of the wave vector lies in the range $\dd k$ is correspondingly $V \cdot 4\pi k^2 \dd k/(2\pi)^3$. Using the frequency $\omega = ck$ and multiplying by 2 (for the two independent directions of polarisation of the oscillations), we obtain the number of quantum states of photons with frequencies between $\omega$ and $\omega + \dd \omega$:
+\[V\omega^2 \dd \omega/\pi^2 c^3.\tag{63.3}\]
+Multiplying the distribution (63.2) by this quantity, we find the number of photons in this frequency interval:
+\[\dd N_\omega = \frac{V}{\pi^2 c^3} \frac{\omega^2 \dd \omega}{e^{\hbar\omega/T} - 1},\tag{63.4}\]
+and a further multiplication by $\hbar\omega$ gives the radiation energy in this segment of the spectrum:
+\[\dd E_\omega = \frac{V\hbar}{\pi^2 c^3} \frac{\omega^3 \dd \omega}{e^{\hbar\omega/T} - 1}.\tag{63.5}\]
+% Source PDF 204
+\origpage{185}%
+This formula for the spectral energy distribution of black-body radiation is called \emph{Planck's formula}.\fn{The discovery of this law by M. Planck (1900) was the foundation of the quantum theory.} In terms of the wavelength $\lambda = 2\pi c/\omega$, it becomes
+\[\dd E_\lambda = \frac{16\pi^2 c^2 \hbar V}{\lambda^5} \frac{\dd \lambda}{e^{2\pi\hbar c/T\lambda} - 1}.\tag{63.6}\]
+At low frequencies ($\hbar\omega \ll T$), formula (63.5) gives
+\[\dd E_\omega = V(T/\pi^2 c^3)\omega^2 \dd \omega.\tag{63.7}\]
+This is the \emph{Rayleigh-Jeans formula}. It should be noticed that formula (63.7) does not contain the quantum constant $\hbar$, and can be derived by multiplying by $T$ the number of modes (63.3); in this sense it corresponds to classical statistics, in which an energy $T$ must correspond to each ``vibrational degree of freedom''---the law of equipartition (\S{}44).
+
+In the opposite limiting case of high frequencies ($\hbar\omega \gg T$), formula (63.5) becomes
+\[\dd E_\omega = V(\hbar/\pi^2 c^3)\omega^3 e^{-\hbar\omega/T} \dd \omega.\tag{63.8}\]
+This is \emph{Wien's formula}.
+
+Figure 7 shows a graph of the function $x^3/(e^x - 1)$, corresponding to the distribution (63.5).
+\begin{figure}[htbp]
+  \centering\input{figures/fig007}
+  \caption{}\label{fig:7}
+\end{figure}
+The density of the spectral frequency distribution of the energy of black-body radiation, $\dd E_\omega/\dd \omega$, has a maximum at a frequency $\omega_m$ given by
+\[\hbar\omega_m/T = 2.822.\tag{63.9}\]
+% Source PDF 205
+\origpage{186}%
+Thus, when the temperature rises, the position of the maximum of the distribution is displaced towards higher frequencies in proportion to $T$ (the \emph{displacement law}).\fn{The wavelength distribution density $\dd E_\lambda/\dd \lambda$ also has a maximum, but at a different value of the corresponding ratio: $2\pi\hbar c/T\lambda_m = 4.965$. Thus the maximum $\lambda_m$ of the wavelength distribution is displaced in inverse proportion to the temperature.}
+
+Let us calculate the thermodynamic quantities for black-body radiation. For $\mu = 0$, the free energy is the same as $\Omega$ (since $F = \Phi - PV = N\mu + \Omega$). According to formula (54.4), in which we put $\mu = 0$ and change in the usual way (by means of (63.3)) from summation to integration, we obtain
+\[F = T \frac{V}{\pi^2 c^3} \int_0^\infty \omega^2 \log(1 - e^{-\hbar\omega/T}) \dd \omega.\tag{63.10}\]
+With the new variable of integration $x = \hbar\omega/T$, integration by parts gives
+\[F = -V \frac{T^4}{3\pi^2 \hbar^3 c^3} \int_0^\infty \frac{x^3 \dd x}{e^x - 1}.\]
+The integral is equal to $\pi^4/15$ (see the second footnote to \S{}58). Thus
+\[\begin{aligned} F &= -V \cdot \pi^2 T^4 / 45(\hbar c)^3 \\ &= -4\sigma V T^4 / 3c. \end{aligned}\tag{63.11}\]
+If $T$ is measured in degrees, the coefficient $\sigma$ (called the \emph{Stefan-Boltzmann constant}) is
+\[\begin{aligned} \sigma &= \pi^2 k^4 / 60 \hbar^3 c^2 \\ &= 5.67 \times 10^{-5} \text{ g/sec}^3 \text{ \dd eg}^4. \end{aligned}\tag{63.12}\]
+The entropy is
+\[S = -\partial F / \partial T = 16\sigma V T^3 / 3c,\tag{63.13}\]
+and is proportional to the cube of the temperature. The total radiation energy $E = F + TS$ is
+\[E = 4\sigma V T^4 / c = -3F.\tag{63.14}\]
+This expression could, of course, be derived also by direct integration of the distribution (63.5). Thus the total energy of black-body radiation is proportional to the fourth power of the temperature. This is \emph{Boltzmann's law}.
+
+For the specific heat of the radiation $C_v$ we have
+\[C_v = (\partial E / \partial T)_V = 16\sigma T^3 V / c.\tag{63.15}\]
+% Source PDF 206
+\origpage{187}%
+Finally, the pressure is
+\[P = -(\partial F/\partial V)_T = 4\sigma T^4/3c,\tag{63.16}\]
+\[PV = \frac{1}{3}E.\tag{63.17}\]
+Thus for a photon gas the same limiting value of the pressure is obtained as for an extreme relativistic electron gas (\S{}61); this is as it should be, since the relation (63.17) is a direct consequence of the linear relation ($\varepsilon = cp$) between the energy and momentum of a particle.
+
+The total number of photons in black-body radiation is
+\[N = \frac{V}{\pi^2 c^3} \int_0^\infty \frac{\omega^2 \dd \omega}{e^{\hbar\omega/T} - 1} = \frac{VT^3}{\pi^2 c^3 \hbar^3} \int_0^\infty \frac{x^2 \dd x}{e^x - 1}.\]
+The integral can be expressed in terms of $\zeta(3)$; see the second footnote to \S{}58. Thus
+\[N = \frac{2\zeta(3)}{\pi^2} \left(\frac{T}{\hbar c}\right)^3 V = 0.244 \left(\frac{T}{\hbar c}\right)^3 V.\tag{63.18}\]
+In an adiabatic expansion (or compression) of the photon gas, the volume and temperature are related by $VT^3 = \text{constant}$. From (63.16), the pressure and volume are then related by $PV^{4/3} = \text{constant}$. A comparison with (61.8) shows that the equation of the adiabatic for a photon gas coincides (as we should expect) with that for an extreme relativistic gas.
+
+Let us consider a body in thermal equilibrium with black-body radiation around it. The body continually reflects and absorbs photons incident on it, and at the same time emits new ones, and in equilibrium all these processes balance in such a way that the distribution of photons in frequency and direction remains unchanged on the average.
+
+Owing to the complete isotropy of the black-body radiation, each volume element emits a flux of energy uniformly in all directions. We use the notation
+\[e_0(\omega) = \frac{1}{4\pi V} \frac{\dd E_\omega}{\dd \omega} = \frac{\hbar\omega^3}{4\pi^3 c^3 (e^{\hbar\omega/T} - 1)}\tag{63.19}\]
+for the spectral density of black-body radiation per unit volume and unit solid angle. Then the energy flux density with frequencies in the interval $\dd \omega$ leaving each point and entering the solid angle element $\dd \omega$ is $ce_0(\omega) \dd \omega$. The radiation energy (with frequencies in $\dd \omega$) incident in unit time on unit area of the surface of the body at an angle $\theta$ to the normal is therefore $ce_0(\omega) \cos \theta \dd \omega \dd \omega$, $\dd \omega = 2\pi \sin \theta \dd \theta$.
+
+Let $A(\omega, \theta)$ denote the absorbing power of the body as a function of the frequency and direction of incidence of the radiation; this quantity is defined as the fraction of the radiation energy incident on the surface of the body, in the given frequency interval, which is absorbed by the body, not including the radiation (if any) which passes through the body. Then the quantity of
+% Source PDF 207
+\origpage{188}%
+radiation absorbed per unit time and surface area will be
+\[ce_0(\omega) A(\omega, \theta) \cos \theta \text{ \dd o } \dd \omega.\tag{63.20}\]
+Let us assume that the body does not scatter radiation and is not fluorescent, i.e.~that the reflection occurs without change in the angle $\theta$ or in the frequency. We shall also suppose that the radiation does not pass through the body; in other words, all radiation not reflected is completely absorbed. Then the quantity of radiation (63.20) must be balanced by the radiation emitted by the body itself in the same directions at the same frequencies. Denoting by $J(\omega, \theta) \dd \omega$ the intensity of emission from unit area of the surface and equating it to the absorbed energy, we obtain
+\[J(\omega, \theta) = ce_0(\omega) A(\omega, \theta) \cos \theta.\tag{63.21}\]
+The functions $J(\omega, \theta)$ and $A(\omega, \theta)$ are, of course, different for different bodies, but we see that their ratio is independent of the properties of the body and is a universal function of frequency and direction:
+\[J(\omega, \theta)/A(\omega, \theta) = ce_0(\omega) \cos \theta,\]
+which is determined by the energy distribution in the black-body radiation spectrum (at a temperature equal to that of the body). This is \emph{Kirchhoff's law}.
+
+If the body scatters radiation, Kirchhoff's law can be formulated only in a more restricted way. Since in this case reflection occurs with a change in the angle $\theta$, we can derive from the condition of equilibrium only the requirement that the radiation (of a given frequency) absorbed from all directions should be equal to the total emission from the body in all directions:
+\[\int J(\omega, \theta) \dd \omega = ce_0(\omega) \int A(\omega, \theta) \cos \theta \dd \omega.\tag{63.22}\]
+The angle $\theta$ also changes, in general, when radiation can pass through the body (because of refraction on entering and leaving the body). In this case the relation (63.22) must be integrated over the entire surface of the body; the functions $A(\omega, \theta)$ and $J(\omega, \theta)$ now depend not only on the material of the body but also on its shape and on the point considered on its surface.
+
+Finally, when there is scattering with change of frequency (fluorescence), Kirchhoff's law applies only to the integrals over both direction and frequency of the radiation:
+\[\iint J(\omega, \theta) \dd \omega \dd \omega = c \iint e_0(\omega) A(\omega, \theta) \cos \theta \dd \omega \dd \omega.\tag{63.23}\]
+A body which completely absorbs all radiation incident on it is called a \emph{black body}.\fn{Such a body can be realised in the form of a cavity with highly absorbing internal walls and a small aperture. Any ray entering through the aperture can return to it and leave the cavity only after repeated reflection from the walls of the cavity. When the aperture is sufficiently small, therefore, the cavity will absorb practically all the radiation incident on the aperture, and so the surface of the aperture will be a black body.} For such a body, $A(\omega, \theta) = 1$ by definition, and its emissive
+% Source PDF 208
+\origpage{189}%
+power is entirely determined by the function
+\[J_0(\omega, \theta) = ce_0(\omega) \cos \theta,\tag{63.24}\]
+which is the same for all black bodies. It may be noted that the intensity of emission from a black body is a very simple function of direction, being proportional to the cosine of the angle to the normal to the surface of the body. The total intensity of emission from a black body, $J_0$, is obtained by integrating (63.24) over all frequencies and over a hemisphere:
+\[J_0 = c \int_0^\infty e_0(\omega) \dd \omega \int_0^{\pi/2} 2\pi \cos \theta \sin \theta \dd \theta = cE/4V,\]
+where $E$ is given by (63.14). Thus
+\[J_0 = \sigma T^4,\tag{63.25}\]
+i.e.~the total intensity of emission from a black body is proportional to the fourth power of its temperature.
+
+Finally, let us consider radiation not in thermal equilibrium, having a non-equilibrium spectral or directional distribution. Let $e(\omega, \mathbf{n}) \dd \omega \dd o$ be the volume density of this radiation in the frequency interval $\dd \omega$ and with the direction $\mathbf{n}$ of the wave vector lying in the solid-angle element $\dd o$. We can use the concept of the temperature of the radiation in each small interval of frequency and direction, defined as the temperature for which the density $e(\omega, \mathbf{n})$ is equal to that given by Planck's formula, i.e.~$e(\omega, \mathbf{n}) = e_0(\omega)$. Denoting this temperature by $T_{\omega, \mathbf{n}}$, we have
+\[T_{\omega, \mathbf{n}} = \frac{\hbar\omega}{\log \left\{ 1 + \frac{\hbar\omega^3}{4\pi^3 c^3} \cdot \frac{1}{e(\omega, \mathbf{n})} \right\}}.\tag{63.26}\]
+Let us imagine a black body emitting into a surrounding vacuum. The radiation is propagated freely along straight lines and will not be in thermal equilibrium outside the body; it is by no means isotropic, as equilibrium radiation must be. Since the photons are propagated in a vacuum and do not interact with one another, we are in a position to apply Liouville's theorem rigorously to the photon distribution function in the corresponding phase space of coordinates and wave-vector components.\fn{When considering the limiting case of geometrical optics, we can speak of coordinates of a photon.} According to this theorem, the distribution function remains constant along the phase trajectories. But the distribution function is, apart from a factor dependent on frequency, the same as the volume density of radiation of a given frequency and
+% Source PDF 209
+\origpage{190}%
+direction, $e(\omega, \mathbf{n}, \mathbf{r})$. Since the radiation frequency is also constant during propagation, we have the following important result: in every solid-angle element where radiation is propagated (from a given point in space) the radiation density $e(\omega, \mathbf{n}, \mathbf{r})$ is equal to the density within the emitting black body, i.e.~to the black-body radiation density $e_0(\omega)$. Whereas, however, for equilibrium radiation the density exists for all directions, here it exists only for a certain interval of directions.
+
+Defining the temperature of non-equilibrium radiation by (63.26), we can express the result differently by saying that the temperature $T_{\omega, \mathbf{n}}$ is equal to the temperature $T$ of the emitting black body for all directions in which radiation is being propagated (at any given point in space). If the radiation temperature is defined from the density averaged over all directions, however, it is of course less than the temperature of the black body.
+
+All these consequences of Liouville's theorem remain fully valid when reflecting mirrors and refracting lenses are present, provided, of course, that the conditions for geometrical optics to be applicable are still satisfied. By means of lenses or mirrors the radiation can be focused, i.e.~the range of directions from which rays reach a given point in space can be enlarged. This may increase the mean radiation temperature at the point considered, but the foregoing discussion shows that there is no means of raising it above the temperature of the black body which emitted the radiation.

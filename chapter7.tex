@@ -1,0 +1,470 @@
+% Source PDF 244
+\chapter{Non-ideal Gases}
+\origpage{225}%
+\section{Deviations of gases from the ideal state}
+
+\lead{The} equation of state of an ideal gas can often be applied to actual gases with sufficient accuracy. This approximation may, however, be inadequate, and it is then necessary to take account of the deviations of an actual gas from the ideal state which result from the interaction between its component molecules.
+
+Here we shall do this on the assumption that the gas is still so rarefied that triple, quadruple, etc., collisions between molecules may be neglected, and their interaction may be assumed to occur only through binary collisions.
+
+To simplify the formulae, let us first consider a monatomic actual gas. The motion of its particles may be treated classically, so that its energy has the form
+\[E(p, q) = \sum_{a=1}^N \frac{p_a^2}{2m} + U,\tag{74.1}\]
+where the first term is the kinetic energy of the $N$ atoms of the gas, and $U$ is the energy of their mutual interaction. In a monatomic gas, $U$ is a function only of the distances between the atoms. The partition function $\int e^{-E(p, q)/T} \dd \Gamma$ becomes the product of the integral over the momenta of the atoms and the integral over their coordinates. The latter integral is
+\[\int \dots \int e^{-U/T} \dd V_1 \dots \dd V_N,\]
+where the integration over each $\dd V_a = \dd x_a \dd y_a \dd z_a$ is taken over the whole volume $V$ occupied by the gas. For an ideal gas, $U = 0$, and this integral would be simply $V^N$. It is therefore clear that, on calculating the free energy from the general formula (31.5), we obtain
+\[F = F_{id} - T \log \frac{1}{V^N} \int \dots \int e^{-U/T} \dd V_1 \dots \dd V_N,\tag{74.2}\]
+where $F_{id}$ is the free energy of an ideal gas.
+
+% Source PDF 245
+\origpage{226}%
+Adding and subtracting unity in the integrand, we can rewrite formula (74.2) as
+\[F = F_{id} - T \log \left\{ \frac{1}{V^N} \int \dots \int (e^{-U/T} - 1) \dd V_1 \dots \dd V_N + 1 \right\}.\tag{74.3}\]
+For the subsequent calculations we make use of the following formal device. Let us suppose that the gas is not only sufficiently rarefied but also so small in quantity that not more than one pair of atoms may be assumed to be colliding in the gas at any one time. This assumption does not affect the generality of the resulting formulae, since we know from the additivity of the free energy that it must have the form $F = Nf(T, V/N)$ (see \S{}24), and therefore the formulae deduced for a small quantity of gas are necessarily valid for any quantity.
+
+The interaction between atoms is very small except when the two atoms concerned are very close together, i.e.~are almost colliding. The integrand in (74.3) is therefore appreciably different from zero only when some pair of atoms are very close together. According to the above assumption, not more than one pair of atoms can satisfy this condition at any one time, and this pair can be selected from $N$ atoms in $\frac{1}{2}N(N-1)$ ways. Consequently, the integral in (74.3) may be written
+\[\frac{1}{2}N(N-1) \int \dots \int (e^{-U_{id}/T} - 1) \dd V_1 \dots \dd V_N,\]
+where $U_{12}$ is the energy of interaction of the two atoms (it does not matter which two, as they are all identical); $U_{12}$ depends only on the coordinates of two atoms, and we can therefore integrate over the remaining coordinates, obtaining $V^{N-2}$. We can also, of course, write $N^2$ instead of $N(N-1)$, since $N$ is very large; substituting the resulting expression (74.3) in place of the integral, and using the fact that $\log(1+x) \cong x$ for $x \ll 1$, we have\fn{We shall see later that the first term in the argument of the logarithm in (74.3) is proportional to $N^2/V$. The expansion in question therefore depends on precisely the assumption made above, that not only the density $N/V$ but also the quantity of the gas is small.}
+\[F = F_{id} - \frac{TN^2}{2V^2} \iint (e^{-U_{id}/T} - 1) \dd V_1 \dd V_2,\]
+where $\dd V_1 \dd V_2$ is the product of differentials of the coordinates of the two atoms.
+
+But $U_{12}$ is a function only of the distance between the two atoms, i.e.~of the differences of their coordinates. Thus, if the coordinates of the two atoms are expressed in terms of the coordinates of their centre of mass and their relative coordinates, $U_{12}$ will depend only on the latter (the product of
+% Source PDF 246
+\origpage{227}%
+whose differentials will be denoted by $\dd V$). We can therefore integrate with respect to the coordinates of the centre of mass, again obtaining the volume $V$. The final result is
+\[F = F_{id} + N^2 T B(T)/V,\tag{74.4}\]
+where
+\[B(T) = \frac{1}{2} \int (1 - e^{-U_{id}/T}) \dd V.\tag{74.5}\]
+From this we find the pressure $P = -\partial F / \partial V$:
+\[P = \frac{NT}{V} \left( 1 + \frac{NB(T)}{V} \right),\tag{74.6}\]
+since $P_{id} = NT/V$. Equation (74.6) is the equation of state of the gas in the approximation considered.
+
+As we know from the theorem of small increments (\S{}15), the changes in the free energy and the thermodynamic potential resulting from small changes in the external conditions or properties of a body are equal, one being taken at constant volume and the other at constant pressure.
+
+If we regard the deviation of a gas from the ideal state as such a change, we can change directly to $\Phi$ from (74.4). To do so, we need only express the volume in terms of the pressure in the correction term in (74.4) by means of the equation of state for an ideal gas, obtaining
+\[\Phi = \Phi_{id} + NBP.\tag{74.7}\]
+The volume may hence be expressed as a function of the pressure:
+\[V = \frac{NT}{P} + NB.\tag{74.8}\]
+The whole of the foregoing discussion applies to monatomic gases. The same formulae remain valid, however, for polyatomic gases also. In this case the potential energy of interaction of the molecules depends not only on their distance apart but also on their relative orientation. If (as almost always happens) the rotation of the molecules may be treated classically, we can say that $U_{12}$ is a function of the coordinates of the centres of mass of the molecules and of rotational coordinates (angles) which define the spatial orientation of the molecules. It is easy to see that the only difference from the case of a monatomic gas amounts to the fact that $\dd V_a$ must be taken as the product of the differentials of all these coordinates of the molecule. But the rotational coordinates can always be so chosen that the integral $\int \dd V_a$ is again equal to the volume $V$ of the gas. For the integration over the coordinates of the centre of mass gives this volume $V$, while the integration over angles gives a constant, and the angles can always be normalised so that this constant is unity. Thus all the formulae derived in this section have the
+% Source PDF 247
+\origpage{228}%
+same form for polyatomic gases, the only difference being that in (74.5) $\dd V$ is now the product of the differentials of coordinates defining both the distance between two molecules and their relative orientation.\fn{If the particles in the gas have spin, the form of the function $U_{12}$ depends in general on the orientation of the spins. In that case a summation over spin orientations must be added to the integration with respect to $\dd V$.}
+
+All the above formulae are meaningful, of course, only if the integral (74.5) converges. For this to be so it is certainly necessary that the forces of interaction between the molecules should decrease sufficiently rapidly with increasing distance: $U_{12}$ must decrease at large distances more rapidly than $1/r^3$.\fn{This condition is always satisfied for atomic and molecular gases: the forces of interaction between electrically neutral atoms or molecules (including dipoles), when averaged over the relative orientations of the particles, decrease at large distances as $U_{12} \propto 1/r^6$; see \emph{Quantum Mechanics}, \S{}89.}
+
+If this condition is not satisfied, a gas consisting of identical particles cannot exist as a homogeneous body. In this case every region of matter will be subject to very large forces exerted by distant parts of the gas. The regions near to and far from the boundary of the volume occupied by the gas will therefore be in quite different conditions, and so the gas is no longer homogeneous.
+\begin{figure}[htbp]
+  \centering\input{figures/fig011}
+  \caption{}\label{fig:11}
+\end{figure}
+For monatomic gases the function $U_{12}(r)$ has the form shown in Fig.~11; the abscissa is the distance $r$ between the atoms. At small distances, $U_{12}$ increases with decreasing distance, corresponding to repulsive forces between the atoms; beginning approximately at the place where the curve crosses the abscissa axis, it rises steeply, so that $U_{12}$ rapidly becomes very large, corresponding to the mutual ``impenetrability'' of the atoms (for which reason the distance $r_0$ is sometimes called the radius of the atom). At large distances, $U_{12}$ increases slowly, approaching zero asymptotically. The increase of $U_{12}$ with distance corresponds to a mutual attraction of the atoms. The minimum
+% Source PDF 248
+\origpage{229}%
+of $U_{12}$ corresponds to a stable equilibrium. The absolute value $U_0$ of the energy at this point is usually small, being of the order of the critical temperature of the substance.
+
+For a polyatomic gas, the interaction energy has a similar form, but it cannot, of course, be represented by the curve in Fig.~11, since it is a function of a larger number of variables.
+
+This information as to the nature of the function $U_{12}$ is sufficient to determine the sign of $B(T)$ in the limiting cases of high and low temperatures. At high temperatures ($T \gg U_0$) we have $|U_{12}|/T \ll 1$ throughout the region $r > 2r_0$, and the integrand in $B(T)$ (74.5) is almost zero. Thus the value of the integral is mainly determined by the region $r < 2r_0$, where $U_{12}/T$ is large and positive; in this region, therefore, the integrand is positive, and so the integral itself is positive. Thus $B(T)$ is positive at high temperatures.
+
+At low temperatures ($T \ll U_0$), on the other hand, the region $r > 2r_0$ is the important one in the integral, and in this region $U_{12}/T$ is large and negative. At sufficiently low temperatures, therefore, $B(T)$ must be negative, and its temperature dependence is essentially given by the exponential factor $-e^{U_0/T}$.
+
+Being positive at high temperatures and negative at low temperatures, $B(T)$ must pass through zero at some temperature.\fn{The temperature $T_B$ for which $B(T_B) = 0$ is called the \emph{Boyle point}. If $PV/T$ is plotted against $P$ for various given $T$, the isotherm $T = T_B$ has a horizontal tangent as $P \rightarrow 0$, and separates isotherms with positive and negative initial slopes; all the isotherms start from the point $PV/T = 1$, $P = 0$.}
+
+Finally, let us consider a Joule-Thomson process involving a non-ideal gas. The variation of temperature during the process is given by the derivative
+\[\left(\frac{\partial T}{\partial P}\right)_w = \frac{1}{C_p} \left[ T \left( \frac{\partial V}{\partial T} \right)_p - V \right];\tag{74.9}\]
+see (18.2). For an ideal gas this derivative is of course zero, but for a gas with the equation of state (74.8) we have
+\[\left(\frac{\partial T}{\partial P}\right)_w = \frac{N}{C_p} \left( T \frac{\dd B}{\dd T} - B \right) = \frac{N}{2C_p} \int \left[ e^{-U_0/T} \left( 1 - \frac{U_{12}}{T} \right) - 1 \right] \dd V.\tag{74.10}\]
+As in the discussion of $B(T)$, it is easy to see that at high temperatures $(\partial T/\partial P)_w < 0$, i.e.~when the gas goes from a higher to a lower pressure in a Joule-Thomson process its temperature rises; at low temperatures, $(\partial T/\partial P)_w > 0$, i.e.~the gas temperature falls with the pressure. At a definite temperature for each gas, called the \emph{inversion point}, the Joule-Thomson effect must therefore change sign.\fn{It will be recalled that we are considering a gas which is only slightly non-ideal, so that the pressure is relatively low. The result that the inversion point is independent of pressure is valid only in this approximation; cf.~\S{}76, Problem 4.}
+
+% Source PDF 249
+\origpage{230}%
+\problems
+
+\problem Determine $B(T)$ for a gas whose particles repel one another according to $U_{12} = \alpha/r^n$ ($n > 3$).
+
+\solution In (74.5) we put $\dd V = 4\pi r^2 \dd r$ and integrate by parts with respect to $r$ from 0 to $\infty$; the substitution $\alpha/Tr^n = x$ then reduces the integral to a gamma function:
+\[B(T) = \frac{2\pi}{3} \left( \frac{\alpha}{T} \right)^{3/n} \Gamma\left(1 - \frac{3}{n}\right).\]
+\problem The \emph{fugacity} of a gas is the pressure $P^*$ which it would have for given values of the temperature and chemical potential if so rarefied that it could be regarded as an ideal gas. Determine the fugacity of a gas with the thermodynamic potential (74.7).
+
+\solution The chemical potential of the gas is (with $\mu_{id}$ given by (42.6))
+\[\mu = \mu_{id} + BP = T \log P + \chi(T) + BP.\]
+Equating this to $T \log P^* + \chi(T)$ by the definition of the fugacity, we have to the same accuracy as that of (74.7)
+\[P^* = P \left( 1 + \frac{BP}{T} \right) = \frac{NT}{V} \left( 1 + \frac{2NB}{V} \right).\]
+\section{Expansion in powers of the density}
+
+The equation of state (74.6) derived in \S{}74 consists essentially of the first two terms in an expansion of the pressure in powers of $1/V$:
+\[P = \frac{NT}{V} \left( 1 + \frac{NB(T)}{V} + \frac{N^2C(T)}{V^2} + \dots \right).\tag{75.1}\]
+The first term in the expansion corresponds to an ideal gas. The second term is obtaining by taking into account the interaction between pairs of molecules, and the subsequent terms must involve the interactions between groups of three, four, etc., molecules.\fn{The dimensionless small parameter with respect to which the expansion is made is actually the ratio $Nv_0/V$ of the ``volume'' $v_0$ of one molecule to the gas volume per molecule $V/N$.}
+
+The coefficients $B$, $C$, $\dots$ in the expansion (75.1) are called the second, third, etc., \emph{virial coefficients}. To determine these quantities, it is convenient to begin by calculating the potential $\Omega$, not the free energy. Let us again consider a monatomic gas, and start from the general formula (35.5), which for a gas consisting of identical particles becomes
+\[e^{-\Omega/T} = \sum_{N=0}^{\infty} \frac{1}{N!} e^{\mu N/T} \int e^{-E_N(p, q)/T} \dd \Gamma_N.\tag{75.2}\]
+% Source PDF 250
+\origpage{231}%
+The factor $1/N!$ is included and the integration is then taken simply over the whole phase space of the system of $N$ particles; cf.~(31.7).
+
+In the successive terms of the sum over $N$, the energy $E_N(p, q)$ has the following forms. For $N = 0$, of course, $E_0(p, q) \equiv 0$. For $N = 1$, it is simply the kinetic energy of one atom:
+\[E_1(p, q) = p^2/2m.\]
+For $N = 2$ it consists of the kinetic energy of the two atoms and the energy of their interaction:
+\[E_2(p, q) = \sum_{a=1}^2 \frac{p_a^2}{2m} + U_{12}.\]
+Similarly,
+\[E_3(p, q) = \sum_{a=1}^3 \frac{p_a^2}{2m} + U_{123},\]
+where $U_{123}$ is the interaction energy of three atoms (which in general is not equal to the sum $U_{12} + U_{13} + U_{23}$), and so on.
+
+We substitute these expressions in (75.2) and use the notation
+\[\xi = \frac{e^{\mu/T}}{(2\pi\hbar)^3} \int e^{-p^2/2mT} \dd^3p = \left( \frac{mT}{2\pi\hbar^2} \right)^{3/2} e^{\mu/T}.\tag{75.3}\]
+We shall see below that this is simply equal to $P_{id}/T$, where $P_{id}$ is the pressure of an ideal gas for given $T$ and $V$. We obtain
+\[\begin{aligned} \Omega = -T \log \left\{ 1 + \xi V + \frac{\xi^2}{2!} \iint e^{-U_{iv}/T} \dd V_1 \dd V_2 \right. \\ \left. + \frac{\xi^3}{3!} \iint \int e^{-U_{iv}/T} \dd V_1 \dd V_2 \dd V_3 + \dots \right\}. \end{aligned}\]
+Each of the $U_{12}$, $U_{123}$, $\dots$ is a function only of the distances between the atoms; hence, by using the relative coordinates of the atoms (relative to the first atom, say), we reduce the multiplicity of the integrals by one, with a further factor $V$ entering:
+\[\begin{aligned} \Omega = -PV = -T \log \left\{ 1 + \xi V + \frac{\xi^2 V}{2!} \int e^{-U_{iv}/T} \dd V_2 \right. \\ \left. + \frac{\xi^3 V}{3!} \iint e^{-U_{iv}/T} \dd V_2 \dd V_3 + \dots \right\}. \end{aligned}\]
+Finally, we expand this expression in powers of $\xi$; the resulting series can be written as
+\[P = T \sum_{n=1}^{\infty} \frac{J_n}{n!} \xi^n,\tag{75.4}\]
+% Source PDF 251
+\origpage{232}%
+where
+\[\begin{aligned} J_1 &= 1, \quad J_2 = \int (e^{-U_{iv}/T} - 1) \dd V_2, \\ J_3 &= \int \int (e^{-U_{iv}/T} - e^{-U_{iv}/T} - e^{-U_{iv}/T} - e^{-U_{iv}/T} + 2) \dd V_3 \dd V_2, \end{aligned}\tag{75.5}\]
+etc. The structure of the integrals $J_n$ is evident; the integrand in $J_n$ is appreciably different from zero only if $n$ atoms are close together, i.e.~in a collision of $n$ atoms.
+
+Differentiating (75.4) with respect to $\mu$, we obtain the number of particles in the gas, since $N = -(\partial\Omega/\partial\mu)_{T,\nu} = V(\partial P/\partial\mu)_{T,\nu}$. Bearing in mind that by definition (75.3) $\partial\xi/\partial\mu = \xi/T$, we have
+\[N = V \sum_{n=1}^{\infty} \frac{J_n}{(n-1)!} \xi^n.\tag{75.6}\]
+The two equations (75.4) and (75.6) give in parametric form (with parameter $\xi$) the relation between $P$, $V$ and $T$, i.e.~the equation of state of the gas. Eliminating $\xi$, we can obtain the equation of state in the form of the series (75.1) with any desired number of terms.\fn{In the first approximation, $P = T\xi$, $N = V\xi$, whence $P = NT/V = P_{id}$. In the second approximation, $P = T\xi(1 + \frac{1}{2}J_2\xi)$, $N = V\xi(1 + J_2\xi)$; eliminating $\xi$ from these equations (with the same accuracy), we have
+\[P = \frac{NT}{V} - \frac{N^2T}{2V^2} J_2,\]
+in agreement with (74.6).}
+
+\section{Van der Waals' formula}
+
+In gases the interaction between molecules is very weak. As this interaction increases, the properties of the gas differ more and more from those of ideal gases, and finally the gas condenses into a liquid. In the latter, the interaction between molecules is strong, and the properties of this interaction (and therefore those of the liquid) depend considerably on the particular liquid concerned. For this reason it is, as already mentioned, impossible to derive any general formulae giving a quantitative description of the properties of a liquid.
+
+We can, however, find an interpolation formula which gives a qualitative description of the transition between the liquid and gaseous states. This formula must give the correct results in the two limiting cases. For rarefied gases it must become the formulae valid for ideal gases. When the density increases and the gas approaches the liquid state, it must take account of the finite compressibility of the substance. Such a formula will then give
+% Source PDF 252
+\origpage{233}%
+a qualitative description of the behaviour of the gas in the intermediate range also.
+
+To derive such a formula, let us examine in more detail the deviations from the ideal state at high temperatures. As in the preceding sections, we shall first consider a monatomic gas; by the same arguments as used previously, all the resulting formulae will be equally applicable to polyatomic gases.
+
+The type of interaction between gas atoms described in \S{}74 (Fig.~11) enables us to determine the form of the leading terms in the expansion of $B(T)$ in inverse powers of the temperature; here we shall assume that the ratio $U_0/T$ is small:
+\[U_0/T \ll 1.\tag{76.1}\]
+Since $U_{12}$ depends only on the distance $r$ between the atoms, we write in the integral (74.5) $\dd V = 4\pi r^2 \dd r$. Dividing the range of integration with respect to $r$ into two parts, we write
+\[B(T) = 2\pi \int_0^{2r_0} (1 - e^{-U_{12}/T}) r^2 \dd r + 2\pi \int_{2r_0}^{\infty} (1 - e^{-U_{12}/T}) r^2 \dd r.\]
+For values of $r$ between 0 and $2r_0$, the potential energy $U_{12}$ is in general very large. In the first integral we can therefore neglect the term $e^{-U_{12}/T}$ in comparison with unity. Then this integral is equal to the positive quantity $b = 16\pi r_0^3/3$; if $r_0$ for a monatomic gas is regarded as the radius of the atom, then $b$ is four times its volume. In the second integral, we have everywhere $|U_{12}|/T \ll U_0/T \ll 1$. The integrand can therefore be expanded in powers of $U_{12}/T$ as far as the first non-vanishing term. The second integral then becomes
+\[-\frac{2\pi}{T} \int_{2r_0}^{\infty} |U_{12}| r^2 \dd r = -\frac{2a}{T},\]
+where $a$ is a positive constant.
+
+Thus we find
+\[B(T) = b - a/T,\tag{76.2}\]
+and substitution of this in (74.4) and (74.7) gives for the free energy of the gas
+\[F = F_{id} + N^2(Tb - a)/V,\tag{76.3}\]
+and for the thermodynamic potential
+\[\Phi = \Phi_{id} + NP(b - a/T).\tag{76.4}\]
+The desired interpolation formula can be obtained from (76.3), which itself does not satisfy the necessary conditions, since it does not take account
+% Source PDF 253
+\origpage{234}%
+of the finite compressibility of the substance. In (76.3) we substitute the expression for $F_{id}$ from (42.4); this gives
+\[F = Nf(T) - NT \log(e/N) - NT(\log V - Nb/V) - N^2a/V\tag{76.5}\]
+In deriving formula (74.4) for the free energy of a gas we assumed that the gas, though not sufficiently rarefied to be regarded as an ideal gas, nevertheless occupies such a large volume that we can neglect triple and higher-order collisions between molecules, so that the distances between molecules are in general considerably larger than their dimensions. We may say that the gas volume $V$ is always considerably greater than $Nb$; hence
+\[\begin{aligned} \log(V - Nb) &= \log V + \log(1 - Nb/V) \\ &\cong \log V - Nb/V. \end{aligned}\]
+Hence (76.5) may be written
+\[\begin{aligned} F &= Nf(T) - NT \log[e(V - Nb)/N] - N^2a/V \\ &= F_{id} - NT \log(1 - Nb/V) - N^2a/V. \end{aligned}\tag{76.6}\]
+In this form the conditions stated above are satisfied, since when $V$ is large the formula for the free energy of an ideal gas is obtained, and when $V$ is small the formula shows that the gas cannot be indefinitely compressed, since the argument of the logarithm becomes negative when $V < Nb$.
+
+If the free energy is known, we can determine the gas pressure:
+\[P = -\partial F / \partial V = \frac{NT}{V - Nb} - \frac{N^2a}{V^2}\]
+or
+\[\left(P + \frac{N^2a}{V^2}\right)(V - Nb) = NT.\tag{76.7}\]
+This is the required interpolation formula for the equation of state of an actual gas. It is called \emph{van der Waals' equation}.
+
+Van der Waals' formula is, of course, only one of an infinity of possible interpolation formulae which satisfy the requirements stated, and there is no physical reason to select any one of them; van der Waals' formula is merely the simplest and most convenient.\fn{In actual applications of this formula, the values of the constants $a$ and $b$ must be chosen so as to give the best agreement with experiment. The constant $b$ cannot then be regarded as four times the molecular volume, even for a monoatomic gas.}
+
+From (76.6) we can find the entropy of the gas:
+\[S = S_{id} + N \log(1 - Nb/V),\tag{76.8}\]
+and thence the energy $E = F + TS$:
+\[E = E_{id} - N^2a/V.\tag{76.9}\]
+% Source PDF 254
+\origpage{235}%
+Thus the specific heat $C_v = (\partial E/\partial T)_V$ of a van der Waals gas is equal to that of an ideal gas; it depends only on the temperature and, in particular, may be constant. The specific heat $C_p$ is easily seen (cf.~Problem 1) to depend not only on the temperature but also on the volume, and so cannot be constant.
+
+The second term in (76.9) corresponds to the energy of interaction of the gas molecules; it is, of course, negative, since on average the forces between molecules are attractive.
+
+\problems
+
+\problem Find $C_p - C_v$ for a non-ideal gas described by van der Waals' formula.
+
+\solution Using formula (16.10) and van der Waals' equation, we find
+\[C_p - C_v = \frac{N}{1 - 2Na(V - Nb)^2/TV^3}.\]
+\problem Find the equation of an adiabatic process for a van der Waals gas of constant specific heat $C_v$.
+
+\solution Substituting in (76.8) $S_{id} = N \log V + Nc_v \log T$ (omitting unimportant constants) and putting $S = \text{constant}$, we obtain the relation $(V - Nb)T^c = \text{constant}$. This differs from the corresponding equation for an ideal gas in that $V$ is replaced by $V - Nb$.
+
+\problem For a gas of the same kind as in Problem 2, find the change in temperature on expansion into a vacuum from volume $V_1$ to $V_2$.
+
+\solution In an expansion into a vacuum, the energy of the gas remains constant. Thus formula (76.9), with $E_{id} = NC_v T$, gives
+\[T_2 - T_1 = \frac{Na}{C_v} \left( \frac{1}{V_2} - \frac{1}{V_1} \right).\]
+\problem For a van der Waals gas find the temperature dependence of the inversion point for the Joule-Thomson effect.
+
+\solution The inversion point is determined by the equation $(\partial T/\partial V)_P = T/V$ (see (74.9)). Substitution of $T$ from (76.7) leads to an equation which has to be solved simultaneously with (76.7). Algebraic calculation gives the following dependence of the inversion point on pressure:
+\[T_{inv} = \frac{2a}{9b} (2 \pm \sqrt{(1 - 3b^2P/a)})^2.\]
+For any given pressure $P < a/3b^2$ there are two inversion points, between which the derivative $(\partial T/\partial P)_W$ is positive, while outside this temperature interval it is negative. When $P > a/3b^2$ there are no inversion points and $(\partial T/\partial P)_W < 0$ everywhere.\fn{The upper inversion point as $P \rightarrow 0$ ($T_{inv} = 2a/b$) corresponds to the case considered at the end of \S{}74. The lower inversion point for small $P$ may not occur in a gas owing to its condensation into a liquid.}
+
+% Source PDF 255
+\origpage{236}%
+\section{Relationship of the virial coefficient and the scattering amplitude}
+
+In calculating the virial coefficients in \S{}\S{}74--76 we have used classical statistics, as is practically always justifiable. There is, however, methodological interest in the problem of calculating these coefficients in the quantum case; and such a case may actually occur for helium at sufficiently low temperatures. We shall show how the second virial coefficient may be calculated with allowance for the quantisation of the binary interaction of the gas particles (E. Beth and G. E. Uhlenbeck, 1937). We shall consider a monatomic gas whose atoms have no electronic angular momentum; and having in mind the case of helium, we shall also suppose for definiteness that the nuclei of the atoms have no spin and that the atoms obey Bose statistics.
+
+In the approximation concerned, it is sufficient to retain only the first three terms in the sum over $N$ in formula (35.3), which determines the potential $\Omega$:
+\[\Omega = -T \log \left\{ 1 + \sum_n e^{(\mu - E_{1n})/T} + \sum_n e^{(2\mu - E_{2n})/T} \right\}.\tag{77.1}\]
+Here the $E_{1n}$ are the energy levels of a single atom, and the $E_{2n}$ are those of a system of two interacting atoms. Our object is to calculate only those correction terms in the thermodynamic quantities which are due to the direct interaction of the atoms; the corrections due to quantum exchange effects exist even in an ideal gas and are given by formula (56.15), according to which the exchange part of the second virial coefficient is (in the case of Bose statistics)
+\[B_{\text{exch}} = -\frac{1}{2}(\pi\hbar^2/mT)^{3/2}.\tag{77.2}\]
+Thus the problem reduces to the calculation of
+\[Z^{(2)} = \sum_n e^{(2\mu - E_{2n})/T},\]
+and from this must be subtracted the expression which would be obtained for two non-interacting atoms.
+
+The energy levels $E_{2n}$ consist of the kinetic energy of the motion of the centre of mass of the two atoms ($p^2/4m$, where $\mathbf{p}$ is the momentum of that motion, and $m$ the mass of an atom) and the energy of their relative motion. Let the latter be denoted by $\varepsilon$; this component is given by the energy levels of a particle of mass $\frac{1}{2}m$ (the reduced mass of the two atoms) moving in a central field $U_{12}(\mathbf{r})$, where $U_{12}$ is the potential energy of the interaction of the atoms. The motion of the centre of mass is always quasi-classical; integrating over its coordinates and momenta in the usual manner (cf.~\S{}42), we obtain
+\[Z^{(2)} = V e^{2\mu T} (mT/\pi\hbar^2)^{3/2} \Sigma e^{-\varepsilon/T}.\]
+
+% Source PDF 256
+\origpage{237}%
+If we denote by $Z_{\text{int}}$ the part of $Z^{(2)}$ which depends on the interaction of the particles, we can write $\Omega$ in the form
+\[\Omega = \Omega_{\text{id}} - TVe^{2\mu/T}(mT/\pi\hbar^2)^{3/2} Z_{\text{int}}.\]
+Regarding the second term as a small correction to the first term, and expressing it in terms of $T$, $V$ and $N$ by means of formula (45.5) for the chemical potential of an ideal gas, we obtain for the free energy the expression
+\[F = F_{\text{id}} - T \frac{8N^2}{V} \left( \frac{\pi\hbar^2}{mT} \right)^{3/2} Z_{\text{int}}.\]
+Differentiation with respect to $V$ gives the pressure, and the required part of the virial coefficient that is due to the interaction of the atoms is
+\[B_{\text{int}}(T) = -8(\pi\hbar^2/mT)^{3/2} Z_{\text{int}}.\tag{77.3}\]
+The spectrum of energy levels $\varepsilon$ consists of a discrete spectrum of negative values (corresponding to a finite relative motion of the atoms) and a continuous spectrum of positive values (infinite motion). We denote the former by $\varepsilon_n$; the latter may be written in the form $p^2/m$, where $\mathbf{p}$ is the momentum of the relative motion of the atoms when the distance between them has become very large. The whole of the sum $\sum \e^{\ii \mathbf{k}\cdot\mathbf{r}}$ over the discrete spectrum appears in $Z_{\text{int}}$; from the integral over the continuous spectrum we must separate the part corresponding to the free motion of non-interacting particles. To do this we proceed as follows.
+
+At large distances $\mathbf{r}$, the wave function of a stationary state with orbital angular momentum $l$ and positive energy $p^2/m$ has the asymptotic form (see \emph{Quantum Mechanics}, \S{}33)
+\[\psi = \frac{\text{constant}}{r} \times \sin\left(\frac{p}{\hbar} r - \frac{1}{2} l\pi + \delta_l\right),\]
+where the phase shifts $\delta_l = \delta_l(p)$ depend on the specific form of the field $U_{12}(r)$. Let us formally suppose that the range of variation of the distance $r$ is bounded by some very large but finite value $R$. Then the momentum $p$ can take only a discrete series of values given by the boundary condition that $\psi = 0$ for $r = R$:
+\[\frac{p}{\hbar} R - \frac{1}{2} l\pi + \delta_l = s\pi,\]
+where $s$ is an integer. For large $R$ these values are very close together and the summation in
+\[\sum_{\mathbf{p}} e^{-p^2/mT}\]
+% Source PDF 257
+\origpage{238}%
+may be replaced by an integration. To do so, we multiply the summand (for a given $l$) by
+\[\dd s = \frac{1}{\pi} \left( \frac{R}{\hbar} + \frac{\dd \delta_l}{\dd p} \right) \dd p\]
+and integrate over $p$; the result must then be multiplied by $2l+1$ (the degree of degeneracy with respect to orientations of the orbital angular momentum) and summed over $l$:
+\[\sum_p e^{-p^2/mT} = \frac{1}{\pi} \sum_l (2l+1) \int_0^\infty \left( \frac{R}{\hbar} + \frac{\dd \delta_l}{\dd p} \right) e^{-p^2/mT} \dd p.\]
+For particles obeying Bose statistics and having no spin, the coordinate wave functions must be symmetric; this means that only even values of $l$ are possible, and so the summation over $l$ is over all even integers.
+
+In free motion, all the phase shifts $\delta_l = 0$. The expression remaining when $\delta_l = 0$ is therefore the part of the sum which is unrelated to the interaction of the atoms and is to be omitted. Thus we obtain the following expression for $Z_{\text{int}}$:
+\[Z_{\text{int}} = \sum_n \e^{\ii \varepsilon_n/T} + \frac{1}{\pi} \sum_l \int_0^\infty (2l+1) \frac{\dd \delta_l}{\dd p} e^{-p^2/mT} \dd p,\tag{77.4}\]
+and the virial coefficient $B = B_{\text{exch}} + B_{\text{int}}$ is
+\[B(T) = -\frac{1}{2}(\pi\hbar^2/mT)^{3/2} (1 + 16Z_{\text{int}}).\tag{77.5}\]
+The phase shifts $\delta_l$ determine the scattering amplitude for particles moving in the field $U_{12}(r)$ by means of the formula\fn{See \emph{Quantum Mechanics}, \S{}123. The cross-section for scattering into the solid-angle element $\dd o$ is $|f(\theta)|^2 \dd o$.}
+\[f(\theta) = \frac{\hbar}{2ip} \sum_l (2l+1) (e^{2\ii \theta_l} - 1) P_l(\cos \theta),\]
+where the $P_l$ are Legendre polynomials, and $\theta$ the angle between the directions of incidence and scattering; in the present case the summation is over all even values of $l$. It is therefore possible to express the integral in (77.4) in terms of the scattering amplitude. By direct substitution of the expression for $f(\theta)$ the following relation may easily be verified:
+\[\sum_l (2l+1) \frac{\dd \delta_l}{\dd p} = \frac{1}{2\hbar} \frac{\dd }{\dd p} \{ p[f(0) + f^*(0)] \} + \frac{\ii}{4\pi\hbar^2} \int p^2 \left( f \frac{\partial f^*}{\partial p} - f^* \frac{\partial f}{\partial p} \right) \dd o.\]
+
+% Source PDF 258
+\origpage{239}%
+The sum on the left-hand side appears in the integrand in (77.4), and on substituting it and integrating by parts in one of the terms we find
+\[\begin{gathered} Z_{\text{int}} = \sum_n e^{|s_n|/T} + \frac{1}{\pi\hbar mT} \int_0^\infty p^2 e^{-p^2/mT} [f(0) + f^*(0)] \dd p \\ + \frac{\ii}{(2\pi\hbar)^2} \int \int p^2 e^{-p^2/mT} \left( f \frac{\partial f^*}{\partial p} - f^* \frac{\partial f}{\partial p} \right) \dd p \dd o. \end{gathered}\tag{77.6}\]
+If there are discrete levels in the field $U_{12}(r)$, then at sufficiently low temperatures the dependence of $B(T)$ on temperature will be mainly governed by the sum over the discrete levels, which increases exponentially with decreasing $T$. There may, however, be no discrete levels; then the virial coefficient will vary as a power of the temperature (if we bear in mind that the scattering amplitude tends to a constant limit as $p \rightarrow 0$, we easily find that at sufficiently low temperatures $B$ will be determined mainly by the term $B_{\text{exch}}$).
+
+It may be noted that in the case of a weak interaction, when particle collisions can be described by the Born approximation, the scattering amplitude is small and the third term in (77.6), which is quadratic in the amplitude, may be omitted. For weak interaction there are no bound states, and so the first term in (77.6) is also absent. Using the familiar expression for the scattering amplitude $f(0)$ in the Born approximation, it is easy to see that the expression for $F$ agrees exactly with (32.3) (without the quadratic term), as it should in this case.
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the quantum correction (of the order of $\hbar^2$) in the quasi-classical case in the virial coefficient $B(T)$ for a monatomic gas.
+
+\solution The correction to the classical free energy is given by formula (33.15). Bearing in mind that in the present case only binary interaction of atoms occurs, and that $U_{12}$ depends only on the distance between atoms, we find
+\[B_{\text{qu}} = \frac{\pi\hbar^2}{6mT^3} \int_0^\infty \left( \frac{\dd U_{12}}{\dd r} \right)^2 e^{-U_{12}/T} r^2 \dd r.\]
+This expression is the correction to the classical value given by (74.5). It may be noted that $B_{\text{qu}} > 0$.
+
+\section{Thermodynamic quantities for a classical plasma}
+
+The method given in \S{}75 for calculating the thermodynamic quantities for a non-ideal gas is certainly inapplicable to a gas consisting of charged particles with Coulomb interaction, since the integrals which appear in the formulae then diverge. Such gases must therefore be treated separately.
+
+% Source PDF 259
+\origpage{240}%
+Let us consider a completely ionised gas or \emph{plasma}. The charges on its particles will be denoted by $z_a e$, where the suffix $a$ refers to the different kinds of ion; $e$ is the unit charge and the $z_a$ are positive or negative integers. Also, let $n_{a0}$ be the number of ions of the $a$th kind per unit volume of the gas. The gas as a whole is, of course, electrically neutral, so that
+\[\sum_a z_a n_{a0} = 0.\tag{78.1}\]
+We shall suppose that the gas does not deviate greatly from the ideal state. For this to be so it is certainly necessary that the mean energy of the Coulomb interaction between two ions ($\sim (ze)^2/r$, where $r \sim n^{-1/3}$ is the mean distance between ions) should be small compared with the mean kinetic energy of the ions ($\sim T$). Thus we must have $(ze)^2 n^{1/3} \ll T$ or
+\[n \ll (T/z^2 e^2)^{3/2}.\tag{78.2}\]
+Since the plasma is electrically neutral, the mean value of the Coulomb interaction energy of its particles would be zero if they were all uniformly and independently distributed in space. The first correction terms in the thermodynamic quantities for a plasma (in comparison with the values for an ideal gas) therefore arise only when the correlation between the positions of the various particles is taken into account. As a reminder of this, we shall call these the \emph{correlation corrections}.
+
+Let us first determine the correction $E_{\text{corr}}$ to the plasma energy. As we know from electrostatics, the electrical interaction energy of a system of charged particles can be written as half the sum of the products of each charge and the potential of the field at the position of that charge due to all the other charges. In the present case
+\[E_{\text{corr}} = V \cdot \frac{1}{2} \sum_a e z_a n_{a0} \phi_a,\tag{78.3}\]
+where $\phi_a$ is the potential of the field acting on an ion of the $a$th kind due to the other charges. To calculate these potentials we proceed as follows.\fn{This method was used by P. Debye and E. Hückel to calculate the thermodynamic quantities for strong electrolytes (1923).}
+
+Each ion creates around itself a non-uniformly charged \emph{ion cloud}, which on average is spherically symmetrical. In other words, if we select any particular ion in the gas and consider the density of distribution of the other ions relative to that ion, this density will depend only on the distance $r$ from the centre. Let the density of distribution of ions (of the $a$th kind) in this ion cloud be denoted by $n_a$. The potential energy of each ion of the $a$th kind in the electric field around the ion considered is $z_a e \phi$, where $\phi$ is the potential of this field.
+
+% Source PDF 260
+\origpage{241}%
+Hence Boltzmann's formula (38.6) gives
+\[n_a = n_{a0}e^{-x_a e^{\phi/T}}.\tag{78.4}\]
+The constant coefficient is put equal to $n_{a0}$, since at a large distance from the centre (where $\phi \rightarrow 0$) the density of the ion cloud must become equal to the mean ion density in the gas.
+
+The potential $\phi$ of the field in the ion cloud is related to the charge density in it (equal to $\Sigma e z_a n_a$) by the electrostatic Poisson's equation:
+\[\Delta\phi = -4\pi e \sum_a z_a n_a.\tag{78.5}\]
+Formulae (78.4) and (78.5) together give the equations of the self-consistent electric field of the electrons and ions.
+
+With the above assumption that the interaction of the ions is relatively weak, the energy $e z_a \phi$ is small in comparison with $T$, and formula (78.4) may be written in the approximate form
+\[n_a = n_{a0} - \frac{n_{a0} e z_a}{T} \phi.\tag{78.6}\]
+Substituting this in equation (78.5) and using the condition (78.1) for the gas to be neutral as a whole, we obtain
+\[\Delta\phi - \kappa^2 \phi = 0,\tag{78.7}\]
+where
+\[\kappa^2 = \frac{4\pi e^2}{T} \sum_a n_{a0} z_a^2.\tag{78.8}\]
+The quantity $\kappa$ has the dimensions of reciprocal length.
+
+The spherically symmetric solution of equation (78.7) is $\phi = \text{constant} \times e^{-\kappa r}/r$. In the immediate neighbourhood of the centre, the field must become the purely Coulomb field of the charge considered; this charge will be denoted by $z_b e$. In other words, for sufficiently small $r$ we must have $\phi \cong e z_b / r$. This shows that the constant must be taken as $z_b e$, and so the required potential distribution is given by
+\[\phi = e z_b e^{-\kappa r} / r.\tag{78.9}\]
+Hence we see, incidentally, that the field becomes very small at distances large compared with $1/\kappa$. The length $1/\kappa$ can therefore be regarded as determining the dimensions of the ion cloud due to a given ion; it is also called the \emph{Debye length}. All the calculations given here assume, of course, that this length is large in comparison with the mean distances between ions. This condition is clearly identical with (78.2).
+
+% Source PDF 261
+\origpage{242}%
+Expanding the potential (78.9) in series for small $\kappa r$, we have
+\[\phi = \frac{ez_b}{r} - ez_b \kappa + \dots\]
+The terms omitted vanish when $r = 0$. The first term is the Coulomb field of the ion itself; the second term is clearly the potential produced by all the other ions in the cloud at the point occupied by the ion considered, and is the quantity to be substituted in formula (78.3): $\phi_a = -ez_a \kappa$.
+
+Thus we have the following expression for the correlation part of the plasma energy:
+\[E_{\text{corr}} = -\frac{1}{2} V \kappa e^3 \sum_a n_a z_a^2 = -V e^3 \sqrt{\frac{\pi}{T}} \left( \sum_a n_a z_a^2 \right)^{3/2},\tag{78.10}\]
+or, in terms of the total numbers of different ions in the gas $N_a = n_a V$,
+\[E_{\text{corr}} = -e^3 \sqrt{\frac{\pi}{TV}} \left( \sum_a N_a z_a^2 \right)^{3/2}\tag{78.11}\]
+This energy is inversely proportional to the square root of the temperature and to that of the volume of the gas.
+
+Integrating the thermodynamic relation $E/T^2 = -(\partial/\partial T)(F/T)$, we can deduce from $E_{\text{corr}}$ the corresponding change in the free energy.
+\[F = F_{\text{id}} - \frac{2e^3}{3} \sqrt{\frac{\pi}{TV}} \left( \sum_a N_a z_a^2 \right)^{3/2};\tag{78.12}\]
+the constant of integration must be taken as zero, since when $T \rightarrow \infty$ we must have $F = F_{\text{id}}$. Hence the pressure is
+\[P = \frac{NT}{V} - \frac{e^3}{3V^{3/2}} \sqrt{\frac{\pi}{T}} \left( \sum_a N_a z_a^2 \right)^{3/2},\tag{78.13}\]
+where $N = \sum N_a$. The thermodynamic potential $\Phi$ can be obtained from $F$ by means of the theorem of small increments (as in \S{}74), i.e.~by regarding the second term in (78.12) as a small increment to $F_{\text{id}}$ and expressing it with the appropriate accuracy in terms of $P$ and $T$:\fn{This method was not available for going from (78.11) to (78.12), since the energy (78.11) was not expressed in terms of the requisite variables $S$ and $V$.}
+\[\Phi = \Phi_{\text{id}} - \frac{2e^3}{3T} \left( \frac{\pi P}{N} \right)^{1/2} \left( \sum_a N_a z_a^2 \right)^{3/2}.\tag{78.14}\]
+% Source PDF 262
+\origpage{243}%
+\section{The method of correlation functions}
+
+The advantage of the Debye--Hückel method described in \S{}78 lies in its simplicity and physical clarity. Its basic drawback, however, is that it cannot be generalised to calculate further approximations with respect to the concentration. We shall therefore also give a brief description of another method (proposed by N. N. Bogolyubov, 1946), which, though more complicated, allows in principle the calculation of further terms in the expansion of the thermodynamic quantities.
+
+This method is based on a consideration of what are called \emph{correlation functions} between the simultaneous positions of several particles at given points in space. The simplest and most important of these is the binary correlation function $w_{ab}$, which is proportional to the probability of finding two particles (ions) simultaneously at given points $\mathbf{r}_a$ and $\mathbf{r}_b$; the ions $a$ and $b$ may be of either the same or different kinds. Because the gas is isotropic and homogeneous, this function of course depends only on $r = |\mathbf{r}_a - \mathbf{r}_b|$. We choose the normalisation coefficient in the function $w_{ab}$ such that this function tends to unity as $r \rightarrow \infty$.
+
+If the function $w_{ab}$ is known, the required energy $E_{\text{corr}}$ can be obtained by integration, using the obvious formula\fn{This formula itself is, of course, independent of the Coulomb nature of the interaction between the particles, and assumes only a binary interaction.}
+\[E_{\text{corr}} = \frac{1}{2V^2} \sum_{a,b} N_a N_b \iint u_{ab} w_{ab} \dd V_a \dd V_b,\tag{79.1}\]
+where the summation is over all the kinds of ions, and $u_{ab}$ is the Coulomb interaction energy of a pair of ions at distance $r$.
+
+According to the Gibbs distribution formula, the function $w_{ab}$ is given by
+\[w_{ab} = \frac{1}{V^{N-2}} \int \exp \left\{ \frac{F - F_{id} - U}{T} \right\} \dd V_1 \dd V_2 \dots \dd V_{N-2},\tag{79.2}\]
+where $U$ is the Coulomb interaction energy of all the ions, and the integration is over the coordinates of all the ions except the two considered. For an approximate calculation of this integral we proceed as follows.
+
+We differentiate equation (79.2) with respect to the coordinates of ion $b$:
+\[\frac{\partial w_{ab}}{\partial \mathbf{r}_b} = - \frac{w_{ab}}{T} \frac{\partial u_{ab}}{\partial \mathbf{r}_b} - \frac{1}{TV} \sum_c N_c \int \frac{\partial u_{bc}}{\partial \mathbf{r}_b} w_{abc} \dd V_c,\tag{79.3}\]
+% Source PDF 263
+\origpage{244}%
+where the summation in the last term is over all the kinds of ions, and $w_{abc}$ is the ternary correlation function, defined by
+\[w_{abc} = \frac{1}{V^{N-3}} \int \exp \left\{ \frac{F - F_{id} - U}{T} \right\} \dd V_1 \dd V_2 \dots \dd V_{N-3}\]
+analogously to (79.2).
+
+Assuming the gas sufficiently rarefied and considering only the first-order terms, we can express the ternary correlation function in terms of binary correlations: neglecting the possibility that all three ions are close together, we have $w_{abc} = w_{ab}w_{bc}w_{ac}$. In the same approximation we can suppose that even the pairs of particles are not so close together that the $w_{ab}$ are appreciably different from unity. We define the small quantities
+\[\omega_{ab} = w_{ab} - 1\tag{79.4}\]
+and write
+\[w_{abc} = \omega_{ab} + \omega_{bc} + \omega_{ac} + 1,\tag{79.5}\]
+neglecting the higher powers of the $\omega_{ab}$.
+
+When this expression is substituted in the integral on the right-hand side of (79.3), only the term in $\omega_{ac}$ remains; the others give zero identically, because of the isotropy of the gas. In the first term on the right of (79.3) it is sufficient to put $w_{ab} = 1$. Thus
+\[\frac{\partial \omega_{ab}}{\partial \mathbf{r}_b} = -\frac{1}{T} \frac{\partial u_{ab}}{\partial \mathbf{r}_b} - \frac{1}{TV} \sum_c N_c \int \omega_{ac} \frac{\partial u_{bc}}{\partial \mathbf{r}_b} \dd V_c.\]
+We now take the divergence of both sides of this equation, using the facts that $u_{ab} = z_a z_b e^2/r$, $\mathbf{r} = \mathbf{r}_b - \mathbf{r}_a$, and the well-known formula $\Delta(1/r) = -4\pi \delta(\mathbf{r})$. The integration is then trivial because of the presence of the delta function, and we have
+\[\Delta \omega_{ab}(\mathbf{r}) = \frac{4\pi z_a z_b e^2}{T} \delta(\mathbf{r}) + \frac{4\pi e^2 z_b}{TV} \sum_c N_c z_c \omega_{ac}(\mathbf{r}).\tag{79.6}\]
+The solution of this system of equations can be sought in the form
+\[\omega_{ab}(\mathbf{r}) = z_a z_b \omega(\mathbf{r}),\tag{79.7}\]
+whereby they are reduced to a single equation
+\[\Delta \omega(\mathbf{r}) - \kappa^2 \omega(\mathbf{r}) = \frac{4\pi e^2}{T} \delta(\mathbf{r}),\tag{79.8}\]
+This final equation has the same form as equation (78.7) in Debye and Hückel's method; the term containing the delta function in (79.8) corresponds
+% Source PDF 264
+\origpage{245}%
+to the boundary condition as $r \rightarrow 0$ imposed on the function $\phi(r)$ in (78.7). The solution of equation (79.8) is
+\[\omega(r) = -\frac{e^2}{T} \frac{e^{-\kappa r}}{r},\tag{79.9}\]
+and this determines the binary correlation functions in the plasma.
+
+To calculate the energy, it is now sufficient to substitute $w_{ab}$ from (79.4), (79.7) and (79.9) in (79.1). Changing to integration with respect to the relative coordinates of the two particles, we find
+\[E_{\text{corr}} = -\frac{1}{2} V \sum_{a,b} n_a n_b \int_0^\infty \frac{z_a z_b e^2}{r} \frac{z_a z_b e^2}{Tr} e^{-\kappa r} \cdot 4\pi r^2 \dd r;\]
+the term 1 in $w_{ab}$ makes no contribution to the energy because of the electrical neutrality of the plasma. On carrying out the integration, we return to the previous result (78.11).
+
+In the next approximation the calculations become more laborious. In particular, the assumption (79.5) is now insufficient, and ternary correlations which do not reduce to binary ones must be introduced. For these we obtain an equation analogous to (79.3) but involving quaternary correlations; in this (the second) approximation the latter reduce to ternary ones.\fn{The terms of next higher order in the thermodynamic quantities for a plasma have in fact been calculated (using a different method) by A. A. Vedenov and A. I. Larkin, \emph{Soviet Physics JETP} (36) 9, 806, 1959.}
+
+\section{Thermodynamic quantities for a degenerate plasma}
+
+In the theory given in \S{}78, it was assumed that the plasma is far from degeneracy, i.e.~obeys Boltzmann statistics. Let us now consider a situation where the plasma temperature is so low that its electron component is degenerate:
+\[T \lesssim \frac{\hbar^2}{m} n^{2/3},\tag{80.1}\]
+where $m$ is the electron mass (cf.~(57.8)); the ion component may still be far from degeneracy, because of the large mass of the ions. It will be recalled that the condition for the plasma to be only slightly non-ideal is
+\[mz^{2/3}e^2/\hbar^2 n^{1/3} \ll 1\tag{80.2}\]
+(see (57.9)); this is better satisfied at high plasma densities.
+
+For a degenerate gas, convenient variables are (together with the temperature $T$ and the volume $V$) its chemical potentials $\mu_a$ instead of the particle
+% Source PDF 265
+\origpage{246}%
+numbers $N_a$.\fn{See \S{}85 for the definition of the chemical potentials of components of a mixture.} Accordingly, we shall calculate $\Omega$, the thermodynamic potential with respect to these variables. Note that the chemical potentials are not all independent variables here: they are connected by a relation that follows from the electrical neutrality of the plasma,
+\[\sum_a z_a N_a = \sum_a z_a \partial \Omega / \partial \mu_a = 0.\tag{80.3}\]
+The formula
+\[\left( \frac{\partial \Omega}{\partial \lambda} \right)_{T, \nu, \mu_a} = \left\langle \frac{\partial \hat{H}}{\partial \lambda} \right\rangle\]
+expresses the derivative of $\Omega$ with respect to a parameter $\lambda$ in terms of the mean value of the corresponding derivative of the Hamiltonian of the system; cf.~the analogous formulae (11.4), (15.11). In the present case, we take as the parameter $\lambda$ the squared charge $e^2$. The plasma Hamiltonian contains $e^2$ as a common coefficient in the operator $\hat{U}$ of the Coulomb interaction of the particles. Hence
+\[\left( \frac{\partial \Omega}{\partial e^2} \right)_{T, \nu, \mu_a} = \left\langle \frac{\partial \hat{H}}{\partial e^2} \right\rangle = \frac{1}{e^2} \langle \hat{U} \rangle,\tag{80.4}\]
+so that the calculation of $\Omega$ is equivalent to that of the mean value $\langle \hat{U} \rangle$.
+
+We shall see that, in a degenerate slightly non-ideal plasma, the main contribution to the corrections to the thermodynamic quantities for an ideal gas comes from the exchange part of the electrical interaction of the electrons (which in the classical case is unimportant and was ignored in \S{}78). We therefore retain in the operator $\hat{U}$ only the terms that describe the Coulomb interaction of the electrons.
+
+The calculation of $\langle \hat{U} \rangle$ is most simply carried out by the second quantisation method. According to this (see \emph{Quantum Mechanics}, \S{}\S{}64, 65), we define a set of normalised wave functions $\psi_{p\sigma}$ which describe the states of free electrons moving in a volume $V$ with momenta $\mathbf{p}$ and spin components $\sigma (= \pm \frac{1}{2})$. The momentum $\mathbf{p}$ takes an infinity of discrete values, the intervals between which tend to zero as $V \rightarrow \infty$. We also define the operators $\hat{a}_{p\sigma}$ and $\hat{a}_{p\sigma}^+$ of annihilation and creation of electrons in the state $\psi_{p\sigma}$, and use them to construct the $\psi$-operators
+\[\hat{\psi} = \sum_{\mathbf{p}, \sigma} \psi_{p\sigma} \hat{a}_{p\sigma}, \quad \hat{\psi}^+ = \sum_{\mathbf{p}, \sigma} \psi_{p\sigma}^* \hat{a}_{p\sigma}^+.\tag{80.5}\]
+The Coulomb interaction of the particles is a binary interaction; the operator of such an interaction in the second quantisation method is written as the
+% Source PDF 266
+\origpage{247}%
+integral
+\[\mathcal{U} = \frac{1}{2} \iint \hat{\psi}^+(\mathbf{r}_1) \hat{\psi}^+(\mathbf{r}_2) \frac{e}{|\mathbf{r}_1 - \mathbf{r}_2|} \hat{\psi}(\mathbf{r}_2) \hat{\psi}(\mathbf{r}_1) \dd V_1 \dd V_2.\tag{80.6}\]
+The required averaging of this operator is done in two stages: first an averaging for a specified quantum state of the system and then an averaging over the equilibrium statistical distribution among the various quantum states. In a slightly non-ideal plasma, $\mathcal{U}$ acts as a small perturbation. We shall calculate the mean value of this quantity in the first approximation of perturbation theory, i.e.~with respect to the states of a system of non-interacting particles (an ideal gas).
+
+The quantum averaging amounts to taking the appropriate diagonal matrix element. After substitution of the $\psi$-operators (80.5), the operator (80.6) is a sum of terms containing various products of four creation and annihilation operators:
+\[\mathcal{U} = \frac{1}{2} \Sigma \langle \mathbf{p}_1' \mathbf{p}_2' | U_{12} | \mathbf{p}_1 \mathbf{p}_2 \rangle \hat{a}_{\mathbf{p}_1' \sigma_1}^+ \hat{a}_{\mathbf{p}_2' \sigma_2}^+ \hat{a}_{\mathbf{p}_1 \sigma_1} \hat{a}_{\mathbf{p}_2 \sigma_2},\tag{80.7}\]
+where the summation is taken over all momenta and spin components, and the $\langle \mathbf{p}_1' \mathbf{p}_2' | U_{12} | \mathbf{p}_1 \mathbf{p}_2 \rangle$ are the matrix elements of the interaction energy of two electrons, $U_{12} = e^2 / |\mathbf{r}_1 - \mathbf{r}_2|$; since the Coulomb interaction is independent of the spins, these matrix elements are taken for transitions without change of the electron spin component, i.e.~can be calculated from the purely orbital functions
+\[\psi_{\mathbf{p}} = \frac{1}{\sqrt{V}} \e^{\ii \mathbf{p} \cdot \mathbf{r}/\hbar}.\]
+Of all the terms in the sum (80.7), the only ones that have non-zero diagonal matrix elements are those which contain two pairs of operators $\hat{a}_{\mathbf{p}_0}$, $\hat{a}_{\mathbf{p}_0}^+$ with the same suffixes, and the product $\hat{a}_{\mathbf{p}_0}^+ \hat{a}_{\mathbf{p}_0}$ is replaced simply by the occupation number of the relevant quantum state of the electrons.\fn{The number of terms containing products of four operators with the same suffixes is infinitesimal compared with the number having two pairs of like suffixes, and they may therefore be omitted (the contribution of such terms to $\Omega$ would contain an extra factor $1/V$).} Putting $\mathbf{p}_1 = \mathbf{p}_1'$, $\mathbf{p}_2 = \mathbf{p}_2'$, we have the terms
+\[\frac{e^2}{2V^2} \sum_{\mathbf{p}_1 \neq \mathbf{p}_2} \sum_{\sigma_1, \sigma_2} n_{\mathbf{p}_1 \sigma_1} n_{\mathbf{p}_2 \sigma_2} \int \frac{\dd V_1 \dd V_2}{|\mathbf{r}_1 - \mathbf{r}_2|},\tag{80.8}\]
+and putting $\mathbf{p}_1' = \mathbf{p}_2$, $\mathbf{p}_2' = \mathbf{p}_1$, $\sigma_1 = \sigma_2$, the terms
+\[-\frac{e^2}{2V^2} \sum_{\mathbf{p}_1 \neq \mathbf{p}_2} \sum_{\sigma} n_{\mathbf{p}_1 \sigma} n_{\mathbf{p}_2 \sigma} \int \e^{\ii (\mathbf{p}_1 - \mathbf{p}_2) \cdot (\mathbf{r}_1 - \mathbf{r}_2)/\hbar} \frac{\dd V_1 \dd V_2}{|\mathbf{r}_1 - \mathbf{r}_2|};\tag{80.9}\]
+% Source PDF 267
+\origpage{248}%
+the minus sign arises from the interchange of the operators $\hat{a}_{\mathbf{p}_1\sigma}^+$ and $\hat{a}_{\mathbf{p}_1\sigma}$ that is needed to bring the product $\hat{a}_{\mathbf{p}_1\sigma}^+\hat{a}_{\mathbf{p}_1\sigma}^+\hat{a}_{\mathbf{p}_2\sigma}\hat{a}_{\mathbf{p}_1\sigma}$ to the form $\hat{a}_{\mathbf{p}_2\sigma}^+\hat{a}_{\mathbf{p}_2\sigma}\hat{a}_{\mathbf{p}_1\sigma}^+\hat{a}_{\mathbf{p}_1\sigma}$ (for fermions, these operators anticommute).
+
+The terms (80.8) give just the energy of the direct Coulomb interaction of electrons uniformly distributed in space. As already noted in \S{}78, because of the electrical neutrality of the plasma these terms in fact cancel exactly the corresponding terms giving the energy of interaction of the other particles (ions) with one another and with the electrons (and for this reason the divergence of the integral in (80.8) is unimportant). The terms (80.9), which contain non-diagonal matrix elements of the Coulomb potential, express the required exchange effect.\fn{For a better understanding of the structure of the terms (80.8) and (80.9), it may be noted that in the former the pairs of operators $\hat{a}_{\mathbf{p}_\sigma}$ and $\hat{a}_{\mathbf{p}_\sigma}^+$ with the same indices come from $\psi$-operators taken at the same point in space ($\mathbf{r}_1$ or $\mathbf{r}_2$); in (80.9) they come from $\psi$-operators taken at different points.}
+
+Bearing in mind that with a macroscopic volume $V$ the electron momenta have an almost continuous sequence of values, we can change from summation over $\mathbf{p}_1$ and $\mathbf{p}_2$ to integration over $V^2 \dd^3p_1 \dd^3p_2/(2\pi\hbar)^6$; the limitation $\mathbf{p}_1 \neq \mathbf{p}_2$ then becomes unimportant. The integral in (80.9) is\fn{Here we make use of the familiar expression for the Fourier component of the Coulomb potential:
+\[\int \e^{\ii \mathbf{k} \cdot \mathbf{r}} \dd V/r = 4\pi/k^2;\]
+see the footnote to \S{}117, Problem 3.}
+\[V \int \e^{\ii (\mathbf{p}_1 - \mathbf{p}_2) \cdot r/\hbar} \dd V/r = V \cdot 4\pi\hbar^2/(\mathbf{p}_1 - \mathbf{p}_2)^2.\]
+The expression (80.9) then becomes
+\[-2\pi e^2 V \sum_{\sigma} \int \int \frac{n_{\mathbf{p}_1\sigma} n_{\mathbf{p}_2\sigma}}{(\mathbf{p}_1 - \mathbf{p}_2)^2} \frac{\dd^3p_1 \dd^3p_2}{(2\pi)^6 \hbar^4}.\]
+The statistical averaging of this expression is taken (in the approximation considered) over the equilibrium distribution for an ideal gas. Because the particles of an ideal gas in different quantum states are statistically independent, we then have
+\[\langle n_{\mathbf{p}_1\sigma} n_{\mathbf{p}_2\sigma} \rangle = \overline{n_{\mathbf{p}_1\sigma}} \overline{n_{\mathbf{p}_2\sigma}};\]
+the mean values on the right are given by the Fermi distribution
+\[\overline{n_{\mathbf{p}_\sigma}} = [e^{(\varepsilon - \mu_0)/T} + 1]^{-1},\]
+where $\mu_0$ is the chemical potential of the electrons. Lastly, since the resulting expression is simply proportional to $e^2$, according to (80.4) it gives
+% Source PDF 268
+\origpage{249}%
+immediately the required correction to the thermodynamic potential of the plasma:
+\[\Omega_{\text{exch}} = -\frac{4\pi e^2}{\hbar^4} V \iint \frac{\overline{n_{p_1}} \overline{n_{p_2}}}{(p_1 - p_2)^2} \frac{\dd^3 p_1 \dd^3 p_2}{(2\pi)^6}\tag{80.10}\]
+(E. Wigner and F. Seitz, 1934).
+
+In the limit of a highly degenerate electron gas ($T \ll \hbar^2 n^{2/3}/m$), the distribution $\overline{n_p}$ becomes a step function ($\overline{n_p} = 1$ for $p \leq p_F$, $= 0$ for $p \geq p_F$). The calculation of the integral then gives\fn{In this case
+\[\begin{aligned} \overline{n_{p_1}} \overline{n_{p_2}} &= \exp \left\{ \frac{2\mu_e}{T} - \frac{p_1^2 + p_2^2}{2mT} \right\} \\ &= \exp \left\{ \frac{2\mu_e}{T} - \frac{4s^2 + q^2}{4mT} \right\} \end{aligned}\]
+and the integration over $\dd^3 s \dd^3 q$ extends to the whole of $q$-space and $s$-space.}
+\[\Omega_{\text{exch}} = -V e^2 p_F^4 / 4\pi^3 \hbar^4 = -V e^2 m^2 \mu_e^2 / \pi^3 \hbar^4.\tag{80.11}\]
+This quantity, if the chemical potential in it is expressed in terms of the number density of electrons $n_e = N_e/V$ according to (57.3), gives the correction to the free energy:
+\[F_{\text{exch}} = -N_e \frac{3^{4/3}}{4\pi^{1/3}} e^2 n_e^{1/3}.\tag{80.12}\]
+In the opposite limiting case of a Boltzmann gas ($\mu_e < 0, |\mu_e| \gg T$), a calculation from formula (80.10) gives
+\[\Omega_{\text{exch}} = -V \frac{e^2 m^2 T^2}{4\pi^2 \hbar^4} e^2 \mu_e T\tag{80.13}\]
+or, expressing $\mu_e$ in terms of $n_e$ according to (46.1a),
+\[F_{\text{exch}} = -V \frac{\pi e^2 \hbar^2 n_e^2}{2mT}.\tag{80.14}\]
+ The integral
+\[I = \iint \frac{\dd^3 p_1 \dd^3 p_2}{(p_1 - p_2)^2}, \quad p_1, p_2 \leq p_F,\]
+is converted by the substitutions $p_1 - p_2 = q$, $\frac{1}{2}(p_1 + p_2) = s$ into $I = \iint q^{-2} \dd^3 q \dd^3 s$, taken over the range $|s \pm \frac{1}{2}q| \leq p_F$. The integral $\int \dd^3 s$ (for a given $q$) is the volume between two spheres of radius $p_F$ whose centres are at a distance $q$ apart:
+\[\int \dd^3 s = \frac{4\pi}{3} h^2 (3p_F - h), \quad h = p_F - \frac{1}{2} q.\]
+Integrating over $q$ from 0 to $2p_F$, we get $I = 4\pi^2 p_F^4$.
+
+% Source PDF 269
+\origpage{250}%
+When $T \sim \mu_\sigma$, the exchange correction $F_{\text{exch}} \sim V e^2 n^{4/3}$, whereas the correlation correction found in \S{}78 is $F_{\text{corr}} \sim V e^2 n^{2/3} / T^{1/2}$; from the condition for slight non-ideality,
+\[F_{\text{corr}}/F_{\text{exch}} \sim (e^2 n^{1/3} / T)^{1/2} \ll 1,\]
+i.e.~the electron exchange correction is in fact the principal one. As the temperature increases, however, $F_{\text{exch}}$ decreases more rapidly than $F_{\text{corr}}$ (for $T \gg \mu_\sigma$, $F_{\text{exch}} \propto T^{-1}$, but $F_{\text{corr}} \propto T^{-1/3}$). There is consequently a region in which the two contributions are of the same order of magnitude, but in this region the degeneracy of the plasma is already slight and the classical formulae (78.11)--(78.14) are therefore applicable for the correlation correction.\fn{The question of calculating the correlation correction for any degree of degeneracy of the electrons has some methodological interest, nevertheless. This will be discussed in Part 2.}
+
+In the foregoing discussion we have assumed that the ion component of the plasma is not degenerate and also that it is nearly ideal, i.e.~that the ion interaction energy is small in comparison with the ion thermal energy: $n^{1/3} e^2 \ll T$.\fn{In this and the following estimates we put for simplicity $z = 1$ (a hydrogen plasma).} If the plasma density is not too large,
+\[m e^2 / \hbar^2 \ll n^{1/3} \ll e^2 M / \hbar^2,\tag{80.15}\]
+where $M$ is the ion mass, the temperature $T \sim n^{1/3} e^2$ exceeds the ion degeneracy temperature:
+\[T \sim e^2 n^{1/3} \gg \hbar^2 n^{2/3} / M\tag{80.16}\]
+(and $T \ll e^4 M / \hbar^2$). Under these conditions, the ion component forms a non-degenerate but far from ideal system. Then an ordered configuration of the nuclei corresponds to the minimum interaction energy of the ions with one another and with the electrons, i.e.~the nuclei form a crystal lattice (A. A. Abrikosov, 1960). This leads to the result that the energies of the direct Coulomb interaction of various particles do not completely balance. In each lattice cell, the ion field is balanced by the electrons in the cell, but the interaction energy of the particles within one cell (dimensions $\sim n^{-1/3}$) is not zero. A rough estimate of this energy is $\sim e^3 n^{1/3}$, and for the whole lattice (with $N \sim V n$ cells) the binding energy is
+\[|E_{\text{latt}}| \sim N e^2 n^{1/3} \sim V e^2 n^{4/3}.\tag{80.17}\]
+This agrees in order of magnitude with the exchange energy of the degenerate electron component of the plasma. For a stable lattice the binding energy is, of course, negative.\fn{For a quantitative calculation of the lattice binding energy see A. A. Abrikosov, \emph{Soviet Physics JETP} 12, 1254, 1961.}

@@ -1,0 +1,103 @@
+98 constantxo drdr | 
+math 98 \dd \Gamma'/\dd E' = e^{S'(E')}/\Delta E',
+99 constantx ehdsr ejtlle | aligned
+math 99 w_n = \text{constant} \times \int \frac{e^{S'}}{\Delta E'} \delta(E' + E_n - E^{(0)})
+math 99 w_n = \text{constant} \times \left( \frac{e^{S'}}{\Delta E'} \right)_{E' = E^{(0)} - 
+math 99 e^{S'}
+math 99 w_n = A e^{-E_n/T},\tag{28.3}
+math 99 \frac{1}{A} = \sum_n e^{-E_n/T}.\tag{28.4}
+math 99 \begin{aligned} \bar{f} &= \sum_n w_n f_{nn} \\ &= \sum_n f_{nn} e^{-E_n/T} / \sum_n 
+100 wdpdq dpcl dqcl succesfully nont wich | successfully
+math 100 \rho(p, q) = A e^{-E(p, q)/T},\tag{28.6}
+math 100 \int \rho \, \dd p \, \dd q = A \int e^{-E(p, q)/T} \, \dd p \, \dd q = 1.\tag{28.7}
+math 100 \dd w_n(p, q) = A e^{-E_n(p, q)/T} \, \dd p_{\mathrm{cl}} \, \dd q_{\mathrm{cl}},\tag
+101  | sense
+math 101 \dd w = Ae^{-U(q)/T} e^{-K(p)/T} \dd p \dd q,
+math 101 \dd w_p = ae^{-K(p)/T} \dd p,\tag{29.1}
+math 101 \dd w_q = be^{-U(q)/T} \dd q.\tag{29.2}
+102 ftpint ijrirf vtmdvx | 
+math 102 \dd w_p = ae^{-(p_x^2 + p_y^2 + p_z^2)/2mT} \dd p_x \dd p_y \dd p_z.
+math 102 \int_{-\infty}^{\infty} e^{-\alpha x^2} \dd x = \sqrt{(\pi/\alpha)}
+math 102 \dd w_p = \frac{1}{(2\pi mT)^{3/2}} e^{-(p_x^2 + p_y^2 + p_z^2)/2mT} \dd p_x \dd p_y 
+math 102 \dd w_v = \left(\frac{m}{2\pi T}\right)^{3/2} e^{-m(v_x^2 + v_y^2 + v_z^2)/2T} \dd v_
+math 102 \dd w_{v_x} = \sqrt{\frac{m}{2\pi T}} e^{-mv_x^2/2T} \dd v_x, \dots,\tag{29.5}
+103 gibbs nwwtv aadmuthal comt | azimuthal
+math 103 \dd w_v = \left( \frac{m}{2\pi T} \right)^{3/2} e^{-mv^2/2T} v^2 \sin \theta \, \dd \
+math 103 \dd w_v = 4\pi \left( \frac{m}{2\pi T} \right)^{3/2} e^{-mv^2/2T} v^2 \, \dd v.\tag{2
+math 103 \dd w_v = \left( \frac{m}{2\pi T} \right)^{3/2} e^{-m(v_z^2 + v_r^2)/2T} v_r \, \dd v
+104 problems reference | referencewe aligned
+math 104 I_n = \int_0^{\infty} e^{-\alpha x^2} x^n \dd x,
+math 104 \begin{aligned}I_n &= \frac{1}{2} \alpha^{-(n+1)/2} \int_0^{\infty} e^{-y} y^{(n-1)/2
+math 104 \begin{aligned}\overline{v_x^2} &= \sqrt{\frac{m}{2\pi T}} \int_{-\infty}^{\infty} v_
+math 104 \begin{aligned}\overline{v^n} &= 4\pi \left( \frac{m}{2\pi T} \right)^{3/2} \int_0^{\
+105 gibbs lfilt | aligned
+math 105 \dd w_\varepsilon = \frac{2}{\sqrt{(\pi T^3)}} e^{-\varepsilon/T} \sqrt{\varepsilon} 
+106  | aligned
+math 106 \dd w_q = A e^{-\omega^2 q^2/2T} \dd q,
+107 ipjiq adqy txpl | aligned
+math 107 \dd w_q = \frac{\omega}{\sqrt{(2\pi T)}} e^{-\omega^2 q^2/2T} \dd q;\tag{30.1}
+math 107 w_n = a e^{-\varepsilon_n/T},
+math 107 \dd w_q = a \dd q \sum_{n=0}^{\infty} e^{-\varepsilon_n/T} \psi_n^2,\tag{30.2}
+math 107 \frac{\dd \rho_q}{\dd q} = 2a \sum_{n=0}^{\infty} e^{-\varepsilon_n/T} \psi_n \frac{\
+108 probability distribution ivii nvnvi iwnwn ftanh rfewhence constantx tanh unhzf | whence
+math 108 \frac{\dd \rho_q}{\dd q} = \frac{2a\omega}{\hbar} \left\{ \sum_{n=0}^{\infty} q_{n-1,
+math 108 \frac{\dd \rho_q}{\dd q} = -\frac{2a\omega}{\hbar} (1 - e^{-\hbar\omega/T}) \sum_{n=0
+math 108 q\rho_q = a(1 + e^{-\hbar\omega/T}) \sum_{n=0}^{\infty} q_{n,n+1} \psi_n \psi_{n+1} e
+109 gibbs ltyn dqlds coth | aligned
+math 109 \dd w_p = (2\pi T)^{-1/2} e^{-p^2/2T} \dd p.\tag{30.5}
+math 109 \rho(q, q') = a \sum_{n=0}^{\infty} e^{-\varepsilon_n/T} \psi_n(q') \psi_n(q);
+math 109 \begin{aligned} \frac{\partial\rho}{\partial s} &= \frac{\partial\rho}{\partial q} - 
+110 hencee fand tlog | hence
+math 110 w_n = e^{(F - E_n)/T},\tag{31.1}
+math 110 \rho = (2\pi\hbar)^{-s} e^{(F - E(p, q))/T}.\tag{31.2}
+math 110 \sum_n w_n = e^{F/T} \sum_n e^{-E_n/T} = 1,
+math 110 F = -T \log \sum_n e^{-E_n/T}.\tag{31.3}
+math 110 e^{-E_n/T}
+math 110 Z \equiv \sum_n e^{-E_n/T} = \tr  \exp(-\hat{H}/T).\tag{31.4}
+111 gibbs inkf dpdql | 
+math 111 F = -T \log \int' e^{-E(p, q)/T} \dd \Gamma;\tag{31.5}
+math 111 e^{-U(q)/T}
+112 gibbs distribution iirj problems atgive | give
+math 112 Z = \int' e^{-[K(p) + U(q)]/T} \dd \Gamma,
+113 gibbs distribution ntlog tneory | theory
+114 velfo | aligned
+math 114 \begin{aligned} e^{-F/T} &= \int' e^{-[E_0(p, q) + V(p, q)]/T} \dd \Gamma \\ &\cong \
+math 114 \begin{aligned} F &= F_0 + \int' \left( V - \frac{V^2}{2T} \right) e^{[F_0 - E_0(p, q
+115 nnwn varit | aligned vari
+math 115 e^{-F/T} = \sum_n e^{-E_n/T}
+116 vnnf | 
+117 gibbs distribution quasiclassical | quasi
+118 expansion powers ofti vndpl | 
+math 118 Z \equiv \sum_n e^{-\beta E_n} = \int' I \dd \Gamma.\tag{33.4}
+119 gibbs distribution | aligned
+math 119 I = e^{-\beta E(p, q)} \chi\tag{33.7}
+120 fieip | aligned
+math 120 Z = \int' (1 + \hbar \chi_1 + \hbar^2 \chi_2) e^{-\beta E(p, q)} \dd \Gamma.\tag{33.1
+math 120 \chi_1 e^{-\beta E(p, q)}
+math 120 Z = (1 + \hbar^2 \bar{\chi}_2) \int' e^{-\beta E(p, q)} \dd \Gamma,
+math 120 \bar{\chi}_2 = \frac{\int' \chi_2 e^{-\beta E(p, q)} \dd \Gamma}{\int' e^{-\beta E(p,
+121 gibbs distribution pipk | 
+math 121 \int \frac{\partial^2 U}{\partial q_i^2} e^{-\beta U} \dd q_i = \frac{\partial U}{\pa
+122 expansion powers constantxd constantxexp ntjitik dqidqk | aligned
+math 122 \chi_1 e^{-\beta E(p, q)}
+math 122 \dd w_p = \text{constant} \times \exp \left( -\beta \sum_i p_i^2 / 2m_i \right) \dd p
+math 122 \int e^{-\beta U} \dd q
+123 diflferent awpi constantxexp | different
+math 123 \rho = (2\pi\hbar)^{-s} e^{(F' - E'(p, q))/T},\tag{34.1}
+124 bodies qxff thefo dplz cexp xdxi | gathered
+math 124 \rho = (2\pi\hbar)^{-s} e^{(F' - E(p, q) + \bm{\Omega} \cdot \mathbf{M}(p, q))/T}.\ta
+125 rdxl fori | 
+math 125 \dd w = Ce^{(F-E_0(\mathbf{v}, \mathbf{r}))/T} \dd x_1 \dd y_1 \dd z_1 \dots \dd v_{1
+126 gibbs variable constantxexp ofenn wfln riog | 
+math 126 w_{nN} = A e^{(\mu N - E_{nN})/T}.\tag{35.1}
+math 126 w_{nN} = e^{(\Omega + \mu N - E_{nN})/T}.\tag{35.2}
+127 fluct | fluc
+math 127 \sum_N \sum_n w_{nN} = e^{\Omega/T} \sum_N \left( e^{\mu N/T} \sum_n e^{-E_{nN}/T} \r
+math 127 \Omega = -T \log \sum_N \left[ e^{\mu N/T} \sum_n e^{-E_{nN}/T} \right].\tag{35.3}
+math 127 \rho_N = (2\pi\hbar)^{-s} e^{[\Omega + \mu N - E_N(p, q)]/T}.\tag{35.4}
+math 127 \Omega = -T \log \left\{ \sum_N e^{\mu N/T} \int' e^{-E_N(p, q)/T} \dd \Gamma_N \righ
+128 logm | 
+math 128 w_n = e^{\alpha + \beta E_n};
+math 128 \sum_n e^{(F-E_n)/T} = 1.
+129 dejdk denldx | 
+3 129 71 tags 9 sections 8 problems 9 solutions

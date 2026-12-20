@@ -20,7 +20,7 @@ def pairs(c,first,last,width=685,cols=1,out='compare.png'):
    z=width/473
    pix=page.get_pixmap(clip=rect,matrix=fitz.Matrix(z,z))
    clips.append(Image.frombytes('RGB',(pix.width,pix.height),pix.samples))
-  old=old.resize((width,int(old.height*width/old.width)))
+  old=old.crop((int(.125*old.width),111,int(.883*old.width),1302));old=old.resize((width,int(old.height*width/old.width)))
   im=Image.new('RGB',(width*2+10,max(old.height,sum(v.height for v in clips)+8)),'white');im.paste(old)
   off=0
   for v in clips:

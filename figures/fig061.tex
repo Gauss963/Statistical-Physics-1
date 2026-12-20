@@ -1,0 +1,19 @@
+\begin{tikzpicture}[mechanics]
+\foreach \x/\n in {0/a,5.29/b}{
+ \begin{scope}[xshift=\x cm]
+ \cellframe{(2.85,0)}{(-1.12,1.11)}{(0,2.85)}
+ \celledges{Guide}
+ \node at (.86,4.56) {(\n)};
+ \coordinate (J) at ($(A)!.5!(G)$);
+ \ifdim\x pt=0pt
+  \foreach \p in {A,B,C,D,E,F,G,H}\node[ForceRed,inner sep=0pt,fill=white] at (\p) {$\times$};
+  \draw[BodyBlue,thick,fill=white] (J) circle(3pt);
+ \else
+  \foreach \p in {A,B,C,D,E,F,G,H,J}
+    \node[FieldTeal,fill=white,inner sep=0pt] at (\p) {$\otimes$};
+ \fi
+ \end{scope}}
+\draw[BodyBlue,fill=white,thick] (2.27,-.54) circle(3pt) node[right=5pt,text=black] {Cu};
+\node[ForceRed] at (3.95,-.54) {$\times$};
+\node[right] at (4.09,-.54) {Zn};
+\end{tikzpicture}

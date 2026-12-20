@@ -205,8 +205,8 @@ Comparison with (13.3) shows that
 The work $\dd R$ and the quantity of heat $\dd Q$ gained by the body in an infinitesimal change of state are not the total differentials of any quantities.\fn{In this sense the notation $\dd R$ and $\dd Q$ is not quite precise, and we therefore avoid it as far as possible.} Only the sum $\dd Q + \dd R$, i.e.~the change in energy $\dd E$, is a total differential. We can therefore speak of the energy $E$ in a given state, but not, for example, of the quantity of heat which a body possesses in a given state. In other words, the energy of the body cannot be divided into thermal and mechanical parts; this is possible only when considering the change in energy. The change in energy when a body goes from one state to another can be divided into the quantity of heat gained or lost by the body and the work done on it or by it. This division is not uniquely determined by the initial and final states of the body, but depends also on the nature of the process itself. That is, the work and the quantity of heat are functions of the process undergone by the body and not only of its initial and final states. This is seen particularly when the body undergoes a cyclic process, starting and finishing in the same state. The change in energy is then zero, but the body may gain or lose a quantity of heat or work. Mathematically this corresponds to the fact that the integral of the total differential $\dd E$ around a closed circuit is zero, but the integral of $\dd Q$ or $\dd R$, which are not total differentials, is not zero.
 
 The quantity of heat which must be gained in order to raise the temperature of the body by one unit is called its \emph{specific heat}. This clearly depends on the conditions under which the heating takes place. A distinction is usually made between the specific heat at constant volume $C_v$ and that at constant pressure $C_p$. Clearly
-\[C_v = T(\partial S / \partial T)_v,\tag{13.5}\]
-\[C_p = T(\partial S / \partial T)_p.\tag{13.6}\]
+\[C_v = T(\partial S / \partial T)_V,\tag{13.5}\]
+\[C_p = T(\partial S / \partial T)_P.\tag{13.6}\]
 Let us consider cases where formula (13.4) for the quantity of heat is inapplicable, but at the same time it is possible to establish certain inequalities for this quantity. There exist processes in which the body is not in thermal equilibrium although the temperature (and pressure) are constant throughout the body; for example, chemical reactions in a homogeneous mixture of reactants. Owing to the irreversible process (the chemical reaction) occurring in the body, its entropy increases independently of the heat gained, and so we can say that the inequality
 \[\dd Q/\dd t < T \dd S/\dd t\tag{13.7}\]
 holds.
@@ -238,7 +238,7 @@ The specific heat $C_v$ can be written, using the relation $\dd E = T \dd S - P 
 % Source PDF 67
 \origpage{48}%
 Similarly, we have for the specific heat $C_p$
-\[C_p = (\partial W / \partial T)_p.\]
+\[C_p = (\partial W / \partial T)_P.\]
 We see that at constant pressure the heat function has properties similar to those of the energy at constant volume.
 
 \section{The free energy and the thermodynamic potential}
@@ -277,3 +277,579 @@ where the $A_i$ are some functions of the state of the body. Since the transform
 \[\dd F = -S \dd T - P \dd V + \sum_i A_i \dd \lambda_i,\]
 etc. Hence the quantities $A_i$ can be obtained by differentiation with respect to $\lambda_i$ of any of these potentials (it must be remembered which other variables are treated as constant in the differentiation). Using also formula (11.3), we can write down the analogous relation
 \[\frac{\overline{\partial E(p, q; \lambda)}}{\partial \lambda} = \left( \frac{\partial F}{\partial \lambda} \right)_{T, V},\tag{15.11}\]
+% Source PDF 69
+\origpage{50}%
+which expresses the mean value of the derivative of the Hamiltonian with respect to any parameter as the derivative of the free energy with respect to that parameter (and similar relations involving the derivatives of $\Phi$ and $W$).
+
+The following point may be noted. If the values of the parameters $\lambda_i$ change slightly, the quantities $E$, $F$, $W$ and $\Phi$ will also undergo small changes. It is evident that these changes will be equal if each is considered for the appropriate pair of constant quantities:
+\[(\delta E)_{S,V} = (\delta F)_{T,V} = (\delta W)_{S,P} = (\delta \Phi)_{T,P}.\tag{15.12}\]
+This statement, which we call the \emph{theorem of small increments}, will be used several times below.
+
+The free energy and the thermodynamic potential have an important property which determines the direction in which they change in various irreversible processes. From the inequality (13.7), substituting $\dd Q/\dd t$ from (13.3), we obtain
+\[\frac{\dd E}{\dd t} + P \frac{\dd V}{\dd t} < T \frac{\dd S}{\dd t}.\tag{15.13}\]
+Let us assume that the process is isothermal and occurs at constant volume ($T = \text{constant}$, $V = \text{constant}$). Then this inequality may be written
+\[\frac{\dd (E - TS)}{\dd t} = \frac{\dd F}{\dd t} < 0.\tag{15.14}\]
+Thus irreversible processes occurring at constant temperature and constant volume are accompanied by a decrease in the free energy of the body.
+
+Similarly, for $P = \text{constant}$ and $T = \text{constant}$ the inequality (15.13) becomes
+\[\dd \Phi/\dd t < 0;\tag{15.15}\]
+that is, irreversible processes occurring at constant temperature and constant pressure are accompanied by a decrease in the thermodynamic potential.\fn{It should be remembered that in both cases the processes in question are those (such as chemical reactions) for which the body is not in equilibrium, so that its state is not uniquely defined by the temperature and the volume (or pressure).}
+
+Correspondingly, in a state of thermal equilibrium the free energy and the thermodynamic potential have minimum values, the former with respect to all changes of state with $T$ and $V$ constant, and the latter with respect to changes of state with $T$ and $P$ constant.
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+How can the mean kinetic energy of the particles in a body be calculated if the formula for its free energy is known?
+% Source PDF 70
+\origpage{51}%
+\solution The Hamiltonian function (or, in the quantum case, the Hamiltonian operator) may be written in the form $E(p, q) = U(q) + K(p)$, where $U(q)$ is the potential energy of interaction of the particles in the body, and $K(p)$ their kinetic energy. The latter is a quadratic function of the momenta, inversely proportional to the particle mass $m$ (for a body consisting of identical particles). Regarding $m$ as a parameter, we can therefore write
+\[\frac{\partial E(p, q; m)}{\partial m} = -\frac{1}{m} K(p).\]
+Then, applying formula (15.11), we obtain the mean kinetic energy $K = \overline{K(p)}$:
+\[K = -m(\partial F/\partial m)_{T, V}.\]
+\section{Relations between the derivatives of thermodynamic quantities}
+
+In practice the most convenient, and the most widely used, pairs of thermodynamic variables are $T, V$ and $T, P$. It is therefore necessary to transform various derivatives of the thermodynamic quantities with respect to one another to different variables, both dependent and independent.
+
+If $V$ and $T$ are used as independent variables, the results of the transformation can be conveniently expressed in terms of the pressure $P$ and the specific heat $C_v$ (as functions of $V$ and $T$). The equation which relates the pressure, volume and temperature is called the \emph{equation of state} for a given body. Thus the purpose of the formulae in this case is to make it possible to calculate various derivatives of thermodynamic quantities from the equation of state and the specific heat $C_v$.
+
+Similarly, when $P$ and $T$ are taken as the basic variables the results of the transformation should be expressed in terms of $V$ and $C_p$ (as functions of $P$ and $T$).
+
+Here it must be remembered that the dependence of $C_v$ on $V$ or of $C_p$ on $P$ (but not on the temperature) can itself be determined from the equation of state. It is easily seen that the derivative $(\partial C_v/\partial V)_T$ can be transformed so that it is defined in terms of the function $P(V, T)$. Using the fact that $S = -(\partial F/\partial T)_V$, we have
+\[\begin{aligned} \left( \frac{\partial C_v}{\partial V} \right)_T &= T \frac{\partial^2 S}{\partial V \partial T} = -T \frac{\partial^3 F}{\partial V \partial T^2} \\ &= -T \frac{\partial^2}{\partial T^2} \left( \frac{\partial F}{\partial V} \right)_T, \end{aligned}\]
+and since $(\partial F/\partial V)_T = -P$, we have the required formula
+\[(\partial C_v/\partial V)_T = T(\partial^2 P/\partial T^2)_V.\tag{16.1}\]
+% Source PDF 71
+\origpage{52}%
+Similarly we find
+\[(\partial C_p / \partial P)_T = -T(\partial^2 V / \partial T^2)_P,\tag{16.2}\]
+formulae (15.8) being used in the calculation.
+
+We shall show how some of the thermodynamic derivatives most often encountered may be transformed.
+
+The derivatives of the entropy with respect to volume or pressure can be calculated from the equation of state by means of the following formulae, which are a direct consequence of the expressions for the differentials of the thermodynamic quantities. We have
+\[\left( \frac{\partial S}{\partial V} \right)_T = - \frac{\partial}{\partial V} \left( \frac{\partial F}{\partial T} \right)_V = - \frac{\partial}{\partial T} \left( \frac{\partial F}{\partial V} \right)_T\]
+or
+\[(\partial S / \partial V)_T = (\partial P / \partial T)_V.\tag{16.3}\]
+Similarly
+\[\left( \frac{\partial S}{\partial P} \right)_T = - \frac{\partial}{\partial P} \left( \frac{\partial \Phi}{\partial T} \right)_P = - \frac{\partial}{\partial T} \left( \frac{\partial \Phi}{\partial P} \right)_T\]
+or
+\[(\partial S / \partial P)_T = -(\partial V / \partial T)_P.\tag{16.4}\]
+The derivative $(\partial E / \partial V)_T$ is calculated from the equation
+\[\dd E = T \dd S - P \dd V\]
+as
+\[\left( \frac{\partial E}{\partial V} \right)_T = T \left( \frac{\partial S}{\partial V} \right)_T - P\]
+or, substituting (16.3),
+\[\left( \frac{\partial E}{\partial V} \right)_T = T \left( \frac{\partial P}{\partial T} \right)_V - P.\tag{16.5}\]
+Similarly we can derive
+\[\left( \frac{\partial E}{\partial P} \right)_T = -T \left( \frac{\partial V}{\partial T} \right)_P - P \left( \frac{\partial V}{\partial P} \right)_T,\tag{16.6}\]
+\[\left( \frac{\partial W}{\partial V} \right)_T = T \left( \frac{\partial P}{\partial T} \right)_V + V \left( \frac{\partial P}{\partial V} \right)_T, \quad \left( \frac{\partial W}{\partial P} \right)_T = V - T \left( \frac{\partial V}{\partial T} \right)_P,\tag{16.7}\]
+\[\left( \frac{\partial E}{\partial T} \right)_P = C_p - P \left( \frac{\partial V}{\partial T} \right)_P, \quad \left( \frac{\partial W}{\partial T} \right)_V = C_v + V \left( \frac{\partial P}{\partial T} \right)_V.\tag{16.8}\]
+Finally, we shall show how the specific heat $C_v$ may be calculated from the specific heat $C_p$ and the equation of state, using $T$ and $P$ as the basic variables. Since $C_v = T(\partial S / \partial T)_V$, we have to transform the derivative
+% Source PDF 72
+\origpage{53}%
+$(\partial S/\partial T)_V$ to different independent variables. A transformation of this type is most simply effected by the use of Jacobians.\fn{The Jacobian $\partial(u, v)/\partial(x, y)$ is defined as the determinant
+\[\frac{\partial(u, v)}{\partial(x, y)} = \begin{vmatrix} \partial u/\partial x & \partial u/\partial y \\ \partial v/\partial x & \partial v/\partial y \end{vmatrix}. \quad (I)\]
+It clearly has the following properties:
+\[\frac{\partial(v, u)}{\partial(x, y)} = -\frac{\partial(u, v)}{\partial(x, y)}, \quad (II)\]
+\[\frac{\partial(u, y)}{\partial(x, y)} = \left( \frac{\partial u}{\partial x} \right)_y. \quad (III)\]
+The following relations also hold:
+\[\frac{\partial(u, v)}{\partial(x, y)} = \frac{\partial(u, v)}{\partial(t, s)} \cdot \frac{\partial(t, s)}{\partial(x, y)}, \quad (IV)\]
+\[\frac{\dd }{\dd t} \frac{\partial(u, v)}{\partial(x, y)} = \frac{\partial(\dd u/\dd t, v)}{\partial(x, y)} + \frac{\partial(u, \dd v/\dd t)}{\partial(x, y)}. \quad (V)\]} We write
+\[\begin{aligned} C_v &= T(\partial S/\partial T)_V \\ &= T \partial(S, V)/\partial(T, V) \\ &= T \frac{\partial(S, V)/\partial(T, P)}{\partial(T, V)/\partial(T, P)} \\ &= T \frac{(\partial S/\partial T)_P (\partial V/\partial P)_T - (\partial S/\partial P)_T (\partial V/\partial T)_P}{(\partial V/\partial P)_T} \\ &= C_p - T \frac{(\partial S/\partial P)_T (\partial V/\partial T)_P}{(\partial V/\partial P)_T}. \end{aligned}\]
+Substituting (16.4), we obtain the required formula:
+\[C_p - C_v = -T[(\partial V/\partial T)_P]^2/(\partial V/\partial P)_T.\tag{16.9}\]
+Similarly, transforming $C_p = T(\partial S/\partial T)_P$ to the variables $T$, $V$, we can derive the formula
+\[C_p - C_v = -T[(\partial P/\partial T)_V]^2/(\partial P/\partial V)_T.\tag{16.10}\]
+The derivative $(\partial P/\partial V)_T$ is negative: in an isothermal expansion of a body, its pressure always decreases. This will be rigorously proved in \S{}21. It therefore follows from (16.10) that for all bodies
+\[C_p > C_v.\tag{16.11}\]
+% Source PDF 73
+\origpage{54}%
+In adiabatic expansion (or contraction) of a body its entropy remains constant. The relation between the temperature, volume and pressure of the body in an adiabatic process is therefore determined by various derivatives taken at constant entropy. We shall derive formulae whereby these derivatives may be calculated from the equation of state of the body and its specific heat.
+
+For the derivative of the temperature with respect to volume we have, changing to independent variables $V, T$,
+\[\begin{aligned} \left( \frac{\partial T}{\partial V} \right)_S &= \frac{\partial(T, S)}{\partial(V, S)} = \frac{\partial(T, S)/\partial(V, T)}{\partial(V, S)/\partial(V, T)} \\ &= -\frac{(\partial S/\partial V)_T}{(\partial S/\partial T)_V} \\ &= -\frac{T}{C_v} \left( \frac{\partial S}{\partial V} \right)_T, \end{aligned}\]
+or, substituting (16.3),
+\[\left( \frac{\partial T}{\partial V} \right)_S = -\frac{T}{C_v} \left( \frac{\partial P}{\partial T} \right)_V.\tag{16.12}\]
+Similarly we find
+\[\left( \frac{\partial T}{\partial P} \right)_S = \frac{T}{C_p} \left( \frac{\partial V}{\partial T} \right)_P.\tag{16.13}\]
+These formulae show that, according as the thermal expansion coefficient $(\partial V/\partial T)_P$ is positive or negative, the temperature of the body falls or rises in an adiabatic expansion.\fn{In \S{}21 it will be shown rigorously that $C_v$ is always positive, and therefore so is $C_p$.}
+
+Let us next calculate the adiabatic compressibility $(\partial V/\partial P)_S$ of the body, writing
+\[\left( \frac{\partial V}{\partial P} \right)_S = \frac{\partial(V, S)}{\partial(P, S)} = \frac{\partial(V, S)/\partial(V, T)}{\partial(P, S)/\partial(P, T)} \cdot \frac{\partial(V, T)}{\partial(P, T)} = \frac{(\partial S/\partial T)_V}{(\partial S/\partial T)_P} \cdot \left( \frac{\partial V}{\partial P} \right)_T\]
+or
+\[\left( \frac{\partial V}{\partial P} \right)_S = \frac{C_v}{C_p} \left( \frac{\partial V}{\partial P} \right)_T.\tag{16.14}\]
+The inequality $C_p > C_v$ therefore implies that the adiabatic compressibility is always smaller in absolute value than the isothermal compressibility.
+
+% Source PDF 74
+\origpage{55}%
+Using formulae (16.9) and (16.10), we can derive from (16.14) the relations
+\[\left(\frac{\partial V}{\partial P}\right)_S = \left(\frac{\partial V}{\partial P}\right)_T + \frac{T}{C_p} \left[ \left(\frac{\partial V}{\partial T}\right)_P \right]^2,\tag{16.15}\]
+\[\left(\frac{\partial P}{\partial V}\right)_S = \left(\frac{\partial P}{\partial V}\right)_T - \frac{T}{C_v} \left[ \left(\frac{\partial P}{\partial T}\right)_V \right]^2.\tag{16.16}\]
+\section{The thermodynamic scale of temperature}
+
+We shall show how a thermodynamic scale of temperature may be constructed, at least in principle, using for this purpose an arbitrary body whose equation of state is not assumed known \emph{a priori}. The problem is thus to establish by means of this body the relation $T = T(\tau)$ between the absolute scale of temperature $T$ and some purely arbitrary scale $\tau$ defined by an arbitrarily calibrated ``thermometer''.
+
+To do this, we start from the following relation (in which all quantities refer to the body in question):
+\[(\partial Q/\partial P)_T = T(\partial S/\partial P)_T = -T(\partial V/\partial T)_P,\]
+where (16.4) has been used. Since $\tau$ and $T$ are in one-to-one relation, it does not matter whether the derivative is written for constant $T$ or constant $\tau$. The derivative $(\partial V/\partial T)_P$ may be written as
+\[\left(\frac{\partial V}{\partial T}\right)_P = \left(\frac{\partial V}{\partial \tau}\right)_P \frac{\dd \tau}{\dd T}.\]
+Then
+\[\left(\frac{\partial Q}{\partial P}\right)_\tau = -T \left(\frac{\partial V}{\partial \tau}\right)_P \frac{\dd \tau}{\dd T},\]
+or
+\[\frac{\dd \log T}{\dd \tau} = -\frac{(\partial V/\partial \tau)_P}{(\partial Q/\partial P)_\tau}.\tag{17.1}\]
+The right-hand side involves quantities which can be measured directly as functions of the arbitrary temperature $\tau$: $(\partial Q/\partial P)_\tau$ is the quantity of heat which must be supplied to the body in order to maintain its temperature constant during expansion, and the derivative $(\partial V/\partial \tau)_P$ is determined by the change in volume of the body on heating. Thus formula (17.1) gives the solution of the problem and can be used to determine the required relation $T = T(\tau)$.
+
+Here it must be remembered that the integration of (17.1) determines $\log T$ only to within an additive constant. The temperature $T$ is therefore
+% Source PDF 75
+\origpage{56}%
+determined only to within an arbitrary constant factor. This is as it should be, of course: the choice of the units of measurement of the absolute temperature remains arbitrary, which is equivalent to the presence of an arbitrary factor in the function $T = T(\tau)$.
+
+\section{The Joule-Thomson process}
+
+Let us consider a process which consists in a gas (or liquid) at pressure $P_1$ being steadily transferred to a vessel where its pressure is $P_2$. By ``steadily'' we mean that the pressures $P_1$ and $P_2$ remain constant throughout the process. Such a process may be diagrammatically represented as a passage of the gas through a porous partition ($a$ in Fig.~2), the constancy of pressure on either side of the partition being maintained by pistons moving inward and outward in an appropriate manner. If the holes in the partition are sufficiently small, the macroscopic flow velocity of the gas may be taken as zero. We shall also assume that the gas is thermally isolated from the external medium.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig002}
+  \caption{}\label{fig:2}
+\end{figure}
+
+
+This process is called a \emph{Joule-Thomson process}. It must be emphasised that it is an irreversible process, as may be seen simply from the presence of the partition with very small holes, which creates a large amount of friction and destroys the velocity of the gas.
+
+Let a quantity of gas, occupying a volume $V_1$ at pressure $P_1$, pass (thermally isolated) into the volume $V_2$, the pressure becoming equal to $P_2$. The change in energy $E_2 - E_1$ of this gas is equal to the work $P_1 V_1$ done on the gas to move it out of the volume $V_1$, minus the work $P_2 V_2$ done by the gas in occupying the volume $V_2$ at pressure $P_2$. Thus $E_2 - E_1 = P_1 V_1 - P_2 V_2$, or
+\[E_1 + P_1 V_1 = E_2 + P_2 V_2,\]
+that is,
+\[W_1 = W_2.\tag{18.1}\]
+Thus the heat function of the gas is conserved in a Joule-Thomson process.
+
+The change in temperature caused by a small change of pressure in a Joule-Thomson process is given by the derivative $\partial T / \partial P$ taken with the heat function constant. We may transform this derivative to independent vari%
+% Source PDF 76
+\origpage{57}%
+ables $P$ and $T$:
+\[\left( \frac{\partial T}{\partial P} \right)_W = \frac{\partial(T, W)}{\partial(P, W)} = \frac{\partial(T, W)/\partial(P, T)}{\partial(P, W)/\partial(P, T)} = - \frac{(\partial W/\partial P)_T}{(\partial W/\partial T)_P},\]
+whence, by means of formulae (14.7) and (16.7), we obtain
+\[\left( \frac{\partial T}{\partial P} \right)_W = \frac{1}{C_p} \left[ T \left( \frac{\partial V}{\partial T} \right)_P - V \right].\tag{18.2}\]
+The change in entropy is given by the derivative $(\partial S/\partial P)_W$. From the relation $\dd W = T \dd S + V \dd P$, written in the form $\dd S = \dd W/T - V \dd P/T$, we have
+\[(\partial S/\partial P)_W = -V/T.\tag{18.3}\]
+This quantity is always negative, as it should be: the change of a gas to a lower pressure by an irreversible Joule-Thomson process results in an increase in entropy.
+
+We may add a few words concerning a process in which a gas originally in one of two communicating vessels expands into the other vessel; this process, of course, is not a steady one, the pressures in the two vessels varying until they become equal. When a gas expands into a vacuum in this way, its energy $E$ is conserved. If, as a result of the expansion, the total volume is changed only slightly, the change in temperature is given by the derivative $(\partial T/\partial V)_E$. On converting this derivative to independent variables $V$, $T$, we obtain the formula
+\[\left( \frac{\partial T}{\partial V} \right)_E = \frac{1}{C_e} \left[ P - T \left( \frac{\partial P}{\partial T} \right)_V \right].\tag{18.4}\]
+The change in entropy is given by
+\[(\partial S/\partial V)_E = P/T.\tag{18.5}\]
+The entropy increases on expansion, as it should.
+
+\section{Maximum work}
+
+Let us consider a thermally isolated system consisting of several bodies not in thermal equilibrium with one another. While equilibrium is being established, the system may do work on some external objects. The transition to equilibrium may, however, occur in different ways, and the final equilibrium states of the system will also be different; in particular, its energy and entropy will be different.
+
+% Source PDF 77
+\origpage{58}%
+Accordingly, the total work which can be got from a non-equilibrium system will depend on the manner in which equilibrium is established, and we may ask how the equilibrium state must be reached in order that the system should do the maximum possible amount of work. Here we are concerned with the work done because the system is not in equilibrium; that is, we must exclude any work done by a general expansion of the system, since this work could also be done by a system in equilibrium. We shall therefore assume that the total volume of the system is unchanged by the process (although it may vary during the process).
+
+Let the original energy of the system be $E_0$, and the energy in the equilibrium state, as a function of the entropy of the system in that state, be $E(S)$. Since the system is thermally isolated, the work which it does is just the change in energy:
+\[|R| = E_0 - E(S);\]
+we write $|R|$, since $R < 0$ in accordance with convention if work is done by the system.
+
+Differentiating $|R|$ with respect to the entropy $S$ of the final state, we have
+\[\partial |R| / \partial S = -(\partial E / \partial S)_V = -T,\]
+where $T$ is the temperature of the final state; the derivative is taken with the volume of the system in its final state constant (the same as in the initial state). We see that this derivative is negative, i.e.~$|R|$ decreases with increasing $S$. The entropy of a thermally isolated system cannot decrease, and the greatest possible value of $|R|$ therefore occurs if $S$ remains constant throughout the process.
+
+Thus we conclude that the system does maximum work when its entropy remains constant, i.e.~when the process of reaching equilibrium is reversible.
+
+Let us determine the maximum work which can be done when a small quantity of energy is transferred between two bodies at different temperatures $T_1$ and $T_2$, with $T_2 > T_1$. First of all, it must be emphasised that, if the energy transfer occurred directly between the bodies on contact, no work would be done. The process would be irreversible, the entropy of the two bodies increasing by $\delta E(1/T_1 - 1/T_2)$, where $\delta E$ is the amount of energy transferred.
+
+Consequently, in order to achieve a reversible transfer of energy and so maximise the work, some further body (the \emph{working medium}) must be brought into the system and caused to execute a reversible cyclic process. This process must be carried out in such a way that the bodies between which direct transfer of energy occurs are at the same temperature. The working medium at temperature $T_2$ is brought into contact with the body at that temperature
+% Source PDF 78
+\origpage{59}%
+and receives a certain amount of energy from it isothermally. It is then adiabatically cooled to $T_1$, releases energy at this temperature to the body at $T_1$, and finally is adiabatically returned to its original state. In the expansions involved in this process the working medium does work on external objects. The cyclic process just described is called a \emph{Carnot cycle}.
+
+To calculate the resulting maximum work, we first note that the working medium may be ignored, since it is returned to its initial state at the end of the process. Let the hotter body 2 lose an amount of energy $-\delta E_2 = -T_2 \delta S_2$ and body 1 gain energy $\delta E_1 = T_1 \delta S_1$. Since the process is reversible, the sum of the entropies of the two bodies remains constant, i.e.~$\delta S_1 = -\delta S_2$. The work done is equal to the decrease in the total energy of the two bodies, i.e.
+\[\begin{aligned} |\delta R|_{\max} &= -\delta E_1 - \delta E_2 = -T_1 \delta S_1 - T_2 \delta S_2 \\ &= -(T_2 - T_1) \delta S_2, \end{aligned}\]
+or
+\[|\delta R|_{\max} = \frac{T_2 - T_1}{T_2} |\delta E_2|.\tag{19.1}\]
+The ratio of the work done to the amount of energy expended is called the \emph{efficiency} $\eta$. The maximum efficiency when energy is transferred from a hotter to a cooler body is, from (19.1),
+\[\eta_{\max} = (T_2 - T_1)/T_2.\tag{19.2}\]
+A more convenient quantity is the \emph{utilisation coefficient} $n$, defined as the ratio of the work done to the maximum work which can be obtained in given conditions. Clearly
+\[n = \eta/\eta_{\max}.\tag{19.3}\]
+\section{Maximum work done by a body in an external medium}
+
+Let us now consider a different formulation of the maximum-work problem. Let a body be in an external medium whose temperature $T_0$ and pressure $P_0$ differ from the temperature $T$ and pressure $P$ of the body. The body can do work on some object, assumed thermally isolated both from the medium and from the body. The medium, together with the body in it and the object on which work is done, forms a closed system. The volume and energy of the medium are so large that the change in these quantities due to processes involving the body does not lead to any appreciable change in the temperature and pressure of the medium, which may therefore be regarded as constant.
+
+If the medium were absent, the work done by the body on the thermally isolated object, for a given change in state of the body (i.e.~for given initial and final states) would be completely defined, and equal to the change in the
+% Source PDF 79
+\origpage{60}%
+energy of the body. The presence of the medium which also takes part in the process makes the result indefinite, and the question arises of the maximum work which the body can do for a given change in its state.
+
+If a body does work on an external object in a transition from one state to another, then in the reverse transition from the second state to the first some external source of work must do work on the body. A transition in which the body does the maximum work $|R|_{\max}$ corresponds to a reverse transition which requires the external source to do the minimum work $R_{\min}$. These must obviously be the same, so that the calculation of the one is equivalent to that of the other, and we shall speak below of the work done on the body by a thermally isolated external source of work.
+
+During the process, the body may exchange heat and work with the medium. The work done on the body by the medium must of course be subtracted from the total work done on the body, since we are concerned only with the work done by the external source. Thus the total change $\Delta E$ in the energy of the body in some (not necessarily small) change in its state consists of three parts: the work $R$ done on the body by the external source, the work done by the medium, and the heat gained from the medium. As already mentioned, owing to the large size of the medium its temperature and pressure may be taken as constant, and the work done by it on the body is therefore $P_0 \Delta V_0$, while the heat given up by it is $-T_0 \Delta S_0$ (the suffix zero indicates quantities pertaining to the medium, while those for the body have no suffix). Thus
+\[\Delta E = R + P_0 \Delta V_0 - T_0 \Delta S_0.\]
+Since the total volume of the medium and the body remains constant, $\Delta V_0 = -\Delta V$, and the law of increase of entropy shows that $\Delta S + \Delta S_0 \geq 0$; the entropy of the thermally isolated source of work does not vary. Thus $\Delta S_0 \geq -\Delta S$. From $R = \Delta E - P_0 \Delta V_0 + T_0 \Delta S_0$ we therefore find
+\[R \geq \Delta E - T_0 \Delta S + P_0 \Delta V.\tag{20.1}\]
+The equality occurs for a reversible process. Thus we again conclude that the change occurs with minimum expenditure of work, and the reverse change with maximum work, if it occurs reversibly. The value of the minimum work is
+\[R_{\min} = \Delta(E - T_0 S + P_0 V)\tag{20.2}\]
+($T_0$ and $P_0$, being constants, can be placed after $\Delta$), i.e.~this work is equal to the change in the quantity $E - T_0 S + P_0 V$. For maximum work the formula must be written with the opposite sign:
+\[|R|_{\max} = -\Delta(E - T_0 S + P_0 V),\tag{20.3}\]
+since the initial and final states are interchanged.
+
+% Source PDF 80
+\origpage{61}%
+If the body is in an equilibrium state at every instant during the process (but not, of course, in equilibrium with the medium), then for an infinitesimal change in its state formula (20.2) may be written differently. Substituting $\dd E = T \dd S - P \dd V$ in $\dd R_{\min} = \dd E - T_0 \dd S + P_0 \dd V$, we find
+\[\dd R_{\min} = (T - T_0) \dd S - (P - P_0) \dd V.\tag{20.4}\]
+Two important particular cases may be noted. If the volume and temperature of the body remain constant, the latter being equal to the temperature of the medium, (20.2) gives $R_{\min} = \Delta(E - TS)$, or
+\[R_{\min} = \Delta F,\tag{20.5}\]
+i.e.~the minimum work is equal to the change in the free energy of the body. Secondly, if the temperature and pressure of the body are constant and equal to $T_0$ and $P_0$, we have
+\[R_{\min} = \Delta \Phi,\tag{20.6}\]
+i.e.~the work done by the external source is equal to the change in the thermodynamic potential of the body.
+
+It should be emphasised that in both these particular cases the body concerned must be one not in equilibrium, so that its state is not defined by $T$ and $V$ (or $P$) alone; otherwise, the constancy of these quantities would mean that no process could occur at all. We must consider, for example, a chemical reaction in a mixture of reacting substances, a process of dissolution, or the like.
+
+Let us now assume that a body in an external medium is left to itself and no work is done on it. Spontaneous irreversible processes will occur in the body and bring it into equilibrium. In the inequality (20.1) we must now put $R = 0$, and so
+\[\Delta(E - T_0 S + P_0 V) \leq 0.\tag{20.7}\]
+This means that the processes occurring in the body will cause the quantity $E - T_0 S + P_0 V$ to decrease, and it will reach a minimum at equilibrium.
+
+In particular, for spontaneous processes at constant temperature $T = T_0$ and constant pressure $P = P_0$, the thermodynamic potential $\Phi$ of the body decreases, and for processes at constant temperature $T = T_0$ and constant volume of the body its free energy $F$ decreases. These results have already been derived by a different approach in \S{}15. It may be noted that the derivation given here does not essentially assume that the temperature and volume (or pressure) of the body remain constant throughout the process: we may say that the thermodynamic potential (or free energy) of a body decreases as a result of any process for which the initial and final temperature and pressure (or volume) are the same (and equal to the temperature and pressure of the medium), even if they vary during the process.
+
+% Source PDF 81
+\origpage{62}%
+Another thermodynamic significance may also be ascribed to the minimum work. Let $S_t$ be the total entropy of the body and the medium. If the body is in equilibrium with the medium, $S_t$ is a function of their total energy $E_t$:
+\[S_t = S_t(E_t).\]
+If the body is not in equilibrium with the medium, their total entropy differs from $S_t(E_t)$ for the same value of the total energy $E_t$ by some amount $\Delta S_t < 0$. In Fig.~3 the continuous line shows the function $S_t(E_t)$ and the vertical segment $ab$ is $-\Delta S_t$. The horizontal segment $bc$ is the change in the total energy when the body goes reversibly from the state of equilibrium with the medium to the state corresponding to the point $b$. In other words, this segment represents the minimum work which must be done by some external source to bring the body from the state of equilibrium with the medium to the state considered; the equilibrium state in question (the point $c$ in Fig.~3) is, of course, not the same as that corresponding to the given value of $E_t$ (point $a$).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig003}
+  \caption{}\label{fig:3}
+\end{figure}
+
+
+Since the body is a very small part of the whole system, the processes involving it cause only a negligible relative change in the total energy and entropy. Figure 3 therefore shows that
+\[\Delta S_t = -\frac{\dd S_t(E_t)}{\dd E_t} R_{min}.\]
+But the derivative $\dd E_t/\dd S_t$ is the equilibrium temperature of the system, i.e.~the temperature $T_0$ of the medium. Thus
+\[\Delta S_t = -\frac{R_{min}}{T_0} = -\frac{1}{T_0} (\Delta E - T_0 \Delta S + P_0 \Delta V).\tag{20.8}\]
+This formula determines the amount by which the entropy of a closed system (body + medium) differs from its greatest possible value if the body is not in
+% Source PDF 82
+\origpage{63}%
+equilibrium with the medium; $\Delta E$, $\Delta S$ and $\Delta V$ are here the differences between the energy, entropy and volume of the body and their values in a state of complete equilibrium.
+
+\section{Thermodynamic inequalities}
+
+In deriving the conditions of thermal equilibrium from that of maximum entropy, we have so far considered only the first derivatives. By equating to zero the derivatives with respect to energy and volume, we have deduced in \S{}\S{}9 and 12 the equality of temperature and pressure in all parts of the body as the conditions of equilibrium. But the vanishing of the first derivatives is only a necessary condition for an extremum and does not ensure that the entropy is in fact a maximum. The determination of the sufficient conditions for a maximum involves, of course, an examination of the second derivative of the function.
+
+Such an examination is, however, more conveniently carried out not from the condition of maximum entropy of a closed system but from another equivalent condition.\fn{As regards the dependence of the entropy on the momenta of macroscopic motion, we have already investigated the conditions to be imposed on both the first and the second derivatives (\S{}10), obtaining in this way the conditions that internal macroscopic motions in the body be absent and that the temperature be positive.} Let us consider some small but macroscopic part of the body concerned. With respect to this part, the remainder of the body may be regarded as an external medium. Then, as shown in \S{}20, we can state that in equilibrium the quantity
+\[E - T_0 S + P_0 V\]
+has a minimum, where $E$, $S$ and $V$ are the energy, entropy and volume of the part considered, and $T_0$, $P_0$ the temperature and pressure of the medium, i.e.~of the remainder of the body. Clearly $T_0$ and $P_0$ are also the temperature and pressure of the part considered when in equilibrium.
+
+Thus in any small deviation from equilibrium the change in the quantity $E - T_0 S + P_0 V$ must be positive, i.e.
+\[\delta E - T_0 \delta S + P_0 \delta V > 0.\tag{21.1}\]
+In other words, the minimum work which must be done to bring this part of the body from equilibrium to any neighbouring state is positive.
+
+In what follows the equilibrium values will be implied for any coefficients appearing in the deviations of thermodynamic quantities from their equilibrium values, and the zero suffixes will therefore be omitted.
+
+% Source PDF 83
+\origpage{64}%
+Expanding $\delta E$ as a series (regarding $E$ as a function of $S$ and $V$), we have as far as the second-order terms
+\[\delta E = \frac{\partial E}{\partial S} \delta S + \frac{\partial E}{\partial V} \delta V + \frac{1}{2} \left[ \frac{\partial^2 E}{\partial S^2} (\delta S)^2 + 2 \frac{\partial^2 E}{\partial S \partial V} \delta S \delta V + \frac{\partial^2 E}{\partial V^2} (\delta V)^2 \right].\]
+But $\partial E / \partial S = T$, $\partial E / \partial V = -P$, so that the first-order terms are $T \delta S - P \delta V$, and cancel when $\delta E$ is substituted in (21.1). Thus we obtain the condition
+\[\frac{\partial^2 E}{\partial S^2} (\delta S)^2 + 2 \frac{\partial^2 E}{\partial S \partial V} \delta S \delta V + \frac{\partial^2 E}{\partial V^2} (\delta V)^2 > 0.\tag{21.2}\]
+If such an inequality holds for arbitrary $\delta S$ and $\delta V$, two conditions must be satisfied:\fn{The special case where the equality sign holds in (21.4) will be discussed in \S{}152.}
+\[\frac{\partial^2 E}{\partial S^2} > 0,\tag{21.3}\]
+\[\frac{\partial^2 E}{\partial S^2} \frac{\partial^2 E}{\partial V^2} - \left( \frac{\partial^2 E}{\partial S \partial V} \right)^2 > 0.\tag{21.4}\]
+Since
+\[\frac{\partial^2 E}{\partial S^2} = (\partial T / \partial S)_V = T / C_v,\]
+the condition (21.3) becomes $T / C_v > 0$, or
+\[C_v > 0,\tag{21.5}\]
+i.e.~the specific heat at constant volume is always positive.
+
+The condition (21.4) may be written in terms of the Jacobian
+\[\frac{\partial [(\partial E / \partial S)_V, (\partial E / \partial V)_S]}{\partial (S, V)} = -\partial(T, P) / \partial (S, V) > 0.\]
+Changing to the variables $T$ and $V$, we have
+\[\frac{\partial(T, P)}{\partial(S, V)} = \frac{\partial(T, P) / \partial(T, V)}{\partial(S, V) / \partial(T, V)} = \frac{(\partial P / \partial V)_T}{(\partial S / \partial T)_V} = \frac{T}{C_v} \left( \frac{\partial P}{\partial V} \right)_T < 0.\]
+Since $C_v > 0$, this is equivalent to the condition
+\[(\partial P / \partial V)_T < 0,\tag{21.6}\]
+i.e.~an increase in volume at constant temperature is always accompanied by a decrease in pressure.
+
+The conditions (21.5) and (21.6) are called \emph{thermodynamic inequalities}. States in which these conditions are not satisfied are unstable and cannot exist in Nature.
+
+% Source PDF 84
+\origpage{65}%
+It has already been noted in \S{}16 that from the inequality (21.6) and formula (16.10) we always have $C_p > C_v$. From (21.5) we can therefore conclude that
+\[C_p > 0\tag{21.7}\]
+always.
+
+The fact that $C_v$ and $C_p$ are positive means that the energy is a monotonically increasing function of temperature at constant volume, and the heat function behaves similarly at constant pressure. The entropy increases monotonically with temperature at either constant volume or constant pressure.
+
+The conditions (21.5), (21.6), which have been derived for an arbitrary small part of a body, are of course valid for the whole body also, since in equilibrium the temperatures and pressures of all parts of the body are the same. Here it is assumed that the body is homogeneous (only such bodies have been considered so far). It must be emphasised that the fulfilment of the conditions (21.5), (21.6) depends on the homogeneity of the body. We can, for example, consider a body whose particles are held together by gravitational forces. Such a body will clearly be inhomogeneous, having a higher density towards the centre, and the specific heat of the body as a whole may be less than zero, so that its temperature rises as its energy decreases. We may note that this does not contradict the result that the specific heat is positive for every small part of the body, since in these conditions the energy of the whole body is not equal to the sum of the energies of its parts; there is also the energy of the gravitational interaction between these parts.
+
+The inequalities derived above are conditions of equilibrium, but their fulfilment is not sufficient for the equilibrium to be completely stable. There can exist states such that the entropy decreases for an infinitesimal deviation from the state and the body then returns to its initial state, whereas for a finite deviation the entropy may be greater than in the original state. After such a finite deviation the body does not return to its original state, but will tend to pass to some other equilibrium state corresponding to a maximum entropy greater than that in the original state. Accordingly, we must distinguish between \emph{metastable} and \emph{stable} equilibrium states. A body in a metastable state may not return to it after a sufficient deviation. Although a metastable state is stable within certain limits, the body will always leave it sooner or later for another state which is stable, corresponding to the greatest of the possible maxima of entropy. A body which is displaced from this state will always eventually return to it.
+
+\section{Le Chatelier's principle}
+
+Let us consider a closed system consisting of a body and a medium surrounding it. Let $S$ be the total entropy of the system, and $y$ a quantity
+% Source PDF 85
+\origpage{66}%
+pertaining to the body, such that the condition for $S$ to be a maximum relative to $y$, i.e.~$\partial S / \partial y = 0$, signifies that the body itself is in equilibrium, though it is not necessarily in equilibrium with the medium. Also, let $x$ be another thermodynamic quantity pertaining to the same body, such that if both $\partial S / \partial y = 0$ and $\partial S / \partial x = 0$ the body is not only in internal equilibrium but also in equilibrium with the medium.
+
+We shall use the notation
+\[X = -\partial S / \partial x, \quad Y = -\partial S / \partial y.\tag{22.1}\]
+In complete thermodynamic equilibrium the entropy $S$ must be a maximum. For this, besides the conditions
+\[X = 0, \quad Y = 0,\tag{22.2}\]
+the conditions
+\[(\partial X / \partial x)_y > 0, \quad (\partial Y / \partial y)_x > 0\tag{22.3}\]
+and
+\[\left( \frac{\partial X}{\partial x} \right)_y \left( \frac{\partial Y}{\partial y} \right)_x - \left[ \left( \frac{\partial X}{\partial y} \right)_x \right]^2 > 0\tag{22.4}\]
+must be satisfied.
+
+Let us now assume that the equilibrium of the body with the medium is destroyed by some small external interaction, the quantity $x$ being somewhat changed and the condition $X = 0$ no longer satisfied; we assume that $y$ is not directly affected by the interaction in question. Let the change in $x$ be $\Delta x$. Then the change in $X$ at the instant of interaction is
+\[(\Delta X)_y = (\partial X / \partial x)_y \Delta x.\]
+The change in $x$ at constant $y$ leads, of course, to a violation of the condition $Y = 0$ also, i.e.~of internal equilibrium of the body. When equilibrium is again restored, the quantity $X \equiv \Delta X$ will be
+\[(\Delta X)_{Y=0} = (\partial X / \partial x)_{Y=0} \Delta x,\]
+where the derivative is taken at constant $Y(=0)$.
+
+To compare the two values of $\Delta X$, using the properties of Jacobians, we have
+\[\left( \frac{\partial X}{\partial x} \right)_{Y=0} = \frac{\partial(X, Y)}{\partial(x, Y)} = \frac{\partial(X, Y) / \partial(x, y)}{\partial(x, Y) / \partial(x, y)} = \left( \frac{\partial X}{\partial x} \right)_y - \frac{[(\partial X / \partial y)_x]^2}{(\partial Y / \partial y)_x}.\]
+The denominator of the second term in this expression is positive by the condition (22.3); using also (22.4), we find that
+\[(\partial X / \partial x)_y > (\partial X / \partial x)_{Y=0} > 0,\tag{22.5}\]
+or
+\[|(\Delta X)_y| > |(\Delta X)_{Y=0}|.\tag{22.6}\]
+% Source PDF 86
+\origpage{67}%
+The inequality (22.5) or (22.6) forms the content of what is called \emph{Le Chatelier's principle}.
+
+We shall regard the change $\Delta x$ of the quantity $x$ as a measure of the external interaction acting on the body, and $\Delta X$ as a measure of the change in properties of the body resulting from this interaction. The inequality (22.6) shows that, when the internal equilibrium of the body is restored after the external interaction which disturbed it, the value of $\Delta X$ is reduced. Thus Le Chatelier's principle may be formulated as follows: an external interaction which disturbs the equilibrium brings about processes in the body which tend to reduce the effects of this interaction.
+
+The above may be illustrated by some examples.
+
+First of all, it is convenient to modify somewhat the definition of the quantities $X$ and $Y$ by using formula (20.8), according to which the change in entropy of the system (medium + body) is $-R_{\min}/T_0$, where $T_0$ is the temperature of the medium and $R_{\min}$ the minimum work needed to bring the body from a state of equilibrium with the medium to the state in question. We can therefore write
+\[X = \frac{1}{T_0} \frac{\partial R_{\min}}{\partial x}, \quad Y = \frac{1}{T_0} \frac{\partial R_{\min}}{\partial y}.\tag{22.7}\]
+For an infinitesimal change in the state of the body we have (see (20.4))
+\[\dd R_{\min} = (T - T_0) \dd S - (P - P_0) \dd V;\]
+here and below all quantities without suffix relate to the body, and those with suffix 0 to the medium.
+
+Let $x$ be the entropy $S$ of the body. Then $X = (T - T_0)/T_0$. The equilibrium condition $X = 0$ gives $T = T_0$, i.e.~the temperatures of the body and the medium are equal. The inequalities (22.5) and (22.6) become
+\[(\partial T/\partial S)_y > (\partial T/\partial S)_{Y=0} > 0,\tag{22.8}\]
+\[|(\Delta T)_y| > |(\Delta T)_{Y=0}|.\tag{22.9}\]
+The significance of these inequalities is as follows. The change in $x$ (the entropy of the body) means that a quantity of heat is given to or taken from the body. This destroys the equilibrium of the body itself and, in particular, changes its temperature by $(\Delta T)_y$. The restoration of equilibrium in the body has the result that the absolute value of the change in temperature decreases, becoming $(\Delta T)_{Y=0}$, i.e.~it is as if the result of the interaction which brings the body out of equilibrium were reduced. We can say that heating or cooling a body brings about processes in it which tend to lower or raise the temperature respectively.
+
+% Source PDF 87
+\origpage{68}%
+Now let $x$ be the volume $V$ of a body. Then $X = -(P - P_0)/T_0$. In equilibrium $X = 0$, i.e.~$P = P_0$. The inequalities (22.5) and (22.6) give
+\[(\partial P/\partial V)_y < (\partial P/\partial V)_{Y=0} < 0,\tag{22.10}\]
+\[|(\Delta P)_y| > |(\Delta P)_{Y=0}|.\tag{22.11}\]
+If the body is disturbed from equilibrium by a change in its volume at constant temperature, then, in particular, its pressure is changed; the restoration of equilibrium in the body leads to a decrease in the absolute value of the change in pressure. Since a decrease in the volume of the body causes an increase in its pressure, and vice versa, we can say that decreasing or increasing the volume of a body brings about processes in it which tend to lower or raise the pressure respectively.
+
+Later we shall meet with numerous applications of these results (to solutions, chemical reactions and so on).
+
+It may also be noted that, if $y$ in the inequalities (22.8) is taken to be the volume of the body, we have
+\[\begin{aligned} (\partial T/\partial S)_y &= (\partial T/\partial S)_V = T/C_v, \\ (\partial T/\partial S)_{Y=0} &= (\partial T/\partial S)_P = T/C_p, \end{aligned}\]
+since the condition $Y = 0$ then denotes $P = P_0$, i.e.~constant pressure. Thus we again obtain the already familiar inequalities $C_p > C_v > 0$. Similarly, if in (22.10) $y$ is taken as the entropy of a body, the condition $Y = 0$ implies that the temperature is constant, $T = T_0$, and we find
+\[(\partial P/\partial V)_S < (\partial P/\partial V)_T < 0,\]
+another result already known.
+
+\section{Nernst's theorem}
+
+The fact that the specific heat $C_v$ is positive means that the energy is a monotonically increasing function of the temperature. Conversely, when the temperature falls the energy decreases monotonically, and therefore, when the temperature has its least possible value, i.e.~at absolute zero, a body must be in the state of least possible energy. If we regard the energy of a body as the sum of the energies of the parts into which it may be imagined to be divided, we can say that each of these parts will also be in the state of least energy; it is clear that the minimum value of the sum must correspond to the minimum value of each term.
+
+Thus at absolute zero any part of the body must be in a particular quantum state, the ground state. In other words, the statistical weights of these
+% Source PDF 88
+\origpage{69}%
+parts are equal to unity, and therefore so is their product, i.e.~the statistical weight of the macroscopic state of the body as a whole. The entropy of the body, being the logarithm of its statistical weight, is therefore zero.
+
+We consequently reach the important result that the entropy of any body vanishes at the absolute zero of temperature. This is called \emph{Nernst's theorem} (W. Nernst, 1906).\fn{To avoid misunderstandings we should emphasise that this refers to the temperature tending to zero with other conditions remaining unchanged---say at constant volume, or at constant pressure. If, on the other hand, the temperature of a gas tends to zero while its density decreases without limit, for example, the entropy need not tend to zero.}
+
+It should be emphasised that this theorem is a deduction from quantum statistics, in which the concept of discrete quantum states is of essential importance. The theorem cannot be proved in purely classical statistics, where the entropy is determined only to within an arbitrary additive constant (see \S{}7).
+
+Nernst's theorem enables us to draw conclusions also concerning the behaviour of certain other thermodynamic quantities as $T \rightarrow 0$.
+
+For instance, it is easy to see that for $T = 0$ the specific heats $C_p$ and $C_v$ both vanish:
+\[C_p = C_v = 0 \quad \text{for} \quad T = 0.\tag{23.1}\]
+This follows immediately from the definition of the specific heat in the form
+\[\begin{aligned} C &= T \partial S / \partial T \\ &= \partial S / \partial \log T. \end{aligned}\]
+When $T \rightarrow 0$, $\log T \rightarrow -\infty$, and since $S$ tends to a finite limit, namely zero, it is clear that the derivative tends to zero.
+
+The thermal expansion coefficient also tends to zero:
+\[(\partial V / \partial T)_P = 0 \quad \text{for} \quad T = 0.\tag{23.2}\]
+For this derivative is equal to the derivative $-(\partial S / \partial P)_T$ (see (16.4)), which vanishes for $T = 0$, since $S = 0$ for $T = 0$ and any pressure.
+
+Similarly, we can see that
+\[(\partial P / \partial T)_V = 0 \quad \text{for} \quad T = 0.\tag{23.3}\]
+The entropy usually vanishes, for $T \rightarrow 0$, according to a power law, i.e.~as $S = aT^n$, where $a$ is a function of pressure or volume. In this case, clearly, the specific heats and $(\partial V / \partial T)_P$, $(\partial P / \partial T)_V$ will tend to zero in the same way (with the same value of $n$).
+
+% Source PDF 89
+\origpage{70}%
+Finally, it may be seen that the difference $C_p - C_v$ tends to zero more rapidly than the specific heats themselves, i.e.
+\[(C_p - C_v)/C_p = 0 \quad \text{for} \quad T = 0.\tag{23.4}\]
+For let the entropy tend to zero as $S \propto T^n$ for $T \rightarrow 0$. From formula (16.9) we then see that $C_p - C_v \propto T^{2n+1}$, so that $(C_p - C_v)/C_p \propto T^{n+1}$; it should be borne in mind that the compressibility $(\partial V/\partial P)_T$ is in general finite and not zero when $T = 0$.
+
+If the specific heat of a body is known for all temperatures, the entropy can be calculated by integration, and Nernst's theorem gives the value of the constant of integration. For example, the dependence of the entropy on temperature for a given pressure is determined by
+\[S = \int_0^T (C_p/T) \dd T.\tag{23.5}\]
+The corresponding formula for the heat function is
+\[W = W_0 + \int_0^T C_p \dd T,\tag{23.6}\]
+where $W_0$ is the value of the heat function for $T = 0$. Similarly, for the thermodynamic potential $\Phi = W - TS$ we have
+\[\Phi = W_0 + \int_0^T C_p \dd T - T \int_0^T \frac{C_p}{T} \dd T.\tag{23.7}\]
+\section{The dependence of the thermodynamic quantities on the number of particles}
+
+As well as the energy and entropy, such thermodynamic quantities as $F$, $\Phi$ and $W$ also have the property of additivity, as follows directly from their definitions if we bear in mind that the pressure and temperature are constant throughout a body in equilibrium. From this property we can draw certain conclusions concerning the manner in which each of these quantities depends on the number of particles in the body. Here we shall consider bodies consisting of identical particles (molecules); all the results can be immediately generalised to mixtures of different particles (see \S{}85).
+
+The additivity of a quantity signifies that, when the amount of matter (and therefore the number $N$ of particles) is changed by a given factor, the quantity is changed by the same factor. In other words, we can say that an additive thermodynamic quantity must be a homogeneous function of the first order with respect to the additive variables.
+
+% Source PDF 90
+\origpage{71}%
+Let us express the energy of the body as a function of the entropy, volume, and number of particles. Since $S$ and $V$ are themselves additive, this function must be of the form
+\[E = Nf(S/N, V/N),\tag{24.1}\]
+the most general homogeneous function of the first order in $N$, $S$ and $V$.
+
+The free energy $F$ is a function of $N$, $T$ and $V$. Since the temperature is constant throughout the body, and the volume is additive, a similar argument gives
+\[F = Nf(V/N, T).\tag{24.2}\]
+In exactly the same way we have for the heat function $W$, expressed as a function of $N$, $S$ and the pressure $P$,
+\[W = Nf(S/N, P).\tag{24.3}\]
+Finally, the thermodynamic potential as a function of $N$, $P$ and $T$ is
+\[\Phi = Nf(P, T).\tag{24.4}\]
+In the foregoing discussion we have essentially regarded the number of particles as a parameter which has a given constant value for each body. We shall now formally consider $N$ as a further independent variable. Then the expressions for the differentials of the thermodynamic potentials must include terms proportional to $\dd N$. For example, the total differential of the energy will be written
+\[\dd E = T \dd S - P \dd V + \mu \dd N,\tag{24.5}\]
+where $\mu$ denotes the partial derivative
+\[\mu = (\partial E / \partial N)_{S, V}.\tag{24.6}\]
+The quantity $\mu$ is called the \emph{chemical potential} of the body. Similarly we have
+\[\dd W = T \dd S + V \dd P + \mu \dd N,\tag{24.7}\]
+\[\dd F = -S \dd T - P \dd V + \mu \dd N,\tag{24.8}\]
+\[\dd \Phi = -S \dd T + V \dd P + \mu \dd N,\tag{24.9}\]
+with the same $\mu$. These formulae show that
+\[\mu = (\partial W / \partial N)_{S, P} = (\partial F / \partial N)_{T, V} = (\partial \Phi / \partial N)_{P, T},\tag{24.10}\]
+i.e.~the chemical potential can be obtained by differentiating any of the quantities $E$, $W$, $F$ and $\Phi$ with respect to the number of particles, but the result is expressed in terms of different variables in each case.
+
+% Source PDF 91
+\origpage{72}%
+Differentiating $\Phi$ in the form (24.4), we find that $\mu = \partial\Phi/\partial N = f(P, T)$, i.e.
+\[\Phi = N\mu.\tag{24.11}\]
+Thus the chemical potential of a body (consisting of identical particles) is just its thermodynamic potential per molecule. When expressed as a function of $P$ and $T$, the chemical potential is independent of $N$. Thus we can immediately write down for the differential of the chemical potential
+\[\dd \mu = -s \, \dd T + v \, \dd P,\tag{24.12}\]
+where $s$ and $v$ are the entropy and volume per molecule.
+
+If we consider (as we have usually done hitherto) a definite amount of matter, the number of particles in it is a given constant, while the volume is variable. Let us now take a certain volume within the body, and consider the matter enclosed therein; the number of particles $N$ will now be variable, and the volume $V$ constant. Then, for example, equation (24.8) reduces to
+\[\dd F = -S \, \dd T + \mu \, \dd N.\]
+Here the independent variables are $T$ and $N$. We may define a thermodynamic potential such that the second independent variable is $\mu$, not $N$. To do so, we substitute $\mu \, \dd N = \dd (\mu N) - N \, \dd \mu$, obtaining
+\[\dd (F - \mu N) = -S \, \dd T - N \, \dd \mu.\]
+But $\mu N = \Phi$, and $F - \Phi = -PV$. Thus the new thermodynamic potential (denoted by $\Omega$) is just
+\[\Omega = -PV,\tag{24.13}\]
+and
+\[\dd \Omega = -S \, \dd T - N \, \dd \mu.\tag{24.14}\]
+The number of particles is obtained by differentiating $\Omega$ with respect to the chemical potential at constant temperature and volume:
+\[N = -(\partial\Omega/\partial\mu)_{T,V} = V(\partial P/\partial\mu)_{T,V}.\tag{24.15}\]
+In the same way as we proved the equality of small changes in $E$, $W$, $F$ and $\Phi$ (with the appropriate pairs of quantities constant), we can easily show that the change $(\delta\Omega)_{T,\mu,V}$ at constant $T$, $\mu$, $V$ has the same property:
+\[(\delta E)_{S,V,N} = (\delta F)_{T,V,N} = (\delta\Phi)_{T,P,N} = (\delta W)_{S,P,N} = (\delta\Omega)_{T,V,\mu}.\tag{24.16}\]
+These equations refine and extend the theorem of small increments (15.12).
+
+Finally, as in \S{}\S{}15 and 20 for the free energy and the thermodynamic potential, we may show that the work in a reversible process occurring at constant $T$, $V$ and $\mu$ is equal to the change in the potential $\Omega$. In a state of thermal equilibrium the potential $\Omega$ is a minimum with respect to any change of state at constant $T$, $V$, $\mu$.
+
+% Source PDF 92
+\origpage{73}%
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Derive an expression for the specific heat $C_v$ in terms of the variables $T, \mu, V$.
+
+\solution We transform the derivative $C_v = T(\partial S/\partial T)_{V,N}$ to the variables $T, V, \mu$, writing (with $V$ regarded as a constant throughout)
+\[\left(\frac{\partial S}{\partial T}\right)_N = \frac{\partial(S, N)}{\partial(T, N)} = \frac{\partial(S, N)/\partial(T, \mu)}{\partial(T, N)/\partial(T, \mu)} = \left(\frac{\partial S}{\partial T}\right)_\mu - \frac{(\partial S/\partial \mu)_T(\partial N/\partial T)_\mu}{(\partial N/\partial \mu)_T}.\]
+But $(\partial S/\partial \mu)_T = -\partial^2 \Omega/\partial T \partial \mu = (\partial N/\partial T)_\mu$, and therefore
+\[C_v = T \left\{ \left( \frac{\partial S}{\partial T} \right)_\mu - \frac{[(\partial N/\partial T)_\mu]^2}{(\partial N/\partial \mu)_T} \right\}.\]
+\section{Equilibrium of a body in an external field}
+
+Let us consider a body in an external field which is constant in time. The different parts of the body are in different conditions, and the body will therefore be inhomogeneous. One of the conditions of equilibrium of such a body is again that the temperature should be constant throughout it, but the pressure will now vary from point to point.
+
+To derive the second condition of equilibrium, let us consider two adjoining volumes in the body and maximise their entropy $S = S_1 + S_2$ when the remainder of the body is in a fixed state. One necessary condition for a maximum is that the derivative $\partial S/\partial N_1$ should be zero. Since the total number of particles $N_1 + N_2$ in these two parts of the body is regarded as constant, we have
+\[\frac{\partial S}{\partial N_1} = \frac{\partial S_1}{\partial N_1} + \frac{\partial S_2}{\partial N_2} \frac{\partial N_2}{\partial N_1} = \frac{\partial S_1}{\partial N_1} - \frac{\partial S_2}{\partial N_2} = 0.\]
+The equation $\dd E = T \dd S + \mu \dd N$, written in the form
+\[\dd S = \frac{\dd E}{T} - \frac{\mu}{T} \dd N,\]
+shows that the derivative $\partial S/\partial N$ for constant $E$ and $V$ is $-\mu/T$. Thus $\mu_1/T_1 = \mu_2/T_2$. But in equilibrium $T_1 = T_2$, so that $\mu_1 = \mu_2$. We therefore conclude that in equilibrium in an external field, in addition to the constancy of temperature, we must have
+\[\mu = \text{constant},\tag{25.1}\]
+i.e.~the chemical potential of every part of the body must be the same. The chemical potential of each part is a function of its temperature and pressure, as well as of the parameters which define the external field. If there is no field, the constancy of $\mu$ and $T$ necessarily implies that of the pressure.
+
+% Source PDF 93
+\origpage{74}%
+In a gravitational field the potential energy $u$ of a molecule is a function only of the coordinates $x$, $y$, $z$ of its centre of gravity (and not of the arrangement of the atoms within the molecule). In this case the change in the thermodynamic quantities for the body amounts to adding to its energy the potential energy of the molecules in the field. In particular, the chemical potential (the thermodynamic potential per molecule) has the form $\mu = \mu_0 + u(x, y, z)$, where $\mu_0(P, T)$ is the chemical potential in the absence of the field. Thus the condition of equilibrium in a gravitational field may be written
+\[\mu_0(P, T) + u(x, y, z) = \text{constant}.\tag{25.2}\]
+In particular, in a uniform gravitational field $u = mgz$ (where $m$ is the mass of a molecule, $g$ the acceleration due to gravity, and $z$ the vertical coordinate). Differentiating equation (25.2) with respect to the coordinate $z$ at constant temperature, we have $v \dd P = -mg \dd z$, where $v = (\partial \mu_0 / \partial P)_T$ is the specific volume. For small changes in pressure, $v$ may be regarded as constant. Substituting the density $\rho = m/v$ and integrating, we obtain
+\[P = \text{constant} - \rho gz,\]
+the customary formula for the hydrostatic pressure in an incompressible fluid.
+
+\section{Rotating bodies}
+
+In a state of thermal equilibrium, as we have seen in \S{}10, only a uniform translational motion and a uniform rotation of a body as a whole are possible. The uniform translational motion needs no special treatment, since by Galileo's relativity principle it has no effect on the mechanical properties of the body, nor therefore on its thermodynamic properties, and the thermodynamic quantities are unchanged except that the energy of the body is increased by its kinetic energy.
+
+Let us consider a body in uniform rotation round a fixed axis with angular velocity $\bm{\Omega}$. Let $E(p, q)$ be the energy of the body in a fixed coordinate system and $E'(p, q)$ the energy in a coordinate system rotating with the body. We know from mechanics that these quantities are related by
+\[E'(p, q) = E(p, q) - \bm{\Omega} \cdot \mathbf{M}(p, q),\tag{26.1}\]
+where $\mathbf{M}(p, q)$ is the angular momentum of the body.\fn{See \emph{Mechanics}, \S{}39. Although the derivation of formula (39.13) is based on classical mechanics, in quantum theory exactly the same relations apply to the operators of the corresponding quantities. Hence all the thermodynamic relations derived below are independent of which mechanics describes the motion of the particles in the body.}
+
+% Source PDF 94
+\origpage{75}%
+Thus the energy $E'(p, q)$ depends on the angular velocity $\bm{\Omega}$ as a parameter, and
+\[\partial E'(p, q)/\partial \bm{\Omega} = -\mathbf{M}(p, q).\]
+Averaging this equation over the statistical distribution and using formula (11.3), we obtain
+\[(\partial E'/\partial \bm{\Omega})_S = -\mathbf{M},\tag{26.2}\]
+where $E' = \overline{E'(p, q)}$, $\mathbf{M} = \overline{\mathbf{M}(p, q)}$ are the mean (thermodynamic) energy and angular momentum of the body.
+
+From this relation we can write down the differential of the energy of a rotating body of given volume:
+\[\dd E' = T \dd S - \mathbf{M} \cdot \dd \bm{\Omega}.\tag{26.3}\]
+Similarly, for the free energy $F' = E' - TS$ (in the rotating coordinate system) we have
+\[\dd F' = -S \dd T - \mathbf{M} \cdot \dd \bm{\Omega}.\tag{26.4}\]
+Averaging equation (26.1) gives
+\[E' = E - \mathbf{M} \cdot \bm{\Omega}.\tag{26.5}\]
+Differentiating this equation and substituting (26.3), we obtain the differential of the energy in the fixed coordinate system:
+\[\dd E = T \dd S + \bm{\Omega} \cdot \dd \mathbf{M}.\tag{26.6}\]
+Correspondingly, for the free energy $F = E - TS$
+\[\dd F = -S \dd T + \bm{\Omega} \cdot \dd \mathbf{M}.\tag{26.7}\]
+Thus in these relations the independent variable is not the angular velocity but the angular momentum, and
+\[\bm{\Omega} = (\partial E/\partial \mathbf{M})_S = (\partial F/\partial \mathbf{M})_T.\tag{26.8}\]
+As we know from mechanics, a uniform rotation is in a certain sense equivalent to the presence of two fields of force, centrifugal and Coriolis. The centrifugal forces are proportional to the size of the body, as they involve the distance from the axis of rotation; the Coriolis forces are independent of the size of the body. For this reason the effect of the Coriolis forces on the thermodynamic properties of a rotating macroscopic body is entirely negligible in comparison with that of the centrifugal forces, and the former can usually be neglected.\fn{It may be shown that in classical statistics the Coriolis forces do not affect the statistical properties of the body; see \S{}34.} The condition of thermal equilibrium of a rotating body is therefore obtained by simply substituting for $u(x, y, z)$ in (25.2) the centrifugal energy of the particles:
+\[\mu_0(P, T) - \frac{1}{2}m\Omega^2r^2 = \text{constant},\tag{26.9}\]
+% Source PDF 95
+\origpage{76}%
+where $\mu_0$ is the chemical potential of the body at rest, $m$ the mass of a molecule, and $r$ the distance from the axis of rotation.
+
+For the same reason, the total energy $E$ of a rotating body may be written as the sum of its internal energy (here denoted by $E_{\mathrm{in}}$) and its kinetic energy of rotation:
+\[E = E_{\mathrm{in}} + M^2/2I,\tag{26.10}\]
+where $I$ is the moment of inertia of the body with respect to the axis of rotation. It should be remembered that rotation in general changes the distribution of mass in the body, and so the moment of inertia and internal energy of the body are themselves in general functions of $\Omega$ (or of $M$). They may be regarded as constants independent of $\Omega$ only when the rotation is sufficiently slow.
+
+Let us consider an isolated uniformly rotating solid with a given mass distribution. Since the entropy of a body is a function of its internal energy, we have in this case $S = S(E - M^2/2I)$. Because the body is a closed system, its total energy and angular momentum are conserved, and the entropy must have the maximum value possible for the given $M$ and $E$. We therefore conclude that the equilibrium rotation of the body takes place about the axis with respect to which the moment of inertia has the greatest possible value. This assumes that the axis of rotation is necessarily a principal axis of inertia of the body, but the latter result is evident: if the body rotates about an axis other than a principal axis of inertia, then, as we know from mechanics, the axis of rotation will itself precess in space, and the rotation will be non-uniform, and therefore not an equilibrium rotation.
+
+\section{Thermodynamic relations in the relativistic region}
+
+Relativistic mechanics leads to a number of changes in the usual thermodynamic relations. Here we shall discuss the most interesting of these changes.
+
+If the microscopic motion of the particles forming a body becomes relativistic, the general thermodynamic relations are unchanged, but there is an important inequality between the pressure and energy of the body:
+\[P < E/3V,\tag{27.1}\]
+where $E$ is the energy of the body including the rest energy of the particles in it.\fn{See \emph{Fields}, \S{}35. It should be mentioned, however, that there is as yet no general proof of this inequality valid for all types of interaction (not only electromagnetic) which exist between particles in Nature.}
+
+% Source PDF 96
+\origpage{77}%
+The changes caused by the general theory of relativity in the conditions of thermal equilibrium, taking account of the gravitational field of the body itself, are of fundamental importance. Let us consider a macroscopic body at rest; its gravitational field is, of course, constant. In a constant gravitational field we must distinguish the conserved energy $E_0$ of any small part of the body from the energy $E$ measured by an observer situated at a given point. These two quantities are related by
+\[E_0 = E \sqrt{g_{00}},\]
+where $g_{00}$ is the time component of the metric tensor; see \emph{Fields}, \S{}88, formula (88.9) with $v = 0$, $mc^2 = E$. But, from the sense of the proof given in \S{}9 that the temperature is constant throughout a body in equilibrium, it is clear that the quantity obtained by differentiating the entropy with respect to the conserved energy $E_0$ must be constant. The temperature $T$ measured by an observer situated at a given point in space is, however, obtained by differentiating the entropy with respect to the energy $E$, and will therefore be different at different points in the body.
+
+To derive a quantitative relation, we note that the entropy, by definition, depends only on the internal state of the body and so is unchanged by the presence of a gravitational field (provided that this field does not affect the internal properties of the body, a condition which is always satisfied in practice). The derivative with respect to entropy of the conserved energy $E_0$ is therefore $T \sqrt{g_{00}}$, and so one of the conditions of thermal equilibrium is that
+\[T \sqrt{g_{00}} = \text{constant}\tag{27.2}\]
+throughout the body.
+
+A similar change occurs in the second condition of equilibrium, the constancy of the chemical potential. The latter is defined as the derivative of the energy with respect to the number of particles. Since this number is of course unaffected by a gravitational field, we have for the chemical potential measured at any given point a relation of the same kind as for the temperature:
+\[\mu \sqrt{g_{00}} = \text{constant}.\tag{27.3}\]
+We may note that the relations (27.2), (27.3) may be written
+\[\begin{aligned} T &= \text{constant} \times \dd x^0/\dd s, \\ \mu &= \text{constant} \times \dd x^0/\dd s, \end{aligned}\tag{27.4}\]
+which enable us to consider the body not only in the frame of reference in which it is at rest but also in those where it is moving (rotating as a whole). The derivative $\dd x^0/\dd s$ must be taken along the world line described by the point considered in the body.
+
+% Source PDF 97
+\origpage{78}%
+In a weak (Newtonian) gravitational field, $g_{00} = 1 + 2\phi/c^2$, where $\phi$ is the gravitational potential (see \emph{Fields}, \S{}87). Substituting this expression in (27.2) and taking the square root, we have to the same approximation
+\[T = \text{constant} \times (1 - \phi/c^2).\tag{27.5}\]
+Since $\phi < 0$, this shows that in equilibrium the temperature is higher at points in the body where $|\phi|$ is greater, i.e.~within the body. In the limit of non-relativistic mechanics ($c \rightarrow \infty$), (27.5) becomes $T = \text{constant}$, as it should.
+
+We can similarly transform the condition (27.3), bearing in mind that the relativistic chemical potential, in the limit of classical mechanics, does not directly become the ordinary (non-relativistic) expression for the chemical potential in the absence of a field, which we now denote by $\mu_0$, but $\mu_0 + mc^2$, where $mc^2$ is the rest energy of a particle of the body. Thus we have
+\[\begin{aligned} \mu \sqrt{g_{00}} &\cong (\mu_0 + mc^2)(1 + \phi/c^2) \\ &\cong \mu_0 + mc^2 + m\phi, \end{aligned}\]
+so that the condition (27.3) becomes
+\[\mu_0 + m\phi = \text{constant};\]
+this agrees with (25.2), as it should.
+
+Finally, we may mention a useful relation which follows immediately from the conditions (27.2) and (27.3). Dividing one by the other, we find that $\mu/T = \text{constant}$, and hence
+\[\dd \mu/\mu = \dd T/T.\]
+From (24.12), at constant volume (equal to unity) we have
+\[\dd P = S \dd T + N \dd \mu,\]
+where $S$ and $N$ are the entropy and number of particles in unit volume of the body. Substituting $\dd T = (T/\mu) \dd \mu$ and noting that $\mu N + ST = \Phi + ST = \varepsilon + P$, where $\varepsilon$ is the energy per unit volume, gives\fn{In the non-relativistic case, putting $\mu \cong mc^2$, $\varepsilon \cong \rho c^2 \gg P$ (where $\rho$ is the density), we get $\dd \mu = v \dd P$ with $v = m/\rho$ the volume per particle; this is as it should be for $T = \text{constant}$.}
+\[\dd \mu/\mu = \dd P/(\varepsilon + P).\tag{27.6}\]

@@ -3,7 +3,7 @@ import sys
 c=int(sys.argv[0].rsplit('/c',1)[-1].split('.')[0])
 raw=(root/texfile(c)).read_text()
 pages={int(i):'% Source PDF '+i+'\n'+t for i,t in re.findall(r'% Source PDF (\d+)\n(.*?)(?=% Source PDF |\Z)',raw,re.S)}
-assert list(pages)==list(range(starts[c],max(pages)+1))
+assert list(pages)==list(range(starts[c],starts[c+1]))
 def page(i,f):
  pages[i]=f(pages[i])
 def edit(i,*pairs):
@@ -65,4 +65,10 @@ def common(s):
  s=s.replace(r'\par\medskip\centerline{\scshape Problem}',r'\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}')
  s=re.sub(r'\\begin\{gathered\}(.*?)\\end\{gathered\}',lambda m:m[0].replace(r'\\ &{}',r'\\ {}') if 'begin{' not in m[1] else m[0],s,flags=re.S)
  s=re.sub(r'\\times\s*\\\\\s*(&?(?:\\quad)?)\s*\\times',r'\\\\ \1{}\\times',s)
+ return s
+common4=common
+def common(s):
+ s=common4(s)
+ s=s.replace(r'_\ii ',r'_i').replace(r'_{\ii ',r'_{i').replace(r'_{cl}',r'_{\mathrm{cl}}')
+ s=re.sub(r'(?<![\\A-Za-z])d *(?=\\(?:log|arctan|arcsin|tau|mu|varphi|phi|theta|omega|psi|epsilon|alpha|beta|chi)\b)',r'\\dd ',s)
  return s

@@ -1,0 +1,138 @@
+130 quantummechanics fcth | 
+131 feth nkek | 
+math 131 e^{-\varepsilon_k/T}
+math 131 \overline{n_k} = ae^{-\varepsilon_k/T},\tag{37.2}
+math 131 w_{n_k} = e^{(\Omega_k + n_k(\mu - \varepsilon_k))/T}.\tag{37.4}
+132 eiqk fcth dnbt | 
+math 132 w_0 = e^{\rho_k/T}
+math 132 w_1 = e^{(\rho_k + \mu - \varepsilon_k)/T}
+math 132 e^{\rho_k/T} = 1
+math 132 w_1 = e^{(\mu - \varepsilon_k)/T}
+math 132 \bar{n}_k = e^{(\mu - \varepsilon_k)/T}.\tag{37.5}
+math 132 n(p, q) = e^{(\mu - \varepsilon(p, q))/T},\tag{38.2}
+133 ideal gases nmty dpxdpyda boltzmanris aioe | boltzmann
+math 133 \dd N_r = n_0 e^{-u(x, y, z)/T} \dd V.\tag{38.5}
+math 133 n(\mathbf{r}) = n_0 e^{-u(x, y, z)/T}\tag{38.6}
+math 133 n(z) = n_0 e^{-mgz/T},\tag{38.7}
+134 problems mqlri aemi emqt dpxdpydpz zcosht | 
+math 134 n(r) = Ae^{m\Omega^2r^2/2T}.
+math 134 n(r) := \frac{Nm\Omega^2e^{m\Omega^2r^2/2T}}{2\pi T l(e^{m\Omega^2r^2/2T} - 1)}.
+math 134 \int_0^\infty e^{-z \cosh^2 t} \sinh^2 t \dd t = K_1(z)/z,
+135 gases xvzdvxdvydv andm irni | 
+math 135 \dd v_v = \frac{N}{V} \left( \frac{m}{2\pi T} \right)^{3/2} e^{-mv^2/2T} v^3 \sin \th
+math 135 \dd N_{v'} = \frac{N}{V} \frac{\pi}{2} \left( \frac{m}{\pi T} \right)^{3/2} e^{-mv^{\
+136 molecular problems vand einc | 
+math 136 v' = \frac{N}{V} \frac{\pi}{2} \left( \frac{m}{\pi T} \right)^{3/2} \int_0^\infty e^{
+math 136 \dd v_v = \frac{N}{V} \pi \left( \frac{m}{2\pi T} \right)^{3/2} e^{-mv^2/2T} v^3 \dd 
+137 nonequilibrium arjy logzir riogzlty ognj | 
+138 gases lognl nlog igjjtj boltzmanris yjgjnj ejnj ejgjwj logx | boltzmann aligned
+139 gases ldwj indifferent | 
+math 139 \bar{n}_j = e^{\alpha + \beta \varepsilon_j}.
+math 139 F = -T \log \sum_n e^{-E_n/T}\tag{41.1}
+math 139 e^{-E_n/T}
+math 139 e^{-\varepsilon_k/T}
+math 139 \left( \sum_k e^{-\varepsilon_k/T} \right)^N.\tag{41.2}
+math 139 \sum e^{-\varepsilon_k/T}
+140 tnlog tlog | 
+math 140 \sum_n e^{-E_N T} = \frac{1}{N!} \left( \sum_k e^{-e_N T} \right)^N.\tag{41.3}
+math 140 F = -TN \log \sum_k e^{-e_N T} + T \log N!.
+math 140 F = -NT \log \left[ (e/N) \sum_k e^{-e_N T} \right],\tag{41.4}
+math 140 F = -NT \log \left[ (e/N) \int e^{-e(p, q)/T} \dd \tau \right];\tag{41.5}
+math 140 \sum_k \frac{1}{(2\pi\hbar)^3} \int \int \exp [-\varepsilon_k(\mathbf{p})/T] \dd^3p \
+141 gases dxdy ntlog evin tlogt nlog | 
+math 141 F = -NT \log \left[ \frac{e^V}{N} \left( \frac{mT}{2\pi\hbar^2} \right)^{3/2} \sum_k 
+142 equation state problems tvjlog ntlogipjpj ntlog vzlvj | 
+143 gases nlog ntlog rdrdz mqtr motrt | aligned
+math 143 e^{-u/T}
+math 143 \int e^{-u/T} \dd V
+math 143 F = F_0 - NT \log \frac{1}{V} \int e^{-u/T} \dd V,
+math 143 \begin{aligned} F' &= F_0 - NT \log \frac{1}{\pi R^2 l} \int_0^l \int_0^R e^{m\Omega^
+math 143 \begin{aligned} M &= -\partial F' / \partial \Omega \\ &= -\frac{2NT}{\Omega} + \frac
+math 143 E' = F' - T \partial F' / \partial T = E_0 - \frac{Nm\Omega^2 R^2}{2(1 - e^{-m\Omega^
+math 143 E = E' + M\Omega = E_0 + \frac{Nm\Omega^2 R^2}{2(1 - e^{-m\Omega^2 R^2/2T})} - NT,
+144 ntlog ncjr ncvt ncpt trpi | 
+145 leal tand nlog inlog ncvitz ncur | aligned
+146 gases specific afcjoi alwv tjnlagivjvj tjtj | aligned
+147 ncjtapjpjp ncpuipjp nlog ncvlogt amog avxv ncvt | 
+math 147 S_0 = N \log(e^2 V_1 V_2 / N^2) + 2Nc_v \log T_0.
+148 rmin nlog ncvt rmmx ncjr pipq ncpt tqit tpqip | 
+149 ideal rtib aikqiqk ryih ntlog tiox | 
+math 149 F = -NT \log \frac{e \cdot e^{-\varepsilon_0 T}}{N} \int e^{-f_{\text{II}}(p, q)/T} \
+150 constantx | 
+math 150 F = -NT \log(AVe^{-\varepsilon_0 T} T^{1/2}/N),
+math 150 \dd w_\varepsilon = Ae^{-\varepsilon/T} \varepsilon^{H-1} \dd \varepsilon.
+151 ntlog enercy | 
+math 151 \dd w_* = \frac{1}{T^{1/2} \Gamma(\frac{1}{2} l)} e^{-\varepsilon_b T} \varepsilon^{k
+math 151 F = -NT \log \frac{eV}{N(2\pi\hbar)^3} \int_0^\infty e^{-cp/T} \cdot 4\pi p^2 \dd p
+math 151 Z = \sum_k e^{-\varepsilon_k/T}.
+math 151 Z = \sum_k g_k e^{-\varepsilon_k/T}.\tag{45.1}
+152 ideal | 
+math 152 Z = e^{-\omega/T}
+153  | aligned
+math 153 \bar{n}_k = e^{(\mu - \varepsilon_k)/T} \ll 1
+math 153 e^{\mu/T} \ll 1.
+math 153 e^{a/rT}
+154 ement | agreement
+math 154 Z = \sum_J (2J+1) e^{-\varepsilon_J/T};\tag{46.2}
+155 ideal ejjk | 
+math 155 F = -NT \log \left[ \frac{e^V}{N} \left( \frac{mT}{2\pi\hbar^2} \right)^{3/2} \sum_J 
+math 155 e^{-\varepsilon_J/T} \cong 1
+156 fnuc ntlog enuc snuc nlog | diss
+157 ideal gases mimdimi zrot zvib ftot ogzrou fvib jvriogzvib crot ctot cyib | aligned
+math 157 Z = e^{-\varepsilon_0/T} Z_{\mathrm{rot}} Z_{\text{vib}},\tag{47.2}
+math 157 Z_{\mathrm{rot}} = \sum_{K=0}^{\infty} (2K+1) e^{-\hbar^2 K(K+1)/2T},\tag{47.3}
+math 157 Z_{\text{vib}} = \sum_{v=0}^{\infty} e^{-\hbar\omega(v+1)/T},\tag{47.4}
+158 molecules unlike zrot ztot mvtdtrot drrot flot tfriog ntlog lklare | 
+math 158 Z_{\mathrm{rot}} = \int e^{-\varepsilon(\mathbf{M})/T} \dd \tau_{\mathrm{rot}},\tag{4
+math 158 Z_{\mathrm{rot}} \cong \int_0^\infty 2Ke^{-K^2 \hbar^2/2IT} \dd K = 2TI/\hbar^2.
+159 ideal gases ctox crot ftot stot zrot itiih ctot | 
+math 159 Z_{\mathrm{rot}} = 1 + 3e^{-\hbar^2/2T},
+math 159 F_{\mathrm{rot}} = -3NTe^{-\hbar^2/2T}.\tag{47.13}
+math 159 S_{\mathrm{rot}} = \frac{3N\hbar^2}{IT} e^{-\hbar^2/2T} (1 + IT/\hbar^2)\tag{47.14}
+math 159 C_{\mathrm{rot}} = 3N(\hbar^2/2T)^2 e^{-\hbar^2/2T}.\tag{47.15}
+160 proper ties irot trot | properties
+161 ideal gases sufiix ztot guzu frot ggzg zrot tljn crot gthe northo wpara ivortho ggzglgyzu | cases
+math 161 Z_g = \sum_{K=0, \frac{1}{2}, \dots} (2K+1) e^{-h^2 K(K+1)/2IT},\tag{48.3}
+math 161 Z_u = \sum_{K=1, \frac{1}{2}, \dots} (2K+1) e^{-h^2 K(K+1)/2IT}.
+162 jchi frot guzu ftol ntlog crot structured zvib | 
+math 162 Z_u = 3e^{-\hbar^2/2IT}
+163 ideal gases fyib syib ntolt esih cvib tjfud fvib cyib fico | aligned
+math 163 Z_{\text{vib}} = \sum_{v=0}^{\infty} e^{-\hbar\omega v/T} = 1/(1 - e^{-\hbar\omega/T}
+math 163 F_{\text{vib}} = NT \log(1 - e^{-\hbar\omega/T}),\tag{49.1}
+math 163 S_{\text{vib}} = -N \log(1 - e^{-\hbar\omega/T}) + N\hbar\omega/T(e^{\hbar\omega/T} -
+math 163 E_{\text{vib}} = N\hbar\omega/(e^{\hbar\omega/T} - 1),\tag{49.3}
+math 163 c_{\text{vib}} = \left(\frac{\hbar\omega}{T}\right)^2 \frac{e^{\hbar\omega/T}}{(e^{\h
+math 163 \begin{aligned} F_{\text{vib}} &= -NTe^{-\hbar\omega/T}, \\ c_{\text{vib}} &= (\hbar\
+164 gases eyib zvib wrdi cyjb fico cyfo | 
+math 164 Z_{\text{vib}} = \frac{1}{2\pi\hbar} \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} 
+165 ideal | 
+math 165 \int e^{-U(r)/T} \dd V
+math 165 \int_0^{\infty} e^{-U(r)/Tr^2} \dd r.
+166 diatomic gases aflfects | affects
+math 166 Z_{e1} = g_0 + g_1 e^{-A/T},
+math 166 F_{e1} = -NT \log(g_0 + g_1 e^{-A/T}).\tag{50.3}
+167 ideal umits | limits
+math 167 c_{el} = \frac{(\Delta/T)^2}{[1 + (g_0/g_1)e^{\Delta/T}][1 + (g_1/g_0)e^{-\Delta/T}]}
+math 167 Z = 3 \frac{T}{\hbar\omega} \frac{TI}{\hbar^2} + 2e^{-\Delta/T} \frac{T}{\hbar\omega'
+math 167 F_{1,\Delta} = -NT \log \left( 1 + \frac{2\omega r_0^{\prime 2}}{3\omega' r_0^2} e^{-
+168 polyatomic gases diflferent zrot drrot zexk hujf lotp ntlog cehe | 
+math 168 Z_{\mathrm{rot}} = \int' e^{-\varepsilon_{\mathrm{rot}}/T} \dd \tau_{\mathrm{rot}},\t
+169 ideal gases crot rvib fvib ficoa cvib | 
+math 169 F_{\text{vib}} = NT \sum_{\mathbf{z}} \log(1 - e^{-\hbar\omega_\alpha/T}).\tag{51.8}
+170 zrot htirr | 
+math 170 Z_{\mathrm{rot}} = \frac{5}{16} + \frac{9}{16} e^{-\hbar^2/IT} + \frac{25}{16} e^{-3\
+171 bklp | 
+math 171 \hat{H} = \hat{H}_0 - \hat{m} \cdot \mathbf{H} + \frac{e^2}{8mc^2} \sum_a (\mathbf{H}
+172 magnetism thatzje andj | 
+math 172 B_k = 2 \sum_k \frac{|(m_z)_{kk}|^2}{\varepsilon_k^{(0)} - \varepsilon_k^{(0)}} - \fr
+math 172 Z \equiv \sum_k e^{-\varepsilon_k/T} = \sum_k e^{-\varepsilon_k^{(0)}/T} \left[ 1 + \
+math 172 Z = \left[ 1 + \frac{H^2}{2T} \left( \frac{\bar{A}^2}{T} + \bar{B} \right) \right] \s
+173 ideal gases lando | land
+math 173 \chi = -\frac{e^2}{6mc^2} \sum_a (r_a^2)_{00},\tag{52.7}
+174 magnetism mlms msml | 
+175 ideal gases tine spacingzl | spacing
+176 magnetism gases double comparablet | comparable pmatrix
+math 176 \bar{A}^2 = \frac{4\beta^2}{3} \frac{e^{-\Delta/T}}{1+e^{-\Delta/T}}.
+math 176 B = \frac{2\beta^2}{\Delta} \cdot \frac{2}{3} \frac{1-e^{-\Delta/T}}{1+e^{-\Delta/T}}
+math 176 \chi = \frac{\beta^2}{3T} f(\Delta/T), \quad f(x) = \frac{4[1-e^{-x}(1-x)]}{x(1+e^{-x
+4 176 121 tags 16 sections 30 problems 33 solutions

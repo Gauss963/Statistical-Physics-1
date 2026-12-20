@@ -1,0 +1,15 @@
+\begin{tikzpicture}[mechanics]
+\foreach \dy/\g in {0/h,-2.55/{\rm rh}}{
+ \begin{scope}[yshift=\dy cm,x=.98cm,y=.98cm]
+ \draw[diagonal] (0,0)--(3,0);
+ \foreach \s in {-1,1}{
+  \draw[diagonal] (.5,.866*\s)--(2.5,.866*\s);
+  \foreach \j in {0,1,2}{
+   \draw[diagonal] (\j,0)--(\j+.5,.866*\s)--(\j+1,0);
+   \node[site] at (\j+.5,.866*\s) {};}}
+ \foreach \j in {0,1,2,3} \node[site] at (\j,0) {};
+ \node[right] at (3.12,-.42) {$\Gamma_{\g}$};
+ \end{scope}}
+\foreach \x/\y in {.5/.289,1.5/.289,2.5/.289,1/-.577,2/-.577}
+ \node[ForceRed] at (.98*\x,.98*\y-2.55) {$\times$};
+\end{tikzpicture}

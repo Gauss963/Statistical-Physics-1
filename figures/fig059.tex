@@ -1,0 +1,20 @@
+% The primitive translations of the first cell join the origin to face centres.
+\begin{tikzpicture}[mechanics]
+\cellframe{(2.88,0)}{(.87,.69)}{(0,2.88)}
+\celledges{guide}
+\foreach \n in {B,D,E,F,H,C}\node[site] at (\n){};
+\cellframe{(1.875,.345)}{(.435,1.785)}{(1.44,1.44)}
+\celledges{track}
+\foreach \n in {A,B,C,D,E,F,G,H} \node[centre] at (\n) {};
+% Three half body-diagonals of the cube form the other primitive cell.
+\begin{scope}[shift={(5.14,0)}]
+ \cellframe{(2.88,0)}{(.87,.69)}{(0,2.88)}
+ \celledges{guide}
+ \foreach \n in {A,C,D,H}\node[site] at (\n){};
+ \begin{scope}[xshift=2.88cm]
+  \cellframe{(-1.005,1.785)}{(1.875,1.785)}{(-1.875,1.095)}
+  \celledges{coex}
+  \foreach \n in {A,B,C,D,E,F,G,H} \node[centre] at (\n) {};
+ \end{scope}
+\end{scope}
+\end{tikzpicture}

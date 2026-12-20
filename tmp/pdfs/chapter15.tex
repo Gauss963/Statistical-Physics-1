@@ -1,0 +1,365 @@
+% Source PDF 536
+\chapter{Surfaces}
+\origpage{517}%
+\section{Surface tension}
+
+\lead{Hitherto} we have entirely neglected effects resulting from the presence of surfaces of separation between different bodies.\fn{In reality, of course, phases in contact are separated by a thin transition layer, but the structure of this is of no interest here, and we may regard it as a geometrical surface.} Since, as the size of a body (i.e.~the number of particles in it) increases, surface effects increase much more slowly than volume effects, the neglect of surface effects in the study of volume properties of bodies is entirely justified. There are, however, a number of phenomena which depend in fact on the properties of surfaces of separation.
+
+The thermodynamic properties of such an interface are entirely described by one quantity, a function of the state of the bodies, defined as follows. We denote by $\delta$ the area of the interface, and consider a process whereby this area undergoes a reversible change by an infinitesimal amount $\dd \delta$. The work done in such a process is obviously proportional to $\dd \delta$, and so can be written as
+\[\dd R = \alpha \dd \delta.\tag{154.1}\]
+The quantity $\alpha$ thus defined is a fundamental characteristic of the interface, and is called the \emph{surface-tension coefficient}.
+
+Formula (154.1) is exactly analogous to the formula $\dd R = -P \dd V$ for the work done in a reversible change in the volume of a body. We may say that $\alpha$ plays the same part in relation to the surface as the pressure does in relation to the volume. In particular, we can easily show that the force on unit length of the perimeter of any part of the interface is equal in magnitude to $\alpha$ and is directed tangentially to the surface and along the inward normal to the perimeter.
+
+Here we have assumed that $\alpha$ is positive. The fact that it must indeed always be positive is shown by the following argument. If $\alpha < 0$, the contour bounding the surface would be subject to forces along the outward normal, i.e.~tending to ``stretch'' the surface; the interface between two phases would
+% Source PDF 537
+\origpage{518}%
+therefore tend to increase without limit, and the phases would mix and cease to exist separately. If $\alpha > 0$, on the other hand, the interface tends to become as small as possible (for a given volume of the two phases). Hence, for example, if one isotropic phase is surrounded by another, it will take the form of a sphere (the effect of an external field, e.g.~gravity, being neglected, of course).
+
+Let us now consider in more detail the surface tension at the interface between two isotropic phases, liquid and vapour, of the same substance. If an interface between two phases in equilibrium is concerned, it must be remembered that their pressure and temperature are in a definite functional relation given by the equation of the phase equilibrium curve, and $\alpha$ is then essentially a function of only one independent variable, not of two.
+
+When surface effects are neglected, the differential of the energy of a system of two phases (of the same substance), for a given total volume $V$ of the system, is $\dd E = T \dd S + \mu \dd N$; in equilibrium, the temperatures $T$ and chemical potentials $\mu$ of the two phases are equal, and this equation can therefore be written for the whole system. When the presence of surface effects is taken into account, the right-hand side of the equation must clearly include also the expression (154.1):
+\[\dd E = T \dd S + \mu \dd N + \alpha \dd \beta.\tag{154.2}\]
+It is, however, more convenient to take as the fundamental thermodynamic quantity not the energy but the potential $\Omega$, the thermodynamic potential in terms of the independent variables $T$ and $\mu$ (and the volume $V$). The convenience of $\Omega$ in this case arises because $T$ and $\mu$ are quantities which have equal values in the two phases, whereas the pressures are not in general equal when surface effects are taken into account; see \S{}156. For the differential $\dd \Omega$, again with $V = \text{constant}$, we have
+\[\dd \Omega = -S \dd T - N \dd \mu + \alpha \dd \beta.\tag{154.3}\]
+The thermodynamic quantities (such as $E$, $\Omega$ and $S$) for the system under consideration can be written as the sum of a ``volume'' part and a ``surface'' part. This division, however, is not unique, since the number of particles in each phase is indeterminate to the extent of the number of particles in the transition layer between the phases; the same is true of the volumes of the phases. This indeterminacy is of just the same order of magnitude as the surface effects with which we are concerned. The division can be made unique if the following reasonable condition is imposed: the volumes $V_1$ and $V_2$ of the two phases are defined so that, in addition to the equation $V_1 + V_2 = V$, where $V$ is the total volume of the system, the equation $n_1 V_1 + n_2 V_2 = N$ is satisfied, where $N$ is the total number of particles in the system, and $n_1 =$
+% Source PDF 538
+\origpage{519}%
+$n_1(\mu, T)$ and $n_2 = n_2(\mu, T)$ are the numbers of particles per unit volume in each phase (the phases being regarded as unbounded).
+
+These two equations determine the choice of the volumes $V_1$ and $V_2$ (and the numbers of particles $N_1 = n_1 V_1, N_2 = n_2 V_2$), and hence also the volume parts of all other thermodynamic quantities. We shall denote volume parts by the suffix 0, and surface parts by the suffix $s$; by definition, $N_s = 0$.
+
+From (154.3) we have, for constant $T$ and $\mu$ (and therefore constant $\alpha$), $\dd \Omega = \alpha \dd \bar{s}$; it is therefore evident that $\Omega_s = \alpha \bar{s}$, and so
+\[\Omega = \Omega_0 + \alpha \bar{s}.\tag{154.4}\]
+Since the entropy $S = -(\partial\Omega/\partial T)_{\mu, \bar{s}}$, the surface part of it is\fn{The coefficient $\alpha$ is a function of only one independent variable; for such a function the partial derivatives with respect to $\mu$ and $T$ have no meaning. But, by putting $N_s = -(\partial\Omega_s/\partial\mu)_T = 0$, we have formally assumed that $(\partial\alpha/\partial\mu)_T = 0$; in this case we clearly have $\dd \alpha/\dd T = (\partial\alpha/\partial T)_\mu$, and this has been used in (154.5).}
+\[S_s = -\partial\Omega_s/\partial T = -\bar{s} \dd \alpha/\dd T.\tag{154.5}\]
+Next, let us find the surface free energy; since $F = \Omega + N\mu$ and $N_s = 0$,
+\[F_s = \alpha \bar{s}.\tag{154.6}\]
+The surface energy is
+\[E_s = F_s + TS_s = (\alpha - T \dd \alpha/\dd T) \bar{s}.\tag{154.7}\]
+The quantity of heat absorbed in a reversible isothermal change of surface area from $\bar{s}_1$ to $\bar{s}_2$ is
+\[Q = T(S_{s_2} - S_{s_1}) = -T(\dd \alpha/\dd T)(\bar{s}_2 - \bar{s}_1).\tag{154.8}\]
+The sum of the heat $Q$ and the work $R = \alpha(\bar{s}_2 - \bar{s}_1)$ in this process is equal to the change in energy $E_{s_2} - E_{s_1}$, as it should be.
+
+The law of corresponding states (\S{}84) can be qualitatively applied to the surface tension between a liquid and its vapour. From this law we should expect that the dimensionless ratio of $\alpha$ to a quantity with dimensions erg/cm\textsuperscript{2} formed from the critical temperature and critical pressure will be a universal function of the reduced temperature $T/T_c$:
+\[\alpha/(T_c P_c^2)^{1/3} = f(T/T_c);\tag{154.9}\]
+at temperatures well below the critical value, this ratio is approximately 4.
+
+At a critical point, the liquid and gas phases become identical, the interface between them ceases to exist, and the surface tension coefficient must become zero. Using the ideas of the fluctuation theory of the critical point, we can express the manner of its tending to zero in terms of the critical indices defined in \S{}148.
+
+% Source PDF 539
+\origpage{520}%
+As the critical point is approached, the width of the transition layer between the two phases increases and becomes of macroscopic size. Sufficiently close to the critical point, it must be of the order of the correlation radius $r_e$ of the fluctuations. In order to find the surface tension, we need only now multiply the width $r_e$ by the characteristic thermodynamic potential density, or rather its singular part, which determines the critical phenomena. This density is $\propto (-t)^{2-\alpha}$; see the footnote to (153.12).\fn{The use of the same letter for the surface tension and the critical index $\alpha$ is unlikely to cause any misunderstanding.} Thus the surface tension coefficient is $\propto r_e(-t)^{2-\alpha}$; since $r_e \propto (-t)^{-\nu}$ from (148.6), and $2-\alpha = \nu d = 3\nu$ from (149.2), we have finally
+\[\alpha \propto (T_e - T)^{2\nu}\tag{154.10}\]
+(B. Widom, 1965). In practice, $2\nu \cong 1.3$.\fn{The width of the transition layer is equal to the correlation radius in the van der Waals theory also, and therefore the form $\propto (-t)^{2-\alpha-\nu}$ for the surface tension (without the use of (149.2)) would be valid in that theory. With $\alpha = 0$, $\nu = \frac{1}{2}$, the result would be $(-t)^{3/2}$.}
+
+\section{Surface tension of crystals}
+
+The surface tension of an anisotropic body, a crystal, is different at different faces; it may be said to depend on the direction of the face, i.e.~on its Miller indices. The form of this dependence is somewhat unusual. Firstly, the difference in the values of $\alpha$ for two crystal planes with arbitrarily close directions is itself arbitrarily small, i.e.~the surface tension can be represented as a continuous function of the direction of the face. It can nevertheless be shown that this function nowhere has a definite derivative. For example, if we consider a set of crystal planes intersecting along a common line, and denote by $\phi$ the angle of rotation around this line, which defines the direction of the plane, we find that the function $\alpha = \alpha(\phi)$ has two different derivatives for every value of $\phi$, one for increasing and the other for decreasing values of the argument.\fn{This is discussed in more detail by L. D. Landau, \emph{Sbornik v chest' 70-letiya A. F. Ioffe}, p. 44, Moscow, 1950; translation in \emph{Collected Papers of L. D. Landau}, p. 540, Pergamon, Oxford, 1965.}
+
+Let us suppose that the surface tension is a known function of the direction of the faces. The question arises how this function can be used to determine the equilibrium form of the crystal. (It must be emphasised that the crystal shape observed under ordinary conditions is determined by the conditions of growth of the crystal and is not the equilibrium shape.) The equilib%
+% Source PDF 540
+\origpage{521}%
+rium form is determined by the condition for the free energy $F$ to be a minimum (for given $T$, $\mu$ and volume $V$ of the crystal) or, what is the same thing, by the condition for its surface part to be a minimum. The latter is
+\[F_s = \oint \alpha \, \dd \bar{s},\]
+the integral being taken over the whole surface of the crystal; for an isotropic body $\alpha = \text{constant}$, $F_s = \alpha\bar{s}$, and the equilibrium form is determined simply by the condition for the total area $\bar{s}$ to be a minimum, i.e.~it is a sphere.
+
+Let $z = z(x, y)$ be the equation of the surface of the crystal, and let $p = \partial z / \partial x$, $q = \partial z / \partial y$ denote the derivatives which determine the direction of the surface at each point; $\alpha$ can be expressed as a function of these, $\alpha = \alpha(p, q)$. The equilibrium form is given by the condition
+\[\int \alpha(p, q) \sqrt{(1+p^2+q^2)} \, \dd x \, \dd y = \text{minimum}\tag{155.1}\]
+with the added condition of constant volume
+\[\int z \, \dd x \, \dd y = \text{constant}.\tag{155.2}\]
+This variational problem leads to the differential equation
+\[\frac{\partial}{\partial x} \frac{\partial f}{\partial p} + \frac{\partial}{\partial y} \frac{\partial f}{\partial q} = 2\lambda,\tag{155.3}\]
+where
+\[f(p, q) = \alpha(p, q) \sqrt{(1+p^2+q^2)}\tag{155.4}\]
+and $\lambda$ is a constant.
+
+Next, we have by definition $\dd z = p \, \dd x + q \, \dd y$; with the auxiliary function
+\[\zeta = px + qy - z,\tag{155.5}\]
+we find $\dd \zeta = x \, \dd p + y \, \dd q$ or
+\[x = \partial\zeta / \partial p, \quad y = \partial\zeta / \partial q,\tag{155.6}\]
+$\zeta$ being here regarded as a function of $p$ and $q$. Writing the derivatives with respect to $x$ and $y$ in (155.3) as Jacobians, multiplying both sides by $\partial(x, y) / \partial(p, q)$ and using (155.6), we obtain the equation
+\[\frac{\partial(\partial f / \partial p, \partial \zeta / \partial q)}{\partial(p, q)} + \frac{\partial(\partial \zeta / \partial p, \partial f / \partial q)}{\partial(p, q)} = 2\lambda \frac{\partial(\partial \zeta / \partial p, \partial \zeta / \partial q)}{\partial(p, q)}.\]
+This equation has an integral $f = \lambda\zeta = \lambda(px + qy - z)$, or
+\[z = \frac{1}{\lambda} \left( p \frac{\partial f}{\partial p} + q \frac{\partial f}{\partial q} - f \right).\tag{155.7}\]
+% Source PDF 541
+\origpage{522}%
+This is just the equation of the envelope of the family of planes
+\[px + qy - z = \alpha(p, q) \sqrt{(1 + p^2 + q^2)/\lambda},\tag{155.8}\]
+where $p$ and $q$ act as parameters.
+
+This result can be expressed in terms of the following geometrical construction. On each radius vector from the origin we mark off a segment of length proportional to $\alpha(p, q)$, where $p$ and $q$ correspond to the direction of that radius vector.\fn{The direction cosines of the radius vector are proportional to $p$, $q$, $-1$.} A plane is drawn through the end of each segment af right angles to the radius vector; then the envelope of these planes gives the equilibrium form of the crystal (G. V. Vul'f).
+
+It can be shown\fn{See the paper quoted in the first footnote to this section.} that the unusual behaviour of the function $\alpha$ mentioned at the beginning of this section may have the result that the equilibrium form of the crystal determined by this procedure will include a number of plane areas corresponding to crystal planes with small values of the Miller indices. The size of the plane areas rapidly decreases as the Miller indices increase. In practice this means that the equilibrium shape will consist of a small number of plane areas which are joined by rounded regions instead of intersecting at sharp angles.
+
+\section{Surface pressure}
+
+The condition that the pressures of two phases in contact are equal has been derived (in \S{}12) from the equality of the forces exerted on the interface by the two phases; as elsewhere, surface effects were neglected. It is clear, however, that if the interface is not plane a displacement of it will in general change its area and therefore the surface energy. In other words, the existence of a curved interface between the phases leads to additional forces, as a result of which the pressures of the two phases will not be equal. The difference between them is called the \emph{surface pressure}.
+
+This quantity is determined by the condition of mechanical equilibrium: the sum of the forces acting on each phase at the interface should be zero. This sum is in turn given by the derivative of a thermodynamic potential with respect to the displacement of the interface, the other variables corresponding to this potential remaining constant; cf.~(11.3) and (15.11). In particular, in differentiating the potential $\Omega$ we must regard $P$, $\mu$ and the total volume of the system as constants.
+
+Let us consider two isotropic phases (two liquids, or a liquid and a vapour). We shall assume that one of the phases (phase 1) is a sphere (of ra%
+% Source PDF 542
+\origpage{523}%
+dius $r$) surrounded by the other phase. Then the pressure is constant within each phase, and the total thermodynamic potential $\Omega$ of the system is
+\[\Omega = -P_1 V_1 - P_2 V_2 + \alpha \beta,\tag{156.1}\]
+the first two terms forming the volume part of the potential; the suffixes 1 and 2 refer to the two phases.
+
+The pressures of the two phases satisfy the equations $\mu_1(P_1, T) = \mu_2(P_2, T) \equiv \mu$, where $\mu$ is the common value of the two chemical potentials. Hence, for constant $\mu$ and $T$, we must regard $P_1$ and $P_2$ as constant also, and likewise the surface-tension coefficient $\alpha$. Since $V = V_1 + V_2$ is constant, we find as the condition of mechanical equilibrium
+\[\left( \frac{\partial \Omega}{\partial r} \right)_{T, \mu, V} = -(P_1 - P_2) \frac{\dd V_1}{\dd r} + \alpha \frac{\dd \beta}{\dd r}.\]
+Finally, substituting $V_1 = 4\pi r^3/3$, $\beta = 4\pi r^2$, we obtain the required formula:
+\[P_1 - P_2 = 2\alpha/r.\tag{156.2}\]
+For a plane interface ($r \rightarrow \infty$) the two pressures are equal, as we should expect.
+
+Formula (156.2) determines only the difference between the pressures in the two phases. We shall now calculate each of them separately.
+
+The pressures $P_1$ and $P_2$ satisfy the equation $\mu_1(P_1, T) = \mu_2(P_2, T)$. The common pressure $P_0$ in the two phases when the interface is plane is determined at the same temperature by the relation $\mu_1(P_0, T) = \mu_2(P_0, T)$. Subtraction of these two equations gives
+\[\mu_1(P_1, T) - \mu_1(P_0, T) = \mu_2(P_2, T) - \mu_2(P_0, T).\tag{156.3}\]
+Assuming that the differences $\delta P_1 = P_1 - P_0$, $\delta P_2 = P_2 - P_0$ are relatively small and expanding the two sides of equation (156.3) in terms of $\delta P_1$ and $\delta P_2$, we find
+\[v_1 \delta P_1 = v_2 \delta P_2,\tag{156.4}\]
+where $v_1$ and $v_2$ are the molecular volumes (see (24.12)). Combining this with formula (156.2) written in the form $\delta P_1 - \delta P_2 = 2\alpha/r$, we find the required $\delta P_1$ and $\delta P_2$ as
+\[\delta P_1 = \frac{2\alpha}{r} \frac{v_2}{v_2 - v_1}, \quad \delta P_2 = \frac{2\alpha}{r} \frac{v_1}{v_2 - v_1}.\tag{156.5}\]
+For a drop of liquid in a vapour, $v_1 \ll v_2$; regarding the vapour as an ideal gas, we have $v_2 = T/P_2 \cong T/P_0$, and so
+\[\delta P_1 = 2\alpha/r, \quad \delta P_2 = 2v_1 \alpha P_0 / r T,\tag{156.6}\]
+% Source PDF 543
+\origpage{524}%
+where for clarity the suffixes \emph{l} and \emph{g} are used in place of 1 and 2. Thus we see that the vapour pressure over the drop is greater than the saturated vapour pressure over a plane liquid surface, and increases with decreasing radius of the drop.
+
+When the drop is sufficiently small and $\delta P_g/P_0$ is no longer small, formulae (156.6) become invalid, since the large variation of the vapour volume with pressure means that the expansion used to derive (156.4) from (156.3) is no longer permissible. For a liquid, whose compressibility is small, the effect of a change of pressure is slight, and the left-hand side of (156.3) can again be replaced by $v_l \delta P_l$. On the right-hand side we substitute the chemical potential of the vapour in the form $\mu = T \log P_g + \chi(T)$, obtaining
+\[\delta P_l = P_l - P_0 = (T/v_l) \log (P_g/P_0).\]
+Since in this case $\delta P_l \gg \delta P_g$, the difference $P_l - P_0$ can be replaced by $P_l - P_g$; using formula (156.2) for the surface pressure, we then have finally
+\[\log (P_g/P_0) = 2\alpha v_l/rT.\tag{156.7}\]
+For a bubble of vapour in a liquid we similarly obtain the same formulae (156.6), (156.7) but with the opposite signs.
+
+\section{Surface tension of solutions}
+
+Let us now consider an interface between a liquid solution and a gas phase (a gas and a solution of it in a liquid, a liquid solution and its vapour, etc.).
+
+As in \S{}154, we divide all thermodynamic quantities for the system under consideration into volume and surface parts, the manner of division being determined by the conditions $V = V_1 + V_2$, $N = N_1 + N_2$ for the volume and number of solvent particles. That is, the total volume $V$ of the system is divided between the two phases in such a way that, on multiplying $V_1$ and $V_2$ by the corresponding numbers of solvent particles per unit volume, and adding, we obtain just the total number $N$ of solvent particles in the system. Thus by definition the surface part $N_s = 0$.
+
+As well as other quantities, the number of solute particles will also be written as a sum of two parts, $n = n_0 + n_s$. We may say that $n_0$ is the quantity of solute which would be contained in the volumes $V_1$ and $V_2$ if it were distributed in each with a constant concentration equal to the volume concentration of the corresponding solution. The number $n_0$ thus defined may be either greater or less than the actual total number $n$ of solute particles. If $n_s = n - n_0 > 0$, this means that the solute accumulates at a higher concentration in the surface layer (called \emph{positive adsorption}). If $n_s < 0$, the concentration in the surface layer is less than in the volume (\emph{negative adsorption}).
+
+% Source PDF 544
+\origpage{525}%
+The surface-tension coefficient of the solution is a function of two independent variables, not one. Since the derivative of the potential $\Omega$ with respect to the chemical potential is minus the corresponding number of particles, $n_s$ can be found by differentiating $\Omega_s = \alpha \beta$ with respect to the chemical potential $\mu'$ of the solute:\fn{The coefficient $\alpha$ is now a function of two independent variables, e.g.~$\mu$ and $T$; the derivative $\partial\Omega_s/\partial\mu'$ must be taken at constant $T$ and chemical potential $\mu$ of the solvent. The condition $N_s = -(\partial\Omega_s/\partial\mu)_{\mu',T} = 0$ used here implies that we formally take $(\partial\alpha/\partial\mu)_{\mu',T} = 0$ and therefore we can write equation (157.1) (cf.~the second footnote to \S{}154).}
+\[n_s = -\partial\Omega_s/\partial\mu' = -\beta(\partial\alpha/\partial\mu')_T.\tag{157.1}\]
+Let us assume that the pressure of the gas phase is so small that its effect on the properties of the liquid phase may be neglected. Then the derivative of $\alpha$ in formula (157.1), which must be taken along the phase equilibrium curve at the temperature concerned, can be replaced by the derivative at constant (viz. zero) pressure (and constant $T$). Regarding $\alpha$ as a function of the temperature and the concentration $c$ of the solution, we can rewrite formula (157.1) as
+\[n_s = -\beta(\partial\alpha/\partial c)_T (\partial c/\partial\mu')_{T,P}.\tag{157.2}\]
+According to the thermodynamic inequality (96.7), the derivative $(\partial\mu'/\partial c)_{T,P}$ is always positive. Hence it follows from (157.2) that $n_s$ and $(\partial\alpha/\partial c)_T$ have opposite signs. This means that, if the solute raises the surface tension ($\alpha$ increases with increasing concentration of the solution), it is negatively adsorbed. Substances which lower the surface tension are positively adsorbed.
+
+If the solution is a weak one, the chemical potential of the solute is of the form $\mu' = T \log c + \psi(P, T)$; substituting this in (157.2), we find
+\[n_s = -\beta(c/T) (\partial\alpha/\partial c)_T.\tag{157.3}\]
+A similar formula,
+\[n_s = -\beta(P/T) (\partial\alpha/\partial P)_T,\tag{157.4}\]
+is obtained for the adsorption of a gas (at pressure $P$) by a liquid surface.
+
+If not only the solution but also the adsorption from it is weak, $\alpha$ can be expanded in powers of $c$; we have approximately $\alpha = \alpha_0 + \alpha_1 c$, where $\alpha_0$ is the surface tension at the interface between two phases of pure solvent. Then we have from (157.3) $\alpha_1 = -n_s T/\beta c$, and hence
+\[\alpha - \alpha_0 = -n_s T/\beta.\tag{157.5}\]
+The resemblance between this formula and van't Hoff's formula for the osmotic pressure should be noticed (the volume being here replaced by the surface area).
+
+% Source PDF 545
+\origpage{526}%
+\section{Surface tension of solutions of strong electrolytes}
+
+The change in surface tension of a liquid when a strong electrolyte is dissolved in it can be calculated in a general form for weak solutions (L. Onsager and N. N. T. Samaras, 1934).
+
+Let $w_a(x)$ denote the additional energy of an ion (of the $a$th kind) because of the free surface at a distance $x$ from the ion ($w_a(x)$ tending to zero as $x \rightarrow \infty$). The ion concentration near the surface differs from its value $c_a$ within the solution by a factor $e^{-w_a T} \cong 1 - w_a/T$. The contribution of the surface to the total number of these ions in the liquid is therefore
+\[n_{as} = - \frac{\partial c_a}{\partial T} \int_0^\infty w_a \, \dd x,\tag{158.1}\]
+where $v$ is the molecular volume of the solvent.
+
+To calculate the surface tension, we begin from the relation
+\[\partial \dd \alpha = - \sum_a n_{as} \, \dd \mu'_a,\tag{158.2}\]
+where the summation is over all the kinds of ion in the solution. For weak solutions ($\mu'_a = T \log c_a + \psi_a$),
+\[\partial \dd \alpha = -T \sum_a \frac{n_{as}}{c_a} \dd c_a.\tag{158.3}\]
+Substitution of (158.1) gives
+\[\dd \alpha = \frac{1}{v} \sum_a \dd c_a \int_0^\infty w_a \, \dd x.\tag{158.4}\]
+It will be seen from the subsequent results that the main contribution to the integral comes from distances $x$ which are large compared with the distances between molecules but small compared with the Debye length $1/\kappa$.
+
+The energy $w_a$ consists of two parts:
+\[w_a = \frac{\varepsilon - 1}{\varepsilon(\varepsilon + 1)} \frac{e^2 z_a^2}{4x} + e z_a \phi(x).\tag{158.5}\]
+The first term arises from the ``image force'' on a charge $e z_a$ in a medium with dielectric constant $\varepsilon$ at a distance $x$ from its surface. Since $x \ll 1/\kappa$, the screening effect of the ion cloud round the charge does not alter this energy. In the second term, $\phi(x)$ denotes the change (owing to the presence of the surface) in the field potential due to all the other ions in the solution. This term is unimportant here, however, since it disappears on substituting
+% Source PDF 546
+\origpage{527}%
+(158.5) in (158.4) because of the electrical neutrality of the solution ($\sum c_a z_a = 0$, and therefore $\sum z_a \dd c_a = 0$).
+
+Thus, carrying out the integration in (158.4), we find
+\[\dd \alpha = \frac{(\varepsilon-1)e^2}{4\varepsilon(\varepsilon+1)v} \sum_a \log \frac{1}{\kappa a_a} \dd (z_a^2 c_a).\]
+The logarithmic divergence of the integral at both limits confirms the statement made above concerning the range of integration; we have naturally taken as the upper limit the screening length $1/\kappa$, and as the lower limit a quantity $a_a$ of the order of atomic dimensions, but different for the different kinds of ion. Since $\kappa^2$ is proportional to the sum $\sum z_a^2 c_a$,\fn{The expression for $\kappa^2$ in a solution differs from (78.8) only by a factor $\varepsilon$ in the denominator.} we see that the expression obtained is a total differential and so can be integrated directly, giving
+\[\alpha - \alpha_0 = \frac{(\varepsilon-1)e^2}{8\varepsilon(\varepsilon+1)v} \sum_a c_a z_a^2 \log \frac{\lambda_a z_a^2}{\sum_b c_b z_b^2},\tag{158.6}\]
+where $\alpha_0$ is the surface tension of the pure solvent and the $\lambda_a$ are dimensionless constants.
+
+This formula gives the solution of the problem. It should be noticed that the dissolution of a strong electrolyte increases the surface tension of the liquid.
+
+\section{Adsorption}
+
+\emph{Adsorption} in the restricted sense includes cases where the solute is concentrated at the surface of a solid or liquid \emph{adsorbent},\fn{For definiteness we shall consider adsorption from a gas phase.} and hardly any of it enters the volume of the adsorbent. The adsorbed film thus formed can be described by the \emph{surface concentration} $\gamma$, defined as the number of particles of the \emph{adsorbate} (adsorbed substance) per unit surface area. At low pressures of the gas from which adsorption occurs, the concentration $\gamma$ must be proportional to the pressure;\fn{This rule is, however, not obeyed in practice for adsorption on a solid surface, since such a surface is never sufficiently homogeneous.} at high pressures, however, $\gamma$ increases less rapidly and tends to a limiting value corresponding to the formation of a \emph{monomolecular layer} with the adsorbate molecules closely packed together.
+
+Let $\mu'$ be the chemical potential of the adsorbate. By the same method as was used in \S{}96 for ordinary solutions we can derive for adsorption the thermodynamic inequality
+\[(\partial \mu' / \partial \gamma)_T > 0,\tag{159.1}\]
+% Source PDF 547
+\origpage{528}%
+which is entirely analogous to (96.7). From (157.1) we have
+\[\gamma = -(\partial\alpha/\partial\mu')_T = -(\partial\alpha/\partial\gamma)_T(\partial\gamma/\partial\mu')_T,\tag{159.2}\]
+and (159.1) therefore implies that
+\[(\partial\alpha/\partial\gamma)_T < 0,\tag{159.3}\]
+i.e.~surface tension decreases as the surface concentration increases.
+
+The minimum work which must be done to form the adsorbed film is equal to the corresponding change in the thermodynamic potential $\Omega$:
+\[R_{\text{min}} = \beta(\alpha - \alpha_0),\tag{159.4}\]
+where $\alpha_0$ is the surface tension on the surface before adsorption. Hence, using (91.4), we find the heat of adsorption
+\[Q = -\beta T^2 \left( \frac{\partial}{\partial T} \frac{\alpha - \alpha_0}{T} \right)_p.\tag{159.5}\]
+The adsorbed film may be regarded as a kind of two-dimensional thermodynamic system, which may be either isotropic or anisotropic, despite the isotropy of the two volume phases.\fn{Here we are considering adsorption on a liquid surface; adsorption on a solid surface is of no interest from this point of view, since, as mentioned above, such a surface is almost always inhomogeneous.
+It may be noted that anisotropy of the interface between two isotropic phases (liquid and vapour) of the same pure substance is also possible in principle.} The question arises of the possible types of symmetry of the film.
+
+At the end of \S{}137, we have already mentioned that, although the existence of a two-dimensional crystal lattice of arbitrarily great extent is impossible (since it is smoothed out by thermal fluctuations), a film may still show solid-crystal properties if it is of relatively small size. But the smoothed-out structure is still anisotropic, as noted at the end of \S{}138. Such an anisotropic film can have only an axis of symmetry perpendicular to its plane, and planes of symmetry passing through this axis. The only possible types of symmetry for such systems are therefore the point groups $C_n$ and $C_m$.
+
+As with three-dimensional solids, different phases can exist in two-dimensional films. The equilibrium conditions for two phases in a film require the equality of their surface tensions as well as their temperatures and chemical potentials. The condition on the surface tensions corresponds to the condition of equal pressures in three-dimensional phases, and simply expresses the necessity for the forces exerted by each phase on the other to balance.
+
+% Source PDF 548
+\origpage{529}%
+\section{Wetting}
+
+Let us consider adsorption on the surface of a solid from a vapour at a pressure close to the saturation value. The equilibrium concentration $\gamma$ is determined by the condition that the chemical potential of the adsorbate $\mu'$ is equal to that of the vapour $\mu_g$. Various cases can occur according to the dependence of $\mu'$ on $\gamma$.
+
+Let us suppose that the quantity of adsorbate gradually increases and the adsorbed layer becomes a liquid film of macroscopic thickness. The surface concentration $\gamma$ then becomes a conventionally defined quantity proportional to the film thickness $l$: $\gamma = \rho l/m$, where $m$ is the mass of a molecule and $\rho$ the density of the liquid. As the film thickness increases, the chemical potential of the substance forming it tends to $\mu_l$, the chemical potential of the liquid in bulk. We shall measure the value of $\mu'$ (for given $P$ and $T$) from this limiting value, i.e.~write $\mu' + \mu_l$ in place of $\mu'$; thus, by definition, $\mu' \rightarrow 0$ as $\gamma \rightarrow \infty$.
+
+The chemical potential of the vapour can be written as $\mu_g = \mu_l(T) + T \log(P/P_0)$, where $P_0(T)$ is the saturated vapour pressure; here we have used the fact that the saturated vapour is, by definition, in equilibrium with the liquid, i.e.~we must have $\mu_g = \mu_l$ when $P = P_0$.\fn{The liquid itself is regarded as incompressible, i.e.~we neglect the dependence of its chemical potential on the pressure.} The surface concentration is determined by the condition $\mu' + \mu_l = \mu_g$, or
+\[\mu'(\gamma) = T \log(P/P_0).\tag{160.1}\]
+If this equation is satisfied by several values of $\gamma$, the one which corresponds to a stable state is that for which the potential $\Omega_g$ is a minimum. Taking the value per unit area of the surface, we obtain a quantity which may be called (in the general case of any film thickness) the ``effective surface-tension coefficient'' $\alpha$ at the solid-vapour boundary, and which takes into account the presence of the layer between them. Integrating the relation (159.2), we can write
+\[\alpha(\gamma) = \int_{\gamma}^{\infty} \gamma \frac{\dd \mu'}{\dd \gamma} \dd \gamma + \alpha_{sl} + \alpha_{lg}.\tag{160.2}\]
+The constant is so chosen that as $\gamma \rightarrow \infty$ the function $\alpha(\gamma)$ becomes the sum of the surface tensions at the ``bulk''-phase (solid-liquid and liquid-gas) interfaces.
+
+It may also be recalled that a necessary condition for the thermodynamic stability of a state is the inequality (159.1), which is valid for any $\gamma$.
+
+% Source PDF 549
+\origpage{530}%
+Let us now consider some typical cases which may occur, depending on the nature of the function $\mu'(\gamma)$. In the diagrams given below, the continuous curve shows the form of this function in the region of macroscopically thick films of liquid, while the broken curve is that for adsorbed films of ``molecular'' thickness. It is, of course, not strictly possible to represent the function in these two regions in one diagram to the same scale, and to this extent the diagrams are a convention.
+
+In the first case shown (Fig.~76a) the function $\mu'(\gamma)$ decreases monotonically with increasing $\gamma$ (i.e.~with increasing film thickness) in the range of macroscopic thicknesses. For molecular dimensions the function $\mu'(\gamma)$ always tends to $-\infty$ as $T \log \gamma$ when $\gamma \rightarrow 0$, this law corresponding to a ``weak solution'' of the adsorbate on the surface. The equilibrium concentration is determined, according to (160.1), by the point of intersection of the curve with a horizontal line $\mu' = \text{constant} \leq 0$. In this case, this can occur only at molecular concentrations, i.e.~ordinary molecular adsorption must occur, as discussed in \S{}159.
+\begin{figure}[htbp]
+  \centering\input{figures/fig076}
+  \caption{}\label{fig:76}
+\end{figure}
+If $\mu'(\gamma)$ increases monotonically but is everywhere negative (Fig.~76b), then in equilibrium a liquid film of macroscopic thickness is formed on the surface of the adsorbent. In particular, when the pressure $P = P_0$ (saturated vapour), the film formed must be so thick that the properties of the substance in it do not differ from those of the liquid in bulk, i.e.~the saturated vapour must be in contact with its own liquid phase. In that case we say that the liquid \emph{completely wets} the solid surface in question.
+
+More complicated cases are also theretically possible. For example, if the function $\mu'(\gamma)$ passes through zero and has a maximum (Fig.~76c) we have a
+% Source PDF 550
+\origpage{531}%
+case of wetting but with formation of a film stable only at thicknesses below a certain limit. The film of finite thickness corresponding to the point $A$ is in equilibrium with the saturated vapour. This state is separated from the other stable state (equilibrium of the solid wall with the bulk liquid) by a metastable region $AB$ and a region of complete instability $BC$.
+
+The type of curve shown in Fig.~76d corresponds to a film which is unstable over a certain range of thickness. The line $BF$ which cuts off equal areas $BCD$ and $DEF$ joins points $B$ and $F$ which have equal values of $\alpha$ (and equal $\mu'$), as is easily seen from (160.2). The branches $AB$ and $FG$ correspond to stable films; the range $CE$ is completely unstable, while $BC$ and $EF$ are metastable.
+
+The two boundaries of the instability range (the points $B$ and $F$) correspond in this case to macroscopic film thicknesses. Instability in the range from a certain macroscopic thickness to molecular thicknesses would correspond to a curve of the type shown in Fig.~76e, but such a curve would more likely lead to non-wetting, since the limit of stability would correspond to a point on $BC$ where a horizontal line cuts off equal areas below the upper part and above the lower part of the curve. But this is usually impossible, since the latter area, which is related to the van der Waals forces (see below), is small compared with the former, which is related to the considerably greater forces at molecular distances. This means that the surface tension everywhere on $BC$ is greater than that which would correspond to molecular adsorption on a solid surface, and the film will therefore be metastable.
+
+The chemical potential of the liquid film (measured from $\mu_l$) represents the difference between the energy of the substance in the film and that in the bulk liquid. It is therefore clear that $\mu'$ is determined by the interaction forces between atoms at distances large compared with atomic dimensions and $\sim l$ (van der Waals forces). The potential $\mu'(l)$ can be calculated in a general form, the result being expressed in terms of the permittivities of the solid wall and the liquid (see Part 2).
+
+\section{The angle of contact}
+
+Let us consider three bodies in contact, solid, liquid and gas (or one solid and two liquid), distinguishing them by suffixes 1, 2, 3 respectively and denoting the surface-tension coefficients at the interfaces by $\alpha_{12}$, $\alpha_{13}$, $\alpha_{23}$ (Fig.~77).
+
+Three surface-tension forces act on the line where all three bodies meet, each force being in the interface between the corresponding pair of bodies. We denote by $\theta$ the angle between the surface of the liquid and the plane surface of the solid, called the \emph{angle of contact}. The value of this angle is determined by the condition of mechanical equilibrium: the resultant of the three surface-tension forces must have no component along the surface of the
+% Source PDF 551
+\origpage{532}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig077}
+  \caption{}\label{fig:77}
+\end{figure}
+solid. Thus $\alpha_{13} = \alpha_{12} + \alpha_{23} \cos \theta$, whence
+\[\cos \theta = (\alpha_{13} - \alpha_{12})/\alpha_{23}.\tag{161.1}\]
+If $\alpha_{13} > \alpha_{12}$, i.e.~the surface tension between the gas and the solid is greater than that between the solid and the liquid, then $\cos \theta > 0$ and the angle of contact is acute, as in Fig.~77. If $\alpha_{13} < \alpha_{12}$, however, the angle of contact is obtuse.
+
+From the expression (161.1) we see that in any actual case of stable contact the inequality
+\[|\alpha_{13} - \alpha_{12}| \leq \alpha_{23}\tag{161.2}\]
+must necessarily hold, since otherwise the condition of equilibrium would lead to an imaginary value of the angle $\theta$, which has no meaning. On the other hand, if $\alpha_{12}$, $\alpha_{13}$, $\alpha_{23}$ are regarded as the values of the corresponding coefficients for each pair of bodies by themselves, without the third one, then it may well happen that the condition (161.2) is not satisfied. Actually, however, it must be remembered that when three different substances are in contact there may in general be an adsorbed film of each substance on the interface between the other two, and this lowers the surface tension. The resulting coefficients $\alpha$ will certainly satisfy the inequality (161.2), and such adsorption will necessarily occur if the inequality would not be satisfied without it.
+
+If the liquid completely wets the solid surface, then a macroscopically thick liquid film, not an adsorbed film, is formed on the surface. The gas will therefore be everywhere in contact with the same liquid substance, and the surface tension between the solid and the gas is not involved at all. The condition of mechanical equilibrium gives simply $\cos \theta = 1$, i.e.~the angle of contact is zero.
+
+Similar arguments are valid for contact between three bodies of which none is solid: a liquid drop (3 in Fig.~78) on the surface of another liquid (1) adjoining a gas (2). In this case the angles of contact $\theta_1$ and $\theta_2$ are determined
+% Source PDF 552
+\origpage{533}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig078}
+  \caption{}\label{fig:78}
+\end{figure}
+by the vanishing of the resultant of the three surface-tension forces, i.e.~of their vector sum:
+\[\alpha_{12} + \alpha_{13} + \alpha_{23} = 0.\tag{161.3}\]
+Here it is evident that none of the quantities $\alpha_{12}$, $\alpha_{13}$, $\alpha_{23}$ can be greater than the sum or less than the difference of the other two.
+
+\section{Nucleation in phase transitions}
+
+If a substance is in a metastable state, it will sooner or later enter another state which is stable. For example, supercooled vapour in time condenses to a liquid; a superheated liquid is converted into vapour. This change occurs in the following manner. Owing to fluctuations, small quantities of a new phase are formed in an originally homogeneous phase; for example, droplets of liquid form in a vapour. If the vapour is the stable phase, these droplets are always unstable and eventually disappear. If the vapour is supercooled, however, then when the droplets formed in it are sufficiently large they are stable and in time begin to grow and form a kind of centre of condensation for the vapour. The droplets must be sufficiently large in order to compensate the unfavourable energy change when a liquid--vapour interface is formed.\fn{It should be borne in mind that this mechanism of formation of a new phase can actually occur only in a sufficiently pure substance. In practice, the centres of formation of the new phase are usually various kinds of ``impurity'' (dust particles, ions, etc.).}
+
+Thus there is a certain minimum or critical size necessary for a \emph{nucleus}, as it is called, of a new phase formed in a metastable phase, in order for it to become a centre for formation of the new phase. Since one phase or the other is stable for sizes less than and greater than the critical, the ``critical nucleus'' is in unstable equilibrium with the metastable phase. In what follows we shall discuss the probability that such nuclei occur.\fn{The calculation of the probability that nuclei of any size occur is given in Problem 2, and illustrates the relationships described.} The onset
+% Source PDF 553
+\origpage{534}%
+of the phase transition is governed by the probability that nuclei of just this minimum necessary size occur. See further \emph{Physical Kinetics}, \S{}99.
+
+Let us consider the formation of nuclei in isotropic phases: the formation of liquid droplets in supercooled vapour, or of vapour bubbles in superheated liquid. A nucleus may be regarded as spherical, since, owing to its very small size, the effect of gravity on its shape is entirely negligible. For a nucleus in equilibrium with the surrounding medium we have, from (156.2), $P' - P = 2\alpha/r$, and the radius of the nucleus is therefore
+\[r_{\text{cr}} = 2\alpha/(P' - P);\tag{162.1}\]
+the primed and unprimed letters everywhere refer to the nucleus and to the main (metastable) phase respectively.
+
+According to the general formula (112.1), the probability $w$ of a fluctuation producing a nucleus is proportional to $\exp(-R_{\text{min}}/T)$, where $R_{\text{min}}$ is the minimum work needed to form the nucleus. Since the temperature and chemical potential of the nucleus have the same values as in the surrounding medium (the main phase), this work is given by the change in the potential $\Omega$ in the process. Before the formation of the nucleus, the volume of the metastable phase was $V + V'$ and its potential $\Omega = -P(V + V')$; after the formation of the nucleus of volume $V'$, the potential $\Omega$ of the whole system is $-PV - P'V' + \alpha\beta$. We therefore have
+\[R_{\text{min}} = -(P' - P)V' + \alpha\beta.\tag{162.2}\]
+For a spherical nucleus $V' = 4\pi r^3$ and $\beta = 4\pi r^2$, and replacing $r$ by (162.1) we find
+\[R_{\text{min}} = 16\pi\alpha^3/3(P' - P)^2.\tag{162.3}\]
+As in \S{}156, we denote by $P_0$ the pressure of both phases (at a given temperature $T$) when the interface between them is plane; in other words, $P_0$ is the pressure for which the given value of $T$ is the ordinary phase transition point, from which the superheating or supercooling is measured. If the metastable phase is only slightly superheated or supercooled, the differences $\delta P = P - P_0$, $\delta P' = P' - P_0$ are relatively small and satisfy the equation (156.4):
+\[v' \delta P' = v \delta P,\tag{162.4}\]
+where $v'$ and $v$ are the molecular volumes of the nucleus and the metastable phase. Replacing $P' - P$ by $\delta P' - \delta P$ in (162.3) and expressing $\delta P'$ in terms of $\delta P$ from (162.4), we find for the probability of formation of a nucleus in a slightly superheated or supercooled phase
+\[w \propto \exp \left\{ -\frac{16\pi\alpha^3 v'^2}{3T(v - v')^2(\delta P)^2} \right\}.\tag{162.5}\]
+% Source PDF 554
+\origpage{535}%
+In the formation of vapour bubbles in a superheated liquid we can neglect $v$ in this formula in comparison with $v'$:
+\[w \propto \exp \left\{ -\frac{16\pi\alpha^3}{3T(\delta P)^2} \right\}.\tag{162.6}\]
+In the formation of liquid droplets in a supercooled vapour we can neglect $v'$ in (162.5) in comparison with $v$, and substitute $v = T/P \cong T/P_0$. This gives
+\[w \propto \exp \left\{ -\frac{16\pi\alpha^3 v'^2 P_0^2}{3T^3(\delta P)^2} \right\}.\tag{162.7}\]
+The degree of metastability can be defined by the difference $\delta T = T - T_0$ between the temperature $T$ of the metastable phase (with which the nucleus is in equilibrium) and the temperature $T_0$ of equilibrium of the two phases when the interface is plane, instead of by $\delta P$. According to the Clapeyron--Clausius formula, $\delta T$ and $\delta P$ are related by
+\[\delta P = \frac{q}{T_0(v - v')} \delta T,\]
+where $q$ is the molecular heat of the transition from the metastable phase to the nucleus phase. Substituting $\delta P$ in (162.5), we obtain for the probability of formation of a nucleus
+\[w \propto \exp \left\{ -\frac{16\pi\alpha^3 v'^2 T_0}{3q^2(\delta T)^2} \right\}.\tag{162.8}\]
+If saturated vapour is in contact with a solid surface (the wall of a vessel) which is completely wetted by the liquid, condensation of the vapour will occur without nucleation, directly on this surface. The formation of a liquid film on the solid surface in this case does not require work to be done to form the interface, and so the existence of a metastable phase (supercooling of the vapour) is impossible.
+
+For the same reason, superheating of a solid with a free surface is in general impossible. This is because usually liquids completely wet the surface of a solid phase of the same substance; consequently, the formation of a liquid layer on the surface of a melting body does not require work to be done to form a new surface.
+
+The formation of nuclei within a crystal on melting can, however, occur if the necessary conditions of heating are maintained: the body must be heated internally and its surface kept at a temperature below the melting point. The probability of formation of nuclei then depends on elastic deformations accompanying the creation of liquid droplets within the solid.
+
+% Source PDF 555
+\origpage{536}%
+\problems
+
+\problem Determine the probability of formation of a nucleus of a liquid on a solid surface for a given (non-zero) value of the angle of contact $\theta$.
+
+\solution The nucleus will have the shape of a segment of a sphere with base radius $r \sin \theta$, $r$ being the radius of the sphere. Its volume is $V = \frac{1}{3}\pi r^3(1 - \cos \theta)^2(2 + \cos \theta)$, and the surface areas of the curved part and the base are respectively $2\pi r^2(1 - \cos \theta)$ and $\pi r^2 \sin^2 \theta$. Using the relation (161.1) for the angle of contact, we find that the change in $\Omega_s$ on formation of the nucleus is
+\[\alpha \cdot 2\pi r^2(1 - \cos \theta) - \alpha \cos \theta \cdot \pi r^2 \sin^2 \theta = \alpha \pi r^2(1 - \cos \theta)^2(2 + \cos \theta),\]
+where $\alpha$ is the surface-tension coefficient between the liquid and the vapour. This change in $\Omega_s$ is the same as would occur in the formation, in the vapour, of a spherical nucleus of volume $V$ and surface tension
+\[\alpha_{\text{eff}} = \alpha \left( \frac{1 - \cos \theta}{2} \right)^{2/3} (2 + \cos \theta)^{1/3}.\]
+Accordingly, the required formulae for the formation of nuclei are obtained from those derived in the text on replacing $\alpha$ by $\alpha_{\text{eff}}$.
+
+\problem Find the probability of formation of a nucleus of arbitrary dimensions.
+
+\solution We regard the metastable phase as an external medium containing the nucleus, and calculate the work of formation of the nucleus from formula (20.2): $R_{\min} = \Delta(E - T_0 S + P_0 V)$ or, since in this case the process occurs at constant temperature equal to the temperature of the medium, $R_{\min} = \Delta(F + P_0 V)$. To determine this quantity, it is sufficient to consider only the amount of substance which enters the other phase (since the state of the remaining substance in the metastable phase remains unchanged). Again denoting the quantities pertaining to the substance in the original and the new phase by unprimed and primed letters respectively, we have
+\[R_{\min} = [F'(P') + PV' + \alpha \beta] - [F(P) + PV] = \Phi'(P') - \Phi(P) - (P' - P)V' + \alpha \beta;\tag{1}\]
+for a nucleus in unstable equilibrium with the metastable phase we should have $\Phi'(P') = \Phi(P)$ and thus return to (162.2).
+
+Assuming the degree of metastability to be small, we have $\Phi'(P') \cong \Phi'(P) + (P' - P)V'$, and (1) thus reduces to
+\[R_{\min} = n[\mu'(P) - \mu(P)] + \alpha \beta,\]
+where $n = V'/v'$ is the number of particles in the nucleus. For a spherical nucleus,
+\[R_{\min} = -\frac{4\pi r^3}{3v'} [\mu(P) - \mu'(P)] + 4\pi r^2 \alpha.\tag{2}\]
+In the metastability range, $\mu(P) > \mu'(P)$ and hence the first term (the volume term) is negative. The expression (2) may be said to describe the potential barrier which has to be overcome for the formation of a stable nucleus. It has a maximum at
+\[r = r_{\text{cr}} = 2\alpha v' / [\mu(P) - \mu'(P)],\]
+% Source PDF 556
+\origpage{537}%
+corresponding to the critical radius of the nucleus. For $r < r_{cr}$ a decrease of $r$ is energetically favourable and the nucleus is absorbed; for $r > r_{cr}$ an increase of $r$ is favourable and the nucleus grows.\fn{The calculation of $R_{min}$ for $r = r_{cr}$ naturally leads to formula (162.5) if we note that under these conditions $\mu(P) - \mu'(P) \cong (v - v')\delta P$. The formulae derived for the probability have no meaning if $r > r_{cr}$. If a nucleus of this size is to occur, the liquid must be in a completely unstable state.}
+
+\section{The impossibility of the existence of phases in one-dimensional systems}
+
+A problem of theoretical interest is that of the possibility of existence of more than one phase in one-dimensional (linear) systems, i.e.~those in which the particles lie along a line. The following argument shows that in fact thermodynamic equilibrium between two homogeneous phases in contact at a single point and having arbitrarily large extent in length is not possible (L. D. Landau, 1950).
+
+To prove this, let us imagine a linear system consisting of an alternation of sections formed by two different phases. Let $\Phi_0$ be the thermodynamic potential of this system, without allowance for the existence of points of contact between different phases, i.e.~the thermodynamic potential of the total amounts of the two phases without regard to their division into sections. To take into account the effect of the points of contact, we note that the system may be formally regarded as a ``solution'' of these points in the two phases. If the ``solution'' is weak, the thermodynamic potential $\Phi$ of the system will be
+\[\Phi = \Phi_0 + nT \log(n/eL) + m\psi,\]
+where $n$ is the number of points of contact in a length $L$. Hence
+\[\partial\Phi/\partial n = T \log(n/L) + \psi.\]
+When the ``concentration'' $n/L$ is sufficiently small (i.e.~for a small number of sections of different phases), $\log(n/L)$ is large and negative, and therefore $\partial\Phi/\partial n < 0$. Thus $\Phi$ decreases with increasing $n$, and since $\Phi$ must tend to a minimum $n$ will increase (until the derivative $\partial\Phi/\partial n$ becomes positive). That is, the two phases will tend to intermingle in shorter and shorter sections, and therefore cannot exist as separate phases.
+
+% Source PDF 557
+\origpage{538}%
+This page intentionally left blank

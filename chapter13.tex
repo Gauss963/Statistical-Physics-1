@@ -1,0 +1,879 @@
+% Source PDF 420
+\chapter{The Symmetry of Crystals}
+\origpage{401}%
+\section{Symmetry elements of a crystal lattice}
+
+\lead{The} most usual properties of symmetry of macroscopic bodies relate to the symmetry of the configuration of particles in them.
+
+Atoms and molecules in motion do not occupy precisely defined places in a body, and for an exact statistical description of their arrangement we must use a \emph{density function} $\rho(x, y, z)$, which gives the probability of various configurations of the particles: $\rho \dd V$ is the probability that an individual particle is in the volume element $\dd V$. The symmetry properties of the configuration of the particles are determined by the coordinate transformations (translations, rotations and reflections) which leave the function $\rho(x, y, z)$ invariant. The set of all such \emph{symmetry transformations} for a given body forms what is called its \emph{symmetry group}.
+
+If the body consists of different kinds of atom, the function $\rho$ must be determined for each kind of atom separately; this, however, is unimportant here, since all these functions in an actual body will in practice possess the same symmetry. We could also use the function $\rho$ defined as the total electron density due to all the atoms at each point in the body.\fn{Moving electrons can cause not only a mean charge density $e\rho$ but also a mean current density $j(x, y, z)$. Bodies in which there are non-zero currents are those having a ``magnetic structure'', and the symmetry of the vector function $j(x, y, z)$ determines the symmetry of that structure. This is discussed in \emph{Electrodynamics}, \S{}28.}
+
+The highest symmetry is that of \emph{isotropic} bodies (bodies whose properties are the same in all directions), which include gases, liquids and amorphous solids. It is evident that in such a body all positions in space of any given particle must be equally probable, i.e.~we must have $\rho = \text{constant}$.
+
+In \emph{anisotropic} crystalline solids, on the other hand, the density function is not simply a constant. In this case it is a triply periodic function (with periods equal to those of the crystal lattice) and has sharp maxima at the lattice points. Besides translational symmetry, the lattice (i.e.~the function $\rho(x, y, z)$) also has, in general, symmetry under certain rotations and reflections. The
+% Source PDF 421
+\origpage{402}%
+lattice points which can be made to coincide by any symmetry transformation are said to be \emph{equivalent}.
+
+Proceeding to study the symmetry of a crystal lattice, we must first of all ascertain which elements can contribute to this symmetry.
+
+The symmetry of a crystal lattice is based on its spatial periodicity, the property of being unchanged by a parallel displacement or \emph{translation} through certain distances in certain directions;\fn{Here the crystal lattice must be regarded as infinite, ignoring the faces of the crystal.} translational symmetry will be further discussed in \S{}129.
+
+As well as translational symmetry, the lattice may also be symmetrical under certain rotations and reflections; the corresponding symmetry elements (\emph{axes of symmetry}, \emph{planes of symmetry}, and \emph{rotary-reflection axes}) are the same as those which can occur in symmetrical bodies of finite size (see \emph{Quantum Mechanics}, \S{}91).
+
+In addition, however, crystal lattices can also possess symmetry elements consisting of combinations of parallel translations with rotations and reflections. Let us first consider combinations of translations with the axes of symmetry. The combination of an axis of symmetry with a translation in a direction perpendicular to the axis does not give a new type of symmetry element. It is easy to see that a rotation through a certain angle followed by a translation perpendicular to the axis is equivalent to a rotation through the same angle about an axis parallel to the first. The combination of a rotation about an axis and a translation along that axis leads to a new type of symmetry element, a \emph{screw axis}. The lattice has a screw axis of order $n$ if it is unchanged by rotation through an angle $2\pi/n$ about the axis, accompanied by translation through a certain distance $d$ along the axis.
+
+After $n$ rotations, with accompanying translations, about a screw axis of order $n$, the lattice is simply shifted along the axis by a distance $nd$. Thus, when there is a screw axis, the lattice must certainly also have a simple periodicity along this axis with a period not exceeding $nd$. This means that screw axes of order $n$ can be correlated only with translations through distances $d = pa/n$ ($p = 1, 2, \dots, n-1$), where $a$ is the smallest period of the lattice in the direction of the axis. For example, a screw axis of order 2 can be of only one type, the translation being through half a period; screw axes of order 3 can be correlated with translations by $\frac{1}{3}$ or $\frac{2}{3}$ period, and so on.
+
+Similarly, we can combine translations with planes of symmetry. Reflection in a plane together with translation in a direction perpendicular to the plane does not give a new type of symmetry element, since such a transformation is easily seen to be equivalent to a reflection in a plane parallel to the first. The combination of a reflection with a translation along a direction lying in
+% Source PDF 422
+\origpage{403}%
+the reflection plane leads to a new type of symmetry element, a \emph{glide-reflection plane} or \emph{glide plane}. The lattice has a glide-reflection plane if it is unchanged by a reflection in this plane, accompanied by a translation through a certain distance $d$ in a certain direction lying in this plane.
+
+A twofold reflection in a glide-reflection plane amounts to a translation through a distance $2d$. It is therefore clear that a lattice can have only glide-reflection planes such that the translation distance $d = \frac{1}{2}a$, where $a$ is the smallest period of the lattice in the direction of the translation.
+
+The combination of rotary-reflection axes with translations does not lead to new types of symmetry element, since in this case any translation can be resolved into two parts, one perpendicular to the axis and the other parallel to it and therefore perpendicular to the reflection plane. Thus a rotary-reflection transformation followed by a translation is always equivalent to another rotary-reflection transformation about an axis parallel to the first.
+
+\section{The Bravais lattice}
+
+The translational periods of a lattice can be represented by vectors $\mathbf{a}$ whose directions are those of the respective translations and whose magnitudes are equal to the distances concerned. The lattice has an infinity of different lattice vectors. These vectors are not all independent, however: one can always choose three basic lattice vectors (corresponding to the three dimensions of space) which do not lie in one plane, and then any other lattice vector can be represented as a sum of three vectors each an integral multiple of one of the basic vectors. If the basic vectors are denoted by $\mathbf{a}_1, \mathbf{a}_2, \mathbf{a}_3$, an arbitrary lattice vector $\mathbf{a}$ will be of the form
+\[\mathbf{a} = n_1\mathbf{a}_1 + n_2\mathbf{a}_2 + n_3\mathbf{a}_3,\tag{129.1}\]
+where $n_1, n_2, n_3$ are any positive or negative integers or zero.
+
+The choice of the basic lattice vectors is not unique. On the contrary, they may be chosen in an infinity of ways. Let $\mathbf{a}_1, \mathbf{a}_2, \mathbf{a}_3$ be basic lattice vectors, and let us replace them by other vectors $\mathbf{a}'_1, \mathbf{a}'_2, \mathbf{a}'_3$, defined by the formulae
+\[\mathbf{a}'_i = \sum_k \alpha_{ik}\mathbf{a}_k \quad (i, k = 1, 2, 3),\tag{129.2}\]
+where the $\alpha_{ik}$ are some integers. If the new periods $\mathbf{a}'_i$ are also basic lattice vectors, then, in particular, the vectors $\mathbf{a}_i$ must be expressible in terms of the $\mathbf{a}'_i$ as linear functions with integral coefficients; then any other lattice vector can also be expressed in terms of the $\mathbf{a}'_i$. In other words, if we express the $\mathbf{a}_i$ in terms of the $\mathbf{a}'_i$ in accordance with (129.2), the resulting formulae must be of
+% Source PDF 423
+\origpage{404}%
+the type
+\[\mathbf{a}_i = \sum_k \beta_{ik} \mathbf{a}'_k,\]
+with the $\beta_{ik}$ again integral. The determinant $|\beta_{ik}|$ is the reciprocal of the determinant $|\alpha_{ik}|$, and since both are integers it follows that the equation
+\[|\alpha_{ik}| = \pm 1\tag{129.3}\]
+is a necessary and sufficient condition for the $\mathbf{a}'_i$ to be basic lattice vectors.
+
+Let us choose a lattice point and mark off from it three basic lattice vectors. The parallelepiped formed by the three vectors is called a \emph{unit cell} of the lattice. The whole lattice can then be regarded as a regular assembly of such parallelepipeds. All the unit cells are, of course, identical in their properties; they have the same shape and size, and each contains the same number of atoms of each kind identically arranged.
+
+It is evident that identical atoms will be found at every vertex of every unit cell. All these vertices, therefore, are equivalent lattice points, and each can be brought to the position of any other by translation through a lattice vector. A set of all such equivalent points which can be brought into coincidence by a translation forms what is called a \emph{Bravais lattice} of the crystal. This clearly does not include every point of the crystal lattice; indeed, in general it does not even include all equivalent points, since the lattice may contain equivalent points which can be made to coincide only by transformations involving rotations or reflections.
+
+The Bravais lattice can be constructed by selecting any crystal lattice point and performing all possible translations. By taking initially some other point not in the first Bravais lattice we should obtain another Bravais lattice displaced relative to the first. It is therefore clear that the crystal lattice in general consists of several interpenetrating Bravais lattices, each corresponding to atoms of a particular type and position. All these lattices, regarded as sets of points (i.e.~purely geometrically), are completely identical.
+
+Let us return now to the unit cells. Because the choice of the basic lattice vectors is arbitrary, that of the unit cell is also not unique. The unit cell can be constructed from any basic vectors. The resulting cells are, of course, of varying shapes, but their volumes are all equal. This is most simply seen as follows. It is clear from the above discussion that each unit cell contains one point belonging to each of the Bravais lattices that can be constructed in the crystal concerned. Consequently, the number of unit cells in a given volume is always equal to the number of atoms of a particular type and position, i.e.~is independent of the choice of cell. The volume of each cell is therefore the same, and equal to the total volume divided by the number of cells.
+
+% Source PDF 424
+\origpage{405}%
+\section{Crystal systems}
+
+Let us now consider the possible types of symmetry of the Bravais lattices.
+
+First, we shall prove a general theorem concerning the symmetry of crystal lattices with respect to rotations. Let us see which axes of symmetry the lattice can have. Let $A$ (Fig.~55) be a point of a Bravais lattice, lying on an axis of symmetry perpendicular to the plane of the diagram. If $B$ is another point separated from $A$ by one of the possible translations, a similar axis of symmetry must pass through $B$.
+\begin{figure}[htbp]
+  \centering\input{figures/fig055}
+  \caption{}\label{fig:55}
+\end{figure}
+Let us now perform a rotation through an angle $\phi = 2\pi/n$ about the axis through $A$, where $n$ is the order of the axis. Then the point $B$ and the axis through it will move to $B'$. Similarly, a rotation about $B$ carries $A$ into $A'$. From their construction, the points $A'$ and $B'$ belong to the same Bravais lattice, and so can be made to coincide by a translation. The distance $A'B'$ must therefore also be a translational period of the lattice. If $a$ is the shortest period in the direction concerned, the distance $A'B'$ must therefore be equal to $pa$ with $p$ integral. It is seen from the figure that this gives
+\[\begin{aligned} a + 2a \sin\left(\phi - \frac{1}{2}\pi\right) &= a - 2a \cos \phi \\ &= pa, \end{aligned}\]
+or $\cos \phi = \frac{1}{2}(1-p)$.
+
+Since $|\cos \phi| \leq 1$, $p$ can be 3, 2, 1 or 0. These values correspond to $\phi = 2\pi/n$ with $n = 2, 3, 4$ or 6. Thus the crystal lattice can have axes of symmetry only of order 2, 3, 4 and 6.
+
+Let us now examine the possible types of symmetry of the Bravais lattice under rotations and reflections. These types of symmetry are called \emph{crystal systems}, and each corresponds to a certain set of axes and planes of symmetry, i.e.~is a point group.
+
+It is easy to see that every point of a Bravais lattice is a centre of symmetry thereof. For to each atom in a Bravais lattice there corresponds another atom collinear with that atom and with the lattice point considered, and such that the two atoms are equidistant from this lattice point. If the centre of symmetry is the only symmetry element of the Bravais lattice (apart from translations), we have
+% Source PDF 425
+\origpage{406}%
+\problem The \emph{triclinic system}. This system, the least symmetrical of all, corresponds to the point group $C_i$. The points of a triclinic Bravais lattice lie at the vertices of equal parallelepipeds with edges of arbitrary lengths and arbitrary angles between edges. Such a parallelepiped is shown in Fig.~56.
+
+The Bravais lattices are customarily denoted by special symbols; that of the triclinic system is denoted by $\Gamma_r$.
+
+\problem The \emph{monoclinic system} is next in degree of symmetry. Its symmetry elements are a second-order axis and a plane of symmetry perpendicular to this axis, forming the point group $C_{2h}$. This is the symmetry of a right parallelepiped with a base of any shape. The Bravais lattice for this system can be constructed in two ways. In one, called the simple monoclinic Bravais lattice ($\Gamma_m$), the lattice points are at the vertices of right parallelepipeds with the \emph{ac} face an arbitrary parallelogram (Fig.~56). In the other, the base-centred lattice ($\Gamma_m^b$), the lattice points are not only at the vertices but also at the centres of opposite rectangular faces of the parallelepipeds.
+\begin{figure}[htbp]
+  \centering\input{figures/fig056}
+  \caption{}\label{fig:56}
+\end{figure}
+
+% Source PDF 426
+\origpage{407}%
+\problem The \emph{orthorhombic system} corresponds to the point group $D_{2h}$. This is the symmetry of a rectangular parallelepiped with edges of any length. The system has four types of Bravais lattice. In the simple orthorhombic lattice $(\Gamma_o)$, the lattice points are at the vertices of rectangular parallelepipeds. In the base-centred lattice $(\Gamma_b^b)$, there are in addition lattice points at the centres of two opposite faces of each parallelepiped. In the body-centred lattice $(\Gamma_b^b)$, the points are at the vertices and centres of the parallelepipeds; finally, in the face-centred lattice $(\Gamma_f^f)$, the points are at the vertices and at the centre of each face.
+
+\problem The \emph{tetragonal system} represents the point group $D_{4h}$; this is the symmetry of a right square prism. The Bravais lattice for this system can be constructed in two ways, giving the simple and body-centred tetragonal Bravais lattices $(\Gamma_q$ and $\Gamma_q^b)$, whose points lie respectively at the vertices and at the vertices and centres of right square prisms.
+
+\problem The \emph{rhombohedral} or \emph{trigonal system} corresponds to the point group $D_{3d}$; this is the symmetry of a rhombohedron (a solid formed from a cube by stretching or compressing it along a spatial diagonal). In the only Bravais lattice possible in this system $(\Gamma_{rh})$ the lattice points are at the vertices of rhombohedra.
+
+\problem The \emph{hexagonal system} corresponds to the point group $D_{6h}$; this is the symmetry of a regular hexagonal prism. The Bravais lattice for this system $(\Gamma_h)$ can be constructed in only one way; its lattice points are at the vertices of regular hexagonal prisms and at the centres of their hexagonal bases. It is useful to mention the following difference between the rhombohedral and hexagonal Bravais lattices. In both, the lattice points lie in planes perpendicular to the axis of order 3 or 6, and form a network of equilateral triangles; but in the hexagonal lattice the points are directly superimposed in successive such planes (in the direction of the $C_6$ axis); these planes are shown in plan in Fig.~57. In the rhombohedral lattice, on the other hand, the points in each plane lie above the centres of the triangles formed by the points in the previous plane, as shown by the circles and crosses in Fig.~57.
+
+\problem The \emph{cubic system} corresponds to the point group $O_h$; this is the symmetry of a cube. This system has three types of Bravais lattice: the simple cubic $(\Gamma_c)$, the body-centred cubic $(\Gamma_c^b)$ and the face-centred cubic $(\Gamma_c^b)$.
+
+In the sequence of systems: triclinic, monoclinic, orthorhombic, tetragonal, cubic, each has higher symmetry than those which precede it, i.e.~each contains all the symmetry elements which appear in the preceding ones. The rhombohedral system is similarly of higher symmetry than the monoclinic, while at the same time it is of lower symmetry than the cubic and hexagonal systems: its symmetry elements are present in both of the latter, which are the two systems of highest symmetry.
+
+We may also mention the following fact. It might appear at first sight
+% Source PDF 427
+\origpage{408}%
+that further types of Bravais lattice beyond the fourteen listed above are possible. For instance, if we add to the simple tetragonal lattice a point at the centre of each opposite square base of the prisms, the lattice would again be of tetragonal symmetry. However, it is easy to see that this would not give a new Bravais lattice. For, on joining the points of such a lattice in the manner indicated in Fig.~58 by the broken lines, we see that the new lattice is again a simple tetragonal one. The same is easily found to be true in all similar cases.
+\begin{figure}[htbp]
+  \centering\input{figures/fig057}
+  \caption{}\label{fig:57}
+\end{figure}
+\begin{figure}[htbp]
+  \centering\input{figures/fig058}
+  \caption{}\label{fig:58}
+\end{figure}
+\begin{figure}[htbp]
+  \centering\input{figures/fig059}
+  \caption{}\label{fig:59}
+\end{figure}
+The Bravais lattice parallelepipeds shown in Fig.~56 themselves have all the symmetry elements of the system to which they belong. However, it must be remembered that, for all the Bravais lattices except the simple ones, these parallelepipeds are not unit cells: the lattice vectors from which they are constructed are not basic ones. As the basic lattice vectors in the face-centred Bravais lattices we can take the vectors from any vertex of the parallelepiped to the centres of the faces, in the body-centred lattices from a vertex to the centres of the parallelepipeds, and so on. Fig.~59 shows the unit cells for the cubic lattices $\Gamma_c^V$ and $\Gamma_c^b$; these cells are rhombohedra and do not themselves possess all the symmetry elements of the cubic system. It is evident that the volume $v_f$ of the face-centred Bravais parallelepiped is four times that of the unit cell: $v_f = 4v$. The volumes of the body-centred and base-centred parallelepipeds are twice that of the unit cell: $v_b = 2v$, $v_b = 2v$.
+
+In order to define completely the triclinic Bravais lattice, it is necessary to specify six quantities: the lengths of the edges of its parallelepipeds and the angles between the edges. In the monoclinic system four quantities are sufficient, since two of the angles between the edges are always right angles. Similarly, we easily find that the Bravais lattices of the various systems are defined by the following numbers of quantities (lengths of edges of parallelepipeds or angles between edges): triclinic 6, monoclinic 4, orthorhombic 3, tetragonal 2, rhombohedral 2, hexagonal 2, cubic 1.
+
+% Source PDF 428
+\origpage{409}%
+\section{Crystal classes}
+
+In many effects which may be called macroscopic, a crystal behaves as a homogeneous and continuous body. The macroscopic properties of the crystal depend only on the direction considered in it. For example, the properties of the passage of light through a crystal depend only on the direction of the light ray; the thermal expansion of a crystal is in general different in different directions; finally, the elastic deformations of a crystal under various external forces also depend on direction.
+
+On the other hand, the symmetry of crystals brings about an equivalence of various directions in them. All macroscopic properties of a crystal will be exactly the same in such directions. We can therefore say that the macroscopic properties of the crystal are determined by the symmetry of directions in it. For instance, if the crystal has a centre of symmetry, every direction in it will be equivalent to the opposite direction.
+
+Translational symmetry of the lattice does not lead to equivalence of directions, since parallel displacements do not affect directions. For the same reason, the difference between screw axes and simple axes of symmetry, and between simple planes of symmetry and glide-reflection planes, does not affect the symmetry of directions.
+
+Thus the symmetry of directions, and therefore that of the macroscopic properties of the crystal, are determined by its axes and planes of symmetry, with screw axes and glide planes regarded as ordinary axes and planes. Such sets of symmetry elements are called \emph{crystal classes}.
+
+As we already know, an actual crystal may be regarded as a set of several interpenetrating identical Bravais lattices. Because of this superposition of the Bravais lattices, the symmetry of an actual crystal is in general different from that of the corresponding Bravais lattice.
+
+In particular, the set of symmetry elements forming the class of a given crystal is in general different from its system. It is evident that the addition of further points to a Bravais lattice can only eliminate some of its axes or planes of symmetry, not introduce new ones. Thus the crystal class contains fewer (or at most the same number of) symmetry elements than the corresponding system, i.e.~the set of axes and planes of symmetry of the Bravais lattice of the crystal in question.
+
+From this we can derive a method of finding all the classes belonging to a given system. To do so, we must find all the point groups which contain some or all of the symmetry elements of the system. It may happen, however, that a point group thus obtained comprises symmetry elements present in more than one system. For example, we have seen in \S{}130 that all Bravais lattices have a centre of symmetry. The point group $C_1$ is therefore present in all systems. Nevertheless, the distribution of crystal classes among systems is
+% Source PDF 429
+\origpage{410}%
+usually physically unique: each class must be assigned to the system of lowest symmetry among those which contain it. For example, the class $C_1$ must be assigned to the triclinic system, which has no symmetry element except a centre of inversion. With this method of assigning the classes, a crystal having a certain Bravais lattice will never be placed in a class which could be constructed from a Bravais lattice of a system of lower symmetry---with one exception (see below).
+
+The necessity of satisfying this condition is physically evident: it is physically most improbable that the atoms in a crystal which belong to its Bravais lattice should be arranged more symmetrically than is required by the symmetry of the crystal. Moreover, even if such a configuration were to occur by chance, any external perturbation, even a weak one (heating, for example), would be sufficient to destroy this configuration, since it is not imposed by the symmetry of the crystal. For instance, if a cubic Bravais lattice were to occur in a crystal belonging to a class for which the tetragonal system was sufficient, even a slight interaction would be capable of lengthening or shortening one of the edges of the cubic cell, converting it into a right square prism.
+
+From this example we see the importance of the fact that the Bravais lattice of a system of higher symmetry can be converted to that of a system of lower symmetry by means of an arbitrarily small deformation. There is one exceptional case, however, where such a transformation is not possible: a hexagonal Bravais lattice cannot be converted by any infinitesimal deformation into the lattice of the rhombohedral system, which is of lower symmetry. For we see from Fig.~57 that, to transform the hexagonal into the rhombohedral lattice, it is necessary to move the lattice points in alternate layers by a finite amount from the vertices to the centres of the triangles. In consequence, all the classes of the rhombohedral system can be obtained with either a hexagonal or a rhombohedral Bravais lattice.\fn{Crystals of rhombohedral classes with a hexagonal Bravais lattice are usually assigned to the rhombohedral system.}
+
+Thus, to find all the crystal classes, we must first look for the point groups of the triclinic system, which has the lowest symmetry, and then go on in turn to systems of higher symmetry, omitting those of their point groups (i.e.~classes) which have already been assigned to systems of lower symmetry. It is found that there are altogether 32 classes; a list of these arranged according to systems is as follows:
+
+System
+Classes
+
+
+
+
+Triclinic
+$C_1$, $C_1$
+
+
+Monoclinic
+$C_s$, $C_2$, $C_{2h}$
+% Source PDF 430
+\origpage{411}%
+System
+Classes
+
+
+
+
+Orthorhombic
+$C_{2v}$
+$D_2$
+$D_{2h}$
+
+
+
+
+
+Tetragonal
+$S_4$
+$D_{2d}$
+$C_4$
+$C_{4h}$
+
+
+
+
+
+$C_{4v}$
+$D_4$
+$D_{4h}$
+
+
+
+
+
+Rhombohedral
+$C_3$
+$S_6$
+$C_{3v}$
+$D_3$
+$D_{3d}$
+
+
+
+Hexagonal
+$C_{3h}$
+$D_{3h}$
+$C_6$
+$C_{6h}$
+
+
+
+
+
+$C_{6v}$
+$D_6$
+$D_{6h}$
+
+
+
+
+
+Cubic
+$T$
+$T_h$
+$T_d$
+$O$
+$O_h$
+
+In each of these sets of classes the last is the one of highest symmetry, and contains all the symmetry elements of the corresponding system. The classes whose symmetry is equal to that of the system are called \emph{holohedral} classes. Those whose number of different symmetry transformations (rotations and reflections, including the identical transformation), is less than for a holohedral class by a factor of two or four are called \emph{hemihedral} and \emph{tetratohedral} classes respectively. For example, in the cubic system the class $O_h$ is holohedral, $O$, $T_h$ and $T_d$ are hemihedral, and $T$ is tetratohedral.
+
+\section{Space groups}
+
+Having studied the symmetry of the Bravais lattices and the symmetry of directions in the crystal, we can, finally, go on to consider the complete actual symmetry of crystal lattices. This symmetry may be termed microscopic, in contradistinction to the macroscopic symmetry of crystals discussed in \S{}131. The microscopic symmetry determines those properties of a crystal which depend on the arrangement of the atoms in its lattice (e.g.~the scattering of X-rays by the crystal).
+
+The set of (actual) symmetry elements of the crystal lattice is called its \emph{space group}. The lattice always has a certain translational symmetry, and may also have simple, rotary-reflection and screw axes of symmetry and simple and glide-reflection planes of symmetry. The translational symmetry of the lattice is entirely determined by its Bravais lattice, since by the definition of the latter the crystal lattice can have no translational periods except those of its Bravais lattice. Hence, to determine the space group of a crystal, it is sufficient to find the Bravais lattice and to enumerate the symmetry elements which involve rotations and reflections, including of course the relative position of these axes and planes of symmetry. It must also be remembered that the translational symmetry of the crystal lattice means that, if the lattice possesses an axis or plane of symmetry, there exists an infinity of parallel axes or planes which are carried into one another by displacements through the lattice vectors. Finally, in addition to these axes (or planes) of symmetry
+% Source PDF 431
+\origpage{412}%
+separated by lattice vectors, the simultaneous presence of translational symmetry and the axes (or planes) of symmetry results in the existence of other axes (or planes) which cannot be made to coincide with the former by a translation through any lattice vector. For example, the presence of a plane of symmetry involves not only planes parallel to it at distances equal to the lattice vector but also planes of symmetry which bisect each lattice vector: it is easily seen that reflection in any plane followed by translation through a distance $d$ in a direction perpendicular to the plane is equivalent to reflection in a plane parallel to the first and at a distance $\frac{1}{2}d$ from it.
+
+The possible space groups can be divided among the crystal classes, each space group being assigned to the class where the set of axes and planes of symmetry is the same as in the space group when no distinction is made in the latter between simple and screw axes and between simple and glide planes. Altogether 230 different space groups\fn{Including eleven pairs that are the same except for the direction of rotation about their screw axes.} are possible; they were first found by E. S. Fedorov (1895). The space groups are distributed among classes as shown in Table 1.
+
+Class
+Number of groups
+Class
+Number of groups
+
+
+
+
+$C_1$
+1
+$S_8$
+2
+
+
+$C_i$
+1
+$C_{3v}$
+6
+
+
+$C_s$
+4
+$D_3$
+7
+
+
+$C_2$
+3
+$D_{3d}$
+6
+
+
+$C_{2h}$
+6
+$C_{3h}$
+1
+
+
+$C_{2v}$
+22
+$C_8$
+6
+
+
+$D_2$
+9
+$C_{6h}$
+2
+
+
+$D_{2h}$
+28
+$D_{3h}$
+4
+
+
+$S_4$
+2
+$C_{6v}$
+4
+
+
+$C_4$
+6
+$D_8$
+6
+
+
+$C_{4h}$
+6
+$D_{6h}$
+4
+
+
+$D_{2d}$
+12
+$T$
+5
+
+
+$C_{4v}$
+12
+$T_h$
+7
+
+
+$D_4$
+10
+$T_d$
+6
+
+
+$D_{4h}$
+20
+$O$
+8
+
+
+$C_3$
+4
+$O_h$
+10
+% Source PDF 432
+\origpage{413}%
+We shall not pause here to enumerate the symmetry elements of all the space groups, which would be a very lengthy process. They may be found in manuals of crystallography.\fn{A full account of the space groups is given, for example, by G.Yu. Lyubarskii, \emph{The Application of Group Theory in Physics}, Pergamon, Oxford, 1960, and in the \emph{International Tables for X-Ray Crystallography}, Vol. I, Kynoch Press, Birmingham, 1952. The latter also lists the equivalent points for each space group.}
+
+The space groups that contain no screw axes and glide planes are said to be \emph{symmorphic}; there are 73 of these. The remaining 157 space groups contain such symmetry elements. The crystal lattices that belong to non-symmorphic space groups must certainly contain at least two identical atoms in each unit cell: since a rotation about a screw axis or a reflection in a glide plane involves a translation through a fraction of a basic lattice vector, the Bravais lattice points are not carried into one another by such transformations, and the crystal lattice must therefore consist of at least two interpenetrating Bravais lattices occupied by identical atoms.
+
+\section{The reciprocal lattice}
+
+All physical quantities which describe the properties of a crystal lattice have the same periodicity as the lattice itself. Such quantities are, for example, the charge density due to the electrons in the atoms in the lattice, the probability of finding an atom at a particular point in the lattice, and so on.
+
+Let the function $U(\mathbf{r})$ be any such quantity. Its periodicity implies that
+\[U(\mathbf{r} + n_1 \mathbf{a}_1 + n_2 \mathbf{a}_2 + n_3 \mathbf{a}_3) = U(\mathbf{r})\tag{133.1}\]
+for any integral $n_1, n_2, n_3$ ($\mathbf{a}_1, \mathbf{a}_2, \mathbf{a}_3$ being the basic vectors of the lattice).
+
+Let us expand the periodic function $U(\mathbf{r})$ as a triple Fourier series, which may be written
+\[U = \sum_{\mathbf{b}} U_{\mathbf{b}} \e^{\ii \mathbf{b} \cdot \mathbf{r}},\tag{133.2}\]
+where the summation is over all possible values of the vector $\mathbf{b}$. These are determined from the requirement that the function $U$, when put in the form of the series (133.2), satisfies the periodicity condition (133.1). This means that the exponential factors must be left unchanged when $\mathbf{r}$ is replaced by $\mathbf{r} + \mathbf{a}$, $\mathbf{a}$ being any lattice vector. For this to be so it is necessary that the scalar product $\mathbf{a} \cdot \mathbf{b}$ should always be an integral multiple of $2\pi$. Taking $\mathbf{a}$ successively as the basic vectors $\mathbf{a}_1, \mathbf{a}_2, \mathbf{a}_3$, we must therefore have $\mathbf{a}_1 \cdot \mathbf{b} = 2\pi p_1, \mathbf{a}_2 \cdot \mathbf{b} = 2\pi p_2, \mathbf{a}_3 \cdot \mathbf{b} = 2\pi p_3$, where $p_1, p_2, p_3$ are positive or negative integers or zero. The solution of these three equations has the form
+\[\mathbf{b} = p_1 \mathbf{b}_1 + p_2 \mathbf{b}_2 + p_3 \mathbf{b}_3,\tag{133.3}\]
+% Source PDF 433
+\origpage{414}%
+where the vectors $\mathbf{b}_i$ are given in terms of the $\mathbf{a}_i$ by
+\[\begin{aligned}\mathbf{b}_1 &= 2\pi\mathbf{a}_2 \times \mathbf{a}_3/v, & \mathbf{b}_2 &= 2\pi\mathbf{a}_3 \times \mathbf{a}_1/v, & \mathbf{b}_3 &= 2\pi\mathbf{a}_1 \times \mathbf{a}_2/v, \\ v &= \mathbf{a}_1 \cdot \mathbf{a}_2 \times \mathbf{a}_3.\end{aligned}\tag{133.4}\]
+We have thus determined the possible values of the vector $\mathbf{b}$. The summation in (133.2) is taken over all integral values of $p_1, p_2, p_3$.
+
+Geometrically, the product $v = \mathbf{a}_1 \cdot \mathbf{a}_2 \times \mathbf{a}_3$ represents the volume of the parallelepiped formed by the vectors $\mathbf{a}_1, \mathbf{a}_2, \mathbf{a}_3$, i.e.~the volume of the unit cell; the products $\mathbf{a}_1 \times \mathbf{a}_2$, etc., represent the areas of the three faces of this cell. The vectors $\mathbf{b}_i$ therefore have the dimensions of reciprocal length, and in magnitude are equal to $2\pi$ times the reciprocal altitudes of the parallelepiped formed by the vectors $\mathbf{a}_1, \mathbf{a}_2, \mathbf{a}_3$.
+
+From (133.4) it is seen that $\mathbf{b}_i$ and $\mathbf{a}_i$ are related by
+\[\begin{aligned}\mathbf{a}_i \cdot \mathbf{b}_k &= 0 & \text{if } i \neq k, \\ &= 2\pi & \text{if } i = k.\end{aligned}\tag{133.5}\]
+Hence the vector $\mathbf{b}_1$ is perpendicular to $\mathbf{a}_2$ and $\mathbf{a}_3$, and similarly for $\mathbf{b}_2$ and $\mathbf{b}_3$.
+
+Having defined the vectors $\mathbf{b}_i$, we can formally construct a lattice with $\mathbf{b}_1, \mathbf{b}_2, \mathbf{b}_3$ as basic vectors. This is called the \emph{reciprocal lattice}, and the vectors $\mathbf{b}_1, \mathbf{b}_2, \mathbf{b}_3$ are called the (basic) vectors of the reciprocal lattice.\fn{The definition (133.4), which is now customary in the physics literature, differs by factors of $2\pi$ from that usual in pure crystallography.}
+
+Let us calculate the volume of the unit cell of the reciprocal lattice. This is $v' = \mathbf{b}_1 \cdot \mathbf{b}_2 \times \mathbf{b}_3$. Substitution of the expressions (133.4) gives
+\[\begin{aligned}v' &= \frac{(2\pi)^3}{v^3} \mathbf{a}_2 \times \mathbf{a}_3 \cdot (\mathbf{a}_3 \times \mathbf{a}_1) \times (\mathbf{a}_1 \times \mathbf{a}_2) \\ &= \frac{(2\pi)^3}{v^3} (\mathbf{a}_2 \times \mathbf{a}_3 \cdot \mathbf{a}_1) (\mathbf{a}_3 \times \mathbf{a}_1 \cdot \mathbf{a}_2) \\ &= (2\pi)^3/v.\end{aligned}\tag{133.6}\]
+It is evident that the reciprocal lattice cell corresponding to a triclinic Bravais lattice will also be an arbitrary parallelepiped. Similarly, the reciprocal lattices of the simple Bravais lattices of the other systems are also simple lattices of the same system; for example, the reciprocal lattice of a simple cubic Bravais lattice also has a simple cubic cell. It is also easy to see by a straightforward construction that the reciprocal lattices of the face-centred Bravais lattices (orthorhombic, tetragonal and cubic) are body-centred lattices of the corresponding systems; the volume of the Bravais parallelepiped in the reciprocal lattice is $v'_v = (2\pi)^3 8/v_f$, where $v_f$ is the volume of the Bravais parallelepiped in the original lattice. Conversely, the body-centred
+% Source PDF 434
+\origpage{415}%
+original lattices correspond to face-centred reciprocal lattices, again with $v'_f = (2\pi^3)8/v_b$. Lastly, base-centred lattices have reciprocal lattices which are also base-centred, with $v'_b = (2\pi)^3 4/v_b$.
+
+An equation of the form $\mathbf{b} \cdot \mathbf{r} = \text{constant}$, where $\mathbf{b}$ is a given vector, represents a plane perpendicular to the vector $\mathbf{b}$ and at a distance from the origin equal to the constant divided by $b$. Let us take the origin at any of the Bravais lattice points, and let $\mathbf{b} = p_1\mathbf{b}_1 + p_2\mathbf{b}_2 + p_3\mathbf{b}_3$ be any vector of the reciprocal lattice $(p_1, p_2, p_3 \text{ being integers})$. Also writing $\mathbf{r}$ in the form $\mathbf{a} = n_1\mathbf{a}_1 + n_2\mathbf{a}_2 + n_3\mathbf{a}_3$, we obtain the equation of a plane:
+\[\mathbf{b} \cdot \mathbf{a}/2\pi = n_1p_1 + n_2p_2 + n_3p_3 = m,\tag{133.7}\]
+where $m$ is a given constant. If this equation represents a plane containing an infinity of Bravais lattice points (called a \emph{crystal plane}), it must be satisfied by a set of integers $n_1, n_2, n_3$. For this to be so, the constant $m$ must clearly be an integer also. For given $p_1, p_2, p_3$, when the constant $m$ takes various integral values, equation (133.7) successively defines an infinity of crystal planes which are all parallel. A particular family of parallel crystal planes thus defined corresponds to each reciprocal lattice vector.
+
+The numbers $p_1, p_2, p_3$ in (133.7) can always be taken as mutually prime, i.e.~as having no common divisor except unity. If there were such a divisor, both sides of the equation could be divided by it, leaving an equation of the same form. The numbers $p_1, p_2, p_3$ are called the \emph{Miller indices} of the family of crystal planes in question and are written as $(p_1p_2p_3)$.
+
+The plane (133.7) intersects the coordinate axes (taken along the basic lattice vectors $\mathbf{a}_1, \mathbf{a}_2, \mathbf{a}_3$) at the points $ma_1/p_1, ma_2/p_2, ma_3/p_3$. The ratio of the intercepts (measured in units of $a_1, a_2, a_3$ respectively) is $1/p_1 : 1/p_2 : 1/p_3$, i.e.~they are in inverse proportion to the Miller indices. For instance, the Miller indices of planes parallel to the coordinate planes (i.e.~having intercepts in the ratio $\infty : \infty : 1$) are (100), (010), (001) for the three coordinate planes respectively. Planes parallel to the diagonal plane of the basic parallelepiped of the lattice have indices (111), and so on.
+
+It is easy to find the distance between two successive planes of the same family. The distance of the plane (133.7) from the origin is $2\pi m/b$, where $b$ is the length of the reciprocal lattice vector concerned. The distance of the next plane from the origin is $2\pi(m+1)/b$, and the distance $d$ between these two planes is
+\[d = 2\pi/b.\tag{133.8}\]
+The following formula is useful in applications:
+\[\sum_{\mathbf{b}} e^{\mathbf{b} \cdot \mathbf{r}} = v \sum_{\mathbf{a}} \delta(\mathbf{r} - \mathbf{a}),\tag{133.9}\]
+% Source PDF 435
+\origpage{416}%
+where the summations on the left and right are taken over all vectors of the reciprocal and original lattices respectively. The sum on the right is a function of $\mathbf{r}$ that is periodic in the original lattice, and the left-hand side expresses it as a Fourier series.\fn{The divergence of the sum when $\mathbf{r} = \mathbf{a}$ occurs because the lattice is infinite. In considering a lattice of large but finite volume, the sum when $\mathbf{r} = \mathbf{a}$ is to be equated to the number of lattice cells $N$.} The corresponding formula
+\[\sum_{\mathbf{a}} \e^{\ii \mathbf{k} \cdot \mathbf{a}} = v' \sum_{\mathbf{b}} \delta(\mathbf{k} - \mathbf{b})\tag{133.10}\]
+follows immediately from (133.9), because of the symmetrical relationship between the two lattices.
+
+\section{Irreducible representations of space groups}
+
+The physical applications of the theory of symmetry generally involve using the mathematical formalism of what are called \emph{representations} of groups. In this section we shall discuss the question of the classification and method of constructing the irreducible representations of the space groups.\fn{The reader is assumed familiar with group theory to the extent given, for example, in \emph{Quantum Mechanics}, Chapter XII.}
+
+Let us first summarise in more mathematical terms the information given in the preceding sections about the structure of space groups.
+
+Each space group contains a sub-group of translations comprising an infinity of all possible parallel displacements which leave the crystal lattice unchanged; this sub-group is the mathematical expression of the Bravais lattice of the crystal. The complete space group is obtained from this sub-group by adding $n$ symmetry elements involving rotations and reflections, where $n$ is the number of symmetry transformations of the corresponding crystal class; we shall call these the \emph{rotational} elements. Every element of the space group may be represented as the product of one of the translations and one of the rotational elements.\fn{The translation sub-group is Abelian (all its elements commute) and is a normal divisor of the complete space group: all elements of the group that are conjugate to translations are also translations. (Two elements $A$ and $B$ are said to be conjugate if $A = C^{-1}BC$ with $C$ a third element of the group.)}
+
+If the space group does not contain screw axes and glide planes (a symmorphic group), the rotational elements can be taken simply as the $n$ symmetry transformations (rotations and reflections) of the crystal class. In non-symmorphic groups, the rotational elements are rotations and reflections combined with a simultaneous translation through a certain fraction of one of the basic vectors of the lattice. In such space groups, the rotational ele%
+% Source PDF 436
+\origpage{417}%
+ments of symmetry are ``interlinked'' with translations and do not themselves form a sub-group; for example, a repeated reflection in a glide plane is not an identical transformation but a translation through one of the basic vectors of the lattice.
+
+In order to characterise explicitly the elements of the space group, it is convenient to denote them by symbols $(P|t)$, where $P$ is any rotation or reflection and $t$ the vector of a simultaneous translation; the effect of this element on the radius vector $r$ of any point is shown by $(P|t)r = Pr + t$. The multiplication of elements follows the obvious rule
+\[(P'|t')(P|t) = (P'P|P't + t').\tag{134.1}\]
+The element inverse to $(P|t)$ is
+\[(P|t)^{-1} = (P^{-1}| - P^{-1}t);\tag{134.2}\]
+on multiplication by $(P|t)$ it gives the unit element $(E|0)$ of the group, where $E$ denotes the identical rotation.
+
+In particular, the pure translations are represented by the symbol $(E|\mathbf{a})$, where $\mathbf{a}$ is any of the lattice vectors. The rotational elements in symmorphic groups, chosen as described above, are of the form $(P|0)$. In non-symmorphic groups, the rotational elements have the form $(P|\tau)$, where $\tau$ is the fraction of a lattice vector through which translation takes place along the screw axis or glide plane. In the former case, the set of rotational transformations $(P|0)$ is itself a sub-group of the space group. In the latter case, the elements $(P|\tau)$ themselves do not form a sub-group, since a repeated application of them gives not the identical transformation but a translation through one of the basic lattice vectors. The rotations and reflections $P$ as such (i.e.~if the differences between simple and screw axes, and between simple and glide planes, are ignored) always form a group, however, namely the point symmetry group which defines the crystal class; this point group may conveniently be called in this respect the \emph{direction group} of the lattice.\fn{In every case, the relation between the space group and the direction group may be formulated in the following way, using the group-theory standpoint. Let all the elements of the space group be distributed into $n$ affine classes, each containing an infinity of products of one rotational element with all possible translations, i.e.~all elements of the form $(P|\tau + \mathbf{a})$ with given $P$ and $\tau$. If we now regard the whole of each of these classes as an element in a new group, we get a \emph{factor group} of the original space group, which is isomorphous with the direction group.}
+
+Let us now construct the irreducible representations of the space groups.\fn{The arguments below are due to F. Seitz (1936).}
+
+Any such representation can be given by a set of functions of the form
+\[\phi_{k\alpha} = u_{k\alpha} \e^{\ii k \cdot r},\tag{134.3}\]
+% Source PDF 437
+\origpage{418}%
+where the $\mathbf{k}$ are constant wave vectors, the $u_{\mathbf{k}\alpha}$ are functions invariant under translations, and the suffix $\alpha = 1, 2, \dots$ labels functions with the same $\mathbf{k}$.
+
+As a result of a parallel displacement $\mathbf{r} \rightarrow \mathbf{r} + \mathbf{a}$ (where $\mathbf{a}$ is any vector of the lattice), the functions (134.3) are multiplied by constants $\e^{\ii \mathbf{k}\cdot\mathbf{a}}$. In other words, the matrices of translations are diagonal in the representation given by the functions (134.3). It is evident that two vectors $\mathbf{k}$ which differ by $\mathbf{b}$ (where $\mathbf{b}$ is any vector of the reciprocal lattice) will give the same law of transformation of the functions $\phi_{\mathbf{k}\alpha}$ by translations: since $\mathbf{a}\cdot\mathbf{b}$ is an integer times $2\pi$, $\e^{\ii \mathbf{a}\cdot\mathbf{b}} = 1$. Such vectors $\mathbf{k}$ will be said to be \emph{equivalent}. If we imagine the vectors $\mathbf{k}$ drawn from a vertex of a reciprocal lattice cell to various points, the non-equivalent vectors will correspond to the points in one unit cell.
+
+By the application of a rotational element of symmetry ($P|\tau$), the function $\phi_{\mathbf{k}\alpha}$ is transformed into a linear combination of the functions $\phi_{\mathbf{k}'\alpha}$ with various values of $\alpha$ and a vector $\mathbf{k}'$ which is obtained from $\mathbf{k}$ by means of the rotation or reflection in question, performed in the reciprocal lattice: $\mathbf{k}' = P\mathbf{k}$.\fn{In transforming the vector $\mathbf{k}$ in the reciprocal lattice all axes and planes of symmetry must, of course, be treated as simple ones, i.e.~only the direction group is to be considered.} The set of all (non-equivalent) vectors $\mathbf{k}$ which can be obtained from one another by the application of all $n$ rotational elements of the group is called the \emph{star} of the wave vector $\mathbf{k}$. In the general case of arbitrary $\mathbf{k}$ the star contains $n$ vectors (\emph{rays}). The functions $\phi_{\mathbf{k}\alpha}$ which form the basis of an irreducible representation must always include functions having all the different rays of the star of $\mathbf{k}$: since functions with non-equivalent $\mathbf{k}$ are multiplied by different factors under translations, no choice of linear combinations of them can bring about a decrease in the number of functions which are transformed into combinations of one another.
+
+For certain values of $\mathbf{k}$ the number of rays in its star may be less than $n$, since it may happen that some of the rotational elements of symmetry leave $\mathbf{k}$ unchanged or transform it into an equivalent vector. For example, if the vector $\mathbf{k}$ is along an axis of symmetry, it is unchanged by rotations about this axis; a vector $\mathbf{k}$ from a vertex to the centre of the unit cell, i.e.~$\mathbf{k} = \frac{1}{2}\mathbf{b}_i$, where $\mathbf{b}_i$ is one of the basic vectors of the reciprocal lattice, is transformed by inversion into the equivalent vector $-\mathbf{k} = -\frac{1}{2}\mathbf{b}_i = \mathbf{k} - \mathbf{b}_i$.
+
+The set of rotational elements of symmetry (regarded as all being simple rotations or reflections $P$) which appear in a given space group and which do not alter the vector $\mathbf{k}$ (or which transform it into an equivalent vector) is called the \emph{proper symmetry group} of the vector $\mathbf{k}$, or simply the group of $\mathbf{k}$; it is one of the ordinary point symmetry groups.
+
+Let us first consider the simple case of symmorphic space groups. The base functions of an irreducible representation of such a group can be written
+% Source PDF 438
+\origpage{419}%
+as products
+\[\phi_{\mathbf{k}\alpha} = u_\alpha \psi_{\mathbf{k}},\tag{134.4}\]
+where the $u_\alpha$ are invariant under translations and the $\psi_{\mathbf{k}}$ are linear combinations of the expressions $e^{\mathbf{k}\cdot\mathbf{r}}$ (with equivalent $\mathbf{k}$) invariant with respect to the transformations in the proper symmetry group of the vector $\mathbf{k}$; in (134.4) this vector takes all the values in its star. In translations the functions $u_\alpha$ are unchanged, but the functions $\psi_{\mathbf{k}}$, and therefore the $\phi_{\mathbf{k}\alpha}$, are multiplied by $e^{\mathbf{k}\cdot\mathbf{a}}$. In rotations and reflections belonging to the group of $\mathbf{k}$, the functions $\psi_{\mathbf{k}}$ are unchanged but the functions $u_\alpha$ are transformed into combinations of one another. Thus the functions $u_\alpha$ give one of the irreducible representations of the point group, these being called in this connection \emph{small representations}. Finally, rotational elements which are not in the group of $\mathbf{k}$ transform sets of functions (134.4) with non-equivalent $\mathbf{k}$ into combinations of one another. The dimension of the representation of the space group thus constructed is equal to the number of rays in the star of $\mathbf{k}$ multiplied by the dimension of the small representation.
+
+Thus the problem of finding all irreducible representations of symmorphic space groups reduces entirely to the classification of the vectors $\mathbf{k}$ with respect to their proper symmetry and the known problem of discovering the irreducible representations of finite point groups.
+
+Let us now consider space groups which have screw axes or glide planes. The presence of such elements of symmetry is still unimportant if the wave vector $\mathbf{k}$ is such that it remains unchanged (i.e.~is not transformed into an equivalent vector) under all the transformations in its group.\fn{This always includes, in particular, the vector $\mathbf{k} = 0$ and a vector in a general position in which the unit element of its group is the identical transformation.} In this case the corresponding irreducible representations are again given by functions of the form (134.4), in which the $u_\alpha$ form the basis of a representation of the point group of the vector $\mathbf{k}$. The only difference from the previous case will be that under rotational transformations the functions $\psi_{\mathbf{k}} = e^{\mathbf{k}\cdot\mathbf{r}}$ in (134.4) will not remain unchanged, but will be multiplied by $e^{\mathbf{k}\cdot\mathbf{r}}$.
+
+Functions of the form (134.4) become inapplicable, however, if there are several equivalent vectors $\mathbf{k}$ transformed into one another by transformations in their proper symmetry group. In a rotational transformation with a simultaneous translation $\bm{\tau}$, functions $e^{\mathbf{k}\cdot\mathbf{r}}$ with equivalent but different values of $\mathbf{k}$ are multiplied by different factors (since $\mathbf{b}\cdot\bm{\tau}/2\pi$ is not integral), and therefore their linear combinations $\psi_{\mathbf{k}}$ will not be transformed into combinations of one another.
+
+In such cases it is no longer possible to consider the rotational elements and the translations separately, but of the infinity of translations it is sufficient to consider a finite number only. These cases arise for vectors $\mathbf{k}$ from a
+% Source PDF 439
+\origpage{420}%
+vertex of a unit cell of the reciprocal lattice to various special points within the cell, all or some of whose coordinates are simple rational fractions of the basic vectors $\mathbf{b}_1, \mathbf{b}_2, \mathbf{b}_3$.\fn{In practice these fractions are usually $\frac{1}{2}$, $\frac{1}{3}$ or $\frac{2}{3}$, the last two values occurring for groups of the rhombohedral and hexagonal systems.} We shall call the \emph{extended group} of the wave vector the group consisting of the rotational elements (together with the relevant translations through fractions of a period $\tau$) and those translations for which $\mathbf{k} \cdot \mathbf{a}/2\pi$ is a rational fraction ($< 1$); the remaining translations are again regarded as identical transformations. The functions $\phi_{\mathbf{k}_\alpha}$ which give irreducible representations of the finite group thus formed (small representations), together with the corresponding functions $\phi_{\mathbf{k}'_\alpha}$ for other rays in the star of $\mathbf{k}$, give an irreducible representation of the space group. The dimension of the small representations in these groups may be as high as six (for the crystal class $O_h$).\fn{If the representations of the extended group of the wave vector are regarded as representations of the unextended group (one of the point groups), then the relations between the matrices $\hat{G}$ that represent the elements $G$ of the group will be different from those between these elements themselves: if $G_1 G_2 = G_3$, the corresponding matrices of the representation will in general be related not by a similar equation $\hat{G}_1 \hat{G}_2 = \hat{G}_3$ (as in ordinary representations), but by $\hat{G}_1 \hat{G}_2 = \omega_{12} \hat{G}_3$, where $\omega_{12}$ is a phase factor equal to unity only in modulus: $|\omega_{12}| = 1$. Such representations are said to be \emph{projective}. All the essentially different projective representations can be listed once and for all in each point group, and thereafter used as small representations for constructing irreducible representations of space groups.
+An account of the theory of projective representations, and tables of them for the prystallographic point groups, will be found in G. L. Bir and G. E. Pikus, \emph{Symmetry and Deformation Effects in Semiconductors (Simmetriya i deformatsionnye éffekty v boluprovodnikakh)}, Nauka, Moscow, 1972.
+There exist also complete tables of irreducible representations of space groups, which are given by O. V. Kovalev, \emph{Irreducible Representations of the Space Groups}, Gordon \& Breach, New York, 1965; C. J. Bradley and A. P. Cracknell, \emph{The Mathematical Theory of Symmetry in Solids}, Clarendon Press, Oxford, 1972.}
+
+This procedure will now be demonstrated for a specific example.
+
+Let us consider the space group $(D_{2h}^2)$ which corresponds to the simple orthorhombic Bravais lattice and contains the following rotational elements:\fn{The space groups are customarily denoted by the symbol for the crystal class, with an index which arbitrarily numbers the group within the class.}
+\[\begin{aligned} (E|0), & \quad (C_2^x|0), & \quad (C_2^y|0), & \quad (C_2^z|0), \\ (I|\tau), & \quad (\sigma_x|\tau), & \quad (\sigma_y|\tau), & \quad (\sigma_z|\tau), \end{aligned}\]
+the $x, y$ and $z$ axes being taken along the three basic vectors of the lattice; $\tau = \frac{1}{2}(\mathbf{a}_1 + \mathbf{a}_2 + \mathbf{a}_3)$; the axes of symmetry $C_2$ are simple axes but the planes $\sigma$ perpendicular to them are glide planes.
+
+% Source PDF 440
+\origpage{421}%
+Let us take, for example, the vector
+\[\mathbf{k} = (\frac{1}{2}, 0, 0);\tag{134.5}\]
+the three numbers in parentheses give the components of the vector along the reciprocal lattice axes, measured in units of the edge lengths ($b_i = 2\pi/a_i$) of the reciprocal lattice cell. Its proper symmetry includes all the axes and planes of the point group $D_{2h}$, and so this vector is its own star. The extended group is got by adding the translation $(E|\mathbf{a}_1)$ for which $\mathbf{k} \cdot \mathbf{a}/2\pi = \frac{1}{2}$. Thus we obtain a group of 16 elements in 10 classes as shown in the upper line in Table 2. The fact that the elements $(C_2^y|0)$ and $(C_2^y|\mathbf{a}_1)$, for example, are conjugate (i.e.~belong to the same class) may be seen as follows. We have
+\[\begin{aligned} (I|\bm{\tau})^{-1}(C_2^y|0)(I|\bm{\tau}) &= (I|-\bm{\tau})(C_2^y|0)(I|\bm{\tau}) \\ &= (I|-\bm{\tau})(C_2^y I|C_2^y \bm{\tau}) \\ &= (C_2^y|-\bm{\tau} + C_2^y \bm{\tau}). \end{aligned}\]
+But
+\[\begin{aligned} C_2^y \bm{\tau} &= \frac{1}{2}(-\mathbf{a}_1 + \mathbf{a}_2 - \mathbf{a}_3), \\ -\bm{\tau} + C_2^y \bm{\tau} &= -\mathbf{a}_1 - \mathbf{a}_3 \\ &= \mathbf{a}_1 - (2\mathbf{a}_1 + \mathbf{a}_3), \end{aligned}\]
+and, since translations through $\mathbf{a}_3$ and $2\mathbf{a}_1$ must be regarded as identical transformations, we have
+\[(I|\bm{\tau})^{-1}(C_2^y|0)(I|\bm{\tau}) = (C_2^y|\mathbf{a}_1).\]
+
+
+\begin{center}
+\emph{Table 2}\par\smallskip
+\begingroup\footnotesize
+\def\aaone{\mathbf a_1}\def\bt{\bm{\tau}}
+\def\doubleclass#1#2#3{\begin{array}{@{}c@{}}(#1|#2)\\ (#1|#3)\end{array}}
+\setlength{\arraycolsep}{2.7pt}
+\renewcommand{\arraystretch}{1.28}
+$\begin{array}{@{}l*{10}{c}@{}}
+\toprule
+ &(E|0)&(E|\aaone)&(C_2^x|0)&(C_2^x|\aaone)&
+ \doubleclass{C_2^y}{0}{\aaone}&\doubleclass{C_2^z}{0}{\aaone}&
+ \doubleclass{I}{\bt}{\bt+\aaone}&
+ \doubleclass{\sigma_x}{\bt}{\bt+\aaone}&
+ \doubleclass{\sigma_y}{\bt}{\bt+\aaone}&
+ \doubleclass{\sigma_z}{\bt}{\bt+\aaone}\\
+\midrule
+\Gamma_1&2&-2&2&-2&0&0&0&0&0&0\\
+\Gamma_2&2&-2&-2&2&0&0&0&0&0&0\\
+\bottomrule
+\end{array}$
+\endgroup
+\end{center}
+
+From the numbers of elements and classes in the group we find that it has eight one-dimensional and two two-dimensional irreducible representations ($8\cdot1^2+2\cdot2^2=16$). All the one-dimensional representations are obtained from representations of the point group $D_{2h}$, the translation $(E|\mathbf a_1)$ being assigned the character 1. These representations, however, occur here as ``spurious'' representations and must be rejected. They do not solve the problem in question: their base functions are invariant under all translations, whereas the functions $\e^{\ii\mathbf{k}\cdot\mathbf{r}}$ with given $\mathbf{k}$ are certainly not invariant with respect to the translation $(E|\mathbf a_1)$. Thus there remain only two irreducible
+% Source PDF 441
+\origpage{422}%
+representations, whose characters are shown in Table 2. The base functions of these representations can be taken as
+\[\begin{aligned}\Gamma_1 &: \cos \pi x, & \sin \pi x, \\ \Gamma_2 &: \cos \pi x \sin 2\pi y, & \sin \pi x \sin 2\pi y;\end{aligned}\]
+the coordinates $x, y, z$ are measured in units of the respective basic vectors $\mathbf{a}_1, \mathbf{a}_2, \mathbf{a}_3$.
+
+Let us also consider the representations corresponding to the star of two vectors
+\[\mathbf{k} = \left(\frac{1}{2}, 0, \varkappa\right), \quad \left(\frac{1}{2}, 0, -\varkappa\right)\tag{134.6}\]
+with proper symmetry $C_{2v}$ (the axis $C_2$ being along the $z$-axis); $\varkappa$ is an arbitrary number between 0 and 1 (other than $\frac{1}{2}$). The extended group of $\mathbf{k}$ contains eight elements in five classes (Table 3). (The dependence of the base functions of the representations of this group on $z$ reduces to a common factor $e^{2\pi\ii\varkappa z}$ or $e^{-2\pi\ii\varkappa z}$, which is invariant under all transformations of the group; it is therefore unnecessary to extend the group by translations along the $z$-axis.) There are four one-dimensional and one two-dimensional irreducible representation of this group. The one-dimensional representations must be rejected for the same reason as previously, leaving only one representation, whose characters are shown in Table 3. Its base functions can be taken as
+\[e^{\pm 2\pi\ii\varkappa z} \cos \pi x, \quad e^{\pm 2\pi\ii\varkappa z} \sin \pi x,\]
+with the plus and minus signs in the exponent for the two vectors (134.6) respectively; the complete irreducible representation of the whole space group is four-dimensional, and is given by all four of these functions together.
+
+\begin{center}
+\emph{Table 3}\par\smallskip
+\begingroup\small
+\def\aaone{\mathbf a_1}\def\bt{\bm{\tau}}
+\renewcommand{\arraystretch}{1.25}
+$\begin{array}{ccccc}
+\toprule
+&& (C_2^z|0)&(\sigma_x|\bt)&(\sigma_y|\bt)\\
+(E|0)&(E|\aaone)&(C_2^z|\aaone)&(\sigma_x|\bt+\aaone)&(\sigma_y|\bt+\aaone)\\
+\midrule
+2&-2&0&0&0\\
+\bottomrule
+\end{array}$
+\endgroup
+\end{center}
+
+\section{Symmetry under time reversal}
+
+In physical applications of the theory of symmetry groups, a further condition is usually imposed on their representations, namely that the base functions should be real (or rather reducible to a real form). This arises in consequence of the symmetry under time reversal. In quantum mechanics, this symmetry has the result that complex-conjugate wave functions must cor%
+% Source PDF 442
+\origpage{423}%
+respond to the same energy level of the quantum system, and must therefore appear among the base functions of the same \emph{physically irreducible} representation (cf.~\emph{Quantum Mechanics}, \S{}96). In classical theory, however, this symmetry is expressed by the invariance of the equations of motion under the change $t \rightarrow -t$; the equation contains time derivatives of an even order, the second. Consequently, the equations for the displacements $\mathbf{u}_t$ of the atoms in the lattice remain real when their solution is sought in the complex form (69.6) ($\propto \e^{-\ii \omega t}$); the amplitudes of these expressions can therefore be taken to be real.\fn{This will not be so in the presence of a magnetic field or in a crystal having a magnetic structure.}
+
+Real base functions, of course, remain real under the action of any element of symmetry; thus all the group representation matrices are real. If, however, any irreducible representation does not satisfy the condition, it must be combined with the complex-conjugate representation to form one physically irreducible representation of twice the dimension. Let us consider from this standpoint the cases that can occur for representations of space groups (C. Herring, 1937).
+
+The simplest case in this respect is the one where the stars of the wave vectors $\mathbf{k}$ and $-\mathbf{k}$ do not coincide. Then the irreducible representations constructed from each star are certainly complex. For example, for the star of $\mathbf{k}$ the base functions of the representations are multiplied by factors $\e^{\ii \mathbf{k}\cdot\mathbf{a}}$ under translations ($E|\mathbf{a}$), and these factors include none that are complex conjugates; it is therefore clear that no choice of linear combinations of these functions can bring the matrices of the transformations to a real form. On the other hand, by taking the complex conjugates of these functions we obtain the complex-conjugate representation belonging to the star of the vector $-\mathbf{k}$. By combining these two representations, we arrive at a real representation. Thus, to find a physically irreducible representation, we must include $-\mathbf{k}$ together with $\mathbf{k}$ in the star of each wave vector. That is, to obtain the whole of the required star we must apply to some original $\mathbf{k}$ all the elements of the direction group plus the centre of symmetry.
+
+If, however, the star of the wave vector already contains all the necessary values of $\mathbf{k}$, this does \emph{not} guarantee that the irreducible representations constructed from them are real, as can be shown by a simple example.
+
+Let us consider the symmorphic space group $S_4^1$, belonging to the crystal class $S_4$ and having a simple tetragonal Bravais lattice. In this group, we take the representations corresponding to the star of two vectors
+\[\mathbf{k} = (0, 0, \varkappa), \quad (0, 0, -\varkappa),\tag{135.1}\]
+where the $z$-axis is along the symmetry axis $S_4$, and $\varkappa$ is an arbitrary number between 0 and 1 (other than $\frac{1}{2}$). The proper symmetry of these vectors is $\mathbf{C}_2$,
+% Source PDF 443
+\origpage{424}%
+a point group having two one-dimensional representations with the following characters:
+\[\begin{array}{ccc} E & C_2 \\ A & 1 & 1 \\ B & 1 & -1 \end{array}\]
+Taking the first of these as the small representation, we get a two-dimensional representation of the whole space group, whose basis can be taken as the complex conjugate functions $\exp(\pm 2\pi i \kappa z)$; this representation is therefore real. When $B$ is the small representation, we have a two-dimensional representation of the whole group, with base functions
+\[\exp(2\pi i \kappa z) \cos 2\pi x, \quad \exp(-2\pi i \kappa z) \sin 2\pi x.\]
+The characters of the rotational elements of the group in this representation are
+\[\begin{array}{cccc} (E|0) & (S_4|0) & (C_2|0) & (S_4^3|0) \\ 2 & 0 & -2 & 0 \end{array}\]
+and those of the translations are
+\[\begin{array}{ccc} (E|\mathbf{a}_1) & (E|\mathbf{a}_2) & (E|\mathbf{a}_3) \\ 2 & 2 & 2 \cos 2\pi x \end{array}\]
+All these characters are real, but the representation is nevertheless complex: its base functions cannot be brought into a real form. The physically irreducible representation is found by adding to these functions their complex conjugates, and in this case therefore by combining two complex-conjugate but equivalent (with the same characters) representations.\fn{This kind of situation did not arise in point groups, for which all the irreducible representations with real characters are real.}
+
+In the example considered, the symmetry under time reversal doubles the dimension of the physically irreducible representation for values of the wave vector on a straight line (the axis of symmetry) in $\mathbf{k}$-space. There are also cases where this doubling occurs for values of $\mathbf{k}$ occupying a whole plane in $\mathbf{k}$-space, this plane being perpendicular to a second-order screw axis.
+
+Let us consider, for example, the non-symmorphic space group $C_2^2$, which belongs to the crystal class $C_2$ and has a simple monoclinic Bravais lattice. The second-order axis, which we take as the $z$-axis, is here a screw axis, with a translation through half a lattice vector: $(C_2|\frac{1}{2}\mathbf{a}_3)$. In this group, we take the star of two wave vectors:
+\[\mathbf{k} = (\kappa, \lambda, \frac{1}{2}), \quad (-\kappa, -\lambda, \frac{1}{2}),\tag{135.2}\]
+% Source PDF 444
+\origpage{425}%
+where $\kappa$ and $\lambda$ are arbitrary numbers between 0 and $\frac{1}{2}$; the $x$- and $y$-axes are oblique, in a plane perpendicular to the axis of symmetry. The star includes $\mathbf{k}$ and $-\mathbf{k}$, since the vectors $(-\kappa, -\lambda, -\frac{1}{2})$ and $(-\kappa, -\lambda, \frac{1}{2})$ are equivalent. This star corresponds to two equivalent (with the same real characters) two-dimensional irreducible representations of the group, given respectively by the base functions
+\[e^{\pm 2\pi(\kappa x + \lambda y)} \e^{in\pi}\]
+and their complex conjugates. A physically irreducible representation is obtained by combining these two complex-conjugate representations. Its four base functions fall into two pairs each corresponding to one of the two wave vectors in the star:
+\[e^{2\pi i(\kappa x + \lambda y)} e^{\pm in\pi} \quad \text{and} \quad e^{-2\pi i(\kappa x + \lambda y)} e^{\pm in\pi}.\]
+If the irreducible representation is found together with its base functions, there is no difficulty in seeing whether it is real or complex. Nevertheless, in more complicated cases (and for the investigation of certain general problems) it is useful to have a criterion for answering this question from the characters of the small representation. Such a criterion can be obtained from the following general theorem in the theory of group representations.\fn{It is proved, for instance, in the books mentioned in the footnotes to \S{}\S{}132 and 134.}
+
+For each of the irreducible representations of the group, the following sum can have one of three values:
+\[\frac{1}{g} \sum_{\sigma} \chi(G^2) = +1(a), 0(b), -1(c).\tag{135.3}\]
+The summation is over all the elements in the group, and $g$ is the order of the group. Correspondingly the representation is (a) real, (b) complex with non-equivalent complex-conjugate representations (they have complex-conjugate characters), (c) complex with equivalent complex-conjugate representations (they have equal real characters).
+
+We shall outline the way in which this criterion can be converted for application to space groups, but not give the details. According to the method described in \S{}134 for the construction of irreducible representations of space groups, their characters may be expressed as
+\[\chi[(P | \tau + \mathbf{a})] = \sum_i \chi_{\mathbf{k}_i}[(P | \tau)] \exp(\ii \mathbf{k}_i \cdot \mathbf{a}),\tag{135.4}\]
+where $\chi_{\mathbf{k}_i}[(P | \mathbf{k})]$ are the characters of the rotational elements of the group in the small representation, and the summation is over those rays $\mathbf{k}_1, \mathbf{k}_2, \dots$ of
+% Source PDF 445
+\origpage{426}%
+the star of the wave vector for which $P$ is an element of the symmetry group. Applying this formula to the element
+\[\begin{aligned} (P|\tau + \mathbf{a})^2 &= (P^2|\tau + P\tau + \mathbf{a} + P\mathbf{a}) \\ &= (P|\tau)^2(E|\mathbf{a} + P\mathbf{a}), \end{aligned}\]
+we have
+\[\chi[(P|\tau + \mathbf{a})^2] = \sum_i \chi_{\mathbf{k}_i}[(P|\tau)^2]\e^{\ii \mathbf{a} \cdot (\mathbf{k}_i + P^{-1}\mathbf{k}_i)},\]
+with the substitution $\mathbf{k}_i \cdot P\mathbf{a} = \mathbf{a} \cdot P^{-1}\mathbf{k}_i$ in the exponent. These characters are to be summed over all translations and all rotational elements $(P|\tau)$. The sum
+\[\sum_{\mathbf{a}} \exp \{\ii \mathbf{a} \cdot (\mathbf{k}_i + P^{-1}\mathbf{k}_i)\}\]
+is zero except when $\mathbf{k}_i + P^{-1}\mathbf{k}_i = 0$ or $\mathbf{b}$. Lastly, because all rays in the star are of equal significance, in the sum over $i$ which is finally to be calculated all the terms are the same.
+
+We thus obtain the \emph{Herring criterion}:
+\[\frac{1}{n_{\mathbf{k}}} \sum \chi_{\mathbf{k}}[(P|\tau)^2] = +1 \text{ (a), } 0 \text{ (b), } -1 \text{ (c),}\tag{135.5}\]
+where $\chi_{\mathbf{k}}$ are the characters of the small representation and the summation is over those rotational elements $(P|\tau)$ of the space group which convert $\mathbf{k}$ into a vector equivalent to $-\mathbf{k}$: $P\mathbf{k} = -\mathbf{k} + \mathbf{b}$; $n_{\mathbf{k}}$ is the number of rotational elements in the proper symmetry of the wave vector.
+
+In particular, if the space group contains no rotational elements having the specified property, the sum (135.5) has no terms, and case (b) occurs, in accordance with our previous discussion of the case where the stars of $\mathbf{k}$ and $-\mathbf{k}$ are not the same.
+
+In the example of the group $S_4^1$ discussed above, the elements $(S_4|0)$ and $(S_4^3|0)$ have the desired property; their squares are the element $(C_2|0)$. The sum (135.5) is therefore
+\[\frac{1}{2}\{\chi_{\mathbf{k}}[(S_4|0)^2] + \chi_{\mathbf{k}}[(S_4^3|0)^2]\} = \chi_{\mathbf{k}}[(C_2|0)];\]
+it is 1 for the small representation $A$ and $-1$ for the small representation $B$, for which we thus have cases (a) and (c), again in accordance with previous results.\fn{Here $(P|\tau)^2$ does not alter the vector $\mathbf{k}$ (or converts it into an equivalent vector), and is therefore certainly part of the proper symmetry group of the vector $\mathbf{k}$.}
+
+% Source PDF 446
+\origpage{427}%
+\section{Symmetry properties of normal vibrations of a crystal lattice}
+
+One physical application of the mathematical theory of the representations of space groups is the classification of the normal vibrations of a lattice by means of their symmetry properties.\fn{Representations of space groups were first applied to the study of the physical properties of crystal lattices by F. Hund (1936) and by L. P. Bouckaert, R. Smoluchowski and E.P. Wigner (1936).}
+
+It may be recalled that a lattice with $\nu$ atoms in the unit cell has for any given wave vector $\mathbf{k}$ a total of $3\nu$ normal vibrations, each with its frequency $\omega(\mathbf{k})$. That is, over the whole range of variation of $\mathbf{k}$ the dispersion relation $\omega = \omega(\mathbf{k})$ of the vibrations has $3\nu$ branches $\omega_a(\mathbf{k})$; each of the $\omega_a(\mathbf{k})$ takes values in a certain finite range, the phonon \emph{energy band}. All the essentially different values of the wave vector lie in one unit cell of the reciprocal lattice; if we consider the whole infinite reciprocal lattice, the functions $\omega_a(\mathbf{k})$ are periodic in it:
+\[\omega_a(\mathbf{k} + \mathbf{b}) = \omega_a(\mathbf{k}).\tag{136.1}\]
+The physical principles of the classification of lattice vibrations by means of the irreducible representations of the symmetry group are the same as for the corresponding classification of finite symmetrical systems (polyatomic molecules: see \emph{Quantum Mechanics}, \S{}100). The normal coordinates of the vibrations, which act as the basis of an irreducible representation of the symmetry group of the lattice, all belong to one frequency.
+
+Each irreducible representation of the space group is specified, first of all, by its star of wave vectors. From this it follows immediately that the frequency is the same for all normal vibrations that differ only by values of $\mathbf{k}$ from the same star. Thus each function $\omega_a(\mathbf{k})$ has the complete symmetry of directions for the crystal class concerned. As mentioned in \S{}135, the symmetry under time reversal means that the star of $\mathbf{k}$ must be supplemented by all vectors $-\mathbf{k}$ (if $\mathbf{k}$ and $-\mathbf{k}$ themselves do not coincide); thus we always have\fn{From the physical point of view, the relation between the transformation $\mathbf{k} \rightarrow -\mathbf{k}$ for the lattice vibrations and time reversal is obvious: a change in the sign of the time reverses the direction of wave propagation (or, in terms of the phonon picture, changes the sign of the phonon momentum $\mathbf{p} = \hbar\mathbf{k}$).}
+\[\omega_a(-\mathbf{k}) = \omega_a(\mathbf{k}).\tag{136.2}\]
+For a given value of $\mathbf{k}$ (i.e.~for one ray of the star), the normal coordinates are distributed among the bases of the small representations corresponding to various frequencies. If the dimension $f$ of the small representation is more than one, there is degeneracy for the given value of $\mathbf{k}$, the frequency in $f$ branches being the same.
+
+% Source PDF 447
+\origpage{428}%
+When the vector $\mathbf{k}$ has a general position in the reciprocal lattice, it has no proper symmetry (its group contains only the unit element, i.e.~the identical transformation); all $3v$ values of $\omega_a(\mathbf{k})$ are in general different. Degeneracy may occur if the proper symmetry of the wave vector is so high that its group has irreducible representations with dimension $f > 1$. With reference to the spatial symmetry only, this may take place either at isolated points in the lattice or on entire straight lines (axes of symmetry) in it. The symmetry under time reversal may also cause (twofold) degeneracy on entire planes in $\mathbf{k}$-space (F. Hund, 1936; C. Herring, 1937). According to the discussion in \S{}135, this degeneracy can occur on planes perpendicular to a second-order screw axis; see the example of representations associated with the star (135.2).\fn{Besides degeneracies due to the lattice symmetry, there can also be degeneracy for ``accidental'' values of $\mathbf{k}$; the existence of such degeneracies could be theoretically predicted only by actually solving the equations of motion of the atoms in a specific lattice. For an analysis of possible cases, see C. Herring, \emph{Physical Review} 52, 365, 1937 (reprinted in R.S. Knox and A. Gold, \emph{Symmetry in the Solid State}, Benjamin, New York, 1964).}
+
+In order to classify the normal vibrations of a specific crystal lattice, we must first find the complete vibrational representation of the space group given by all the vibrational coordinates (atomic displacement vectors) together. This representation is reducible; by decomposing it into irreducible parts, we find the degree of degeneracy of the frequencies and the symmetry properties of the corresponding vibrations. It may happen that one representation appears several times in the vibrational representation: this means that there are several different frequencies with the same multiplicity corresponding to vibrations of the same symmetry.
+
+This procedure is analogous to the method of classifying molecular vibrations (\emph{Quantum Mechanics}, \S{}100). There is an important difference, however, in that the lattice vibrations are further characterised by the parameter $\mathbf{k}$, which takes a continuous series of values, and the classification must be carried out for each value (or class of values) of the wave vector separately. If $\mathbf{k}$ is specified, the star of the irreducible representation of the space group is determined. It is therefore sufficient in practice to find the vibrational small representation and decompose it into irreducible small representations, i.e.~irreducible representations of the symmetry group of the vector $\mathbf{k}$.
+
+The classification of the lattice vibrations in the limit as $\mathbf{k} \rightarrow 0$ is especially simple. When $\mathbf{k} = 0$, the irreducible small representations for all the space groups (whether or not symmorphic) are the same as the irreducible representations of the point symmetry group of the lattice, namely its crystal class. To find the vibrational representation ($D_{vib}$) we must consider only
+% Source PDF 448
+\origpage{429}%
+the atoms in one unit cell, i.e.~regard all translationally equivalent atoms\fn{These are the occupied sites in any one Bravais lattice.} as one. Without repeating the whole discussion of the atomic vibrations in the molecule for this case, we can formulate the following rule for finding the characters of the vibrational representation of the lattice when $\mathbf{k} = 0$. The characters of a rotation $C(\phi)$ through an angle $\phi$ about an axis of symmetry, or $S(\phi)$ about a rotary-reflection axis, are
+\[\chi_{vib}(C) = \nu_C \chi_v(C), \quad \chi_{vib}(S) = \nu_S \chi_v(S),\tag{136.3}\]
+where
+\[\chi_v(C) = 1 + 2 \cos \phi, \quad \chi_v(S) = -1 + 2 \cos \phi\]
+are the characters of the representation given by the three components of a (polar) vector; $\nu_C$ and $\nu_S$ are the numbers of atoms which remain fixed or move to translationally equivalent places in the transformation.\fn{For a molecule, a subtraction is needed in the characters of the vibrational representation in order to eliminate the coordinates that correspond to the displacement or rotation of the molecule as a whole. For a lattice, the number (six) of these degrees of freedom is negligible compared with the total number of degrees of freedom, and such a subtraction is not necessary.} The same formulae give the characters for reflection in a plane (transformation $S(0)$) and for inversion in a centre of symmetry (transformation $S(\pi)$). A rotation about a screw axis or a reflection in a glide plane certainly brings all the atoms into translationally non-equivalent positions, and for them we therefore always have $\chi_{vib} = 0$.
+
+These rules may be illustrated by an example.\fn{To avoid misunderstanding, we may note that the classification of the limiting frequencies of the optical branches of the vibrations by means of the crystallographic symmetry only of the lattice is not valid for ionic crystals. The long-wavelength optical vibrations of the ionic lattice are accompanied by the occurrence of macroscopic polarisation of the crystal and an associated macroscopic electric field, which in general modifies (and reduces) the symmetry of the vibrations.
+\textsuperscript{||} The coordinates of the atoms are specified with respect to the edges of the cubic cell and in units of the length of these edges. The volume of a face-centred cubic cell is four times that of the unit cell. The basic lattice vectors go from the vertex to the points $(\frac{1}{2}, \frac{1}{2}, 0)$, $(\frac{1}{2}, 0, \frac{1}{2})$, $(0, \frac{1}{2}, \frac{1}{2})$, which are the centres of the faces of the cubic cell.} The diamond lattice belongs to the non-symmorphic space group $O_h^7$. It has a face-centred cubic Bravais lattice with two like atoms in the unit cell at the vertices (000) and at the points $(\frac{1}{4}, \frac{1}{4}, \frac{1}{4})$ on the spatial diagonals of the cubic cells.\textsuperscript{||} Half the rotational elements of the group $O_h^7$ coincide with rotations and reflections in the point group $T_a$. These transformations leave both atoms fixed or move them to translationally equivalent positions. The characters of the vibrational representation for these elements are therefore $\chi_{vib} = 2\chi_v$. The remaining
+% Source PDF 449
+\origpage{430}%
+rotational elements of the group $O_h^2$ are screw rotations and reflections in glide planes, obtained by combining the elements of the group $T_d$ with inversion ($I | \tau$), where $\tau_j = (\frac{1}{2} \frac{1}{2} \frac{1}{2})$; these elements move the atom at (000) to the translationally non-equivalent point $(\frac{1}{4} \frac{1}{4} \frac{1}{4})$, so that their characters are $\chi_{vib} = 0$. The decomposition of the resulting vibrational representation into irreducible representations of the point group $O_h$ is $D_{vib} = F_{2g} + F_{2u}$.\fn{The point group $O_h$ may be regarded as the direct product $O \times C_l$ or $T_d \times C_l$; here we use the second form. Accordingly, the irreducible representations of the group $O_h$ are constructed from representations of the group $T_d$. In particular, the representations $F_{2g}$ and $F_{2u}$ of $O_h$ are obtained from the representation $F_2$ of $T_d$, and differ in being respectively even and odd under inversion (see \emph{Quantum Mechanics}, \S{}95).} The coordinates of the acoustic vibrations which describe the movement of the cell as a whole when $\mathbf{k} = 0$ are transformed as the components of a vector, and therefore correspond to the representation $F_{2u}$ by which such components are transformed in the group $O_h$. The representation $F_{2g}$ corresponds to the triply degenerate limiting frequency of the optical vibrations.\fn{The limiting frequency of the acoustic vibrations is always degenerate: the macroscopic nature of these vibrations leads to a single value $\omega = 0$ for all three branches, even if this is not required by symmetry. In this sense the degeneracy is ``accidental''.}
+
+The degeneracy of the optical vibrations is generally removed on leaving the point $\mathbf{k} = 0$. According to the symmetry, the amount of splitting may vary near $\mathbf{k} = 0$ as a homogeneous function of the first or second order in the components of the vector $\mathbf{k}$. The appropriate criterion is easily ascertained in terms of quantum perturbation theory. The Hamiltonian of lattice vibrations with a small wave vector $\mathbf{k} \equiv \delta\mathbf{k}$ has the form $\hat{H}_0 + \hat{\hat{V}} \cdot \delta\mathbf{k}$, where $\hat{H}_0$ is the Hamiltonian of vibrations with $\mathbf{k} = 0$, and $\hat{\hat{V}}$ is a vector operator; the term $\hat{\hat{V}} \cdot \delta\mathbf{k}$ acts as the perturbation which causes the splitting. The amount of splitting is of the first order in $\delta\mathbf{k}$ if $\hat{\hat{V}}$ has non-zero matrix elements for transitions between states belonging to the same degenerate vibrational frequency; otherwise, the splitting is of the second order in $\delta\mathbf{k}$. Here it must be noted that the operator $\hat{\hat{V}}$ changes sign under time reversal, since the wave vector $\delta\mathbf{k}$ changes sign while the product $\hat{\hat{V}} \cdot \delta\mathbf{k}$, like any Hamiltonian, must be invariant under time reversal. Thus the solution of the problem reduces to finding the selection rules for frequency-diagonal matrix elements of a vector operator that changes sign under time reversal (see \emph{Quantum Mechanics}, \S{}97). If the degenerate frequency corresponds to an irreducible representation $D$, these rules depend on the decomposition of the antisymmetric part of its direct product with itself, $\{D^2\}$; non-zero matrix elements exist if this expansion contains parts by which the components of a vector are transformed.
+
+% Source PDF 450
+\origpage{431}%
+The splitting will certainly be of the second order in $\delta\mathbf{k}$ if the point symmetry group of the lattice (the crystal class) contains a centre of inversion; this is evident, since the squared basis of the representation $\{D^2\}$ must be even under inversion, whereas the components of a vector change sign. If the crystal class does not contain an inversion, there are two possibilities. For example, in the crystal class $O$, the antisymmetric products for the two-dimensional irreducible representation $E$ and the three-dimensional representations $F_1$ and $F_2$ are\fn{The notation for the irreducible representations of point groups is as in \emph{Quantum Mechanics}, \S{}95.}
+\[\{E^2\} = A_2, \quad \{F_1^2\} = \{F_2^2\} = F_1 + F_2.\]
+The components of a vector are transformed by $F_1$; hence the splitting of the doubly degenerate frequency will be of the second order in $\delta\mathbf{k}$, and that of the triply degenerate ones will be of the first order.
+
+Let us now consider vibrations with non-zero wave vector. For symmorphic space groups, they are classified in the same way as in the case $\mathbf{k} = 0$ described above. The irreducible small representations are here the same as the irreducible representations of the point symmetry group of the vector $\mathbf{k}$, and to find the vibrational small representation we must again consider only the atoms in one unit cell.
+
+The procedure may be demonstrated for the optical vibrations of the diamond lattice. The face-centred Bravais lattice of this structure corresponds to a body-centred cubic reciprocal lattice. At the point $\mathbf{k} = 0$ (the vertex of the cubic cell) the proper symmetry of the wave vector is $O_h$, and there is (as shown above) one triply degenerate frequency of optical vibrations, corresponding to the representation $F_{2g}$; the characters of this representation are\fn{The symmetry elements that appear in the point group $T_d$ are put first, followed by the elements obtained on multiplication of these by the inversion $I$. The elements $3C_2$ are rotations through $\pi$ about axes along the edges of the cubic cell; $6C_2'$ are rotations through $\pi$ about the diagonals of the faces; $6\sigma'$ are reflections in planes through opposite edges; $3\sigma$ are reflections in the planes of the faces.}
+\[\begin{array}{c*{10}{c}}
+ & E & 8C_3 & 3C_2 & 6\sigma' & 6S_4 & I & 8S_6 & 3\sigma & 6C_2' & 6C_4\\
+ F_{2g} & 3 & 0 & -1 & 1 & -1 & 3 & 0 & -1 & 1 & -1
+\end{array}\]
+Let us now see how this frequency is split when we leave the point $\mathbf{k}=0$.
+
+A displacement along the spatial diagonal of the cubic cell gives the vector $\mathbf{k}$ the proper symmetry $C_{3v}$. For this group the representation given by the same three vibrational coordinates is reducible:
+\[\begin{array}{cccl}
+ E & 2C_3 & 3\sigma' &\\
+ 3 & 0 & 1 & {}=E+A_1,
+\end{array}\]
+% Source PDF 451
+\origpage{432}%
+i.e.~the triply degenerate frequency splits into one doubly degenerate and one non-degenerate frequency. A similar splitting occurs in a displacement along an edge of the cubic cell, where the proper symmetry of the wave vector is $C_{4v}$:
+\[\begin{array}{ccccccc} E & C_2 & 3C_4 & 2\sigma & 2\sigma' & & \\ 3 & -1 & -1 & -1 & 1 & = E + B_2. & \end{array}\]
+In a displacement along a diagonal of a face of the cubic cell, the proper symmetry of the vector $\mathbf{k}$ is lowered to $C_{2v}$, and the frequency splitting is complete:
+\[\begin{array}{ccccc} E & C_2' & \sigma & \sigma' & \\ 3 & 1 & -1 & 1 & = A_1 + A_2 + B_2. \end{array}\]
+For crystal lattices of non-symmorphic space groups, the procedure for classifying the normal vibrations is more laborious, and we shall not pause to discuss it here.\fn{Examples of such groups are given in the book by Bir and Pikus quoted in \S{}134.}
+
+\section{Structures periodic in one and two dimensions}
+
+A characteristic feature of solid crystals is that the density function $\rho(x, y, z)$ is periodic in three dimensions and extends to unlimited distances. Let us consider the possibility of the existence in Nature of bodies whose density functions are periodic in only one or two dimensions (R. E. Peierls, 1934; L. D. Landau, 1937).
+
+For example, a body with $\rho = \rho(x)$ could be regarded as consisting of parallel planes regularly arranged and lying perpendicular to the $x$-axis, with the atoms randomly distributed in each plane. When $\rho = \rho(x, y)$, the atoms would be randomly distributed along lines parallel to the $z$-axis, but these lines themselves would be regularly arranged.
+
+To discuss this question, let us consider the displacements undergone by small parts of the body as a result of thermal fluctuations. It is clear that, if such displacements increase without limit as the size of the body increases, there will necessarily be a ``smoothing-out'' of the function $\rho$, in contradiction with hypothesis. In other words, only those structures can occur for which the mean displacement remains finite when the dimensions of the body become arbitrarily large.
+
+Let us first confirm that this condition is satisfied in an ordinary crystal. Let $\mathbf{u}(x, y, z)$ denote the vector of the fluctuation displacement of a small region with coordinates $x, y, z$ and let $\mathbf{u}$ be represented as a Fourier series:
+\[\mathbf{u} = \sum_{\mathbf{k}} \mathbf{u}_{\mathbf{k}} \e^{\ii \mathbf{k} \cdot \mathbf{r}};\tag{137.1}\]
+% Source PDF 452
+\origpage{433}%
+the components of the vector $\mathbf{k}$ take both positive and negative values, and the coefficients $u_{\mathbf{k}}$ are related by $u_{-\mathbf{k}} = u_{\mathbf{k}}^*$, since $\mathbf{u}$ is real. The series (137.1) will include only terms with not too large wave numbers, $k \lesssim 1/d$, where $d$ is the linear dimension of the region undergoing displacement. We shall consider the fluctuations at constant temperature; then their probability is given by
+\[w \propto \exp(-\Delta F_i/T),\tag{137.2}\]
+where
+\[\Delta F_i = \int (F - \bar{F}) \dd V\tag{137.3}\]
+is the change in the total free energy of the body in the fluctuation, and $F$ now denotes the free energy per unit volume of the body (cf.~(116.7)).
+
+To calculate $\Delta F_i$, we must expand $F - \bar{F}$ in powers of the displacement. The expansion will involve not the function $u(x, y, z)$ itself but only its derivatives, since $F - \bar{F}$ must vanish when $\mathbf{u} = \text{constant}$, corresponding to a simple displacement of the body as a whole. It is evident that the terms in the expansion which are linear in these derivatives must be absent, since otherwise $F$ could not have a minimum for $\mathbf{u} = 0$. Next, owing to the smallness of the wave numbers $k$, we need go only as far as the terms quadratic in the first derivatives of $\mathbf{u}$ in the expansion of the free energy, neglecting the terms containing the higher-order derivatives. Hence we find that $\Delta F_i$ has the form
+\[\Delta F_i = \frac{1}{2}V \sum_{\mathbf{k}} u_{\mathbf{k}} u_{\mathbf{k}}^* \phi_{il}(k_x, k_y, k_z),\tag{137.4}\]
+where the elements of the real tensor $\phi_{il}$ ($i$ and $l$ being the tensor indices, over which summation is implied) are quadratic functions of the components of the vector $\mathbf{k}$.\fn{The terms containing products $u_{\mathbf{k}} u_{\mathbf{k}'} \exp[i(\mathbf{k} + \mathbf{k}') \cdot \mathbf{r}]$ with $\mathbf{k}' \neq -\mathbf{k}$ disappear on integration over the volume.}
+
+According to (111.9), we hence find for the mean square fluctuations of the Fourier components of the displacement vector
+\[\langle u_{\mathbf{k}} u_{\mathbf{k}}^* \rangle = (T/V) \phi^{-1}_{il}(k_x, k_y, k_z), \quad \langle u_{\mathbf{k}} u_{\mathbf{k}'} \rangle = 0 \quad \text{for } \mathbf{k}' \neq -\mathbf{k},\tag{137.5}\]
+where $\phi^{-1}_{il}$ are the components of the tensor inverse to $\phi_{il}$.\fn{To determine the constant numerical coefficient in (137.5), we have to note that each product $u_{\mathbf{k}} u_{\mathbf{k}}^*$ appears twice (for $\pm\mathbf{k}$) in (137.4), giving 2 re $(u_{\mathbf{k}} u_{\mathbf{k}}^*)$, and the real part of the product $u_{\mathbf{k}} u_{\mathbf{k}}^*$ is itself the sum of two independent products.} For clarity, this expression may be written
+\[\langle u_{\mathbf{k}} u_{\mathbf{k}}^* \rangle = \frac{T}{V} \frac{A_{il}(\mathbf{u})}{k^2},\tag{137.6}\]
+% Source PDF 453
+\origpage{434}%
+where the $A_{il}$ depend only on the direction of the vector $\mathbf{k}$ ($\mathbf{n} = \mathbf{k}/k$). The mean values $\langle u_i u_j \rangle$ are found from (137.6) by summation over $\mathbf{k}$; changing in the usual manner from this to integration, we get, for example, the mean square displacement vector
+\[\begin{aligned} \langle \mathbf{u}^2 \rangle &= T \int \frac{A_{il}(\mathbf{n})}{k^2} \frac{\dd^3k}{(2\pi)^3} \\ &= T \int A_{il}(\mathbf{n}) \frac{\dd k \dd o}{(2\pi)^3}. \end{aligned}\tag{137.7}\]
+The integral converges at the lower limit ($\mathbf{k} \rightarrow 0$) linearly in $\mathbf{k}$.\fn{The integrand as written is valid only when $k$ is not too large.} Thus the mean square of the fluctuation displacement is, as it should be, a finite quantity independent of the size of the body.
+
+Next, let us consider a body with density function $\rho = \rho(x)$. Since $\rho = \text{constant}$ along the $y$- and $z$-axes in such a body, no displacement along these axes can ``smooth out'' the density function, and such displacements are consequently of no interest here. We need therefore consider only a displacement $u_x$. Moreover, it is easy to see that the first derivatives $\partial u_x / \partial y$, $\partial u_x / \partial z$ cannot appear in the expansion of the free energy, since, if the body is rigidly rotated about the $y$- or $z$-axis, these derivatives change, whereas the free energy must obviously remain constant. Thus in the expansion of $F - F$ we have to consider the following terms quadratic in the displacement:
+\[\left( \frac{\partial u_x}{\partial x} \right)^2, \quad \frac{\partial u_x}{\partial x} \left( \frac{\partial^2 u_x}{\partial y^2} + \frac{\partial^2 u_x}{\partial z^2} \right), \quad \left( \frac{\partial^2 u_x}{\partial y^2} + \frac{\partial^2 u_x}{\partial z^2} \right)^2;\]
+the derivatives with respect to $y$ and $z$ appear symmetrically, owing to the complete symmetry in the $yz$-plane. Substitution in (137.3) leads to terms of the types
+\[|u_{xk}|^2 k_x^2, \quad |u_{xk}|^2 k_x \kappa^2, \quad |u_{xk}|^2 \kappa^4,\]
+where $\kappa^2 = k_y^2 + k_z^2$. Although the two latter expressions include powers of the wave vector components higher than the first expression, they may be of the same order of magnitude, since nothing is known \emph{a priori} concerning the relative magnitude of $k_x$ and $\kappa$.
+
+Thus the change in the free energy will be of the form
+\[\Delta F_i = \frac{1}{2} V \sum_k |u_{xk}|^2 \phi(k_x, \kappa^2),\tag{137.8}\]
+where $\phi$ is a quadratic function of the variables $k_x$ and $\kappa^2$. Instead of (137.7), we now have
+\[\langle u_x^2 \rangle = T \int \frac{1}{\phi(k_x, \kappa^2)} \frac{\dd^3k}{(2\pi)^3} = \frac{T}{8\pi^2} \int \frac{\dd k_x \dd (\kappa^2)}{\phi(k_x, \kappa^2)}.\tag{137.9}\]
+% Source PDF 454
+\origpage{435}%
+This integral is logarithmically divergent when $k \rightarrow 0$. The divergence of the mean square displacement implies that a point to which a particular value of $\rho(x)$ corresponds may be displaced through very large distances; in other words, the density $\rho(x)$ is ``smoothed out'' through the whole body, so that no function $\rho(x)$ is possible except the trivial case $\rho = \text{constant}$.
+
+Similar arguments for a body with $\rho = \rho(x, y)$ give the following expression for the mean squares of the displacement:
+\[\langle u_x^2 \rangle, \langle u_y^2 \rangle = \frac{T}{(2\pi)^3} \int \frac{\dd k_x \dd k_y \dd k_z}{\phi(k_x, k_y, k_z^2)},\tag{137.10}\]
+where $\phi$ is again a quadratic function of its arguments. This integral is easily seen to converge at the lower limit, so that the mean fluctuational displacement remains finite. Thus bodies having such a structure could in theory exist, but it is not known whether they do in fact exist in Nature.
+
+So far in this section we have been concerned with three-dimensional bodies, and only the arrangement of the atoms was assumed to have a two-dimensional (or one-dimensional) ordering. Let us now consider the possibility of an ordered configuration of atoms in two-dimensional systems where the atoms occupy only a certain surface.\fn{Such are monomolecular adsorbed films at the interface between two isotropic phases; see \S{}159.} The two-dimensional analogue of ordinary solid crystals would be a film in which the atoms are regularly arranged at the points of a plane lattice. This configuration could be described by a density function $\rho(x, y)$ (which now has a different meaning from that used above, since only atoms on one surface $z = \text{constant}$ are considered). It is easy to see, however, that the thermal fluctuations ``smooth out'' such a crystal, so that $\rho = \text{constant}$ is the only possibility: the mean values of the products of components of the fluctuational displacement $u$ (in the $xy$-plane) are again determined by expressions of the form (137.6) and (137.7), except that the integration is now taken over two-dimensional $k$-space:
+\[\langle u_i u_i \rangle = T \int \frac{A_{ii}(\mathbf{n})}{k^2} \frac{\dd k_x \dd k_y}{(2\pi)^2},\tag{137.11}\]
+and the integral diverges logarithmically as $k \rightarrow 0$.
+
+Here, however, the following reservation is necessary. The result obtained, strictly speaking, means only that the fluctuational displacement becomes infinite when the size (area) of the two-dimensional system increases without limit (so that the wave number may be arbitrarily small). But, because of the slow (logarithmic) divergence of the integral, the size of the film for which the
+% Source PDF 455
+\origpage{436}%
+fluctuations are still small may be very great.\fn{The same applies to three-dimensional bodies with one-dimensional periodicity, for which the integral (137.9) diverges logarithmically.} In such cases, a film of finite size might have practically ``solid-crystal'' properties and be approximately describable as a two-dimensional lattice. We shall see in \S{}138 that such properties of two-dimensional systems become more marked at lower temperatures.
+
+\section{The correlation function in two-dimensional systems}
+
+The expression (137.11) gives the mean square fluctuational displacement at any specified point in a two-dimensional crystal system. A fuller understanding of the properties of such systems can be achieved by considering the correlation function between the fluctuations at different points in the system.
+
+Let us note first of all that, when $T = 0$, a two-dimensional lattice of \emph{any} size could exist: the divergence of the integral (137.11) is due to the thermal fluctuations ($T \neq 0$). Let $\rho_0(\mathbf{r})$ be the density function of the system at $T = 0$.\fn{Here and in the rest of \S{}138, $\mathbf{r} = (x, y)$ is the two-dimensional radius vector in the plane of the system.} We can determine the correlation function of the density fluctuations for non-zero but sufficiently low temperatures (much less than the Debye temperature). Under these conditions, only long-wavelength vibrations are excited in the lattice, i.e.~the variation of the density function is determined mainly by the long-wavelength fluctuations.
+
+Let the atoms at the points $\mathbf{r}$ in the lattice undergo fluctuational displacements $\mathbf{u}(\mathbf{r})$. If the function $\mathbf{u}(\mathbf{r})$ varies only slightly over distances of the order of a lattice constant (corresponding to the fluctuations with small wave numbers that we are concerned with here), the change in the density at each point in space may be regarded as simply the result of a shift of the lattice by an amount equal to the local value of the displacement vector. The fluctuating density is then written $\rho(\mathbf{r}) = \rho_0[\mathbf{r} - \mathbf{u}(\mathbf{r})]$, and the correlation between its fluctuations at different points $\mathbf{r}_1$ and $\mathbf{r}_2$ is determined by the mean value
+\[\langle \rho(\mathbf{r}_1) \rho(\mathbf{r}_2) \rangle = \langle \rho_0[\mathbf{r}_1 - \mathbf{u}(\mathbf{r}_1)] \rho_0[\mathbf{r}_2 - \mathbf{u}(\mathbf{r}_2)] \rangle.\tag{138.1}\]
+The periodic function $\rho_0(\mathbf{r})$ can be expanded as a Fourier series (cf.~(133.2)):
+\[\rho_0(\mathbf{r}) = \bar{\rho} + \sum_{\mathbf{b} \neq 0} \rho_{\mathbf{b}} \e^{\ii \mathbf{b} \cdot \mathbf{r}},\tag{138.2}\]
+where the $\mathbf{b}$ are the vectors of the (plane) reciprocal lattice and the constant term $\bar{\rho}$ has been separated from the sum. When these series are substituted
+% Source PDF 456
+\origpage{437}%
+in (138.1) and the result is averaged, the terms containing the products $\rho_b \rho_b'$ with $b' \neq -b$ disappear, as will be shown below. The product with $b' = -b$ gives a contribution to (138.1)
+\[|\rho_b|^2 \exp [ib \cdot (r_1 - r_2)] \langle \exp [-ib \cdot (u_1 - u_2)] \rangle;\tag{138.3}\]
+for brevity, we write $u(r_1) = u_1$, $u(r_2) = u_2$.
+
+The probability distribution for the fluctuations of the displacement vector is given by formula (137.2), in which $\Delta F_t$ is a quadratic functional of $u(r)$. If the values of $u(r)$ for different (discrete) points in space are regarded as different fluctuating quantities $x_a$ ($a = 1, 2, \dots$), this means that the probability distribution for them is Gaussian. We can then use in the averaging in (138.3) the formula
+\[\langle \exp (\alpha_a x_a) \rangle = \exp \left( \frac{1}{2} \alpha_a \alpha_b \langle x_a x_b \rangle \right)\]
+(see \S{}111, Problem), obtaining
+\[\langle \exp [-ib \cdot (u_1 - u_2)] \rangle = \exp \left( -\frac{1}{2} b_1 b_2 \chi_{ii} \right),\tag{138.4}\]
+where
+\[\begin{aligned} \chi_{ii}(r) &= \langle (u_{i1} - u_{i2}) (u_{i1} - u_{i2}) \rangle \\ &= 2 \langle u_i u_i \rangle - \langle u_{i1} u_{i2} \rangle - \langle u_{i2} u_{i1} \rangle \end{aligned}\]
+($r = r_1 - r_2$). It remains to substitute $u_1$ and $u_2$ as the expansions (137.1). Noting that the mean values $\langle u_{ik} u_{kr} \rangle$ are zero when $k' \neq -k$, and are given by (137.11) when $k' = -k$, we find
+\[\chi_{ii}(r) = T \int \frac{A_{ii}(u)}{k^2} \cdot 2(1 - \cos k \cdot r) \frac{\dd k_x \dd k_y}{(2\pi)^2}.\tag{138.5}\]
+The integral converges for small $k$, since the factor $1 - \cos k \cdot r \propto k^2$ when $k \rightarrow 0$.\fn{If we look into the origin of this factor, we see that it arises from the fact that $b' = -b$ in (138.3). It is easy to see that when $b' \neq -b$ there will not be cancellation in the integrand and the integral will diverge. Since these integrals occur in the exponent (cf.~(138.4)), their divergence means that the corresponding contributions to the correlation function are zero.} For large $k$, the integral diverges logarithmically. This divergence is actually due only to the fact that the approximations used are invalid for large $k$: when $k \gtrsim k_{\max}$, $\hbar c k_{\max} \sim T$ (where $c$ is the velocity of sound; see \S{}110), the fluctuations cease to be classical. (At low temperatures this condition is violated sooner than $k \ll 1/a$, where $a$ is the lattice constant.) Noting also that for large $k$ the term containing the rapidly oscillating factor $\cos k \cdot r$ in the integrand may be omitted, we find
+\[\chi_{ii}(r) = \frac{T}{\pi} \overline{A_{ii}} \log k_{\max} r;\tag{138.6}\]
+% Source PDF 457
+\origpage{438}%
+the bar over $A_{il}$ denotes averaging over the directions of the vector $\mathbf{k}$ in the plane.
+
+The required correlation function is now obtained by substituting (158.6) in (138.3) and (138.4) and summing over $\mathbf{b}$; the asymptotic law of decrease of this function with increasing distance $r$ is given by the least rapidly decreasing term in the sum:
+\[\langle \rho(\mathbf{r}_1) \rho(\mathbf{r}_2) \rangle - \bar{\rho}^2 \propto \frac{1}{r^2 \alpha_b} \cos \mathbf{b} \cdot \mathbf{r},\]
+\[\alpha_b = b_i b_i \bar{A}_{il} / 2\pi,\tag{138.7}\]
+where $\mathbf{b}$ is to be taken as the reciprocal lattice basic vector for which $\alpha_b$ has its least value.
+
+Thus, in a two-dimensional lattice, the correlation function does tend to zero as $r \rightarrow \infty$ (unlike a three-dimensional lattice, where it tends to a finite limit), but only according to a power law, and more slowly at low temperatures.\fn{A correlation function of this form was found by T. M. Rice (1965) for a two-dimensional superconductor, and by B. Jancovici (1967) and V. L. Berezinskii (1971) for a two-dimensional lattice.} Note that the correlation function (138.7) depends on the direction of $\mathbf{r}$, and the system therefore remains anisotropic.
+
+Similar but slightly more laborious calculations give a law of the same type for the correlation function in a three-dimensional system with density function $\rho(x)$. For comparison, it may be recalled that in an ordinary liquid the correlation function decreases much more rapidly, in fact exponentially (see \S{}116).
+
+\section{Symmetry with respect to orientation of molecules}
+
+The condition $\rho = \text{constant}$ is necessary but certainly not sufficient for a body to be isotropic. This is clear from the following example. Let us imagine a body consisting of elongated molecules, all positions in space of a molecule as a whole (i.e.~of its centre of mass) being equally probable, but the axes of the molecules being predominantly oriented in one direction. Such a body is obviously anisotropic, despite the fact that $\rho = \text{constant}$ for each atom present in the molecule.
+
+The property whose symmetry is here under consideration may be formulated in terms of a mutual correlation between the positions of the different atoms. Let $\rho_{12} \dd V_2$ be the probability of finding an atom 2 in the volume element $\dd V_2$ for a given position of atom 1 (atoms of different types usually being involved); $\rho_{12}$ is a function of the coordinates $\mathbf{r}_1$ and $\mathbf{r}_2$ of the two atoms, and the symmetry properties of this function determine the symmetry of the body (in which $\rho = \text{constant}$).
+
+% Source PDF 458
+\origpage{439}%
+The fact that the density function $\rho$ is constant signifies that a relative displacement of parts of the body (without change of volume) does not affect the equilibrium state of the body, i.e.~does not change its thermodynamic quantities. This is precisely the characteristic property of liquids (and gases). We must therefore regard bodies with $\rho = \text{constant}$ and an anisotropic correlation function $\rho_{12}$ as forming a distinct category, \emph{liquid crystals} (anisotropic fluids). These include bodies whose molecules are anisotropically distributed in respect of their spatial orientation.
+
+Two types are possible as regards the symmetry of this distribution. For one type (\emph{nematic} liquid crystals) the correlation function depends only on the difference $\mathbf{r}_{12} = \mathbf{r}_1 - \mathbf{r}_2$; when the length of this vector varies without change in its direction, no periodicity of the correlation function occurs, though it may undergo oscillations which become less as $\mathbf{r}_{12}$ increases. The function thus has no translational symmetry, and its symmetry group must consist of various rotations and reflections, i.e.~is a point group. Geometrically, it may be any point group, with symmetry axes of any order, but apparently all the known nematic liquid crystals have an axis of complete axial symmetry, and the two directions along this axis are equivalent. The point groups $\mathbf{C}_{\infty,h}$, $\mathbf{D}_{\infty}$ and $\mathbf{D}_{\infty,h}$ have these properties.\fn{In the other groups with axial symmetry ($\mathbf{C}_{\infty}$ and $\mathbf{C}_{\infty,p}$) the two directions along the axis are not equivalent. Such liquid crystals would in general be pyroelectric.} We shall see in \S{}140, however, that the symmetry $\mathbf{D}_{\infty}$ (which has no plane of symmetry) makes the state of the liquid crystal unstable, and there consequently must appear a certain ``secondary'' periodic structure typical of liquid crystals of the other (\emph{cholesteric}) type.
+
+Besides these two types, there exist other anisotropic liquids with various layered structures, which are usually classed together as \emph{smectic} liquid crystals. It seems that at least some of these have a density function $\rho(x)$ that is periodic in one direction only. Such substances may be regarded as consisting of freely moving plane layers at equal distances apart. In each layer the molecules have an ordered orientation, but the configuration of their centres of mass is random.
+
+It has been shown in \S{}137 that structures with a one-dimensional periodicity of the density function are smoothed out by thermal fluctuations. The divergence of these fluctuations is, however, only logarithmic. Although this excludes the possibility of a one-dimensional periodicity extended to arbitrarily large distances, it does not exclude its existence over comparatively small but nevertheless macroscopic regions of space, as already noted at the end of \S{}137.
+
+Finally, it may be mentioned that in ordinary isotropic liquids also there are two different types of symmetry. If the liquid consists of a substance which does not have stereoisomers, it is completely symmetrical not only
+% Source PDF 459
+\origpage{440}%
+under a rotation through any angle about any axis but also under a reflection in any plane, i.e.~its symmetry group is the complete group of rotations about a point, together with a centre of symmetry (group $K_h$). If the substance has two stereoisomeric forms, however, and the liquid contains different numbers of molecules of the two isomers, it will not possess a centre of symmetry and therefore will not allow reflections in planes. Its symmetry group is just the complete group of rotations about a point (group $K$).
+
+\section{Nematic and cholesteric liquid crystals}
+
+The orientational symmetry of nematic liquid crystals is uniaxial: at every point in the liquid there is only one preferred direction of orientation of the molecules, namely that of axial symmetry. The macroscopic state of such a body can therefore be described by specifying one unit vector $\mathbf{n}(\mathbf{r})$ at each point, having this preferred direction; it is called the \emph{director}. In a complete equilibrium state the body is homogeneous, i.e.~$\mathbf{n} = \text{constant}$. Inhomogeneous distributions $\mathbf{n}(\mathbf{r})$ describe various deformational states of the liquid crystal.
+
+In a macroscopic deformation, $\mathbf{n}(\mathbf{r})$ varies slowly through the body; the characteristic dimensions of the deformation are large compared with molecular dimensions. The derivatives of $\mathbf{n}(\mathbf{r})$ with respect to the coordinates are therefore small quantities of an order that increases with that of the derivative. Representing the total free energy of the deformed liquid crystal (at a given temperature) as an integral $F_i = \int F \dd V$, we can expand the free energy density $F$ in powers of the derivatives of $\mathbf{n}(\mathbf{r})$ (C. W. Oseen, 1933; F. C. Frank, 1958).
+
+The expansion of the scalar quantity $F$ can contain only scalar combinations of the components of the vector $\mathbf{n}$ and its derivatives. There are only two scalar combinations linear in the first derivatives: the true scalar $\nabla\cdot \mathbf{n}$ and the pseudoscalar $\mathbf{n} \cdot \nabla\times  \mathbf{n}$. The former, on integration over the volume, becomes an integral over the surface of the body, and is therefore unimportant in considering the bulk properties of the substance.
+
+True scalars quadratic in the first derivatives can be found by taking the rank-four tensor
+\[\frac{\partial \mathbf{n}_k}{\partial x_i} \frac{\partial n_i}{\partial x_m}\]
+and forming invariants from it by contraction with respect to pairs of suffixes or multiplication by components of the vector $\mathbf{n}$. It must be noted here that $\mathbf{n}$ is a unit vector, so that
+\[\frac{\partial}{\partial x_i} \mathbf{n}^2 = 2n_k \frac{\partial n_k}{\partial x_i} = 0.\]
+
+% Source PDF 460
+\origpage{441}%
+In this way we find the invariants
+\[[(\mathbf{n} \cdot \nabla )\mathbf{n}]^2, \quad \frac{\partial n_k}{\partial x_i} \frac{\partial n_k}{\partial x_i}, \quad (\nabla\cdot \mathbf{n})^2, \quad \frac{\partial n_k}{\partial x_i} \frac{\partial n_i}{\partial x_k}.\]
+The last two, however, differ only by a divergence:
+\[\frac{\partial n_i}{\partial x_i} \frac{\partial n_k}{\partial x_k} - \frac{\partial n_k}{\partial x_i} \frac{\partial n_i}{\partial x_k} = \frac{\partial}{\partial x_i} \left( n_i \frac{\partial n_k}{\partial x_k} - n_k \frac{\partial n_i}{\partial x_k} \right),\]
+so that their contributions to the total free energy differ only by an integral over the surface of the body, which is of no interest here (J. L. Ericksen, 1962). The invariant\fn{This is easily proved by expressing in components and taking the $z$-axis in the direction of $\mathbf{n}$ at the relevant point in space (then $\partial n_z / \partial x_i = 0$).}
+\[\frac{\partial n_k}{\partial x_i} \frac{\partial n_k}{\partial x_i} = (\mathbf{n} \cdot \nabla\times  \mathbf{n})^2 + (\nabla\cdot \mathbf{n})^2,\]
+and $(\mathbf{n} \cdot \nabla\times  \mathbf{n})^2$ may therefore be taken as the independent invariant. Lastly, there is a pseudoscalar quadratic in the first derivatives: $(\mathbf{n} \cdot \nabla\times  \mathbf{n}) \nabla\cdot \mathbf{n}$.\fn{The product $(\mathbf{n} \cdot \nabla )\mathbf{n} \cdot \nabla\times  \mathbf{n} = 0$, since from $\nabla  \mathbf{n}^2 = 0$ it follows that $(\mathbf{n} \cdot \nabla )\mathbf{n} = -\mathbf{n} \times \nabla\times  \mathbf{n}$.}
+
+Scalars linear in the second derivatives are of the same order of smallness as the above, but integration by parts reduces all of them to forms quadratic in the first derivatives.
+
+Thus we have the following expression for the free energy density of a liquid crystal:
+\[F = F_0 + b \mathbf{n} \cdot \nabla\times  \mathbf{n} + \frac{1}{2} a_1 (\nabla\cdot \mathbf{n})^2 + \frac{1}{2} a_2 (\mathbf{n} \cdot \nabla\times  \mathbf{n})^2 + \frac{1}{2} a_3 [(\mathbf{n} \cdot \nabla )\mathbf{n}]^2 + a_{12} (\mathbf{n} \cdot \nabla\times  \mathbf{n}) \nabla\cdot \mathbf{n},\tag{140.1}\]
+where $b$, $a_1$, $a_2$, $a_3$ and $a_{12}$ are (temperature-dependent) constants.
+
+As already mentioned in \S{}139, the directions of $\mathbf{n}$ and $-\mathbf{n}$ are equivalent in all known liquid crystals of these types; to meet this condition, we must put $a_{12} = 0$. Moreover, if the symmetry elements of the crystal include planes, $b = 0$: since $\mathbf{n} \cdot \nabla\times  \mathbf{n}$ is a pseudoscalar and the free energy is a true scalar, the coefficient $b$ must be a pseudoscalar; but a medium having planes of symmetry cannot have pseudoscalar characteristics, since reflection in the plane would give $b = -b$. Thus the free energy of a nematic liquid crystal is
+\[F = F_0 + \frac{1}{2} a_1 (\nabla\cdot \mathbf{n})^2 + \frac{1}{2} a_2 (\mathbf{n} \cdot \nabla\times  \mathbf{n})^2 + \frac{1}{2} a_3 [(\mathbf{n} \cdot \nabla )\mathbf{n}]^2.\tag{140.2}\]
+All three coefficients $a_1$, $a_2$, $a_3$ must be positive. Then $\mathbf{n}$ = constant corresponds to the equilibrium state.
+
+% Source PDF 461
+\origpage{442}%
+If the liquid crystal does not have a plane of symmetry, then $b \neq 0$.\fn{This symmetry will always occur for a liquid crystal consisting of one stereoisomer of a substance that has molecules with mirror-type asymmetry (such as all the known cholesteric liquid crystals). Crystals consisting of two different stereoisomers of the same substance differ in the sign of the constant $b$.} We can rewrite (140.1) (with $a_{12} = 0$) as
+\[F = F_0 + \frac{1}{2}a_1(\nabla\cdot \mathbf{n})^2 + \frac{1}{2}a_2(\mathbf{n} \cdot \nabla\times  \mathbf{n} + q_0)^2 + \frac{1}{2}a_3[(\mathbf{n} \cdot \nabla  \mathbf{n})]^2,\tag{140.3}\]
+where $q_0 = b/a_2$ (and the constant $-b^2/2a_2$ is included in $F_0$). The equilibrium state of such a substance corresponds to a distribution of directions of the director such that
+\[\nabla\cdot \mathbf{n} = 0, \quad (\mathbf{n} \cdot \nabla  \mathbf{n}) = 0, \quad \mathbf{n} \cdot \nabla\times  \mathbf{n} = -q_0.\]
+These equations have the solutions
+\[n_x = 0, \quad n_y = \cos q_0 x, \quad n_z = \sin q_0 x.\tag{140.4}\]
+This structure (corresponding to cholesteric liquid crystals) can be imagined as the result of a uniform twisting about the $x$-axis of a nematic medium originally oriented with $\mathbf{n} = \text{constant}$ in one direction in the $yz$-plane. The orientational symmetry of a cholesteric crystal is periodic in one direction (the $x$-axis) in space, so that the correlation function $\rho_{12} = \rho_{18}(x, \mathbf{r}_{12})$. The vector $\mathbf{n}$ reverts to its original value after each interval of length $2\pi/q_0$ along the $x$-axis; but since the directions of $\mathbf{n}$ and $-\mathbf{n}$ are physically equivalent, the actual period of repetition of the structure is $\pi/q_0$. A structure of this type is usually said to be \emph{helicoidal}.
+
+The above theory is, of course, valid only if the period of the helicoidal structure is large in comparison with molecular dimensions. This condition is in fact satisfied in cholesteric liquid crystals (the period $\pi/q_0 \sim 10^{-5}$ cm).
+
+\section{Fluctuations in liquid crystals}
+
+Let us consider the fluctuations of the direction of the director $\mathbf{n}$ in a nematic liquid crystal (P. G. de Gennes, 1968).
+
+We express $\mathbf{n}$ as $\mathbf{n}_0 + \nu$, where $\mathbf{n}_0 \equiv \bar{\mathbf{n}}$ is the equilibrium direction, constant throughout the volume, and $\nu \equiv \angle \mathbf{n}$ is the fluctuation from this value. Since $\mathbf{n}^2 = \mathbf{n}_0^2 = 1$, $\mathbf{n}_0 \cdot \nu \cong 0$, i.e.~the vector $\nu$ is perpendicular to $\mathbf{n}_0$. Accordingly, the correlation function of the fluctuations,
+\[\langle \nu_a(\mathbf{r}_1) \nu_b(\mathbf{r}_2) \rangle,\tag{141.1}\]
+is a two-dimensional tensor in the plane perpendicular to $\mathbf{n}_0$ ($\alpha$ and $\beta$ being vector suffixes in that plane). In a homogeneous but anisotropic liquid, this
+% Source PDF 462
+\origpage{443}%
+function depends not only on the magnitude of the vector $\mathbf{r} = \mathbf{r}_2 - \mathbf{r}_1$ but also on its direction.
+
+A magnetic field has a strong influence on the fluctuations of the director. This is due to the presence, in the free energy density of a liquid crystal, of a further term
+\[F_{\text{magn}} = -\frac{1}{2}\chi_a(\mathbf{n} \cdot \mathbf{H})^2,\tag{141.2}\]
+which depends on the vector $\mathbf{n}$ itself, not on its derivatives as in (140.2).\fn{In a uniaxial anisotropic medium, the magnetic susceptibility is a tensor $\chi_{ik} = \chi_0 \delta_{ik} + \chi_a n_i n_k$, and the magnetisation of the substance gives rise to a free energy term $-\frac{1}{2}\chi_{ik} H_i H_k$. The quantity (141.2) is the part of this contribution that depends on $\mathbf{n}$.} If $\chi_a > 0$, the equilibrium direction of $\mathbf{n}$ is the same as that of the field, but if $\chi_a < 0$ it is in the plane perpendicular to the field. We shall take the case where $\chi_a > 0$, so that $\mathbf{n}_0 \parallel \mathbf{H}$. Then $(\mathbf{n} \cdot \mathbf{H})^2 \cong H^2(1 - \nu^2)$; omitting the term independent of $\nu$, we can write
+\[F_{\text{magn}} = \frac{1}{2}\chi_a H^2 \nu^2.\tag{141.3}\]
+Taking $F$ from (140.2) and (141.3), and retaining only quantities of the second order in $\nu$, we get the following expression for the change in the total free energy in a fluctuation:
+\[\Delta F_i = \frac{1}{2} \int \{a_1(\nabla\cdot \nu)^2 + a_2(\nabla\times _x \nu)^2 + a_3(\partial \nu / \partial x)^2 + \chi_a H^2 \nu^2\} \dd V,\tag{141.4}\]
+with the $x$-axis in the direction of $\mathbf{n}_0$. It must be emphasised that, by using the expression (140.2) for the energy of the deformed crystal, we thereby limit the treatment to fluctuations with wavelengths much longer than molecular dimensions.
+
+We now proceed as in \S{}116, expressing the fluctuating quantity $\nu(\mathbf{r})$ as a Fourier series in the volume $V$:
+\[\nu = \sum_{\mathbf{k}} \nu_{\mathbf{k}} \e^{\ii \mathbf{k} \cdot \mathbf{r}}, \quad \nu_{-\mathbf{k}} = \nu_{\mathbf{k}}^*.\tag{141.5}\]
+After substitution of this series, the expression (141.4) forms a sum of terms $(\Delta F_i)_{\mathbf{k}}$, each of which depends only on the component $\nu_{\mathbf{k}}$ with a particular value of $\mathbf{k}$. Taking the $xy$-plane to contain the direction of $\mathbf{k}$ (and of $\mathbf{H}$), we get
+\[\begin{aligned} (\Delta F_i)_{\mathbf{k}} &= \frac{1}{2} V \{ (a_1 k_y^2 + a_3 k_x^2 + \chi_a H^2) | \nu_{y\mathbf{k}} |^2 \\ &\quad + (a_2 k_y^2 + a_8 k_x^2 + \chi_a H^2) | \nu_{x\mathbf{k}} |^2 \}. \end{aligned}\]
+Hence (cf.~\S{}116) we find for the mean square fluctuations
+\[\left. \begin{aligned} \langle | \nu_{y\mathbf{k}} |^2 \rangle &= T/V (a_1 k_y^2 + a_8 k_x^2 + \chi_a H^2), \\ \langle | \nu_{x\mathbf{k}} |^2 \rangle &= T/V (a_2 k_y^2 + a_8 k_x^2 + \chi_a H^2), \\ \langle \nu_{y\mathbf{k}} \nu_{x\mathbf{k}} \rangle &= 0. \end{aligned} \right\}\tag{141.6}\]
+% Source PDF 463
+\origpage{444}%
+We see that, in the absence of the field, the fluctuations of the Fourier components $\nu_k$ increase without limit as $k \rightarrow 0$ (the integrals over $\dd^3k$, which give the mean square of the vector $\nu$ itself, remain finite, however). The application of the magnetic field suppresses the fluctuations that have wave numbers $k \lesssim H(\chi_a/a)^{1/2}$ (where $a$ is the order of magnitude of the coefficients $a_1$, $a_2$, $a_3$).\fn{This type of fluctuation is analogous to the behaviour of the density fluctuations in an ordinary liquid near its critical point and that of the order parameter fluctuations near a phase transition point of the second kind (see \S{}146 and 152 below). Whereas in these latter cases the factor that suppresses the fluctuations is the ``distance'' from the points concerned, here it is the external magnetic field, which is independent of the temperature. Note that it is precisely the increase of the fluctuations of $\mathbf{n}$ when $k$ is small that enables us to treat these fluctuations independently of those of other quantities. In this connection, it is important that we are not considering the neighbourhood of phase transition points of the second kind. Near such points, the fluctuations of other characteristics of the transition also increase, and the fluctuations of $\mathbf{n}$ cannot in general be dealt with independently of the others. It should also be emphasised that the increase of the fluctuations does not lead to any limitations on the range of applicability of (141.6), whereas the validity of formula (146.2), for example, is subject to the inequality (146.15).}
+
+The correlation function (141.1) can be calculated from (141.6), using the formula
+\[\langle \nu_a(\mathbf{r}_1) \nu_\beta(\mathbf{r}_2) \rangle = \int \e^{\ii k \cdot r} \langle \nu_{ak} \nu_{\beta k}^* \rangle V \dd^3k / (2\pi)^3;\tag{141.7}\]
+cf.~(116.13). We shall not pause to give the fairly lengthy formula resulting from the integration,\fn{In deriving this, the expressions (141.6) must, of course, be rewritten in a form that does not involve a particular choice of the coordinate axes.} but only mention that, in the absence of the field, the correlation function decreases as $1/r$ with increasing distance $r = |\mathbf{r}_2 - \mathbf{r}_1|$. When the field is present, the decrease becomes exponential, with correlation radius $r_c \sim (a/\chi_a)^{1/2} H^{-1}$.
+
+The fluctuations of the direction of the director in a cholesteric liquid crystal can be treated similarly, and only a brief commentary will be given here.
+
+In a cholesteric medium, we can distinguish the fluctuations of the local direction of the helicoidal structure axis and those of the phase (the angle of rotation of the vector $\mathbf{n}$ about this axis). Fluctuations of the first type are finite, but the mean square fluctuation of the phase is (in the absence of a magnetic field) logarithmically divergent as $k \rightarrow 0$. In this respect, the fluctuations in a medium with one-dimensional periodicity of the orientational structure are analogous to those in a medium with one-dimensional periodicity of the particle configuration (\S{}137). Strictly speaking, such periodicity is consequently impossible in a medium of arbitrarily great extent, but, on account of the large value of the helicoidal structure period in cholesteric
+% Source PDF 464
+\origpage{445}%
+liquid crystals, the divergence of the fluctuations would occur only for such huge dimensions that the whole question is a purely academic one.
+
+We may add a few words about fluctuations in smectic liquid crystals consisting of regularly arranged plane layers. As already mentioned in \S{}139, such a structure is smoothed out by thermal fluctuations, and can therefore occur only in restricted volumes. It is interesting to note, however, that these fluctuations are suppressed by a magnetic field. The origin of this effect is as follows.
+
+In each layer, the molecules are oriented in an ordered manner, with a preferred direction given by the director $\mathbf{n}$; let this be normal to the surface of the layer. When fluctuations occur, the surface of the layers is deformed and the director is rotated. Let $\mathbf{u}$ be the displacement vector of points in a layer, and $\mathbf{v}$ again the change in the director ($\mathbf{u} = \mathbf{n}_0 + \mathbf{v}$). In long-wavelength deformations, the layer may be regarded as a geometrical surface, and the small quantities $\mathbf{v}$ and $\mathbf{u}$ are then related by $\mathbf{v} = -\nabla (\mathbf{u} \cdot \mathbf{n}_0)$ (the change of direction of the normal to the surface); for their Fourier components we have $\mathbf{v}_k = -i\kappa(\mathbf{u}_k \cdot \mathbf{n}_0)$, where $\kappa$ is the component of $\mathbf{k}$ in the plane of the layer. In the presence of the magnetic field, the change in direction of the director makes an additional contribution (141.3), proportional to $\mathbf{v}^2$, in $\Delta F_r$. This in turn has the result that the integral (137.9) which gives the mean square of the fluctuational displacement acquires a further term $\sim \kappa^2$ in the denominator of the integrand (together with a term in $\kappa^4$), and in consequence the integral no longer diverges.
+
+Lastly, let us consider fluctuations in two-dimensional liquid-crystal systems (films). In such a system, the orientation of the molecules is specified by a director $\mathbf{n}$ lying in the plane of the film. If we consider its fluctuations (with wave vectors $\mathbf{k}$ in the plane of the film), we get an expression analogous to (141.6): in the absence of a field, $\langle v_k^2 \rangle \propto 1/\phi(k_x, k_y)$, where $\phi(k_x, k_y)$ is a quadratic function of the components of $\mathbf{k}$. But to find the total fluctuation $\langle v^2 \rangle$ this expression must now be integrated over $\dd^2k \propto k \dd k$, and the integral diverges logarithmically. Thus the thermal fluctuations smooth out such a two-dimensional liquid-crystal structure. As with a two-dimensional solid crystal (\S{}137), however, the logarithmic divergence does not exclude the existence of such a structure in regions of finite size.

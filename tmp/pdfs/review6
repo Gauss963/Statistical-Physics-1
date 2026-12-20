@@ -1,0 +1,48 @@
+210 amoprhous | 
+211 rotat zeropoint | rota
+212 calcuated hcoa huja | calculated
+math 212 F = N\varepsilon_0 + T \sum_{\alpha} \log(1 - e^{-\hbar\omega_{\alpha}/T}).\tag{64.1}
+213 solids rjrco apda jftp | 
+math 213 F = N\varepsilon_0 + T \frac{3V}{2\pi^2 \bar{u}^3} \int_0^\infty \log(1 - e^{-\hbar\o
+214 fiuf hula tnojt ficoa | 
+math 214 \log(1 - e^{-\hbar\omega_a/T}) \cong \log(\hbar\omega_a/T) - \hbar\omega_a/2T
+215 nvtlog decomposers nctlog dtis | decomposes
+math 215 F = -T \log \int' e^{-E(\rho, q)T} \dd I'.\tag{65.9}
+216 solids colql eflfects andpj | aligned
+math 216 \begin{aligned} Z &= \int' e^{-E(p, q)/T} \dd \Gamma \\ &= T^{3N_r} \int' \exp \{-f_2
+217 solids ftco problems lmax rtlmax | 
+math 218 F = N\varepsilon_0 + T \cdot \frac{9Nv}{\omega_m^3} \int_0^{\infty} \omega^2 \log(1 -
+math 218 F = N\varepsilon_0 + 9NvT(T/\Theta)^3 \int_0^{\Theta/T} z^2 \log(1 - e^{-z}) \dd z.\t
+math 218 F = N\varepsilon_0 + NvT[3 \log(1 - e^{-\Theta/T}) - D(\Theta/T)].\tag{66.6}
+219 solids dtis approxf powo | nvtd powers approx
+math 219 e^{-x}
+math 219 D(x) = \frac{\pi^4}{5x^3} - 3e^{-x}\{1 + O(1/x)\}.
+220 pand | 
+221 voio | 
+222 gruneiseris | neisen
+223 solids wjfcj xiklm kxyl ixxxjq kzxzl xikim | aligned iklm xyxy xxxx
+224 highly anisotropic crystals faum ilog fcxfinax xiklm | 
+math 224 F = N\varepsilon_0 + T \sum_{x=1}^3 \int \log(1 - e^{-\hbar\omega_m T}) \frac{V \dd k
+math 224 \int_0^\infty \log(1 - e^{-\hbar n^2 T}) 2\pi x \dd x = \frac{\pi T}{\hbar \gamma} \i
+225 solids tryx tlhy nxdxdk coct xxyxy | aligned xxxx xyxy
+226 iiai mfin | 
+227 solids msdikbss | aligned
+228 crystal afkly mfns mjal | 
+229 solids yikkikk emjta | 
+230 diflference latticed gips | 
+231 solids vkco tsfjf | 
+232 vibrations constantxco nfvy | 
+233 solids constantfrequency lmin saddlepoint gioxd | frequency cases
+234 quasimomentum | 
+math 235 \bar{n}_{\mathbf{p}} = 1/(e^{\varepsilon(\mathbf{p})/T} - 1).\tag{71.5}
+236 gjco nonequilibrium gjlog fcoe | 
+math 236 F = N\varepsilon_0 + TV \sum_{\alpha=1}^{3r} \int \log (1 - e^{-\hbar\omega/T}) g_\al
+237 solids superposition flur | super position
+math 237 \mathbf{u}_j(t, \mathbf{n}) = \frac{1}{\sqrt{N}} \sum_{\alpha=1}^{3s} \sum_{\mathbf{k
+238 phonon creation annihilation operators thedisplacements nkol akaaix akaa dpka dqin | displacements aligned
+239 solids ncojk qkgi ipka sumzhco | aligned
+240 vectorst phononscattering fmag | vectors scattering
+241 solids ejnt ivis zmag riogz atlog nlogg cmag | aligned
+math 241 Z_{\text{mag}} = \sum_n e^{-E_n/T} \cong \sum_n \left(1 - \frac{E_n}{T} + \frac{E_n^2
+243 solids | 
+6 243 99 tags 10 sections 2 problems 2 solutions

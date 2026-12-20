@@ -1,0 +1,93 @@
+244 riog wdvi dvny | 
+math 244 \int e^{-E(p, q)/T} \dd \Gamma
+math 244 \int \dots \int e^{-U/T} \dd V_1 \dots \dd V_N,
+math 244 F = F_{id} - T \log \frac{1}{V^N} \int \dots \int e^{-U/T} \dd V_1 \dots \dd V_N,\tag
+245 ideal gases fromiv docs dvidv | 
+math 245 F = F_{id} - T \log \left\{ \frac{1}{V^N} \int \dots \int (e^{-U/T} - 1) \dd V_1 \dot
+math 245 \frac{1}{2}N(N-1) \int \dots \int (e^{-U_{id}/T} - 1) \dd V_1 \dots \dd V_N,
+math 245 F = F_{id} - \frac{TN^2}{2V^2} \iint (e^{-U_{id}/T} - 1) \dd V_1 \dd V_2,
+246 deviations dfldv | 
+math 246 B(T) = \frac{1}{2} \int (1 - e^{-U_{id}/T}) \dd V.\tag{74.5}
+247 ideal | 
+248 deviations gases joulethomson | 
+math 248 -e^{U_0/T}
+math 248 \left(\frac{\partial T}{\partial P}\right)_w = \frac{N}{C_p} \left( T \frac{\dd B}{\d
+249 gases problems jlog nkjcr convenientto nvjv | convenient
+math 249 e^{-\Omega/T} = \sum_{N=0}^{\infty} \frac{1}{N!} e^{\mu N/T} \int e^{-E_N(p, q)/T} \d
+250 expansion density inhf rdsp riog waviav | aligned
+math 250 \xi = \frac{e^{\mu/T}}{(2\pi\hbar)^3} \int e^{-p^2/2mT} \dd^3p = \left( \frac{mT}{2\p
+math 250 \begin{aligned} \Omega = -T \log \left\{ 1 + \xi V + \frac{\xi^2}{2!} \iint e^{-U_{iv
+math 250 \begin{aligned} \Omega = -PV = -T \log \left\{ 1 + \xi V + \frac{\xi^2 V}{2!} \int e^
+251 itie | aligned
+math 251 \begin{aligned} J_1 &= 1, \quad J_2 = \int (e^{-U_{iv}/T} - 1) \dd V_2, \\ J_3 &= \in
+252 wools utjtis virfy nhtb tbermodynamic | thermodynamic
+math 252 B(T) = 2\pi \int_0^{2r_0} (1 - e^{-U_{12}/T}) r^2 \dd r + 2\pi \int_{2r_0}^{\infty} (
+math 252 e^{-U_{12}/T}
+253 gases ntlog higherorder nblv raonatomic | higher order aligned monoatomic
+254 wools problems nbfltv ncvt fcii dtldp | 
+255 gases tlog nfff | exch
+math 255 \Omega = -T \log \left\{ 1 + \sum_n e^{(\mu - E_{1n})/T} + \sum_n e^{(2\mu - E_{2n})/
+math 255 Z^{(2)} = \sum_n e^{(2\mu - E_{2n})/T},
+math 255 Z^{(2)} = V e^{2\mu T} (mT/\pi\hbar^2)^{3/2} \Sigma e^{-\varepsilon/T}.
+256 relationship scattering amplitude zint wzirti oforr | 
+math 256 \Omega = \Omega_{\text{id}} - TVe^{2\mu/T}(mT/\pi\hbar^2)^{3/2} Z_{\text{int}}.
+math 256 \sum_{\mathbf{p}} e^{-p^2/mT}
+257 ideal gases vpvmt piimtap ziot ztat zint solidangle | exch solid
+math 257 \sum_p e^{-p^2/mT} = \frac{1}{\pi} \sum_l (2l+1) \int_0^\infty \left( \frac{R}{\hbar}
+math 257 Z_{\text{int}} = \sum_n \e^{\ii \varepsilon_n/T} + \frac{1}{\pi} \sum_l \int_0^\infty
+math 257 f(\theta) = \frac{\hbar}{2ip} \sum_l (2l+1) (e^{2\ii \theta_l} - 1) P_l(\cos \theta),
+258 zint cxch agiees | gathered exch agrees
+math 258 \begin{gathered} Z_{\text{int}} = \sum_n e^{|s_n|/T} + \frac{1}{\pi\hbar mT} \int_0^\
+math 258 B_{\text{qu}} = \frac{\pi\hbar^2}{6mT^3} \int_0^\infty \left( \frac{\dd U_{12}}{\dd r
+259 gases ecaa econ ttez hiickel | corr ckel
+math 259 n \ll (T/z^2 e^2)^{3/2}.\tag{78.2}
+260 thermodynamic quantities classical plasma zana constantx ezbe | 
+math 260 n_a = n_{a0}e^{-x_a e^{\phi/T}}.\tag{78.4}
+math 260 \kappa^2 = \frac{4\pi e^2}{T} \sum_a n_{a0} z_a^2.\tag{78.8}
+math 260 \phi = \text{constant} \times e^{-\kappa r}/r
+math 260 \phi = e z_b e^{-\kappa r} / r.\tag{78.9}
+261 ideal gases ezbx ezjt | corr
+math 261 E_{\text{corr}} = -\frac{1}{2} V \kappa e^3 \sum_a n_a z_a^2 = -V e^3 \sqrt{\frac{\pi
+math 261 E_{\text{corr}} = -e^3 \sqrt{\frac{\pi}{TV}} \left( \sum_a N_a z_a^2 \right)^{3/2}\ta
+math 261 F = F_{\text{id}} - \frac{2e^3}{3} \sqrt{\frac{\pi}{TV}} \left( \sum_a N_a z_a^2 \rig
+math 261 P = \frac{NT}{V} - \frac{e^3}{3V^{3/2}} \sqrt{\frac{\pi}{T}} \left( \sum_a N_a z_a^2 
+math 261 \Phi = \Phi_{\text{id}} - \frac{2e^3}{3T} \left( \frac{\pi P}{N} \right)^{1/2} \left(
+262 hiickel ecorr wjin nanb uabwabdvaavb dwad duab dubc | ckel
+263 ideal gases wabc coac hiickeps | ckel
+math 263 u_{ab} = z_a z_b e^2/r
+math 263 \Delta \omega_{ab}(\mathbf{r}) = \frac{4\pi z_a z_b e^2}{T} \delta(\mathbf{r}) + \fra
+math 263 \Delta \omega(\mathbf{r}) - \kappa^2 \omega(\mathbf{r}) = \frac{4\pi e^2}{T} \delta(\
+264 mzme | corr
+math 264 \omega(r) = -\frac{e^2}{T} \frac{e^{-\kappa r}}{r},\tag{79.9}
+math 264 E_{\text{corr}} = -\frac{1}{2} V \sum_{a,b} n_a n_b \int_0^\infty \frac{z_a z_b e^2}{
+math 264 mz^{2/3}e^2/\hbar^2 n^{1/3} \ll 1\tag{80.2}
+265 gases | 
+math 265 e^2
+math 265 e^2
+math 265 \left( \frac{\partial \Omega}{\partial e^2} \right)_{T, \nu, \mu_a} = \left\langle \f
+266 thermodynamic quantities degenerate dfidfi pipi | 
+math 266 U_{12} = e^2 / |\mathbf{r}_1 - \mathbf{r}_2|
+math 266 \frac{e^2}{2V^2} \sum_{\mathbf{p}_1 \neq \mathbf{p}_2} \sum_{\sigma_1, \sigma_2} n_{\
+math 266 -\frac{e^2}{2V^2} \sum_{\mathbf{p}_1 \neq \mathbf{p}_2} \sum_{\sigma} n_{\mathbf{p}_1
+267 gases overpi | form
+math 267 -2\pi e^2 V \sum_{\sigma} \int \int \frac{n_{\mathbf{p}_1\sigma} n_{\mathbf{p}_2\sigm
+math 267 \overline{n_{\mathbf{p}_\sigma}} = [e^{(\varepsilon - \mu_0)/T} + 1]^{-1},
+math 267 e^2
+268 quantities cxch wffi givest oemh dvid | exch aligned
+math 268 \Omega_{\text{exch}} = -\frac{4\pi e^2}{\hbar^4} V \iint \frac{\overline{n_{p_1}} \ov
+math 268 \Omega_{\text{exch}} = -V e^2 p_F^4 / 4\pi^3 \hbar^4 = -V e^2 m^2 \mu_e^2 / \pi^3 \hb
+math 268 F_{\text{exch}} = -N_e \frac{3^{4/3}}{4\pi^{1/3}} e^2 n_e^{1/3}.\tag{80.12}
+math 268 \Omega_{\text{exch}} = -V \frac{e^2 m^2 T^2}{4\pi^2 \hbar^4} e^2 \mu_e T\tag{80.13}
+math 268 F_{\text{exch}} = -V \frac{\pi e^2 \hbar^2 n_e^2}{2mT}.\tag{80.14}
+269 gases fcorr fexch ftgldk feon ftxth fcan isnot | exch corr latt
+math 269 F_{\text{exch}} \sim V e^2 n^{4/3}
+math 269 F_{\text{corr}} \sim V e^2 n^{2/3} / T^{1/2}
+math 269 F_{\text{corr}}/F_{\text{exch}} \sim (e^2 n^{1/3} / T)^{1/2} \ll 1,
+math 269 n^{1/3} e^2 \ll T
+math 269 m e^2 / \hbar^2 \ll n^{1/3} \ll e^2 M / \hbar^2,\tag{80.15}
+math 269 T \sim n^{1/3} e^2
+math 269 T \sim e^2 n^{1/3} \gg \hbar^2 n^{2/3} / M\tag{80.16}
+math 269 T \ll e^4 M / \hbar^2
+math 269 \sim e^3 n^{1/3}
+math 269 |E_{\text{latt}}| \sim N e^2 n^{1/3} \sim V e^2 n^{4/3}.\tag{80.17}
+7 269 71 tags 7 sections 6 problems 7 solutions

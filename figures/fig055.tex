@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\coordinate (A) at (0,0); \coordinate (B) at (3.2,0);
+\coordinate (C) at (131:3.2); \coordinate (D) at ($(B)+(49:3.2)$);
+\draw[guide] (A)--(A|-C) (B)--(B|-D);
+\draw[track] (C)--node[below left]{$a$}(A)--node[below]{$a$}(B)--node[below right]{$a$}(D)--cycle;
+\draw[AngleInk,<->] (.72,0) arc (0:131:.72);
+\draw[AngleInk,<->] (2.48,0) arc (180:49:.72);
+\node[AngleInk] at (62:1.07) {$\phi$};
+\node[AngleInk] at ($(B)+(118:1.07)$) {$\phi$};
+\foreach \p/\s/\n in {A/below/A,B/below/B,C/above/B',D/above/A'}
+ \draw[BodyBlue,fill=white] (\p) circle (2.8pt) node[\s=4pt,text=black] {$\n$};
+\end{tikzpicture}

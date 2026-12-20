@@ -23,7 +23,7 @@ edit(482,('_a',r'_\alpha'))
 edit(483,(r'\bullet',r'\alpha'))
 line(1019,lambda s:s.replace(r'\quad (151.11) \end{aligned}',r'\end{aligned}\tag{151.11}'))
 
-line(186,lambda s:s.replace('equilibrium condition',r'equilibrium condition\hspace{0pt plus 0.8em}'))
+line(186,lambda s:s.replace('equilibrium condition',r'equilibrium\hspace{0pt plus 0.5em} condition'))
 edit(487,('O_h^2','O_h^9'))
 line(357,r'''\[\left.\begin{array}{clllc}
 \text{(a)}&(000)&&&O_h\\
@@ -53,5 +53,41 @@ line(534,r'''\[\begin{aligned}
 \end{aligned}\tag{147.2}\]''')
 edit(498,("eta_k' =","eta_k ="),('_k',r'_{\mathbf{k}}'),(r'\e^{ik',r'\e^{\ii\mathbf{k}'))
 edit(499,(r'\bar{\eta}',r'\tilde{\eta}'))
+
+
+edit(499,('value $\\tilde{\\eta}$',r'value $\bar{\eta}$'))
+for n in [499,501]:
+ page(n,lambda s:s.replace('_k',r'_{\mathbf{k}}').replace('_{-k}',r'_{-\mathbf{k}}').replace('$k$-space',r'$\mathbf{k}$-space'))
+edit(500,(r'\infty \exp',r'\propto \exp'),(r'\mathbf{k} < \mathbf{k}_0','k < k_0'),(r'g \mathbf{k}^2','gk^2'))
+edit(504,(r'\theta',r'\delta'))
+edit(505,(r'1/\beta',r'1/\delta'),(r'\rangle_\nu',r'\rangle_V'))
+edit(506,(r'\kappa',r'\nu'),('h_i','h_t'))
+edit(507,(r'\theta 0',r'\beta\delta'),(r'\theta',r'\beta'),(r'\epsilon',r'\zeta'),('rr^*',r'rt^\nu'),('rt^*',r'rt^\nu'))
+fn=raw.splitlines()[722].split('} ')[1].split('} Substituting')[0]
+line(723,'} Substituting in the condition')
+line(727,lambda s:s.replace(r'\textsuperscript{||}',r'\fn{'+fn+'}'))
+edit(508,('vd',r'\nu d'),(r'$\eta^2 \sim',r'$\bar\eta^2 \sim'),(r'V \sim \eta^2',r'V \sim \bar\eta^2'))
+line(737,lambda s:s.replace(r'\mathbf{r}','r').replace('t^{-r}',r't^{-\nu}').replace('h^{-r}',r'h^{-\mu}'))
+edit(509,('Delta_r','Delta_t'))
+edit(510,('tu^{d_1}',r'tu^{\Delta_t}'),('hu^{d_1}',r'hu^{\Delta_h}'),(r'd_\mu',r'd\mu'),(r'\theta',r'\delta'),(r'\sigma',r'\varepsilon'))
+edit(511,(r'h^{\mu/t}',r'h^{\mu/\nu}/t'),('{rd}',r'{\nu d}'),(r'r/\mu',r'\nu/\mu'),(r'\dd \mu',r'd\mu'),(r'\propto r^d',r'\propto t^{\nu d}'),(r'\eta = \eta h',r'\eta = \chi h'),(r'\epsilon',r'\zeta'))
+edit(512,(r'2\dd \eta',r'2\Delta_\eta'),('\n'.join(raw.splitlines()[787:819]),r'''\[\begin{array}{cccccccc}
+\alpha & \beta & \gamma & \delta & \varepsilon & \mu & \nu & \zeta\\[2pt]\hline
+0&\tfrac13&\tfrac43&5&0&\tfrac25&\tfrac23&0\\
+0.08&0.33&1.26&4.8&0.05&0.40&0.64&0.04
+\end{array}\tag{149.12}\]'''))
+for n in pages:
+ page(n,lambda s:re.sub(r'\b([Tr])_e\b',r'\1_c',s).replace("Pokrovskil","Pokrovskiĭ").replace("Patashinskil","Patashinskiĭ").replace("skiï","skiĭ").replace("éksperimentalnof i teoreticheskof","éksperimental'noĭ i teoreticheskoĭ"))
+
+
+edit(513,(r'\eta^8',r'\eta^6'))
+line(856,lambda s:s.replace('(0)',r'(\mathrm{II})'))
+line(868,lambda s:s.replace('(0)',r'(\mathrm{I})'))
+for n in (513,514):page(n,lambda s:s.replace('_{cr}',r'_{\mathrm{cr}}'))
+edit(515,('tran-\n\nsitions','transitions'))
+edit(516,('C_u',r'C_\alpha'),('BD separating','$BD$ separating'))
+block='\n'.join(raw.splitlines()[885:889])
+edit(515,(block,''),('The region I', '\n'+block.replace('[htbp]','[H]')+'\nThe region I'))
+edit(521,(r'\e^{it\phi}',r'\e^{\frac12\ii\phi}'),('say, as follows:',r'say, as follows:'+'\n'+r'\[\input{figures/directions}\]'))
 
 save()

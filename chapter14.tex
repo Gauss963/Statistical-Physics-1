@@ -109,7 +109,7 @@ Here $B > 0$, while the coefficient $A > 0$ in the symmetrical phase and $A < 0$
 
 In the theory given here, it is assumed that the function $A(P, T)$ has no singularity at the transition point, so that it can be expanded near this point in integral powers of the ``distance'' from the transition:
 \[A(P, T) = a(P)(T - T_c),\tag{143.4}\]
-where $T_c = T_e(P)$ is the transition temperature. The coefficient $B(P, T)$ may be replaced by $B(P, T_c)$. The expansion of the thermodynamic potential therefore becomes
+where $T_c = T_c(P)$ is the transition temperature. The coefficient $B(P, T)$ may be replaced by $B(P, T_c)$. The expansion of the thermodynamic potential therefore becomes
 \[\Phi(P, T) = \Phi_0(P, T) + a(P)(T - T_c)\eta^2 + B(P)\eta^4,\tag{143.5}\]
 with $B(P) > 0$.
 
@@ -183,7 +183,7 @@ with the notation $t = T - T_c(P)$.\fn{In the Landau theory, the equilibrium val
 \origpage{457}%
 We may note first of all that any field, however weak, has the result that the parameter $\eta$ becomes different from zero at every temperature. Thus the field reduces the symmetry of the more symmetrical phase, and so the difference between the two phases disappears. Accordingly, the discrete phase transition point also disappears; the transition is ``smoothed out''. In particular, instead of the sharp discontinuity of the specific heat, there is an anomaly spread over a range of temperatures. The order of magnitude of this range can be estimated from the condition $\eta hV \sim at\eta^2$; taking $\eta$ from (143.6), we then find
 \[t \sim h^{2/3} B^{1/3} V^{2/3} / a.\]
-For a quantitative investigation of the transition, we write the equilibrium condition\hspace{0pt plus 0.8em} $(\partial \Phi / \partial \eta)_{T,h} = 0$:\fn{We are everywhere considering transitions for a given value of the pressure; the subscript $P$ indicating that the pressure is constant in the differentiations is omitted for brevity.}
+For a quantitative investigation of the transition, we write the equilibrium\hspace{0pt plus 0.5em} condition $(\partial \Phi / \partial \eta)_{T,h} = 0$:\fn{We are everywhere considering transitions for a given value of the pressure; the subscript $P$ indicating that the pressure is constant in the differentiations is omitted for brevity.}
 \[2at\eta + 4B\eta^3 = hV.\tag{144.4}\]
 The dependence of $\eta$ on the field $h$ is different for temperatures above and below $T_c$. It will be recalled that we agreed to take $a > 0$, so that the temperatures $t > 0$ ($T > T_c$) correspond to the symmetrical phase ($\eta = 0$ for $h = 0$)
 \begin{figure}[htbp]
@@ -483,9 +483,9 @@ and is calculated as the sum
 or, changing to integration in $\mathbf{k}$-space,
 \[G(\mathbf{r}) = \int \langle |\Delta \eta_{\mathbf{k}}|^2 \rangle \e^{\ii \mathbf{k} \cdot \mathbf{r}} V \dd^3k / (2\pi)^3.\tag{146.10}\]
 Using the Fourier transformation formula given in the footnote to \S{}117, Problem 3, we find (for $\mathbf{r} \neq 0$)
-\[G(\mathbf{r}) = (T_e/8\pi g r) \exp(-r/r_e),\tag{146.11}\]
+\[G(\mathbf{r}) = (T_c/8\pi g r) \exp(-r/r_c),\tag{146.11}\]
 where
-\[r_e = \sqrt{(g/\alpha t)}\tag{146.12}\]
+\[r_c = \sqrt{(g/\alpha t)}\tag{146.12}\]
 is called the \emph{correlation radius} of the fluctuations; it determines the order of magnitude of distances at which the correlation decreases significantly. As the transition point is approached, the correlation radius increases as $1/\sqrt{t}$, and at the transition point itself the correlation function decreases as $1/r$.
 
 When $r = 0$, the integral (146.10) determines the mean square fluctuation of the parameter $\eta$ in an infinitesimal volume element; it diverges for large $k$. This divergence, however, is simply due to the invalidity, in this region, of the expression (146.8) (which relates to long-wavelength fluctuations), and signifies only that $\langle (\Delta \eta)^2 \rangle$ contains a term independent of $t$.
@@ -508,7 +508,7 @@ The determination of the temperature dependences in the formulae derived above h
 The conditions (146.14)--(146.16) ensure that the fluctuations are sufficiently small, and also that the whole Landau theory of phase transitions given in the preceding sections is applicable. We see that a temperature range in which this theory is valid exists only if the inequality (146.16) is satisfied. In such cases, the conclusions of the theory remain valid as regards the
 % Source PDF 496
 \origpage{477}%
-selection rules for the possible changes of symmetry in transitions.\fn{For transitions described by more than one order parameter, the establishment of all the conditions for the Landau theory to be valid requires more detailed analysis.} As regards the temperature dependence of the thermodynamic quantities, however, there is necessarily a narrow range of temperatures near $T_e$ where the Landau theory is inapplicable. The conclusions of this theory must therefore refer only to states of the two phases outside that temperature range. For example, the expressions derived in \S{}143 for the discontinuities of the thermodynamic quantities are to be regarded as the differences of their values at the two ends of the range. We shall call the immediate neighbourhood of the point $T_e$, corresponding to the opposite of the inequality (146.15), the \emph{fluctuation range}; in it, the fluctuations play the dominant role.
+selection rules for the possible changes of symmetry in transitions.\fn{For transitions described by more than one order parameter, the establishment of all the conditions for the Landau theory to be valid requires more detailed analysis.} As regards the temperature dependence of the thermodynamic quantities, however, there is necessarily a narrow range of temperatures near $T_c$ where the Landau theory is inapplicable. The conclusions of this theory must therefore refer only to states of the two phases outside that temperature range. For example, the expressions derived in \S{}143 for the discontinuities of the thermodynamic quantities are to be regarded as the differences of their values at the two ends of the range. We shall call the immediate neighbourhood of the point $T_c$, corresponding to the opposite of the inequality (146.15), the \emph{fluctuation range}; in it, the fluctuations play the dominant role.
 
 In the above calculations, no account has been taken of the elastic properties that distinguish a solid from a liquid,\fn{What is important here is not so much the actual anisotropy of these properties but rather the fact that the deformations cannot be reduced to a single hydrostatic compression. In this sense, the following discussion would also apply to an isotropic solid with a non-zero shear modulus.} or the deformation of a body in consequence of ordering (which we shall call \emph{striction}). Within the Landau theory, these effects do not alter the conclusions reached in the preceding sections. The combined action of the two effects may, however, considerably alter the fluctuations of the order parameter, and therefore the nature of the phase transition. The investigation of this problem demands an extensive use of elasticity theory, and is therefore outside the scope of the present volume. Here, we shall simply state some results.
 
@@ -559,14 +559,14 @@ Near the transition point, the functional $\Omega[\tilde{\eta}]$ can be expanded
 the value of $T_c$ is determined by the short-wavelength components excluded from $\tilde{\eta}$. This means that the expansion of $\Omega[\tilde{\eta}]$ must have the form (146.5) directly:
 \[\Omega[\tilde{\eta}] = \Omega_0 + \int [\alpha t \tilde{\eta}^2 + b \tilde{\eta}^4 + g(\nabla \tilde{\eta})^2 - h \tilde{\eta}] \dd V.\]
 Finally, omitting the tilde, we arrive at the following expression for the thermodynamic potential $\Omega$:
-\[\Omega - \Omega_0 = -T \log \int \exp(-H_{\text{eff}}/T_c) \prod_{k < k_0} (V \dd \eta'_k \dd \eta''_k),\tag{147.5}\]
+\[\Omega - \Omega_0 = -T \log \int \exp(-H_{\text{eff}}/T_c) \prod_{k < k_0} (V \dd \eta'_{\mathbf{k}} \dd \eta''_{\mathbf{k}}),\tag{147.5}\]
 where
 \[H_{\text{eff}} = \int [\alpha t \eta^2 + b \eta^4 + g(\nabla \eta)^2 - h \eta] \dd V\tag{147.6}\]
 acts as the \emph{effective Hamiltonian} of the system undergoing a phase transition.
 
-In the range where the Landau theory is applicable, the fluctuations are small. This means that, in the integral over states (147.5), the important values of $\eta$ are those lying in a narrow range near the value $\tilde{\eta}$ that minimises the effective Hamiltonian. Using the saddle-point method (i.e.~replacing the exponent by its expansion about the minimum), we ought to recover the thermodynamic potential as in the Landau theory; hence the coefficients in the effective Hamiltonian and in the Landau thermodynamic potential must be exactly the same. The fluctuation corrections, however, cause a certain shift of the transition temperature $T_c$ relative to the value $T_c^{(0)}$ which occurs in (147.6) through the difference $t = T - T_c^{(0)}$.
+In the range where the Landau theory is applicable, the fluctuations are small. This means that, in the integral over states (147.5), the important values of $\eta$ are those lying in a narrow range near the value $\bar{\eta}$ that minimises the effective Hamiltonian. Using the saddle-point method (i.e.~replacing the exponent by its expansion about the minimum), we ought to recover the thermodynamic potential as in the Landau theory; hence the coefficients in the effective Hamiltonian and in the Landau thermodynamic potential must be exactly the same. The fluctuation corrections, however, cause a certain shift of the transition temperature $T_c$ relative to the value $T_c^{(0)}$ which occurs in (147.6) through the difference $t = T - T_c^{(0)}$.
 
-The integral (147.5) is taken over an infinity of variables $\eta_k$ (when the effective Hamiltonian has been expressed in terms of these variables by substituting $\eta(\mathbf{r})$ from (147.4)). If this ``continuum integral'' could be calculated, we should know the nature of the singularity of $\Omega(\mu, T)$ near the transition point. The calculation is impossible, however.
+The integral (147.5) is taken over an infinity of variables $\eta_{\mathbf{k}}$ (when the effective Hamiltonian has been expressed in terms of these variables by substituting $\eta(\mathbf{r})$ from (147.4)). If this ``continuum integral'' could be calculated, we should know the nature of the singularity of $\Omega(\mu, T)$ near the transition point. The calculation is impossible, however.
 
 In the creation of the singularity, the significant fluctuations are those with wave numbers $k \sim 1/r_c$. When $t \rightarrow 0$, the correlation radius $r_c \rightarrow \infty$, so that very small values of $k$ become important. It is therefore very probable that the nature of the singularity does not depend on the choice of the cut-off parameter $k_0$. If this singularity is assumed to consist in the presence in the thermodynamic potential of terms containing fractional powers of the temperature $t$ and the field $h$, the above assertion implies that the indices of these powers (the \emph{critical indices}) are independent of $k_0$.
 
@@ -580,8 +580,8 @@ Thus we should expect that the critical indices are the same for all systems wit
 Continuing this line of argument, we may expect that in more general cases also, when the change of symmetry in the transition is described by more than one order parameter, the critical indices depend only on the structure of the effective Hamiltonian, not on the specific values of the coefficients in it. Here the ``structure'' of the Hamiltonian includes the number and form of the fourth-order invariants (and the signs and inequalities relating to their coefficients) and the form of the terms quadratic in the derivatives of the order parameters. The questions then arising, however, have as yet hardly been studied at all.
 
 Lastly, we may add a few remarks on the calculation of the successive terms in the expansion of the partition function (147.5), (147.6) in powers of $b$. Let $\mathbf{h} = 0$ and $t > 0$, so that $\bar{\eta} = 0$; when $b = 0$, the effective Hamiltonian is
-\[H_{\text{eff}}^{(0)} = V \sum_{\mathbf{k} < \mathbf{k}_0} (\alpha t + g \mathbf{k}^2) |\eta_{\mathbf{k}}|^2;\tag{147.7}\]
-it separates into a sum of terms each depending only on one of the $\eta_{\mathbf{k}}$. The integral over states is easily calculated (see Problem). Further terms in the expansion (corresponding to the inclusion of the ``interaction'' between fluctuations with different $\mathbf{k}$) are products of different $\eta_{\mathbf{k}}$ averaged over the Gaussian distribution $[\infty \exp(-H_{\text{eff}}^{(0)}/T_c)]$. For such integrals a theorem is valid whereby the mean value of the product of several $\eta_{\mathbf{k}}$ is equal to the sum of the products of pairs of mean values of factors chosen in all possible ways from those concerned. Each such mean value is a correlation function of fluctuations (in the $\mathbf{k}$ representation), and hence the calculation of the successive terms in the expansion in powers of $b$ amounts to that of various integrals of products of correlation functions.\fn{The theorem stated plays a role here analogous to that of Wick's theorem in quantum electrodynamics, and the separate terms of the series may be transformed by graphs analogous to Feynman diagrams. An account of the resulting ``diagram technique'' for calculating the partition function is given by A. Z. Patashinskil and V. L. Pokrovskil, \emph{Fluctuation Theory of Phase Transitions}, Pergamon Press, Oxford, 1979} As the transition point is
+\[H_{\text{eff}}^{(0)} = V \sum_{k < k_0} (\alpha t + gk^2) |\eta_{\mathbf{k}}|^2;\tag{147.7}\]
+it separates into a sum of terms each depending only on one of the $\eta_{\mathbf{k}}$. The integral over states is easily calculated (see Problem). Further terms in the expansion (corresponding to the inclusion of the ``interaction'' between fluctuations with different $\mathbf{k}$) are products of different $\eta_{\mathbf{k}}$ averaged over the Gaussian distribution $[\propto \exp(-H_{\text{eff}}^{(0)}/T_c)]$. For such integrals a theorem is valid whereby the mean value of the product of several $\eta_{\mathbf{k}}$ is equal to the sum of the products of pairs of mean values of factors chosen in all possible ways from those concerned. Each such mean value is a correlation function of fluctuations (in the $\mathbf{k}$ representation), and hence the calculation of the successive terms in the expansion in powers of $b$ amounts to that of various integrals of products of correlation functions.\fn{The theorem stated plays a role here analogous to that of Wick's theorem in quantum electrodynamics, and the separate terms of the series may be transformed by graphs analogous to Feynman diagrams. An account of the resulting ``diagram technique'' for calculating the partition function is given by A. Z. Patashinskiĭ and V. L. Pokrovskiĭ, \emph{Fluctuation Theory of Phase Transitions}, Pergamon Press, Oxford, 1979} As the transition point is
 % Source PDF 501
 \origpage{482}%
 approached, these integrals diverge, but it is not possible to distinguish among them any set of ``most strongly'' divergent ones over which a summation could be carried out.\fn{Such a distinguishing is possible in the formal problem of a phase transition in four-dimensional space (in which case the integrals diverge logarithmically as $t \rightarrow 0$). This is the basis of a method proposed by K. G. Wilson (1971) for estimating the critical indices, which are calculated for the case of a space of $4 - \varepsilon$ dimensions (where $\varepsilon$ is small), the result then being extrapolated to $\varepsilon = 1$.}
@@ -593,11 +593,11 @@ In the above formulation of the problem, it is assumed that the nature of the si
 Find the first fluctuation correction to the specific heat in the range where the Landau theory is valid (A. P. Levanyuk, 1963).
 
 \solution The calculation will be given for the symmetrical phase in the absence of a field. In the first approximation, the effective Hamiltonian is (147.7). A calculation of the integral over states from (147.5) gives
-\[\begin{aligned} \Omega - \Omega_0 &= -T_e \sum_{k < k_0} \log \frac{\pi T}{(\alpha t + gk^2)} \\ &= T_e V \int_0^{k_0} \log \frac{(\alpha t + gk^2)}{\pi T} \cdot \frac{2\pi k^2 \dd k}{(2\pi)^3}; \end{aligned}\]
-the integration is over half of $k$-space, since $\eta_k$ and $\eta_{-k}$ are not independent. Being the small correction in the potential $\Omega$, this expression also gives the correction to the potential $\Phi$. A twofold differentiation of this expression with respect to $t$ gives the correction to the specific heat:
-\[C_p - C_{p0} = \frac{T_e^2 V \alpha^2}{4\pi^2} \int_0^\infty \frac{k^2 \dd k}{(\alpha t + gk^2)^2} = \frac{T_e^2 V \alpha^{3/2}}{16\pi g^{3/2}} \cdot \frac{1}{\sqrt{t}}.\tag{1}\]
+\[\begin{aligned} \Omega - \Omega_0 &= -T_c \sum_{k < k_0} \log \frac{\pi T}{(\alpha t + gk^2)} \\ &= T_c V \int_0^{k_0} \log \frac{(\alpha t + gk^2)}{\pi T} \cdot \frac{2\pi k^2 \dd k}{(2\pi)^3}; \end{aligned}\]
+the integration is over half of $\mathbf{k}$-space, since $\eta_{\mathbf{k}}$ and $\eta_{-\mathbf{k}}$ are not independent. Being the small correction in the potential $\Omega$, this expression also gives the correction to the potential $\Phi$. A twofold differentiation of this expression with respect to $t$ gives the correction to the specific heat:
+\[C_p - C_{p0} = \frac{T_c^2 V \alpha^2}{4\pi^2} \int_0^\infty \frac{k^2 \dd k}{(\alpha t + gk^2)^2} = \frac{T_c^2 V \alpha^{3/2}}{16\pi g^{3/2}} \cdot \frac{1}{\sqrt{t}}.\tag{1}\]
 If this correction is to be small compared with the specific heat discontinuity (143.8), we again obtain the condition (146.15) for the Landau theory to be applicable, in the form
-\[\alpha |t| \gg T_e^2 b^2 / 32\pi^2 g^3.\tag{2}\]
+\[\alpha |t| \gg T_c^2 b^2 / 32\pi^2 g^3.\tag{2}\]
 The large numerical factor in the denominator on the right-hand side should be noted.
 
 % Source PDF 502
@@ -651,7 +651,7 @@ The indices defined above may also be assigned to this region: the laws (148.4)-
 
 For the opposite case of strong fields, we define critical indices which give the field dependence of the thermodynamic quantities and the correlation radius:
 \[C_p \propto h^{-\varepsilon},\tag{148.9}\]
-\[\eta \propto h^{1/\theta} \quad (\delta > 0),\tag{148.10}\]
+\[\eta \propto h^{1/\delta} \quad (\delta > 0),\tag{148.10}\]
 \[r_c \propto h^{-\mu} \quad (\mu > 0);\tag{148.11}\]
 we take for definiteness the case $h > 0$.\fn{The Landau theory corresponds to the following values of the critical indices:
 \[\alpha = 0, \quad \beta = \frac{1}{2}, \quad \gamma = 1, \quad \delta = 3, \quad \varepsilon = 0, \quad \mu = \frac{1}{3}, \quad \nu = \frac{1}{2}, \quad \zeta = 0.\]}
@@ -672,7 +672,7 @@ On the other hand, the same smoothing range can be estimated from the requiremen
 (J. W. Essam and M. E. Fisher, 1963).
 
 We next use the obvious fact that, at the edge of the region of smoothing of the transition (i.e.~with the condition (148.12)), we can equally well express each thermodynamic quantity in terms of the temperature $t$ or the field $h$. Hence we find, for example,
-\[\eta \propto |t|^\beta \propto h^{1/\beta},\]
+\[\eta \propto |t|^\beta \propto h^{1/\delta},\]
 and, expressing $h$ in terms of $t$ from (148.12), obtain the equation
 \[\beta\delta = \beta + \gamma\tag{148.14}\]
 (B. Widom, 1964). By a similar method starting from the two limiting forms of the specific heat $C_p$, we find
@@ -682,17 +682,17 @@ The equations (148.14) and (148.15) relate the indices that determine the temper
 An analogous equation is found by the same method for the indices giving the behaviour of the correlation radius:
 \[\mu(\beta + \gamma) = \nu.\tag{148.16}\]
 Lastly, one further relation can be derived by an estimate of the expressions on either side of (146.13). According to (146.2) and the definition (148.8), the mean square fluctuation in a given volume $V$ is
-\[\langle (\Delta \eta)^2 \rangle_\nu = T_c \chi / V \propto |t|^{-\gamma}.\]
+\[\langle (\Delta \eta)^2 \rangle_V = T_c \chi / V \propto |t|^{-\gamma}.\]
 
 % Source PDF 506
 \origpage{487}%
 The integral of the correlation function is determined by the region of space $\sim r_c^d$ in which this function is considerably different from zero and, according to the definition (148.7), its order of magnitude is $\propto r_c^{-(d+2+\zeta)}$. Hence the magnitude of the integral is (in $d$-dimensional space)
-\[\propto r_c^d \cdot r_c^{-(d-2+\zeta)} = r_c^{2-\zeta} \propto |t|^{-\kappa(2-\zeta)}.\]
+\[\propto r_c^d \cdot r_c^{-(d-2+\zeta)} = r_c^{2-\zeta} \propto |t|^{-\nu(2-\zeta)}.\]
 A comparison of the two expressions gives
 \[\nu(2-\zeta) = \gamma.\tag{148.17}\]
 Thus we have five relations between the eight indices, and so they can all be expressed in terms of only three independent ones.
 
-From this we can, in particular, draw the conclusion already mentioned, that the values of the ``temperature'' indices $\alpha$, $\gamma$, $\nu$ are the same on both sides of the transition point: for, if $\gamma$, say, were different for $t > 0$ and $t < 0$, it would follow from (148.14) that $\delta$ also depends on the sign of $t$. This index, however, relates to strong fields $h$, which satisfy only the condition $h \gg h_i$ independent of the sign of $t$, and it too therefore cannot depend on this sign; the same is true of the other two ``field'' indices, $\varepsilon$ and $\mu$. From the relations (148.13) and (148.16), we then find that $\alpha$ and $\nu$ also are independent of the sign of $t$.
+From this we can, in particular, draw the conclusion already mentioned, that the values of the ``temperature'' indices $\alpha$, $\gamma$, $\nu$ are the same on both sides of the transition point: for, if $\gamma$, say, were different for $t > 0$ and $t < 0$, it would follow from (148.14) that $\delta$ also depends on the sign of $t$. This index, however, relates to strong fields $h$, which satisfy only the condition $h \gg h_t$ independent of the sign of $t$, and it too therefore cannot depend on this sign; the same is true of the other two ``field'' indices, $\varepsilon$ and $\mu$. From the relations (148.13) and (148.16), we then find that $\alpha$ and $\nu$ also are independent of the sign of $t$.
 
 The results obtained enable us to draw some conclusions about the thermodynamic functions of the system for any relationship between $t$ and $h$. This will be demonstrated for the function $\eta(t, h)$, which may be written in the form
 \[\eta = h^{1/\delta} f\left(\frac{t}{h^{1/\beta\delta}}, t\right)\]
@@ -707,12 +707,12 @@ In strong fields ($x \ll 1$), the limiting form (148.10) must be obtained; this 
 Moreover, when $h \neq 0$ the order parameter is non-zero both for $t > 0$ and for $t < 0$, and $t = 0$ is not physically distinctive; this means that the function $f(x)$ has an expansion in integral powers of $x$.
 
 In weak fields when $t < 0$, the order parameter follows the law (148.5), and for $t > 0$ we must have $\eta = \chi h$ with $\chi$ given by (148.8); from these requirements it follows that
-\[f(x) \propto (-x)^\theta \quad \text{as} \quad x \rightarrow -\infty, \quad f(x) \propto x^{-\gamma} \quad \text{as} \quad x \rightarrow \infty.\tag{148.20}\]
-The concept of a weak field presupposes that $t \neq 0$. For a given non-zero value of $t$, a zero field is not a singularity of the thermodynamic functions. Hence the function $\eta(t, h)$ for $t \neq 0$ can be expanded in integral powers of the variable $h$ (and the expansion is different for $t > 0$ and $t < 0$). A natural formulation of this property would, however, require $\eta(t, h)$ to be written not in the form (148.18) but in terms of a function of the variable $h/t^{\theta 0}$.
+\[f(x) \propto (-x)^\beta \quad \text{as} \quad x \rightarrow -\infty, \quad f(x) \propto x^{-\gamma} \quad \text{as} \quad x \rightarrow \infty.\tag{148.20}\]
+The concept of a weak field presupposes that $t \neq 0$. For a given non-zero value of $t$, a zero field is not a singularity of the thermodynamic functions. Hence the function $\eta(t, h)$ for $t \neq 0$ can be expanded in integral powers of the variable $h$ (and the expansion is different for $t > 0$ and $t < 0$). A natural formulation of this property would, however, require $\eta(t, h)$ to be written not in the form (148.18) but in terms of a function of the variable $h/t^{\beta\delta}$.
 
 Similar considerations can be applied to the correlation function of fluctuations of the order parameter. For instance, in the absence of a field it depends on the parameter $t$ as well as on the distance $r$. Near the transition point, however, the correlation function $G(r; t)$ can be written as
-\[G(r; t) = \frac{1}{r^{d-2+\varepsilon}} g(rr^*),\tag{148.21}\]
-i.e.~in terms of a function of the one variable $x = rt^*$. As $x \rightarrow 0$, this function tends to a constant limit, in accordance with the definition (148.7), and as $x \rightarrow 0$ it decays exponentially, the correlation radius as a function of temperature being given by (148.6).
+\[G(r; t) = \frac{1}{r^{d-2+\zeta}} g(rt^\nu),\tag{148.21}\]
+i.e.~in terms of a function of the one variable $x = rt^\nu$. As $x \rightarrow 0$, this function tends to a constant limit, in accordance with the definition (148.7), and as $x \rightarrow 0$ it decays exponentially, the correlation radius as a function of temperature being given by (148.6).
 
 \par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
 
@@ -730,24 +730,24 @@ If $C_p$ increases as $|t|^{-\alpha}$, the $\partial C_v / \partial T \propto |t
 
 The relations (148.13)--(148.17) do not involve any assumptions about the nature of the fluctuation pattern near the transition point.\fn{It is therefore not surprising that all these relations are satisfied in the Landau theory also.} Further conclusions about the critical indices require specific assumptions in this respect.
 
-We may note that the theory in general involves two characteristic dimensions which determine the spatial distribution of the fluctuations: the correlation radius $r_c$ and the dimension $r_0$ of the part of the body in which the mean square fluctuation of the order parameter is comparable with its characteristic equilibrium value.\fn{This discussion refers, of course, only to the distribution at distances large compared with atomic dimensions.} The inequality (146.14) which ensures the applicability of the Landau theory may be written $r_c \gg r_0$ (for, according to (146.13) and (146.11), we have, in a volume $V \sim r_0^3$, $\langle (\Delta \eta)^2 \rangle \sim T_c/gr_0$ and, equating this to $\eta^2 \sim \alpha |t|/b$, we find $r_0 \sim T_c b/g\alpha |t|$; comparison with $r_c$ (146.12) gives the condition (146.15)). As $t \rightarrow 0$, $r_0$ increases more rapidly than $r_c$, and they become comparable at the boundary of the Landau region. The chief assumption about the fluctuation region (this being defined by the opposite inequality to (146.15)) is that the theory here contains no small parameter. In particular, we must everywhere have $r_0 \sim r_c$, so that $r_c$ is the only dimension characterising the fluctuations. This is called the hypothesis of scale invariance (L. P. Kadanoff, 1966; A. Z. Patashinskiï and V. L. Pokrovskiï, 1966).
+We may note that the theory in general involves two characteristic dimensions which determine the spatial distribution of the fluctuations: the correlation radius $r_c$ and the dimension $r_0$ of the part of the body in which the mean square fluctuation of the order parameter is comparable with its characteristic equilibrium value.\fn{This discussion refers, of course, only to the distribution at distances large compared with atomic dimensions.} The inequality (146.14) which ensures the applicability of the Landau theory may be written $r_c \gg r_0$ (for, according to (146.13) and (146.11), we have, in a volume $V \sim r_0^3$, $\langle (\Delta \eta)^2 \rangle \sim T_c/gr_0$ and, equating this to $\bar\eta^2 \sim \alpha |t|/b$, we find $r_0 \sim T_c b/g\alpha |t|$; comparison with $r_c$ (146.12) gives the condition (146.15)). As $t \rightarrow 0$, $r_0$ increases more rapidly than $r_c$, and they become comparable at the boundary of the Landau region. The chief assumption about the fluctuation region (this being defined by the opposite inequality to (146.15)) is that the theory here contains no small parameter. In particular, we must everywhere have $r_0 \sim r_c$, so that $r_c$ is the only dimension characterising the fluctuations. This is called the hypothesis of scale invariance (L. P. Kadanoff, 1966; A. Z. Patashinskiĭ and V. L. Pokrovskiĭ, 1966).
 
 To estimate the fluctuations in the volume $V \sim r_c^3$, we can use formula (146.2).\fn{In this form (i.e.~expressed in terms of the susceptibility $\chi$) this formula is general and does not depend on the assumptions made in the Landau theory, as mentioned after (146.2).
-\textsuperscript{||} In the Landau theory there is no scale invariance, and equation (149.2) is therefore invalid.} Substituting in the condition
-\[T_c \chi / V \sim \eta^2\tag{149.1}\]
-the volume $V \sim r_c^d$ and then expressing $\chi$, $r_c$ and $\eta$ as powers of $t$ according to the definitions of the critical indices, we obtain $vd - \gamma = 2\beta$ or, using (148.13),
-\[vd = 2 - \alpha.\tag{149.2}\]
-By combining this relation with those derived in \S{}148, we can express all the critical indices in terms of only two independent ones.\textsuperscript{||}
+} Substituting in the condition
+\[T_c \chi / V \sim \bar\eta^2\tag{149.1}\]
+the volume $V \sim r_c^d$ and then expressing $\chi$, $r_c$ and $\eta$ as powers of $t$ according to the definitions of the critical indices, we obtain $\nu d - \gamma = 2\beta$ or, using (148.13),
+\[\nu d = 2 - \alpha.\tag{149.2}\]
+By combining this relation with those derived in \S{}148, we can express all the critical indices in terms of only two independent ones.\fn{In the Landau theory there is no scale invariance, and equation (149.2) is therefore invalid.}
 
 % Source PDF 509
 \origpage{490}%
 The requirement of scale invariance enables us to derive in a uniform way all the relations between the critical indices. To do so, we shall first give a more formal statement of this requirement.
 
-Let the scale of all spatial distances change by the same factor: $\mathbf{r} \rightarrow \mathbf{r}/u$, where $u$ is some constant. Then the scale invariance consists in the assertion that the scales of measurement of $t$, $h$ and $\eta$ may be changed in such a way that all the relations in the theory remain unaltered. In other words, we can choose the exponents $\Delta_r$, $\Delta_h$, $\Delta_\eta$ (called the \emph{scaling dimensions}) in the transformations
+Let the scale of all spatial distances change by the same factor: $\mathbf{r} \rightarrow \mathbf{r}/u$, where $u$ is some constant. Then the scale invariance consists in the assertion that the scales of measurement of $t$, $h$ and $\eta$ may be changed in such a way that all the relations in the theory remain unaltered. In other words, we can choose the exponents $\Delta_t$, $\Delta_h$, $\Delta_\eta$ (called the \emph{scaling dimensions}) in the transformations
 \[t \rightarrow tu^{\Delta_t}, \quad h \rightarrow hu^{\Delta_h}, \quad \eta \rightarrow \eta u^{\Delta_\eta} \quad \text{when} \quad \mathbf{r} \rightarrow \mathbf{r}/u\tag{149.3}\]
 in such a way that the factor $u$ does not appear in any of the relations.
 
-The change in the spatial scale must, in particular, bring about a similar change in the correlation radius of the fluctuations ($\mathbf{r}_c \rightarrow \mathbf{r}_c/u$); this ensures that the asymptotic form of the correlation function $\sim \exp(-\mathbf{r}/\mathbf{r}_c)$ is invariant. According to the definitions (148.6) and (148.11), with $h = 0$ the correlation radius $\mathbf{r}_c = \text{constant} \times t^{-r}$, and with $t = 0$, $\mathbf{r}_c = \text{constant} \times h^{-r}$. Applying the transformation (149.3) and the condition that the coefficients in these expressions should remain unchanged, we obtain
+The change in the spatial scale must, in particular, bring about a similar change in the correlation radius of the fluctuations ($r_c \rightarrow r_c/u$); this ensures that the asymptotic form of the correlation function $\sim \exp(-r/r_c)$ is invariant. According to the definitions (148.6) and (148.11), with $h = 0$ the correlation radius $r_c = \text{constant} \times t^{-\nu}$, and with $t = 0$, $r_c = \text{constant} \times h^{-\mu}$. Applying the transformation (149.3) and the condition that the coefficients in these expressions should remain unchanged, we obtain
 \[\Delta_t = 1/\nu, \quad \Delta_h = 1/\mu.\tag{149.4}\]
 Let us next consider the change in the thermodynamic potential due to an infinitesimal change in the field $h$. According to (144.2),
 \[\dd \Phi = -V\eta \dd h\]
@@ -755,7 +755,7 @@ Let us next consider the change in the thermodynamic potential due to an infinit
 \[Vu^{-d} \cdot \eta u^{\Delta_\eta} \cdot \dd hu^{\Delta_h} = V\eta \dd h,\]
 we find
 \[\Delta_\eta = d - \Delta_h = d - 1/\mu.\tag{149.5}\]
-Thus the dimensions $\Delta_r$, $\Delta_h$ and $\Delta_\eta$ are expressed in terms of the two critical indices $\mu$ and $\nu$. The requirement of scale invariance of the other relations leads to the expression of the other critical indices in terms of these two.
+Thus the dimensions $\Delta_t$, $\Delta_h$ and $\Delta_\eta$ are expressed in terms of the two critical indices $\mu$ and $\nu$. The requirement of scale invariance of the other relations leads to the expression of the other critical indices in terms of these two.
 
 Let us specify the condition for invariance of the ``equation of state'' of the system, i.e.~the expression of the order parameter in terms of the temperature and the field, $\eta = \eta(t, h)$. This means that we must have
 \[\eta(tu^{\Delta_t}, hu^{\Delta_h}) = u^{\Delta_\eta} \eta(t, h).\]
@@ -764,72 +764,45 @@ The solution of this functional equation has the form
 % Source PDF 510
 \origpage{491}%
 Similar arguments can be applied to the thermodynamic potential $\Phi(t, h)$, or more precisely to its singular part, which we shall use $\Phi$ below to denote. Being additive, the total thermodynamic potential of the body is proportional to its volume. Hence the requirement of its invariance under the scale transformation may be written
-\[\frac{1}{u^d} \Phi(tu^{d_1}, hu^{d_1}) = \frac{1}{u^d} \Phi(tu^{1/\nu}, hu^{1/\mu}) = \Phi(t, h),\]
+\[\frac{1}{u^d} \Phi(tu^{\Delta_t}, hu^{\Delta_h}) = \frac{1}{u^d} \Phi(tu^{1/\nu}, hu^{1/\mu}) = \Phi(t, h),\]
 from which
-\[\Phi(t, h) = h^{d_\mu} \phi(t/h^{\mu/\nu}).\tag{149.7}\]
+\[\Phi(t, h) = h^{\dd \mu} \phi(t/h^{\mu/\nu}).\tag{149.7}\]
 The functions $f$ and $\phi$ in (149.6) and (149.7) are of course related, since $-\partial \Phi / \partial h = \eta V$. These expressions have been written for $h > 0$; in view of the symmetry of the effective Hamiltonian under the changes $h \rightarrow -h$, $\eta \rightarrow -\eta$, the formulae for $h < 0$ are obtained from those given above by making these same changes.\fn{It may be mentioned once more, however, that in the effective Hamiltonian $\eta$ appears as a variable over which the continuum integration is taken in the integral over states. In the thermodynamic formulae, $\eta$ is the equilibrium value of the order parameter, which is given by the derivative $\partial \Phi / \partial h$ (or $\partial \Omega / \partial h$) of the thermodynamic potential determined from the integral over states. The symmetry of the effective Hamiltonian leads, of course, to an analogous symmetry in the thermodynamic relations.}
 
 Similar arguments can be based on (149.7). As already mentioned in connection with (148.18), for a given non-zero $h$ the thermodynamic functions have no singularity with respect to $t$ and must therefore have expansions in integral powers of this variable. This means that, when $h \neq 0$ and $t \rightarrow 0$, the function $\phi(x)$ in (149.7) is expanded in integral powers of the small variable $x = t/h^{\mu/\nu}$. The first terms in this expansion are
 \[\Phi(t, h) \propto h^{\mu d} \left[ 1 + c_1 \frac{t}{h^{\mu/\nu}} + c_2 \frac{t^2}{h^{2\mu/\nu}} + \dots \right],\tag{149.8}\]
 where $c_1$ and $c_2$ are constant coefficients. Now, applying the condition that the order parameter and the specific heat, calculated as
 \[\eta = -\frac{1}{V} \frac{\partial \Phi}{\partial h}, \quad C_p \cong -T_c \frac{\partial^2 \Phi}{\partial t^2},\]
-should have the forms $\eta \propto h^{1/\theta}$ and $C_p \propto h^{-\sigma}$ as $t \rightarrow 0$ (these correspond to the strong-field case), we get two relations between the critical indices:
+should have the forms $\eta \propto h^{1/\delta}$ and $C_p \propto h^{-\varepsilon}$ as $t \rightarrow 0$ (these correspond to the strong-field case), we get two relations between the critical indices:
 \[(\mu \delta - 1) \delta = 1, \quad \mu \left( \frac{2}{\nu} - \delta \right) = \varepsilon;\]
 % Source PDF 511
 \origpage{492}%
 it is easily verified that they in fact follow from the relations derived previously by a different method.
 
-Next, let $t$ be non-zero; then the thermodynamic quantities have no singularity when $h$ passes through zero, and so the function $\Phi(t, h)$ can be expanded in integral powers of $h$. This means that for $h \rightarrow 0$ and $t \neq 0$ the expansion of the function $\phi(x)$ in powers of the small variable $1/x = h^{\mu/t}$ must have the form
-\[\phi(x) \propto x^{rd} [1 + c_1 x^{-r/\mu} + c_2 x^{-2r/\mu} + \dots];\]
-the factor $x^{rd}$ compensates the non-integral power $h^{\dd \mu}$, and the expansion variable $x^{-r/\mu} \propto h$. The expansion is, however, different for $t > 0$ and for $t < 0$. When $t > 0$, the potential $\Phi(t, h)$ contains only even powers of $h$, since the derivative $-\partial\Phi/\partial h = V\eta$ must be (in the symmetrical phase) an odd function of $h$:
-\[\Phi \propto r^d \left[ 1 + c_2 \frac{h^2}{t^{2r/\mu}} + \dots \right], \quad t > 0, \quad h \rightarrow 0.\tag{149.9}\]
-As $h \rightarrow 0$, the specific heat must behave as $t^{-\alpha}$, and the order parameter must be $\eta = \eta h \propto h t^{-\gamma}$ (corresponding to the weak-field case); it is easily seen that the resulting relations are again equivalent to those already known. If the temperature $t < 0$, then the expansion of $\Phi(t, h)$ as $h \rightarrow 0$ contains all integral powers of $h$:
-\[\Phi \propto (-t)^{rd} \left[ 1 + c_1 \frac{h}{(-t)^{r/\mu}} + c_2 \frac{h^2}{(-t)^{2r/\mu}} + \dots \right], \quad t < 0, \quad h \rightarrow 0\tag{149.10}\]
+Next, let $t$ be non-zero; then the thermodynamic quantities have no singularity when $h$ passes through zero, and so the function $\Phi(t, h)$ can be expanded in integral powers of $h$. This means that for $h \rightarrow 0$ and $t \neq 0$ the expansion of the function $\phi(x)$ in powers of the small variable $1/x = h^{\mu/\nu}/t$ must have the form
+\[\phi(x) \propto x^{\nu d} [1 + c_1 x^{-\nu/\mu} + c_2 x^{-2\nu/\mu} + \dots];\]
+the factor $x^{\nu d}$ compensates the non-integral power $h^{\dd \mu}$, and the expansion variable $x^{-\nu/\mu} \propto h$. The expansion is, however, different for $t > 0$ and for $t < 0$. When $t > 0$, the potential $\Phi(t, h)$ contains only even powers of $h$, since the derivative $-\partial\Phi/\partial h = V\eta$ must be (in the symmetrical phase) an odd function of $h$:
+\[\Phi \propto t^{\nu d} \left[ 1 + c_2 \frac{h^2}{t^{2\nu/\mu}} + \dots \right], \quad t > 0, \quad h \rightarrow 0.\tag{149.9}\]
+As $h \rightarrow 0$, the specific heat must behave as $t^{-\alpha}$, and the order parameter must be $\eta = \chi h \propto h t^{-\gamma}$ (corresponding to the weak-field case); it is easily seen that the resulting relations are again equivalent to those already known. If the temperature $t < 0$, then the expansion of $\Phi(t, h)$ as $h \rightarrow 0$ contains all integral powers of $h$:
+\[\Phi \propto (-t)^{\nu d} \left[ 1 + c_1 \frac{h}{(-t)^{\nu/\mu}} + c_2 \frac{h^2}{(-t)^{2\nu/\mu}} + \dots \right], \quad t < 0, \quad h \rightarrow 0\tag{149.10}\]
 (with, of course, different coefficients $c_1$ and $c_2$).\fn{If (149.10) relates, say, to fields $h > 0$, the formula for $h < 0$ is obtained from it by the substitution $h \rightarrow -h$. It may be recalled (see \S{}144) that for $t < 0$ the states in fields of opposite sign refer to physically identical ``phases'' differing in the sign of the order parameter (both spontaneous and field-induced); as $h \rightarrow 0$, the two phases are in equilibrium with each other.} It is easily verified that the required form $(-t)^\beta$ is obtained for the spontaneous ($h$-independent) order parameter.
 
 The transformation of the correlation radius has been discussed above. We have still to consider the correlation function of the fluctuations of the parameter $\eta$ for $t \rightarrow 0$ and apply the conditions for scale invariance of the expression
-\[G(r) = \text{constant} \times r^{-(d-2+\varepsilon)} \quad (t = 0).\]
+\[G(r) = \text{constant} \times r^{-(d-2+\zeta)} \quad (t = 0).\]
 Here it must be assumed that the fluctuating quantities $\eta(\mathbf{r})$ at different points in space are transformed independently in the same way as the mean
 % Source PDF 512
 \origpage{493}%
-value $\eta$. It is important that the distances $r$ concerned are small compared with the correlation radius, but large compared with interatomic distances. Then the correlation function is transformed by $G \rightarrow Gu^{2\dd \eta}$, and we have the condition
+value $\eta$. It is important that the distances $r$ concerned are small compared with the correlation radius, but large compared with interatomic distances. Then the correlation function is transformed by $G \rightarrow Gu^{2\Delta_\eta}$, and we have the condition
 \[d + 2 - \frac{2}{\mu} = \zeta.\tag{149.11}\]
 This also is a consequence of the relations already known.
 
 Let us finally consider the numerical values of the critical indices. The experimental results and numerical calculations indicate that (in three-dimensional space) the indices $\alpha$ and $\zeta$ are quite small: $\alpha \sim 0.1$, $\zeta \sim 0.05$. The first line of the following table gives the values of the other indices found by putting $\alpha = \zeta = 0$ ($d = 3$). The second line gives the values obtained by taking for $\alpha$ and $\zeta$ the values estimated by Wilson's method (\S{}147) for transitions described by an effective Hamiltonian (147.6) with a single order parameter:
 
-$\alpha$
-$\beta$
-$\gamma$
-$\delta$
-$\varepsilon$
-$\mu$
-$\nu$
-$\zeta$
-
-
-
-
-0
-$\frac{1}{3}$
-$\frac{4}{3}$
-5
-0
-$\frac{2}{5}$
-$\frac{2}{3}$
-0
-
-
-0.08
-0.33
-1.26
-4.8
-0.05
-0.40
-0.64
-0.04
-
-(149.12)
+\[\begin{array}{cccccccc}
+\alpha & \beta & \gamma & \delta & \varepsilon & \mu & \nu & \zeta\\[2pt]\hline
+0&\tfrac13&\tfrac43&5&0&\tfrac25&\tfrac23&0\\
+0.08&0.33&1.26&4.8&0.05&0.40&0.64&0.04
+\end{array}\tag{149.12}\]
 
 \section{Isolated and critical points of continuous transition}
 
@@ -844,8 +817,8 @@ The curve of phase transitions of the second kind in the \emph{PT}-plane separat
 In the Landau theory, the properties of a substance near such a point may be investigated by the method (\S{}143) of expansion in powers of the order parameter (L. D. Landau, 1935).
 
 In the expansion (143.3) the critical point is given by the vanishing of the two coefficients $A(P, T)$ and $B(P, T)$; if $A = 0$ but $B > 0$ we have a transition of the second kind, and so the curve of such transitions terminates only where $B$ changes sign. For the state of the body at the critical point itself to be stable, it is necessary that the fifth-order term should be identically zero and the sixth-order term should be positive. Thus we start from the expansion
-\[\Phi(P, T, \eta) = \Phi_0(P, T) + A(P, T)\eta^2 + B(P, T)\eta^4 + D(P, T)\eta^8,\tag{150.1}\]
-with $A_{cr} = 0$, $B_{cr} = 0$, $D_{cr} > 0$ at the critical point.
+\[\Phi(P, T, \eta) = \Phi_0(P, T) + A(P, T)\eta^2 + B(P, T)\eta^4 + D(P, T)\eta^6,\tag{150.1}\]
+with $A_{\mathrm{cr}} = 0$, $B_{\mathrm{cr}} = 0$, $D_{\mathrm{cr}} > 0$ at the critical point.
 
 In the unsymmetrical phase, the minimisation of the thermodynamic potential gives
 \[\eta^2 = \frac{1}{3D} [-B + \sqrt{(B^2 - 3AD)}].\tag{150.2}\]
@@ -853,21 +826,21 @@ For the entropy $S = -\partial\Phi/\partial T$ of this phase we have, omitting t
 \[C_p = \frac{Ta^2}{2\sqrt{(B^2 - 3AD)}},\tag{150.3}\]
 where only the term whose denominator vanishes at the critical point is shown.
 
-Let $T_0 = T_0(P)$ be the temperature for which $B^2 - 3AD = 0$; it is evident that $T_0 = T_{cr}$ when $P = P_{cr}$. The first term in the expansion of $B^2 - 3AD$ in powers of $T - T_0$ is
+Let $T_0 = T_0(P)$ be the temperature for which $B^2 - 3AD = 0$; it is evident that $T_0 = T_{\mathrm{cr}}$ when $P = P_{\mathrm{cr}}$. The first term in the expansion of $B^2 - 3AD$ in powers of $T - T_0$ is
 \[B^2 - 3AD = -3a_0D_0(T - T_0).\tag{150.4}\]
 Near the critical point, the difference $T_c(P) - T_0(P)$ is a second-order small quantity: since we have $A = 0$ when $T = T_c(P)$, the difference
 \[T_c(P) - T_0(P) = -B^2/3a_0D_0,\tag{150.5}\]
-and tends to zero as $B^2$ when $P \rightarrow P_{cr}$.
+and tends to zero as $B^2$ when $P \rightarrow P_{\mathrm{cr}}$.
 
 Substitution of (150.4) in (150.3) gives
-\[C_p = \left( \frac{T^2 a^3}{12D} \right)_{cr}^{1/2} \frac{1}{\sqrt{(T_0 - T)}};\tag{150.6}\]
-to the same accuracy, the coefficient in this formula may be taken at $T_{cr}$ instead of $T_0$. Thus the specific heat of the unsymmetrical phase increases as $1/\sqrt{(T_0 - T)}$ as the critical point is approached.
+\[C_p = \left( \frac{T^2 a^3}{12D} \right)_{\mathrm{cr}}^{1/2} \frac{1}{\sqrt{(T_0 - T)}};\tag{150.6}\]
+to the same accuracy, the coefficient in this formula may be taken at $T_{\mathrm{cr}}$ instead of $T_0$. Thus the specific heat of the unsymmetrical phase increases as $1/\sqrt{(T_0 - T)}$ as the critical point is approached.
 
 % Source PDF 514
 \origpage{495}%
 For states actually on the curve of transitions of the second kind, we find, substituting $A = 0$ in (150.3) (or (150.5) in (150.6)),
-\[C_p^{(0)} = T_{cr} a_{cr}^2 / 2B.\tag{150.7}\]
-The quantity $B$ is zero at the critical point and is proportional to $T - T_{cr}$ (or $P - P_{cr}$) near that point.
+\[C_p^{(\mathrm{II})} = T_{\mathrm{cr}} a_{\mathrm{cr}}^2 / 2B.\tag{150.7}\]
+The quantity $B$ is zero at the critical point and is proportional to $T - T_{\mathrm{cr}}$ (or $P - P_{\mathrm{cr}}$) near that point.
 
 Let us now determine the specific heat of the unsymmetrical phase, on a line of transitions of the first kind but again near the critical point. At points on this line, two different phases (symmetrical and unsymmetrical) are in equilibrium with each other. The value of the parameter $\eta$ in the unsymmetrical phase is determined by the condition of equilibrium $\Phi(\eta) = \Phi_0$, and at the same time we must have $\partial\Phi/\partial\eta = 0$. Substitution of $\Phi$ in (150.1) gives the equations
 \[A + B\eta^2 + D\eta^4 = 0, \quad A + 2B\eta^2 + 3D\eta^4 = 0,\]
@@ -878,9 +851,9 @@ and substitution of this value in the equation $\Phi(\eta) = \Phi_0$ then gives
 This is the equation of the line of transitions of the first kind.
 
 The specific heat of the unsymmetrical phase on this line is found by simply substituting (150.9) in (150.3):
-\[C_p^{(0)} = T_{cr}^2 a_{cr}^2 / |B|.\tag{150.10}\]
+\[C_p^{(\mathrm{I})} = T_{\mathrm{cr}}^2 a_{\mathrm{cr}}^2 / |B|.\tag{150.10}\]
 Comparison with (150.7) shows that the specific heat on the line of transitions of the first kind is twice as great as on the line of transitions of the second kind at the same distance from the critical point. The heat of transition from the unsymmetrical to the symmetrical phase is
-\[\begin{aligned} q &= T_{cr}(S_0 - S) \\ &= (aT/2D)_{cr} |B|. \end{aligned}\tag{150.11}\]
+\[\begin{aligned} q &= T_{\mathrm{cr}}(S_0 - S) \\ &= (aT/2D)_{\mathrm{cr}} |B|. \end{aligned}\tag{150.11}\]
 We can also show that the curve of transitions of the first kind passes smoothly into the curve of transitions of the second kind at the critical point. On the first curve, the derivative $\dd T/\dd P$ is determined by the condition
 \[2D \dd A + 2A \dd D - B \dd B = 0,\]
 obtained by differentiating (150.9). The equation of the curve of transitions of the second kind is $A = 0$, so that $\dd T/\dd P$ is determined by the condition $\dd A = 0$. At the critical point, $A = 0$ and $B = 0$, so that the two conditions coincide and $\dd T/\dd P$ has no discontinuity. Similarly, it can be shown that the second derivative $\dd^2T/\dd P^2$ does have a discontinuity.
@@ -893,26 +866,26 @@ We know already that the Landau theory, on which the results given here are base
 
 Let us next consider (again in terms of the Landau theory) some properties of points of intersection of lines of phase transition of the first and second kinds.
 
-The symmetry of the unsymmetrical phase in a phase transition of the second kind is determined (as shown in \S{}145) by the minimisation of the fourth-order terms in the expansion of $\Phi$ as functions of the coefficients $\gamma_i = \eta_i/\eta$. These terms also depend on $P$ and $T$, however, and it may happen that the unsymmetrical phase has different symmetries on different parts of the line of transitions. In the simplest such case, we have an intersection of a line of transitions of the second kind ($AC$ in Fig.~67) with one of tran-
-
-sitions of the first kind ($BD$). The region I is the symmetrical phase; the symmetry groups of phases II and III are sub-groups of that of phase I. They are not, however, in general sub-groups of each other, and therefore the curve
-\begin{figure}[htbp]
+The symmetry of the unsymmetrical phase in a phase transition of the second kind is determined (as shown in \S{}145) by the minimisation of the fourth-order terms in the expansion of $\Phi$ as functions of the coefficients $\gamma_i = \eta_i/\eta$. These terms also depend on $P$ and $T$, however, and it may happen that the unsymmetrical phase has different symmetries on different parts of the line of transitions. In the simplest such case, we have an intersection of a line of transitions of the second kind ($AC$ in Fig.~67) with one of transitions of the first kind ($BD$). 
+\begin{figure}[H]
   \centering\input{figures/fig067}
   \caption{}\label{fig:67}
 \end{figure}
+The region I is the symmetrical phase; the symmetry groups of phases II and III are sub-groups of that of phase I. They are not, however, in general sub-groups of each other, and therefore the curve
+
 
 % Source PDF 516
 \origpage{497}%
-BD separating these phases is a line of transitions of the first kind. At $B$, all three phases are identical.\fn{The fluctuation corrections may probably cause a singularity at $B$, the curves $AB$ and $CB$ forming a cusp.}
+$BD$ separating these phases is a line of transitions of the first kind. At $B$, all three phases are identical.\fn{The fluctuation corrections may probably cause a singularity at $B$, the curves $AB$ and $CB$ forming a cusp.}
 
 Figure 68 shows a possible type of intersection of several lines of transitions of the second kind. If I is the most symmetrical phase, the symmetry groups of phases II and III are sub-groups of that of phase I, and that of phase IV is a sub-group of both those of phases II and III.\fn{A point of intersection of the type shown in Fig.~67 is called \emph{bicritical} in the literature, and one as in Fig.~68 \emph{tetracritical}.}
 \begin{figure}[htbp]
   \centering\input{figures/fig068}
   \caption{}\label{fig:68}
 \end{figure}
-Finally, it remains to consider the case where the third-order terms in the expansion of the thermodynamic potential do not vanish identically. In this case the condition for the existence of a point of continuous phase transition requires that the coefficients $C_u(P, T)$ of the third-order invariants in the expansion (145.6) should vanish, as well as $A(P, T)$. It is evident that this is possible only if there is not more than one third-order invariant, since otherwise we should obtain more than two equations for the two unknowns $P$ and $T$. When there is only one third-order invariant, the two equations $A(P, T) = 0$, $C(P, T) = 0$ determine pairs of values of $P$ and $T$, i.e.~there are isolated points of continuous phase transition.
+Finally, it remains to consider the case where the third-order terms in the expansion of the thermodynamic potential do not vanish identically. In this case the condition for the existence of a point of continuous phase transition requires that the coefficients $C_\alpha(P, T)$ of the third-order invariants in the expansion (145.6) should vanish, as well as $A(P, T)$. It is evident that this is possible only if there is not more than one third-order invariant, since otherwise we should obtain more than two equations for the two unknowns $P$ and $T$. When there is only one third-order invariant, the two equations $A(P, T) = 0$, $C(P, T) = 0$ determine pairs of values of $P$ and $T$, i.e.~there are isolated points of continuous phase transition.
 
-Since these points are isolated, they must lie in a certain way at the intersection of curves (in the $PT$-plane) of phase transitions of the first kind. Since such isolated points of continuous transition have not yet been observed experimentally, we shall not pause to give a detailed discussion here, but simply mention the results.\fn{See L. Landau, \emph{Zhurnal éksperimentalnof i teoreticheskof fiziki} 7, 19, 1937; translation in \emph{Collected Papers of L. D. Landau}, p. 193, Pergamon, Oxford, 1965.}
+Since these points are isolated, they must lie in a certain way at the intersection of curves (in the $PT$-plane) of phase transitions of the first kind. Since such isolated points of continuous transition have not yet been observed experimentally, we shall not pause to give a detailed discussion here, but simply mention the results.\fn{See L. Landau, \emph{Zhurnal éksperimental'noĭ i teoreticheskoĭ fiziki} 7, 19, 1937; translation in \emph{Collected Papers of L. D. Landau}, p. 193, Pergamon, Oxford, 1965.}
 
 The simplest type is that shown in Fig.~69a. Phase I has the higher symmetry, and phases II and III the same lower symmetry, these two phases
 % Source PDF 517
@@ -1006,8 +979,9 @@ and $S$ becomes
 This completes the first stage of the calculation.
 
 It is now convenient to assign to each lattice point the four possible directions from it and to number them by a quantity $\nu = 1, 2, 3, 4$, say, as follows:
+\[\input{figures/directions}\]
 
-We define as an auxiliary quantity $W_r(k, l, \nu)$ the sum over all possible paths of length $r$ from some given point $k_0, l_0, \nu_0$ to a point $k, l, \nu$ (each bond having as usual the factor $\e^{\ii t\phi}$, where $\phi$ is the change of direction to the next bond); the final step to the point $k, l, \nu$ must not be from the point to which the arrow $\nu$ is directed.\fn{In fact $W_r(k, l, \nu)$ depends, of course, only on the differences $k-k_0, l-l_0$.} With this definition, $W_r(k_0, l_0, \nu_0)$ is the sum over all loops leaving the point $k_0, l_0$ in the direction $\nu_0$ and returning to that point. It is evident that
+We define as an auxiliary quantity $W_r(k, l, \nu)$ the sum over all possible paths of length $r$ from some given point $k_0, l_0, \nu_0$ to a point $k, l, \nu$ (each bond having as usual the factor $\e^{\frac12\ii\phi}$, where $\phi$ is the change of direction to the next bond); the final step to the point $k, l, \nu$ must not be from the point to which the arrow $\nu$ is directed.\fn{In fact $W_r(k, l, \nu)$ depends, of course, only on the differences $k-k_0, l-l_0$.} With this definition, $W_r(k_0, l_0, \nu_0)$ is the sum over all loops leaving the point $k_0, l_0$ in the direction $\nu_0$ and returning to that point. It is evident that
 \[f_r = \frac{1}{2r} \sum_{k_0, l_0, \nu_0} W_r(k_0, l_0, \nu_0):\tag{151.7}\]
 both sides contain the sum over all single loops, but $\sum W_r$ contains each loop $2r$ times, since it can be traversed in two opposite directions and can be assigned to each of $r$ starting points on it.
 
@@ -1231,7 +1205,7 @@ As the critical point is approached, the derivative $(\partial p/\partial t)_\et
 \[C_p \propto (\partial p/\partial \eta)_t^{-1}.\tag{153.15}\]
 The divergence of this expression as the critical point is approached is stronger than that of $C_v$; the term $C_v$ has therefore been omitted in comparison with $C_p$.
 
-Lastly, let us consider the asymmetry of the curve of coexistence of phases near the critical point (V. L. Pokrovskil, 1972). As already mentioned, this asymmetry can occur only when terms are taken into account in the effective Hamiltonian which make it no longer symmetrical under the transformation
+Lastly, let us consider the asymmetry of the curve of coexistence of phases near the critical point (V. L. Pokrovskiĭ, 1972). As already mentioned, this asymmetry can occur only when terms are taken into account in the effective Hamiltonian which make it no longer symmetrical under the transformation
 % Source PDF 535
 \origpage{516}%
 $h \rightarrow -h$, $\eta \rightarrow -\eta$. The first such term is\fn{The inclusion in the effective Hamiltonian of a term $\sim \eta^2 t$ would not destroy the symmetry, since such a term could be eliminated by simply applying a transformation $\eta \rightarrow \eta + \text{constant} \times t$. In this connection it may be recalled (cf.~the footnote following (149.7)) that $\eta$ in the effective Hamiltonian is only a continuum integration variable, and therefore the transformation mentioned does not affect the integral over states.} $\sim \eta^2 h$; its occurrence may be formally regarded as resulting from the replacement of $t$ in the effective Hamiltonian by $t + \text{constant} \times h$, so that

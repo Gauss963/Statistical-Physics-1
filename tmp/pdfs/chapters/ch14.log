@@ -1096,20 +1096,14 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <7> on input line 15.
 ) [2]
-[3] [4] (figures/fig062) [5] [6] [7] [8]
-Underfull \hbox (badness 1521) in paragraph at lines 185--187
-\TU/lmr/m/n/10.95 For a quantitative investigation of the transition, we write 
-the equilibrium condition
- []
-
-(figures/fig063) (figures/fig064) [9] [10] [11] [12] [13] [14] [15] [16]
-[17] (figures/fig065) [18] [19] [20] [21] [22] [23] [24] [25] [26] [27]
-[28] [29] [30] [31] [32] [33] (figures/fig066) [34] [35] (figures/fig067)
-(figures/fig068) [36] (figures/fig069) [37] [38] (figures/fig070)
-(figures/fig071) [39] (figures/fig072) [40] [41] [42] [43] [44] (figures/fig073
-) [45] [46] [47] [48] (figures/fig074) [49] [50] (figures/fig075)) [51]
-[52] (ch14.aux)
+[3] [4] (figures/fig062) [5] [6] [7] [8] (figures/fig063) (figures/fig064)
+[9] [10] [11] [12] [13] [14] [15] [16] [17] (figures/fig065) [18] [19] [20]
+[21] [22] [23] [24] [25] [26] [27] [28] [29] [30] [31] [32] [33]
+(figures/fig066) [34] [35] (figures/fig067) [36] (figures/fig068) [37]
+(figures/fig069) [38] (figures/fig070) (figures/fig071) [39] (figures/fig072)
+[40] (figures/directions) [41] [42] [43] [44] [45] (figures/fig073) [46]
+[47] [48] (figures/fig074) [49] [50] [51] (figures/fig075)) [52] (ch14.aux)
 Package rerunfilecheck Info: File `ch14.out' has not changed.
 (rerunfilecheck)             Checksum: 1C54325115C8851A7EE48330E5E6FF15;3599.
  )
-Output written on ch14.xdv (52 pages, 1802628 bytes).
+Output written on ch14.xdv (52 pages, 1806528 bytes).

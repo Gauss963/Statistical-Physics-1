@@ -22,4 +22,36 @@ line(293,lambda s:s.replace(r'\eta^4',r'\eta^3',1))
 edit(482,('_a',r'_\alpha'))
 edit(483,(r'\bullet',r'\alpha'))
 line(1019,lambda s:s.replace(r'\quad (151.11) \end{aligned}',r'\end{aligned}\tag{151.11}'))
+
+line(186,lambda s:s.replace('equilibrium condition',r'equilibrium condition\hspace{0pt plus 0.8em}'))
+edit(487,('O_h^2','O_h^9'))
+line(357,r'''\[\left.\begin{array}{clllc}
+\text{(a)}&(000)&&&O_h\\
+\text{(b)}&(\tfrac12\,\tfrac12\,\tfrac12)&&&O_h\\
+\text{(c)}&(\tfrac14\,\tfrac14\,\tfrac14),&(-\tfrac14\;{-}\tfrac14\;{-}\tfrac14)&&T_d\\
+\text{(d)}&(0\,\tfrac14\,\tfrac14),&(\tfrac14\,0\,\tfrac14),&(\tfrac14\,\tfrac14\,0),&\\
+ &(0\,\tfrac14\;{-}\tfrac14),&(-\tfrac14\,0\,\tfrac14),&(\tfrac14\;{-}\tfrac14\,0)&D_{2h}
+\end{array}\right\}\tag{145.13}\]''')
+edit(488,('u_e',r'u_\alpha'),(r'e^{2\pi i',r'\e^{2\pi\ii '))
+for group in ((380,382,384),(393,395)):
+ a=[]
+ for j in group:
+  s=raw.splitlines()[j-1].replace('$','')
+  a.append(r'\mathrm{'+s[:2]+'}&'+s[3:].replace('), (','),&(').replace(r' \& cyclic',r'\ \text{\& cyclic}').replace('cyclic}, (','cyclic},&('))
+ for j in group[1:]:line(j,'')
+ line(group[0],r'\[\begin{array}{@{}rllll@{}}'+'\\\\\n'.join(a)+r'\end{array}\]')
+edit(489,('ABC_2',r'\mathrm{ABC}_2'),('AB_3',r'\mathrm{AB}_3'),('[htbp]','[H]'))
+edit(492,('Omega_i','Omega_t'))
+line(462,'')
+edit(493,('Omega_r','Omega_t'),(r'\partial r',r'\partial \mathbf{r}'),(r'$\Omega_t$ is',r'$\Omega_t$ is\fn{'+raw.splitlines()[461]+'}'))
+edit(495,(r'\langle \Delta\eta \rangle_V^2',r'\langle (\Delta\eta)^2 \rangle_V'))
+edit(497,(r'&= \Omega +',r'&= \bar\Omega +'),(r'\partial r',r'\partial \mathbf{r}'),(r'd\Gamma',r'\dd\Gamma'))
+line(534,r'''\[\begin{aligned}
+\Omega[\eta(\mathbf r)] &=-T\log\sum_N \e^{\mu N/T}\int\exp\left(-\frac{E_N(p,q)}{T}\right)\\
+&\quad{}\times\prod_{\mathbf k}\delta(\eta'_{\mathbf k}-\eta'_{\mathbf k}(p,q;N))\,
+\delta(\eta''_{\mathbf k}-\eta''_{\mathbf k}(p,q;N))\,\dd\Gamma_N,
+\end{aligned}\tag{147.2}\]''')
+edit(498,("eta_k' =","eta_k ="),('_k',r'_{\mathbf{k}}'),(r'\e^{ik',r'\e^{\ii\mathbf{k}'))
+edit(499,(r'\bar{\eta}',r'\tilde{\eta}'))
+
 save()

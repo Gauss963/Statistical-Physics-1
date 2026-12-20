@@ -1,4 +1,3 @@
-numbering 151 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16]
 465 batioa | batio
 467 critical phenomena | 
 468 kina firstkind wzll | first
@@ -9,7 +8,7 @@ numbering 151 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16]
 473 transitions critical phenomena | 
 474 dpldt acjt fvldn dwldn | 
 475 second kind critical phenomena fihv miniraising | minimising
-476 effect external attj | 
+476 effect external attj | plus
 477 transitions second critical phenomena singlevalued terra | term
 478 zzhi | 
 479 phase transitions second kind critical phenomena | 
@@ -20,10 +19,9 @@ numbering 151 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16]
 484 change | 
 485 transitions second kind critical phenomena katf | 
 486 facecentred | face
-487 critical phenomena thirdorder super lattices | superlattices array
+487 critical phenomena thirdorder super lattices | superlattices array clllc
 488 showft liix | shown aligned
-math 488 e^{2\pi i(x+y+z)}
-489 phase transitions second kind critical phenomena vrtyf facecentred acyclic fourthorder | 
+489 phase transitions second kind critical phenomena vrtyf facecentred acyclic fourthorder | array rllll
 490 cosn iyiysys formedthe | aligned formed
 491 phase transitions second kind critical phenomena wocexp jtrcl sufl | suffix
 492 parameter | 
@@ -32,9 +30,8 @@ math 488 e^{2\pi i(x+y+z)}
 495 second kind critical phenomena akri | aligned
 496 uiic viyv | 
 497 critical phenomena riog | aligned
-math 497 \Omega = -T \log \sum_N e^{\mu N/T} \int e^{-E_N(p, q)T} \dd \Gamma_N,\tag{147.1}
-498 effective hamiltonian tlog fexp shortrange | range
-math 498 \Omega[\eta(\mathbf{r})] = -T \log \sum_{\mathbf{R}} e^{\mu N/T} \int \exp \left( -\f
+math 497 \Omega = -T \log \sum_N e^{\mu N/T} \int e^{-E_N(p, q)T} \dd\Gamma_N,\tag{147.1}
+498 effective hamiltonian tlog fexp shortrange | aligned range
 499 transitions second kind phenomena riog kdrjurfc | 
 500 hamiltionian numbei pokrovskii | number pokrovskil
 501 transitions second kind phenomena kttk tfdfc toig | aligned
@@ -79,4 +76,4 @@ math 527 v = \frac{1}{n} \sim \frac{1}{n_e} - \frac{\eta}{n_e^2},\tag{152.9}
 533 kind phenomena thatt ctft fppldrfli | 
 534 fluctuation cpoc dtirl pokrovskfl nonsingular | pokrovskil
 535 phase transitions second kind critical phenomena constantxa constantxi | gathered
-14 535 155 tags 12 sections 0 problems 5 solutions
+14 535 156 tags 12 sections 0 problems 5 solutions

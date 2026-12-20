@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics,scale=1]
+\mixaxes{T}
+\coordinate (A) at (.63,1.91);
+\def\boundary{(0,0)--(0,2.95) to[bend left=9] (.99,1.91) to[bend left=8] (2.36,1.2)
+ to[bend left=9] (5,2.95)--(5,0)}
+\tier{\boundary --cycle}
+\draw[track] \boundary;
+\draw[isotherm] (.63,0)--(A);\draw[level] (0,1.91)--(.99,1.91);
+\fill (A) circle (1.15pt) node[above left=1pt,plotlabel] {A};
+\end{tikzpicture}

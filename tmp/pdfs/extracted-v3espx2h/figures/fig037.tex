@@ -1,0 +1,17 @@
+\begin{tikzpicture}[mechanics,scale=1]
+\mixaxes{T}
+\coordinate (A) at (0,1.43);
+\coordinate (B) at (2.44,1.43);
+\coordinate (C) at (5,1.43);
+\coordinate (D) at (0,2.34);
+\coordinate (E) at (5,2.98);
+\def\boundary{(0,0)--(D) to[bend left=7] (B) to[bend left=6] (E) -- (5,0)}
+\tier{\boundary --cycle}
+\draw[track] \boundary;
+\draw[isotherm] (A)--(C);
+\fill (A) circle (1.15pt) node[left] {A};
+\fill (B) circle (1.15pt) node[below=1pt,plotlabel] {B};
+\fill (C) circle (1.15pt) node[right] {C};
+\fill (D) circle (1.15pt) node[left] {D};
+\fill (E) circle (1.15pt) node[right] {E};
+\end{tikzpicture}

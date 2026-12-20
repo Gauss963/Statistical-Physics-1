@@ -1,0 +1,40 @@
+% Sites are labelled by the integer pair k,l. Keep text off the bonds.
+\begin{tikzpicture}[mechanics,x=.96cm,y=.96cm,font=\scriptsize,
+ labelsite/.style={inner sep=.4pt,text=black},
+ bond/.style={BodyBlue,very thick}]
+\foreach \x/\n/\a in {0/3/a,4.59/4/b,10.21/5/c}{
+ \begin{scope}[xshift=\x cm]
+ \foreach \i in {0,...,\n} \foreach \j in {0,...,\n}
+   \fill[Guide] (\i,-\j) circle(1.55pt);
+ \node[font=\small] at (.5*\n,.61) {(\a)};
+ \end{scope}}
+\draw[bond] (1,-1)--(2,-1)--(2,-2);
+\node[labelsite] at (1,-.59) {$kl$};
+\node[labelsite] at (2,-.59) {$k{+}1,l$};
+\node[labelsite] at (2,-2.4) {$k{+}1,l{-}1$};
+\begin{scope}[xshift=4.59cm]
+ \draw[bond] (2,-1) rectangle (3,-2) (1,-2) rectangle (2,-3);
+ \fill[ForceRed] (2,-2) circle(2.1pt);
+ \node[labelsite] at (2,-.59) {$kl$};
+ \node[labelsite] at (3,-.59) {$k{+}1,l$};
+ \node[labelsite] at (.21,-1.58) {$k{-}1,l{-}1$};
+ \node[labelsite] at (1.45,-1.58) {$k,l{-}1$};
+ \node[labelsite] at (3.24,-2.4) {$k{+}1,l{-}1$};
+ \node[labelsite] at (.69,-3.4) {$k{-}1,l{-}2$};
+ \node[labelsite] at (2,-3.4) {$k,l{-}2$};
+\end{scope}
+\begin{scope}[xshift=10.21cm]
+ \draw[bond] (3,-1) rectangle (4,-2);
+ \draw[FieldTeal,very thick] (1,-2) rectangle (2,-4);
+ \node[labelsite] at (3,-.59) {$kl$};
+ \node[labelsite] at (4,-.59) {$k{+}1,l$};
+ \node[labelsite] at (.72,-1.58) {$k{-}2,l{-}1$};
+ \node[labelsite] at (2.05,-1.58) {$k{-}1,l{-}1$};
+ \node[labelsite] at (2.98,-2.39) {$k,l{-}1$};
+ \node[labelsite] at (4.25,-2.39) {$k{+}1,l{-}1$};
+ \node[labelsite] at (.22,-2.54) {$k{-}2,l{-}2$};
+ \node[labelsite] at (2.83,-3.4) {$k{-}1,l{-}2$};
+ \node[labelsite] at (.68,-4.4) {$k{-}2,l{-}3$};
+ \node[labelsite] at (2.12,-4.4) {$k{-}1,l{-}3$};
+\end{scope}
+\end{tikzpicture}

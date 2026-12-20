@@ -1,0 +1,590 @@
+% Source PDF 210
+\chapter{Solids}
+\origpage{191}%
+\section{Solids at low temperatures}
+
+\lead{Solids} form another suitable topic for the application of statistical methods of calculating the thermodynamic quantities. A characteristic property of solids is that the atoms in them execute only small vibrations about certain equilibrium positions, the crystal lattice sites. The configuration of the lattice sites which corresponds to thermal equilibrium of the body is preferred, i.e.~distinguished from all other possible distributions, and must therefore be regular. In other words, a solid in thermal equilibrium must be \emph{crystalline}.
+
+According to classical mechanics, all the atoms are at rest at absolute zero, and the potential energy of their interaction must be a minimum in equilibrium. At sufficiently low temperatures, therefore, the atoms must always execute only small vibrations, i.e.~all bodies must be solid. In reality, however, quantum effects may bring about exceptions to this rule. One such is liquid helium, the only substance which remains liquid at absolute zero (at pressures that are not too high); all other substances solidify well before quantum effects become important.\fn{Quantum effects become important when the de Broglie wavelength corresponding to the thermal motion of the atoms becomes comparable with the distances between atoms. In liquid helium this occurs at 2--3\textdegree{}K.}
+
+For a body to be solid its temperature must certainly be small in comparison with the energy of interaction of the atoms (in practice, all solids melt or decompose at higher temperatures). From this it results that the vibrations of atoms in a solid about their equilibrium positions are always small.
+
+As well as crystals, there exist in Nature also \emph{amorphous} solids, in which the atoms vibrate about randomly situated points. Such bodies are thermodynamically metastable, and must ultimately become crystalline. In practice, however, the relaxation times are so long that amorphous bodies behave as if stable for an almost unlimited time. All the following calculations apply equally to both crystalline and amorphous substances. The only difference is that, since amorphous bodies are not in equilibrium, Nernst's theorem does not apply to them, and as $T \rightarrow 0$ their entropy tends to a non-zero value.
+
+% Source PDF 211
+\origpage{192}%
+Consequently, for amorphous bodies the formula (64.7) derived below for the entropy has to be augmented by some constant $S_0$ (and the free energy by a corresponding term $-TS_0$); we shall omit this unimportant constant, which, in particular, does not affect the specific heats of a body.
+
+The residual entropy, which does not vanish as $T \rightarrow 0$, may also be observed in crystalline solids, because of what is called \emph{ordering} of crystals. If the number of crystal lattice sites at which atoms of a given kind can be situated is equal to the number of such atoms, there will be one atom near each site; that is, the probability of finding an atom (of the kind in question) in the neighbourhood of each site is equal to unity. Such crystals are said to be \emph{completely ordered}. There are also, however, crystals in which the atoms may be not only at their ``own'' positions (i.e.~those which they occupy in complete ordering) but also at certain ``other'' positions. In that case the number of sites that may be occupied by an atom of the given kind is greater than the number of such atoms, and the probability of finding atoms of this kind at either the old or the new sites will not be unity.
+
+For example, solid carbon monoxide is a molecular crystal, in which the CO molecule can have two opposite orientations differing by interchange of the two atoms; the number of sites that may be occupied by carbon (or oxygen) atoms is here equal to twice the number of these atoms.
+
+In a state of complete thermodynamic equilibrium at absolute zero, any crystal must be completely ordered, and the atoms of each kind must occupy entirely definite positions.\fn{Strictly speaking, this statement also is valid only if quantum effects are neglected. The latter may become important (at $T = 0$) if the amplitude of the zero-point vibrations of the atoms in the lattice is comparable with the interatomic distances. In a ``quantum crystal'' of this kind, a situation is in principle possible where the number of sites in the ground state (the state at $T = 0$) exceeds the number of atoms. The ``zero-point'' defects (free vacancies) then present in the lattice are, however, not localised at any particular sites as they would be in a ``classical'' crystal, and represent a collective property of the lattice without disturbing its strict periodicity; see A. F. Andreev and I. M. Lifshits, \emph{Soviet Physics JETP} 29, 1107, 1969.} However, because the processes of lattice rearrangement are slow, especially at low temperatures, a crystal which is incompletely ordered at a high temperature may in practice remain so even at very low temperatures. This ``freezing'' of the disorder leads to the existence of a constant residual term in the entropy of the crystal. For instance, in the example of the CO crystal mentioned above, if the CO molecules have the two orientations with equal probability, the residual entropy will be $S_0 = \log 2$.
+
+Let $N$ be the number of unit cells in the lattice, and $\nu$ the number of atoms in each cell. Then the number of atoms is $N\nu$. Of the total number of degrees of freedom $3N\nu$, three correspond to translational and three to rota%
+% Source PDF 212
+\origpage{193}%
+tional motion of the body as a whole. The number of vibrational degrees of freedom is therefore $3N\nu - 6$, but since $3N\nu$ is extremely large we can, of course, neglect 6 and assume that the number of vibrational degrees of freedom is just $3N\nu$.
+
+It should be emphasised that in discussing solids we shall entirely ignore the ``internal'' (electronic) degrees of freedom of the atoms. Hence, if these degrees of freedom are important (as they may be, for example, in metals), the following formulae will relate only to the \emph{lattice part} of the thermodynamic quantities for the solid, which is due to the vibrations of the atoms. In order to obtain the total values of these quantities, the electronic part must be added to the lattice part.
+
+In mechanical terms, a system with $3N\nu$ vibrational degrees of freedom may be regarded as an assembly of $3N\nu$ independent oscillators, each corresponding to one normal mode of vibration. The thermodynamic quantities relating to one vibrational degree of freedom have already been calculated in \S{}49. From the formulae there we can immediately write down the free energy of the solid as\fn{Quantised vibrations were first used by Einstein (1907) to calculate the thermodynamic quantities for a solid.}
+\[F = N\varepsilon_0 + T \sum_{\alpha} \log(1 - e^{-\hbar\omega_{\alpha}/T}).\tag{64.1}\]
+The summation is over all $3N\nu$ normal vibrations, which are labelled by the suffix $\alpha$.\fn{See (71.7) for an integral form of this.} We have added to the sum over vibrations a term $N\varepsilon_0$ which represents the energy of all the atoms in the body in their equilibrium positions (more precisely, when executing their ``zero-point'' vibrations); this term depends on the density, but not on the temperature: $\varepsilon_0 = \varepsilon_0(N/V)$.
+
+Let us now consider the limiting case of low temperatures. For small $T$, only the terms with low frequencies ($\hbar\omega_{\alpha} \sim T$) are of importance in the sum over $\alpha$. But vibrations with low frequencies are just ordinary \emph{sound waves}, whose wavelength is related to the frequency by $\lambda \sim u/\omega$, where $u$ is the velocity of sound. In sound waves the wavelength is large in comparison with the lattice constant ($\lambda \gg a$), and so $\omega \ll u/a$. In other words, the vibrations can be regarded as sound waves at temperatures such that
+\[T \ll \hbar u/a.\tag{64.2}\]
+Let us assume that the body is isotropic (an amorphous solid). In an isotropic solid, longitudinal sound waves can be propagated (with velocity $u_l$) and so can transverse waves with two independent directions of polarisation and equal velocities of propagation $u_t$; see \emph{Elasticity}, \S{}22. The frequency
+% Source PDF 213
+\origpage{194}%
+of these waves is linearly related to the absolute magnitude of the wave vector $\mathbf{k}$ by $\omega = u_l k$ or $\omega = u_t k$.
+
+The number of vibrational modes in the spectrum of sound waves with absolute magnitude of the wave vector lying in the interval $\dd k$ and with a given polarisation is $V \cdot 4\pi k^2 \dd k/(2\pi)^3$, where $V$ is the volume of the body. Putting for one of the three independent polarisations $k = \omega/u_l$ and for the other two $k = \omega/u_t$, we find that the interval $\dd \omega$ contains altogether
+\[V \frac{\omega^2 \dd \omega}{2\pi^2} \left( \frac{1}{u_l^3} + \frac{2}{u_t^3} \right)\tag{64.3}\]
+vibrations.
+
+A mean velocity of sound $\bar{u}$ can be defined according to the formula
+\[\frac{3}{\bar{u}^3} = \frac{2}{u_t^3} + \frac{1}{u_l^3}.\]
+Then the expression (64.3) becomes
+\[V \cdot 3\omega^2 \dd \omega/2\pi^2 \bar{u}^3.\tag{64.4}\]
+In this form it is applicable not only to isotropic bodies but also to crystals, where $\bar{u} = \bar{u}(V/N)$ must be understood as the velocity of propagation of sound in the crystal, averaged in a certain way. The determination of the averaging procedure requires the solution of the problem (which belongs to the theory of elasticity) of the propagation of sound in a crystal of given symmetry.\fn{In an anisotropic medium, there are in general three different branches of the sound-wave spectrum, in each of which the velocity of propagation is dependent on direction (see \emph{Elasticity}, \S{}23).}
+
+By means of (64.4) we can change from the summation in (64.1) to integration, obtaining
+\[F = N\varepsilon_0 + T \frac{3V}{2\pi^2 \bar{u}^3} \int_0^\infty \log(1 - e^{-\hbar\omega/T}) \omega^2 \dd \omega;\tag{64.5}\]
+because of the rapid convergence of the integral when $T$ is small, the integration can be taken from 0 to $\infty$. This expression (apart from the term $N\varepsilon_0$) differs from the formula (63.10) for the free energy of black-body radiation only in that the velocity of light $c$ is replaced by the velocity of sound $\bar{u}$ and a factor $\frac{3}{2}$ appears. This resemblance is not surprising, since the frequency of sound vibrations is related to their wave number by the same type of linear formula as is valid for photons. The integers $v_\alpha$ in the energy levels $\Sigma v_\alpha \hbar\omega_\alpha$ of a system of sound oscillators may be regarded as occupation numbers of the
+% Source PDF 214
+\origpage{195}%
+various quantum states with energies $\varepsilon_\alpha = \hbar\omega_\alpha$, the values of these numbers being arbitrary (as in Bose statistics). The appearance of the extra factor $\frac{3}{2}$ in (64.5) is due to the fact that sound vibrations have three possible directions of polarisation instead of two as for photons.
+
+Thus, without having to repeat the calculations, we can use the expression (63.11) derived in \S{}63 for the free energy of black-body radiation, if $c$ is replaced by $\bar{u}$ and a factor $\frac{3}{2}$ included. The free energy of a solid is therefore
+\[F = N\varepsilon_0 - V \cdot \pi^2 T^4 / 30(\hbar\bar{u})^3;\tag{64.6}\]
+the entropy is
+\[S = V \cdot 2\pi^2 T^3 / 15(\hbar\bar{u})^3,\tag{64.7}\]
+the energy
+\[E = N\varepsilon_0 + V \cdot \pi^2 T^4 / 10(\hbar\bar{u})^3,\tag{64.8}\]
+and the specific heat
+\[C = 2\pi^2 T^3 V / 5(\hbar\bar{u})^3.\tag{64.9}\]
+Thus the specific heat of a solid at low temperatures is proportional to the cube of the temperature\fn{It may be recalled that when ``electronic degrees of freedom'' are present these formulae give only the lattice part of the thermodynamic quantities. However, even when there is an electronic part (as in metals) it begins to affect the specific heat, for example, only at temperatures of a few degrees.} (P. Debye, 1912). We write the specific heat as $C$ simply (not distinguishing $C_v$ and $C_p$), since at low temperatures the difference $C_p - C_v$ is a quantity of a higher order of smallness than the specific heat itself (see \S{}23; here $S \propto T^3$ and so $C_p - C_v \propto T^7$).
+
+For solids having a simple crystal lattice (elements and simple compounds) the $T^3$ law for the specific heat does in fact begin to hold at temperatures of the order of tens of degrees, but for bodies with a complex lattice this law may be expected to be satisfactorily obeyed only at much lower temperatures.
+
+\section{Solids at high temperatures}
+
+Let us now turn to the opposite limiting case of high temperatures (of order $T \gg \hbar u/a$, where $a$ is the lattice constant). In this case we can put $\log(1 - e^{-\hbar\omega_\alpha/T}) \cong \log(\hbar\omega_\alpha/T) - \hbar\omega_\alpha/2T$, and formula (64.1) becomes
+\[F = N\varepsilon'_0 + T \sum_{\alpha} \log(\hbar\omega_{\alpha}/T),\tag{65.1}\]
+\[\text{where } \varepsilon'_0 = \varepsilon_0 - \sum_{\alpha} \frac{1}{2} \hbar\omega_{\alpha}.\]
+The sum over $\alpha$ contains altogether $3N\nu$ terms. We define the ``geometric mean'' frequency $\bar{\omega}$ by
+\[\log \bar{\omega} = \frac{1}{3N\nu} \sum_{\alpha} \log \omega_{\alpha}.\tag{65.2}\]
+% Source PDF 215
+\origpage{196}%
+Then the free energy of the solid is given by
+\[F = N\varepsilon'_0 - 3N\nu T \log T + 3N\nu T \log \hbar \bar{\omega}.\tag{65.3}\]
+The mean frequency $\bar{\omega}$, like $\bar{u}$, is a function of the density, $\bar{\omega}(V/N)$.
+
+From (65.3) we find the energy of the body, $E = F - T \partial F / \partial T$:
+\[E = N\varepsilon'_0 + 3N\nu T.\tag{65.4}\]
+The case of high temperatures corresponds to the classical treatment of the vibrations of the atoms; it is therefore clear why formula (65.4) accords exactly with the law of equipartition (\S{}44): apart from the constant $N\varepsilon_0$, an energy $T$ corresponds to each of the $3N\nu$ vibrational degrees of freedom.
+
+For the specific heat we have
+\[C = Nc = 3N\nu,\tag{65.5}\]
+where $c = 3\nu$ is the specific heat per cell. We again write the specific heat as $C$ simply, since in solids the difference between $C_p$ and $C_v$ is always negligible (see the end of \S{}67).
+
+Thus at sufficiently high temperatures the specific heat of a solid is constant and depends only on the number of atoms in the body. In particular, the specific heat per atom must be the same for different elements with a simple crystal lattice ($\nu = 1$) and equal to 3; this is \emph{Dulong and Petit's law}. At ordinary temperatures this law is well satisfied for many elements. Formula (65.5) is valid at high temperatures for a number of simple compounds also, but for more complex compounds it gives a limiting value of the specific heat which in general is not reached before the substance melts or decomposes.
+
+Substituting (65.5) in (65.3) and (65.4), we can write the free energy and energy of a solid as
+\[F = N\varepsilon'_0 - NcT \log T + NcT \log \hbar \bar{\omega},\tag{65.6}\]
+\[E = N\varepsilon'_0 + NcT.\tag{65.7}\]
+The entropy $S = -\partial F / \partial T$ is
+\[S = Nc \log T - Nc \log (\hbar \bar{\omega} / e).\tag{65.8}\]
+Formula (65.1) can also, of course, be derived directly from classical statistics, using the general formula (31.5)
+\[F = -T \log \int' e^{-E(p,q)/T} \dd \Gamma.\tag{65.9}\]
+For a solid, the integration over the coordinates in this integral is carried out as follows. Each atom is regarded as being situated near a particular lattice site, and the integration over its coordinates is taken only over a small
+% Source PDF 216
+\origpage{197}%
+neighbourhood of that site. It is clear that all the points in the region of integration thus defined will correspond to physically different microstates, and no additional factor is needed in the integral.\fn{Whereas it was for a gas, where the integration over the coordinates of each particle was taken over the whole volume (cf.~the end of \S{}31).}
+
+We substitute in (65.9) the energy expressed in terms of the coordinates and momenta of the normal modes:
+\[E(p, q) = \frac{1}{2} \sum_{\alpha} (p_{\alpha}^2 + \omega_{\alpha}^2 q_{\alpha}^2),\tag{65.10}\]
+and write $\dd \Gamma$ in the form
+\[\dd \Gamma = \frac{1}{(2\pi\hbar)^{3N\nu}} \prod_{\alpha} \dd p_{\alpha} \dd q_{\alpha}.\]
+Then the integral becomes a product of $3N\nu$ integrals, all of the form
+\[\int_{-\infty}^{\infty} \int_{-\infty}^{\infty} \exp \{-(p_{\alpha}^2 + \omega_{\alpha}^2 q_{\alpha}^2)/2T\} \dd p_{\alpha} \dd q_{\alpha} = 2\pi T/\omega_{\alpha},\]
+leading to formula (65.1); because of the rapid convergence of the integral, the integration over $q_{\alpha}$ may be extended from $-\infty$ to $\infty$.
+
+At sufficiently high temperatures (provided that the solid does not melt or decompose) the effects of anharmonic vibrations of the atoms may become appreciable. The nature of these effects as regards the thermodynamic quantities for the body may be investigated as follows; cf.~the similar calculations for gases in \S{}49. Taking into account the terms following the quadratic terms in the expansion of the potential energy of the vibrations in powers of $q_{\alpha}$, we have
+\[E(p, q) = f_2(p, q) + f_3(q) + f_4(q) + \dots,\]
+where $f_2(p, q)$ denotes the harmonic expression (65.10) (a quadratic form in $q_{\alpha}$ and $p_{\alpha}$), and $f_3(q), f_4(q), \dots$ are forms homogeneous in all the coordinates $q_{\alpha}$, of degree three, four, etc. Substituting in the partition function in (65.9) $q_{\alpha} = q'_{\alpha} \sqrt{T}, p_{\alpha} = p'_{\alpha} \sqrt{T}$, we obtain
+\[\begin{aligned} Z &= \int' e^{-E(p, q)/T} \dd \Gamma \\ &= T^{3N\nu} \int' \exp \{-f_2(p', q') - \sqrt{T}f_3(q') - Tf_4(q') - \dots\} \dd \Gamma'. \end{aligned}\]
+We see that, when the integrand is expanded in powers of the temperature, all odd powers of $\sqrt{T}$ are multiplied by odd functions of the coordinates, which give zero on integration over the coordinates. Hence $Z$ is a series $Z = Z_0 + TZ_1 + T^2Z_2 + \dots$ which contains only integral powers of the
+% Source PDF 217
+\origpage{198}%
+temperature. On substitution in (65.9), the first correction term to the free energy will accordingly be of the form
+\[F_{\text{anh}} = AT^2,\tag{65.11}\]
+i.e.~proportional to the square of the temperature. In the specific heat it gives a correction\fn{This correction is usually negative (corresponding to positive $A$ in (65.11)).} proportional to the temperature itself. It should be emphasised that the expansion under discussion here is essentially one in powers of the ratio $T/\varepsilon_0$, which is always small, and not, of course, in powers of the ratio $T/\hbar\bar{\omega}$, which in the present case is large.
+
+\problems
+
+\problem Determine the maximum work which can be obtained from two identical solid bodies at temperatures $T_1$ and $T_2$ when their temperatures are made equal.
+
+\solution The solution is similar to that in \S{}43, Problem 12, and gives
+\[|R|_{\max } = Nc(\sqrt{T_1} - \sqrt{T_2})^2.\]
+\problem Determine the maximum work which can be obtained from a solid when it is cooled from a temperature $T$ to the temperature $T_0$ of the medium (at constant volume).
+
+\solution From formula (20.3) we have
+\[|R|_{\max } = Nc(T - T_0) + NcT_0 \log(T_0/T).\]
+\section{Debye's interpolation formula}
+
+Thus in both the limiting cases of low and high temperatures it is possible to make a sufficiently complete calculation of the thermodynamic quantities for a solid. In the intermediate temperature range, such a calculation in a general form is impossible, since the sum over frequencies in (64.1) depends considerably on the actual frequency distribution over the whole spectrum of vibrations of the body concerned.
+
+It is therefore of interest to construct a single interpolation formula giving the correct values of the thermodynamic quantities in the two limiting cases. More than one such formula can be found, of course, but we should expect that a reasonable interpolation formula will give at least a qualitatively correct description of the behaviour of the body throughout the intermediate range.
+
+The form of the thermodynamic quantities for a solid at low temperatures is given by the distribution (64.4) of the frequencies in the vibration spectrum.
+
+% Source PDF 218
+\origpage{199}%
+At high temperatures it is important that all the $3N\nu $ vibrations are excited. To construct the required interpolation formula, therefore, it is reasonable to start from a model in which the law (64.4) (which in reality is valid only at low frequencies) governs the frequency distribution over the whole vibration spectrum, the spectrum beginning at $\omega = 0$ and terminating at some finite frequency $\omega_m$ determined by the condition that the total number of vibrations is equal to the correct value $3N\nu $:
+\[\frac{3V}{2\pi^2\bar{u}^3} \int_0^{\omega_m} \omega^2 \dd \omega = \frac{V\omega_m^3}{2\pi^2\bar{u}^3} = 3N\nu ,\]
+whence
+\[\omega_m = \bar{u}(6\pi^2N\nu /V)^{1/3}.\tag{66.1}\]
+Thus the frequency distribution in this model is given by the formula
+\[9N\nu \omega^2 \dd \omega/\omega_m^3 \quad (\omega \leq \omega_m)\tag{66.2}\]
+for the number of vibrations with frequencies in the interval $\dd \omega$ (here $\bar{u}$ has been expressed in terms of $\omega_m$).
+
+Changing from the sum in (64.1) to an integral, we now have
+\[F = N\varepsilon_0 + T \cdot \frac{9N\nu }{\omega_m^3} \int_0^{\omega_m} \omega^2 \log(1 - e^{-\hbar\omega/T}) \dd \omega.\]
+The \emph{Debye temperature} or \emph{characteristic temperature} $\Theta$ of the body is defined by
+\[\Theta = \hbar\omega_m\tag{66.3}\]
+(and is, of course, dependent on the density of the body). Then
+\[F = N\varepsilon_0 + 9N\nu T(T/\Theta)^3 \int_0^{\Theta/T} z^2 \log(1 - e^{-z}) \dd z.\tag{66.4}\]
+Integrating by parts and using the \emph{Debye function}
+\[D(x) = \frac{3}{x^3} \int_0^x \frac{z^3 \dd z}{e^z - 1},\tag{66.5}\]
+we can rewrite this formula as
+\[F = N\varepsilon_0 + N\nu T[3 \log(1 - e^{-\Theta/T}) - D(\Theta/T)].\tag{66.6}\]
+% Source PDF 219
+\origpage{200}%
+Hence the energy $E = F - T \partial F / \partial T$ is
+\[E = N\varepsilon_0 + 3N\nu TD(\Theta/T)\tag{66.7}\]
+and the specific heat is
+\[C = 3N\nu \{D(\Theta/T) - (\Theta/T) D'(\Theta/T)\}.\tag{66.8}\]
+Figure 8 shows a graph of $C/3N\nu $ as a function of $T/\Theta$.
+\begin{figure}[htbp]
+  \centering\input{figures/fig008}
+  \caption{}\label{fig:8}
+\end{figure}
+Formulae (66.6)--(66.8) are the required interpolation formulae for the thermodynamic quantities for a solid (P. Debye, 1912).
+
+It is easy to see that in both limiting cases these formulae in fact give the correct results. For $T \ll \Theta$ (low temperatures) the argument $\Theta/T$ of the Debye function is large. In a first approximation we can replace $x$ by $\infty$ in the upper limit of the integral in the definition (66.5) of $D(x)$; the resulting definite integral is $\pi^4/15$, and so\fn{Replacing $\int_0^x$ by $\int_0^\infty - \int_x^\infty$, expanding $(e^x - 1)^{-1}$ in the second integrand in powers of $e^{-x}$, and integrating term by term, we find that, for $x \gg 1$,
+\[D(x) = \frac{\pi^4}{5x^3} - 3e^{-x}\{1 + O(1/x)\}.\]
+The value given in the text is therefore correct to within exponentially small terms.}
+\[D(x) \cong \pi^4/5x^3 \quad (x \gg 1).\]
+Substituting this in (66.8), we obtain
+\[C = (12N\nu \pi^4/5)(T/\Theta)^3,\tag{66.9}\]
+which is the same as (64.9). At high temperatures ($T \gg \Theta$) the argument of the Debye function is small; for $x \ll 1$ we have $D(x) \cong 1$ to a first approx%
+% Source PDF 220
+\origpage{201}%
+imation,\fn{For $x \ll 1$ a direct expansion of the integrand in powers of $x$ and integration term by term gives
+\[D(x) = 1 - \frac{3}{8}x + \frac{1}{20}x^2 - \dots\]} and (66.8) gives $C = 3N\nu$, again in full agreement with the previous result (65.5).\fn{The specific heat at high temperatures accurate to the next term in the expansion is
+\[C = 3N\nu\{1 - \frac{1}{20}(\Theta/T)^2\}.\]}
+
+It is useful to point out that the actual form of the function $D(x)$ is such that the criterion of applicability of the limiting expressions for the specific heat is the relative magnitude of $T$ and $\frac{1}{4}\Theta$: the specific heat may be regarded as constant for $T \gg \frac{1}{4}\Theta$ and proportional to $T^3$ for $T \ll \frac{1}{4}\Theta$.\fn{As examples, the values of $\Theta$ for a number of substances, derived from their specific-heat values, are Pb 90\textdegree{}, Ag 210\textdegree{}, Al 400\textdegree{}, KBr 180\textdegree{}, NaCl 280\textdegree{}. For diamond, $\Theta$ is particularly large, $\sim 2000^\circ$.}
+
+According to Debye's formula, the specific heat is some universal function of the ratio $\Theta/T$. In other words, according to this formula, the specific heats of bodies must be the same if the bodies are in \emph{corresponding states}, i.e.~have the same value of $\Theta/T$.
+
+Debye's formula gives a good description of the variation of specific heat with temperature (as far as can be expected from an interpolation formula) only for certain substances with simple crystal lattices: most of the elements, and some simple compounds such as the halides. It is inapplicable in practice to substances of more complex structure; this is quite reasonable, since in such substances the vibration spectrum is extremely complicated.
+
+\section{Thermal expansion of solids}
+
+The term proportional to $T^4$ in the free energy at low temperatures (64.6) can be regarded as a small correction to $F_0 = N\varepsilon_0(V/N)$. The small correction to the free energy (for given $V$ and $T$) is equal to the small correction to the thermodynamic potential $\Phi$ (for given $P$ and $T$; see (15.12)). We can therefore write immediately
+\[\Phi = \Phi_0(P) - \pi^2 T^4 V_0(P) / (30(\hbar\bar{u})^3).\tag{67.1}\]
+Here $\Phi_0(P)$ is the temperature-independent part of the thermodynamic potential, $V_0(P)$ the volume expressed as a function of pressure by means of the relations $P = -\partial F_0 / \partial V = -N \dd \varepsilon_0 / \dd V$, and $\bar{u} = \bar{u}(P)$ is the mean velocity of sound, expressed in terms of the pressure by means of the same relations. The
+% Source PDF 221
+\origpage{202}%
+dependence of the volume of the body on the temperature is given by $V = \partial\Phi/\partial P$:
+\[V = V_0(P) - \frac{\pi^2 T^4}{30\hbar^3} \frac{\dd }{\dd P} \left( \frac{V_0}{\bar{u}^3} \right).\tag{67.2}\]
+The thermal expansion coefficient is
+\[\alpha = (1/V)(\partial V/\partial T)_P = -\frac{2\pi^2 T^3}{15\hbar^3 V_0} \frac{\dd }{\dd P} \left( \frac{V_0}{\bar{u}^3} \right).\tag{67.3}\]
+We see that at low temperatures $\alpha$ is proportional to the cube of the temperature. This result is already obvious from Nernst's theorem (\S{}23) together with the $T^3$ law for the specific heat.
+
+Similarly, at high temperatures we can consider the second and third terms in (65.6) as small corrections to the first term (we must always have $T \ll \varepsilon_0$ if the body is solid), and obtain
+\[\Phi = \Phi_0(P) - NcT \log T + NcT \log \hbar \bar{\omega}(P),\tag{67.4}\]
+whence
+\[V = V_0(P) + (NcT/\bar{\omega}) \dd \bar{\omega}/\dd P.\tag{67.5}\]
+The thermal expansion coefficient is
+\[\alpha = (Nc/V_0 \bar{\omega}) \dd \bar{\omega}/\dd P,\tag{67.6}\]
+and is independent of the temperature.
+
+When the pressure increases, the atoms in a solid come closer together, and the amplitude of their vibrations (for a given energy) decreases, i.e.~the frequency increases. Thus $\dd \bar{\omega}/\dd P > 0$, so that $\alpha > 0$, and solids expand when the temperature rises. Similar considerations show that the coefficient $\alpha$ given by formula (67.3) is also positive.
+
+Finally, we can make use of the law of corresponding states given at the end of \S{}66. The statement that the specific heat is a function only of the ratio $T/\Theta$ is equivalent to saying that the thermodynamic potential, for example, is of the form
+\[\Phi = \Phi_0(P) + \Theta f(T/\Theta).\tag{67.7}\]
+The volume is
+\[V = V_0(P) + (\dd \Theta/\dd P) [f - (T/\Theta)f'],\]
+and the thermal expansion coefficient is
+\[\alpha = -(T/V_0 \Theta^2) (\dd \Theta/\dd P) f''.\]
+Similarly, we find the heat function $W = \Phi - T \partial \Phi / \partial T$ and the specific heat $C = \partial W / \partial T$:
+\[C = -(T/\Theta) f''.\]
+
+% Source PDF 222
+\origpage{203}%
+Taking the ratio of the two expressions for $\alpha$ and $C$, we obtain
+\[\frac{\alpha}{C} = \frac{1}{\Theta V_0(P)} \frac{\dd \Theta}{\dd P}.\tag{67.8}\]
+Thus, within the limits of validity of the law of corresponding states, the ratio of the thermal expansion coefficient to the specific heat of a solid is independent of temperature (\emph{Grüneisen's law}).
+
+It has already been mentioned that in solids the difference between the specific heats $C_p$ and $C_v$ is very slight. At low temperatures this is a general consequence of Nernst's theorem, which applies to all bodies. At high temperatures we have, using the thermodynamic relation (16.9),
+\[C_p - C_v = -T \frac{\alpha^2 V_0^2}{\dd V_0/\dd P},\]
+where $\alpha = \alpha(P)$ is the thermal expansion coefficient (67.6). We see that the difference $C_p - C_v$ is proportional to $T$; essentially this means that its expansion in powers of $T/\varepsilon_0$ begins with a first-order term, whereas that of the specific heat itself begins with a zero-order (constant) term. Hence it follows that in solids $C_p - C_v \ll C$ at high temperatures also.
+
+\section{Highly anisotropic crystals}
+
+It has been noted at the end of \S{}66 that Debye's formula is inapplicable in practice to crystals of complex structure. These include, in particular, highly anisotropic crystal structures of the ``layer'' and ``chain'' types. The former may be described as consisting of parallel layers of atoms, the interaction energy of the atoms within each layer being large in comparison with the coupling energy of adjacent layers. Similarly, the chain structures consist of parallel chains of atoms that are relatively weakly coupled together. The acoustic vibration spectrum of such crystals has not one but several Debye temperatures with different orders of magnitude. The $T^3$ law for the specific heat then applies only at temperatures that are low compared with the lowest Debye temperature; in the intermediate regions, different limiting laws occur (I. M. Lifshitz, 1952).
+
+Let us first consider layer structures. Such a lattice is most rigid with regard to vibrations of atoms in the plane of the layers, which we take as the $xy$-plane; the rigidities for vibrations of one layer as a whole relative to the others are relatively very small. These properties bring about a dependence of the frequency on the wave vector (the dispersion relation) in three branches of the acoustic wave spectrum, as shown by the following formulae (which
+% Source PDF 223
+\origpage{204}%
+are written here for the case of a crystal with hexagonal symmetry):
+\[\begin{aligned}\omega_1^2 &= U_1^2 \kappa^2 + u_3^2 k_z^2, & \omega_2^2 &= U_2^2 \kappa^2 + u_3^2 k_z^2, \\ \omega_3^2 &= u_3^2 \kappa^2 + u_4^2 k_z^2, & (\kappa^2 &= k_x^2 + k_y^2),\end{aligned}\tag{68.1}\]
+with $U_1, U_2 \gg u_3, u_4$. Here the velocities of propagation $U_1, U_2$ refer to vibrations of atoms in the plane of the layers, $u_3$ (in the branches $\omega_1$ and $\omega_2$) to shear vibrations of layers with respect to one another, and $u_4$ to vibrations of the relative distance between the layers.\fn{The assumption of hexagonal symmetry of the crystal has no fundamental significance, and is made only in order to give formulae (68.1) a more definite form. The velocities $U_1, \dots, u_4$ are expressed in terms of the elastic moduli $\lambda_{iklm}$ of such a crystal by
+\[U_1^2 = \lambda_{xyxy}/\rho, \quad U_2^2 = \lambda_{xxxx}/\rho, \quad u_3^2 = \lambda_{xzxz}/\rho, \quad u_4^2 = \lambda_{zzzz}/\rho,\]
+where $\rho$ is the density; these can be derived from the expressions in \emph{Elasticity}, \S{}23, Problem, by expanding in powers of the moduli $\lambda_{xzxz}$ and $\lambda_{zzzz}$, which for a layer crystal are small in comparison with $\lambda_{xxxx}$ and $\lambda_{xyxy}$. The type of vibration mentioned in the text is evident from the sense of the various components $\lambda_{iklm}$.}
+
+The expressions (68.1) are, however, insufficient for studying the thermal properties of the crystal. They are in fact only the first terms in the expansion of the functions $\omega^2(\mathbf{k})$ in powers of the wave vector. In view of the ``anomalous'' smallness of some of the coefficients in the quadratic terms in such expansions, terms of the next (fourth) order begin to be important.\fn{The equation giving the dispersion relation of waves is an algebraic equation for $\omega^2$ (see \S{}69). It is therefore the function $\omega^2(\mathbf{k})$ that has a regular expansion in powers of $k_x, k_y, k_z$. Since this function is even (see \S{}69), the expansion contains only even powers.} To ascertain their form, we note that, when the coupling between layers is entirely neglected, the dispersion relations of the waves become
+\[\omega_1^2 = U_1^2 \kappa^2, \quad \omega_2^2 = U_2^2 \kappa^2, \quad \omega_3^2 = \gamma^2 \kappa^4.\tag{68.2}\]
+The frequencies $\omega_1$ and $\omega_2$ correspond to longitudinal vibrations in the plane of the layers, and $\omega_3$ to transverse vibrations, which in this case are bending waves of the layers, regarded as free elastic thin plates (cf.~\emph{Elasticity}, \S{}25). Hence, neglecting the small fourth-order terms that depend on the coupling between the layers, we can finally write the wave dispersion relation as
+\[\omega_{1,2}^2 = U_{1,2}^2 \kappa^2 + u_3^2 k_z^2, \quad \omega_3^2 = u_3^2 \kappa^2 + u_4^2 k_z^2 + \gamma^2 \kappa^4.\tag{68.3}\]
+We shall assume that $U_1 \sim U_2, u_3 \sim u_4$, and use the notation $\eta \sim u/U$ for the small ratio which represents the coupling energy between the layers relative to that between the atoms in one layer. We shall also use the Debye temperature, or more precisely the highest of the Debye temperatures,
+% Source PDF 224
+\origpage{205}%
+$\Theta = \hbar\omega_m$, where $\omega_m \sim U/a$ is the limiting frequency of the ``hard'' vibrations ($a$ being the lattice constant); the limiting frequency of the ``soft'' vibrations is small in comparison with $\omega_m$, in the ratio $\eta$. Lastly, it is reasonable to suppose that the limiting frequency of the bending waves is of the same order as or less than $\omega_m$; let it be $\sim \omega_m$.\fn{That is, we take $\gamma \sim \omega_m a^2 \sim Ua$. It must be emphasised that the coefficient $\gamma$, which is related to the ``transverse rigidity'' of the layers, is not expressible in terms of the elastic moduli $\lambda_{iklm}$ alone.} Under these conditions, let us find the nature of the temperature dependence of the specific heat of the crystal when $T \ll \Theta$.\fn{High temperatures $T \gg \Theta$ form the classical range, in which the specific heat $C$ is constant.}
+
+With inclusion of the contribution from acoustic vibrations, the free energy of the body is given by
+\[F = N\varepsilon_0 + T \sum_{\alpha=1}^3 \int \log(1 - e^{-\hbar\omega_\alpha/T}) \frac{V \dd k_x \dd k_y \dd k_z}{(2\pi)^3},\tag{68.4}\]
+where the summation is taken over the three branches of the spectrum, and the integration over the whole range of variation of the wave vector.\fn{That is, over one reciprocal lattice cell; see (71.7).}
+
+If $T \gg \eta\Theta$, we can neglect the coupling between layers, and therefore use the spectrum (68.2). The main contribution to the free energy comes from the ``bending'' branch $\omega_3$. Because of the rapid convergence when $T \ll \Theta$, the integration over $k_x$ and $k_y$ can be extended from $-\infty$ to $\infty$. Replacing it by integration over $2\pi \kappa \dd \kappa$, we find by an obvious substitution
+\[\int_0^\infty \log(1 - e^{-\hbar\gamma\kappa^2/T}) 2\pi \kappa \dd \kappa = \frac{\pi T}{\hbar \gamma} \int_0^\infty \log(1 - e^{-x}) \dd x.\]
+The integration over $k_z$, with range $|k_z| \leq k_{z, \max} \sim 1/a$, gives a temperature-independent factor $\sim 1/a$. The result is that the temperature-dependent part of the free energy is proportional to $T^2$ and correspondingly, for the specific heat,
+\[C \propto T \quad \text{for} \quad \eta\Theta \ll T \ll \Theta.\tag{68.5}\]
+If $T \ll \eta\Theta$, we must use the full expressions (68.3) for $\omega_\alpha(\mathbf{k})$ in the integrals (68.4), and the integration over each component of $\mathbf{k}$ can be extended from $-\infty$ to $\infty$. The resulting temperature dependence of the free energy is fairly complicated, but two further limiting cases may be distinguished. If $T \gg \eta^2\Theta$, the main contribution again comes from the branch $\omega_3$, and the term in $\kappa^2$ may be omitted, leaving
+\[\omega_3^2 = u_4^2 k_z^2 + \gamma^2 \kappa^4.\]
+
+% Source PDF 225
+\origpage{206}%
+This follows since the most important range in the integral over $\kappa \dd \kappa$ is that where $\hbar \gamma \kappa^2 \sim T$, for which $\hbar u \kappa \sim \hbar u(T/\hbar \gamma)^{1/2} \sim T(\eta^2 \Theta / T)^{1/2} \ll T$. We then have
+\[\begin{aligned} & \int_{-\infty}^{\infty} \int_0^{\infty} \log \left[ 1 - \exp \left\{ -\frac{\hbar}{T} \sqrt{(u_4^2 k_z^2 + \gamma^2 \kappa^4)} \right\} \right] \cdot 2\pi \kappa \dd \kappa \dd k_z \\ & = \text{constant} \times T^2 / u_4 \gamma, \end{aligned}\]
+and so for the specific heat
+\[C \propto T^2 \quad \text{for} \quad \eta^2 \Theta \ll T \ll \eta \Theta.\tag{68.6}\]
+Lastly, when $T \ll \eta^2 \Theta$ we can show by the same method that the term in $\kappa^4$ can be omitted from (68.3), and we then return to the acoustic spectrum (68.1) with $\omega$ linearly dependent on $k$ and the specific heat given by Debye's law
+\[C \propto T^3 \quad \text{for} \quad T \ll \eta^2 \Theta.\tag{68.7}\]
+Crystals with a chain structure can be treated similarly; we shall take the direction of the chains as the $z$-axis. In this case, the dispersion relations in the three branches of the acoustic-wave spectrum are
+\[\omega_{1,2}^2 = u_{1,2}^2 \kappa^2 + u_3^2 k_z^2 + \gamma^2 k_z^4, \quad \omega_3^2 = u_3^2 \kappa^2 + U_4^2 k_z^2,\tag{68.8}\]
+where now $u_1, u_2, u_3 \ll U_4$.\fn{Here we again take the particular case of hexagonal symmetry, in this instance about the direction of the chains. The velocities $u_1, \dots, U_4$ are expressed in terms of the elastic moduli by the same formulae as in the first footnote to this section, but $\lambda_{xxxx}, \lambda_{xyxy}$ and $\lambda_{xzxz}$ are now small in comparison with $\lambda_{zzzz}$.} If the interaction between the chains is neglected, the relations (68.8) become
+\[\omega_{1,2}^2 = \gamma^2 k_z^4, \quad \omega_3^2 = U_4^2 k_z^2;\]
+the branch $\omega_3$ corresponds to longitudinal vibrations of the atoms in the chains, and the branches $\omega_1$ and $\omega_2$ to bending waves in the chains, regarded as elastic strings. If we assume $u_1 \sim u_2 \sim u_3$ and again use the small parameter $\eta \sim u/U$ and the Debye temperature $\Theta \sim \hbar U/a$, we can derive the following limiting forms for the temperature dependence of the specific heat:
+\[\left. \begin{aligned} C \propto T^{1/2} & \quad\text{for} \quad \eta \Theta \ll T \ll \Theta, \\ C \propto T^{5/2} & \quad\text{for} \quad \eta^2 \Theta \ll T \ll \eta \Theta, \\ C \propto T^3 & \quad\text{for} \quad T \ll \eta^2 \Theta. \end{aligned} \right\}\tag{68.9}\]
+% Source PDF 226
+\origpage{207}%
+\section{Crystal lattice vibrations}
+
+In the preceding sections, we have considered the thermal motion of atoms in a solid as a set of normal modes of small vibrations of the crystal lattice. Let us now consider more closely the mechanical properties of these vibrations.
+
+Each unit cell of the crystal generally contains several atoms. It is therefore necessary to specify each atom by stating which unit cell contains it and giving the number of the atom in that cell. The position of the unit cell can be defined by the radius vector $\mathbf{r}_n$ of any particular vertex of it; this takes values given by
+\[\mathbf{r}_n = n_1 \mathbf{a}_1 + n_2 \mathbf{a}_2 + n_3 \mathbf{a}_3,\tag{69.1}\]
+where $n_1, n_2, n_3$ are integers and $\mathbf{a}_1, \mathbf{a}_2, \mathbf{a}_3$ the basis lattice vectors corresponding to the edge lengths of the unit cell.
+
+We shall denote the displacements of the atoms in their vibrations by $\mathbf{u}_s$, where the suffix $s$ is the number of the atom in the cell ($s = 1, 2, \dots, \nu$, with $\nu$ the total number of atoms per cell). The Lagrangian of a crystal lattice as a mechanical system of particles executing small vibrations about their equilibrium positions (lattice sites) is
+\[L = \frac12\sum_{\mathbf n,s}m_s\dot{\mathbf u}_s^2(\mathbf n)
+ -\frac12\sum_{\substack{\mathbf n,\mathbf n'\\s,s'}}
+ \Lambda^{ss'}_{ik}(\mathbf n-\mathbf n')u_{si}(\mathbf n)u_{s'k}(\mathbf n').\tag{69.2}\]
+where the ``vector'' $\mathbf{n} = (n_1, n_2, n_3)$, $m_s$ are the masses of the atoms, and $i, k$ are vector suffixes taking the values $x, y, z$; summation over repeated suffixes is, as usual, implied. The coefficients $\Lambda$ depend only on the differences $\mathbf{n} - \mathbf{n}'$, since the interaction forces between atoms can depend only on the relative position of the lattice cells, not on their absolute position in space. These coefficients are symmetrical:
+\[\Lambda_{ik}^{ss'}(\mathbf n)=\Lambda_{ki}^{s's}(-\mathbf n),\tag{69.3}\]
+as is evident from the form of the function (69.2).
+
+The equations of motion
+\[m_s \ddot u_{si}=-\sum_{\mathbf n',s'}\Lambda_{ik}^{ss'}(\mathbf n-\mathbf n')u_{s'k}(\mathbf n')\tag{69.4}\]
+follow from the Lagrangian (69.2). Note that the coefficients $\Lambda$ satisfy certain relations which express the fact that a parallel displacement or a rotation of the lattice as a whole gives rise to no forces on the atoms. For a parallel displacement, all the $\mathbf{u}_s(\mathbf{n})$ are constant, and therefore
+\[\sum_{\mathbf n,s'}\Lambda_{ik}^{ss'}(\mathbf n)=0.\tag{69.5}\]
+% Source PDF 227
+\origpage{208}%
+We shall not pause to write out the relations that follow from the invariance under rotations.
+
+We shall seek solutions of the equations (69.4) in the form of a monochromatic plane wave
+\[\mathbf{u}_s(\mathbf{n}) = \mathbf{e}_s(\mathbf{k}) \exp [\ii(\mathbf{k} \cdot \mathbf{r}_n - \omega t)].\tag{69.6}\]
+The (complex) amplitude $\mathbf{e}_s$ depends only on the suffix $s$, i.e.~differs only for different atoms in the same cell, but not for equivalent atoms in different cells. The vectors $\mathbf{e}_s$ determine both the vibration amplitude and the direction of \emph{polarisation} of the vibrations.
+
+Substitution of (69.6) in (69.4) gives
+\[\omega^2 m_s e_{si} \exp (\ii \mathbf{k} \cdot \mathbf{r}_n) = \sum_{\mathbf{n}', s'} \Lambda_{ik}^{ss'}(\mathbf{n} - \mathbf{n}') e_{s'k} \exp (\ii \mathbf{k} \cdot \mathbf{r}_{n'}).\]
+On dividing each side by $\exp (\ii \mathbf{k} \cdot \mathbf{r}_n)$ and replacing the summation over $\mathbf{n}'$ by one over $\mathbf{n}' - \mathbf{n}$, we find
+\[\sum_{s'} \Lambda_{ik}^{ss'}(\mathbf{k}) e_{s'k} - \omega^2 m_s e_{si} = 0,\tag{69.7}\]
+where
+\[\Lambda_{ik}^{ss'}(\mathbf{k}) = \sum_{\mathbf n} \Lambda_{ik}^{ss'}(\mathbf{n}) \exp (-\ii \mathbf{k} \cdot \mathbf{r}_n).\tag{69.8}\]
+The set of linear homogeneous algebraic equations (69.7) for the amplitudes has non-zero solutions if the consistency equation
+\[\det |\Lambda_{ik}^{ss'}(\mathbf{k}) - \omega^2 m_s \delta_{ik} \delta_{ss'}| = 0\tag{69.9}\]
+is satisfied. Since the suffixes $i$ and $k$ take 3 values each, and $s$ and $s'$ $\nu$ values each, the order of the determinant is $3\nu$, so that (69.9) is an algebraic equation of degree $3\nu$ in $\omega^2$.
+
+Each of the $3\nu$ solutions of this equation determines the frequency $\omega$ as a function of the wave vector $\mathbf{k}$; this is called the \emph{dispersion relation} of the waves, and equation (69.9), which determines it, is called the \emph{dispersion equation}. Thus for any given value of the wave vector the frequency can in general take $3\nu$ different values. We can say that the frequency is a many-valued function of the wave vector, with $3\nu$ branches: $\omega = \omega_\alpha(\mathbf{k})$, where the suffix $\alpha$ labels the branches of the function.
+
+From the definition (69.8) and the equations (69.3), it follows that
+\[\begin{aligned} \Lambda_{ik}^{ss'}(\mathbf{k}) &= \Lambda_{ki}^{s's}(-\mathbf{k}) \\ &= [\Lambda_{ki}^{s's}(\mathbf{k})]^*. \end{aligned}\tag{69.10}\]
+Thus the quantities $\Lambda_{ik}^{ss'}(\mathbf{k})$ form an Hermitian matrix, and the solution of equations (69.7) is mathematically one of determining the eigenvalues and corresponding ``eigenvectors'' of such a matrix. According to the known
+% Source PDF 228
+\origpage{209}%
+properties of Hermitian matrices, the eigenvectors corresponding to different eigenvalues are orthogonal. In the present case, this means that
+\[\sum_{s=1}^\nu m_s \mathbf u_s^{(\alpha)}\cdot\mathbf u_s^{(\alpha')*} = 0 \quad \text{for } \alpha \neq \alpha',\tag{69.11}\]
+where the superscript $(\alpha)$ to the displacement vector indicates the branch of the vibration spectrum to which it belongs.\fn{The occurrence of the ``weighting'' factor $m_s$ in the relations (69.11) is due to the fact that the $\omega_\alpha^2$ are eigenvalues not of the matrix $\Lambda_{ik}^{ss'}(\mathbf{k})$ itself, but of $\Lambda_{ik}^{ss'}/\sqrt{(m_s m_{s'})}$, and the corresponding eigenvectors are $\sqrt{m_s} \mathbf u_s^{(\alpha)}$.} The equations (69.11) express the orthogonality of the polarisations in different branches of the spectrum.
+
+Owing to the symmetry of the mechanical equations of motion under time reversal, if the propagation of a wave (69.6) is possible, then so is that of a similar wave in the opposite direction. This change of direction is equivalent to a change in the sign of $\mathbf{k}$. The function $\omega(\mathbf{k})$ must therefore be even:
+\[\omega(-\mathbf{k}) = \omega(\mathbf{k}).\tag{69.12}\]
+The wave vector of the lattice vibrations has the following important property. The vector $\mathbf{k}$ appears in the expression (69.6) only through the exponential factor $\exp(\ii \mathbf{k} \cdot \mathbf{r}_n)$. But this factor is unchanged when $\mathbf{k}$ is replaced according to
+\[\mathbf{k} \rightarrow \mathbf{k} + \mathbf{b}, \quad \mathbf{b} = p_1 \mathbf{b}_1 + p_2 \mathbf{b}_2 + p_3 \mathbf{b}_3,\tag{69.13}\]
+where $\mathbf{b}$ is any vector of the reciprocal lattice, $\mathbf{b}_1, \mathbf{b}_2, \mathbf{b}_3$ are the basic vectors of that lattice, and $p_1, p_2, p_3$ are integers.\fn{The concepts used here are considered in detail in \S{}133.} This means that the wave vector of the lattice vibrations is physically indeterminate: values of $\mathbf{k}$ differing by $\mathbf{b}$ are physically equivalent. The function $\omega(\mathbf{k})$ is periodic in the reciprocal lattice:
+\[\omega(\mathbf{k} + \mathbf{b}) = \omega(\mathbf{k}),\]
+and in each branch it is therefore sufficient to consider values of the vector $\mathbf{k}$ that lie in a certain finite range, a single cell of the reciprocal lattice. If the coordinate axes (in the general case, oblique) are along the three basic vectors of the reciprocal lattice, we can take, for example, just the range
+\[-\frac{1}{2}b_i < k_i \leq \frac{1}{2}b_i.\tag{69.14}\]
+When $\mathbf{k}$ takes values in this range, the frequency $\omega(\mathbf{k})$ in each branch of the spectrum takes values that occupy a band or \emph{zone} of finite width. Different zones may, of course, partly overlap.
+
+In geometrical terms, the functional relation $\omega = \omega(\mathbf{k})$ is represented by a four-dimensional hypersurface, different sheets of which correspond to the different branches of the function. These sheets may be not completely
+% Source PDF 229
+\origpage{210}%
+separate, i.e.~they may intersect. The possible types of such intersections depend considerably on the specific symmetry of the crystal lattice. The study of this topic involves the application of group theory (see \S{}136).
+
+Among the $3\nu$ branches of the vibration spectrum, there must be some which for wavelengths large compared with the lattice constant correspond to ordinary elastic (i.e.~sound) waves in the crystal. It is known (see \emph{Elasticity}, \S{}23) that waves of three types with different dispersion relations can be propagated in a crystal regarded as a continuous medium, and for all three types $\omega$ is a homogeneous function of the first order in the components of the vector $\mathbf{k}$, and vanishes when $\mathbf{k} = 0$. Thus the $3\nu$ branches of the function $\omega(\mathbf{k})$ must include three for which the dispersion relation when $\mathbf{k}$ is small has the form
+\[\omega = kf(\mathbf{k}/k).\tag{69.15}\]
+These three types are called \emph{acoustic waves}; they are characterised by the fact that (when $\mathbf{k}$ is small) the lattice vibrates as a whole, as a continuous medium. In the limit as $\mathbf{k} \rightarrow 0$, these vibrations become a simple parallel displacement of the entire lattice.
+
+In complex lattices containing more than one atom per cell, there are a further $3(\nu-1)$ types of wave. In these branches of the spectrum, the frequency does not vanish when $\mathbf{k} = 0$, but tends to a constant limit as $\mathbf{k} \rightarrow 0$. These vibrations of the lattice are called \emph{optical vibrations}. In this case the atoms in each unit cell are in relative motion, and in the limit $\mathbf{k} = 0$ the centre of mass of the cell remains fixed.\fn{This last fact can be formally deduced directly from the equations of motion (69.7), (69.8). For $\mathbf{k} = 0$, these become
+\[\sum_{\mathbf n,s'} \Lambda_{ik}^{ss'}(\mathbf{n}) e_{s'k}=m_s\omega^2 e_{si}.\]
+Summing both sides over $s$, we have zero on the left, by (69.5), and so we must also have $\sum m_s \mathbf e_s = 0$ if the equations are consistent when $\mathbf{k} = 0$.}
+
+The $3\nu-3$ \emph{limiting frequencies} (at $\mathbf{k} = 0$) of the optical vibrations need not be all different. When the crystal has certain symmetry properties, the limiting frequencies of some of the optical branches of the spectrum may coincide or be \emph{degenerate} (see \S{}136).
+
+The function $\omega(\mathbf{k})$ with a non-degenerate limiting frequency can be expanded (near $\mathbf{k} = 0$) in powers of the components of the vector $\mathbf{k}$. Since the function $\omega(\mathbf{k})$ is even, this expansion can contain only even powers of $k_i$, and its leading terms are therefore
+\[\omega = \omega_0 + \frac{1}{2}\gamma_{ik}k_ik_k,\tag{69.16}\]
+where $\omega_0$ is the limiting frequency and the $\gamma_{ik}$ are constants.
+
+% Source PDF 230
+\origpage{211}%
+If, however, the limiting frequencies of several branches coincide, the functions $\omega(\mathbf{k})$ for these branches cannot be expanded in powers of $\mathbf{k}$, since the point $\mathbf{k} = 0$ is a singular one (a branch point) for them. We can say only that, near $\mathbf{k} = 0$, the difference $\omega - \omega_0$ will be a homogeneous function of the components of $\mathbf{k}$, of either the first or the second order (depending on the symmetry of the crystal).
+
+Concerning the whole of the foregoing discussion, it must be emphasised once more that this has related only to the \emph{harmonic} approximation, in which only those terms are taken into account, in the potential energy of the vibrating particles, which are quadratic in the displacements of the atoms. It is only in this approximation that the various monochromatic waves (69.6) do not interact but are freely propagated through the lattice. When the subsequent \emph{anharmonic} terms are taken into account, various processes of decay and scattering of these waves by one another appear. The interaction may also lead to the formation of ``bound states'' of waves (phonons; see below), as new branches of the spectrum that do not exist in the harmonic approximation.
+
+Moreover, it is assumed that the lattice is perfectly periodic, but it must be borne in mind that the perfect periodicity is to some extent perturbed, even without allowing for possible impurities and other lattice defects, if the crystal contains randomly distributed atoms of different isotopes. This perturbation, however, is comparatively small if the relative difference of atomic weights of the isotopes is small or if the abundance of one isotope greatly exceeds those of the others. In such cases the above description remains valid in a first approximation, and in subsequent approximations there occur various processes of scattering of waves by inhomogeneities in the lattice.\fn{The presence of lattice defects also brings about certain changes in its vibration spectrum, with new frequencies that correspond to ``local'' vibrations near the defects. For a study of these effects see I.M. Lifshitz and A.M. Kosevich, \emph{Reports on Progress in Physics} 29, 217, 1966.}
+
+\section{Number density of vibrations}
+
+The number of vibrations corresponding to a range $\dd^3k \equiv \dd k_x \dd k_y \dd k_z$ of the values of components of the wave vector is $\dd^3k/(2\pi)^3$ per unit volume of the crystal. The frequency distribution function $g(\omega)$ of the vibrations, which gives the number $g(\omega) \dd \omega$ of vibrations whose frequencies lie in a given range between $\omega$ and $\omega + \dd \omega$, is a characteristic of the vibration spectrum of a particular lattice. This number is, of course, different for different branches
+% Source PDF 231
+\origpage{212}%
+of the spectrum, but to simplify the notation we shall omit in this section the appropriate suffix $\alpha$ to the functions $\omega(\mathbf{k})$ and $g(\omega)$.
+
+The number $g(\omega) \dd \omega$ is the volume (divided by $8\pi^3$) in $\mathbf{k}$-space that lies between two infinitesimally close surfaces of constant frequency $\omega(\mathbf{k}) = \text{constant}$. At each point in $\mathbf{k}$-space, the gradient of the function $\omega(\mathbf{k})$ is along the normal to the constant-frequency surface through the point. It is therefore clear from the expression $\dd \omega = \dd \mathbf{k} \cdot \nabla_{\mathbf{k}} \omega(\mathbf{k})$ that the distance between two such infinitesimally close surfaces (measured along the segment of the normal between them) is $\dd \omega/|\nabla_{\mathbf{k}} \omega|$. Multiplying this by the area $\dd f_{\mathbf{k}}$ of the constant-frequency surface element and integrating over the whole surface within one cell of the reciprocal lattice, we find the required part of the volume of $\mathbf{k}$-space, and division by $(2\pi)^3$ gives the frequency distribution density:
+\[g(\omega) = \frac{1}{(2\pi)^3} \int \frac{\dd f_{\mathbf{k}}}{|\nabla_{\mathbf{k}} \omega(\mathbf{k})|}.\tag{70.1}\]
+In each zone (range of values traversed by some branch $\omega(\mathbf{k})$ in one cell of the reciprocal lattice of $\mathbf{k}$) the function $\omega(\mathbf{k})$ must have at least one minimum and one maximum. Hence it follows that this function must also have saddle-points.\fn{It can be shown (but we shall not pause to do so) that there must exist at least six saddle-points, three of each of two types, corresponding to the two signs in (70.8).} The existence of these various stationary points leads to certain properties of the frequency distribution function $g(\omega)$ (L. Van Hove, 1953).
+
+Near an extremum at some $\mathbf{k} = \mathbf{k}_0$, the difference $\omega(\mathbf{k}) - \omega_0$, where $\omega_0 = \omega(\mathbf{k}_0)$, has the form
+\[\omega - \omega_0 = \frac{1}{2} \gamma_{ik}(k_i - k_{0i})(k_k - k_{0k}).\]
+Taking the axes in $\mathbf{k}$-space along the principal axes of this quadratic form, we can write it as
+\[\omega - \omega_0 = \frac{1}{2} [\gamma_1(k_x - k_{0x})^2 + \gamma_2(k_y - k_{0y})^2 + \gamma_3(k_z - k_{0z})^2],\tag{70.2}\]
+where $\gamma_1, \gamma_2, \gamma_3$ are the principal values of the symmetrical tensor $\gamma_{ik}$.
+
+Let us first consider a minimum or maximum of $\omega(\mathbf{k})$. Then $\gamma_1, \gamma_2, \gamma_3$ have the same sign. Using instead of $k_x, k_y, k_z$ the new variables $\kappa_x, \kappa_y, \kappa_z$ according to $\kappa_x = \sqrt{|\gamma_1|}(k_x - k_{0x})$, etc., we have
+\[\omega - \omega_0 = \pm \frac{1}{2}(\kappa_x^2 + \kappa_y^2 + \kappa_z^2) = \pm \frac{1}{2}\kappa^2.\tag{70.3}\]
+In this case the constant-frequency surfaces in $\kappa$-space are spheres. Changing to integration in $\kappa$-space in (70.1), we have
+\[g(\omega) = \frac{1}{(2\pi)^3 \sqrt{\gamma}} \int \frac{\dd f_{\bm\kappa}}{|\nabla_{\bm\kappa} \omega(\bm\kappa)|}, \quad \gamma = |\gamma_1 \gamma_2 \gamma_3|.\tag{70.4}\]
+% Source PDF 232
+\origpage{213}%
+The surface element of the sphere is $\dd f_{\kappa} = \kappa^2 \dd o_{\kappa}$, where $\dd o_{\kappa}$ is the element of solid angle. The gradient of the function (70.3) is $\nabla_{\bm\kappa} \omega(\bm\kappa) = \pm \bm\kappa$. The integral in (70.4) is therefore equal to $4\pi\kappa$; expressing $\kappa$ in terms of $\omega - \omega_0$ by (70.3), we have finally
+\[g(\omega) = \frac{1}{\pi^2 \sqrt{(2\gamma)}} \sqrt{|\omega - \omega_0|}\tag{70.5}\]
+Thus the vibration number density has a square-root singularity; the derivative $\dd g/\dd \omega$ becomes infinite as $\omega \rightarrow \omega_0$.
+
+It must be borne in mind, however, that in the general case (if $\omega = \omega_0$ lies within and not on the edge of the frequency band) the constant-frequency surfaces for values of $\omega$ close to $\omega_0$ may include other sheets in other parts of the $\mathbf{k}$-space cell, as well as the ellipsoids round $\mathbf{k} = \mathbf{k}_0$. In the general case, therefore, the expression (70.5) gives only the ``singular'' part of the vibration number density, and it would be more correct to write
+\[g(\omega) = g(\omega_0) + \frac{\sqrt{|\omega - \omega_0|}}{\pi^2 \sqrt{(2\gamma)}}\tag{70.6}\]
+on one side of $\omega = \omega_0$ ($\omega < \omega_0$ for a maximum, or $\omega > \omega_0$ for a minimum), and $g(\omega) = g(\omega_0)$ on the other side.
+
+Note also that formula (70.5) does not, of course, relate to the neighbourhood of the lower edge ($\omega = 0$) of the acoustic vibration zone, where the dispersion relation has the form (69.15). It is easily seen that in this case
+\[g(\omega) = \text{constant} \times \omega^2\tag{70.7}\]
+Let us now consider the neighbourhood of a saddle-point. In this case two of the quantities $\gamma_1$, $\gamma_2$, $\gamma_3$ in (70.2) are positive and one negative, or vice versa. Instead of (70.3) we now have
+\[\omega - \omega_0 = \pm \frac{1}{2}(\kappa_x^2 + \kappa_y^2 - \kappa_z^2).\tag{70.8}\]
+Let us take the specific case of the upper sign. Then the constant-frequency surfaces for $\omega < \omega_0$ are hyperboloids of two sheets, and those for $\omega > \omega_0$ are hyperboloids of one sheet; the limiting surface $\omega = \omega_0$ is a double cone (Fig.~9, p. 214).
+
+The integration in (70.4) is now conveniently performed in cylindrical polar coordinates in $\kappa$-space; $\kappa_{\perp}$, $\kappa_z$, $\phi$, where $\kappa_{\perp} = \sqrt{(\kappa_x^2 + \kappa_y^2)}$ and $\phi$ is the polar angle in the $\kappa_x \kappa_y$-plane. The magnitude of the gradient is $|\nabla_{\bm\kappa} \omega| = \kappa$. For $\omega < \omega_0$ the integral is taken over the two sheets of the hyperboloid:
+\[\dd f_{\kappa} = \frac{2\pi\kappa_{\perp}\kappa}{|\kappa_z|} \dd \kappa_{\perp}, \quad g(\omega) = \frac{1}{(2\pi)^3 \sqrt{\gamma}} 2 \int_0^K \frac{2\pi\kappa_{\perp} \dd \kappa_{\perp}}{\sqrt{[\kappa_{\perp}^2 + 2(\omega_0 - \omega)]}};\]
+% Source PDF 233
+\origpage{214}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig009}
+  \caption{}\label{fig:9}
+\end{figure}
+the upper limit $K$ (whose value does not affect the form of the resulting singularity) may be taken as any value of $\kappa$ large compared with $\sqrt{(\omega_0 - \omega)}$, but also so small that the expression (70.8) still gives the form of the constant-frequency surface. The result is
+\[g(\omega) = \frac{1}{2\pi^2\sqrt{\gamma}} [K - \sqrt{2(\omega_0 - \omega)}].\]
+For $\omega > \omega_0$, we similarly find
+\[g(\omega) = \frac{2}{(2\pi)^3\sqrt{\gamma}} \int_{\kappa_{\perp \min}}^K \frac{2\pi\kappa_{\perp} \dd \kappa_{\perp}}{\sqrt{[\kappa_{\perp}^2 - 2(\omega - \omega_0)]}} = \frac{K}{2\pi^2\sqrt{\gamma}},\]
+where $\kappa_{\perp \min}^2 = 2(\omega - \omega_0)$. Thus the vibration number density near the saddle-point is
+\[g(\omega) = \begin{cases} g(\omega_0) - \dfrac{\sqrt{|\omega_0-\omega|}}{\pi^2\sqrt{2\gamma}} & \text{for } \omega < \omega_0, \\ g(\omega_0) & \text{for } \omega > \omega_0. \end{cases}\tag{70.9}\]
+Here again $g(\omega)$ has a square-root singularity.
+
+For a saddle-point with the lower sign in (70.8), the result is similar with the regions $\omega < \omega_0$ and $\omega > \omega_0$ interchanged (square-root singularity for $\omega > \omega_0$).
+
+% Source PDF 234
+\origpage{215}%
+\section{Phonons}
+
+Let us now consider the quantum treatment of lattice vibrations.
+
+Instead of the waves (69.6), in which the atoms have definite displacements at any instant, quantum theory uses the concept of \emph{phonons}, which are ``quasi-particles'' propagated through the lattice, with definite energies and directions of motion. Since the energy of an oscillator in quantum mechanics is an integral multiple of $\hbar\omega$ (where $\omega$ is the frequency of the classical wave), the phonon energy $\varepsilon$ is related to the frequency $\omega$ by
+\[\varepsilon = \hbar\omega,\tag{71.1}\]
+in the same way as for light quanta or photons. The wave vector $\mathbf{k}$ determines the \emph{quasi-momentum} $\mathbf{p}$ of the phonon:
+\[\mathbf{p} = \hbar\mathbf{k}.\tag{71.2}\]
+This is a quantity in many ways analogous to the ordinary momentum, but there is an important difference between them due to the fact that the quasi-momentum is defined only to within an arbitrary additive constant vector of the form $\hbar\mathbf{b}$; values of $\mathbf{p}$ differing by such a quantity are physically equivalent.
+
+The velocity of a phonon is given by the group velocity of the corresponding classical waves, $\mathbf{v} = \partial\omega/\partial\mathbf{k}$. This formula may also be written
+\[\mathbf{v} = \partial\varepsilon(\mathbf{p})/\partial\mathbf{p},\tag{71.3}\]
+which is exactly analogous to the usual relation between the energy, momentum and velocity of particles.
+
+The whole of the discussion in \S{}\S{}69 and 70 of the properties of the classical vibration spectrum of a crystal lattice is entirely applicable (with the appropriate change of terminology) to the phonon energy spectrum, i.e.~the dependence of the phonon energy on the quasi-momentum. In particular, the phonon energy spectrum $\varepsilon(\mathbf{p})$ has $3\nu$ branches, including three acoustic branches. The vibration number density considered in \S{}70 here becomes the phonon quantum state number density.
+
+In the quantum picture, free movement of non-interacting phonons takes the place of free wave propagation in the harmonic approximation. In subsequent approximations, various elastic and inelastic phonon collision processes occur. These collisions provide the mechanism for the establishment of thermal equilibrium in the phonon gas, i.e.~of an equilibrium thermal motion in the lattice.
+
+The laws of conservation of energy and quasi-momentum must be satisfied in all such processes. The latter law, however, demands the conservation of the total quasi-momentum of the phonons only to within any additive vector
+% Source PDF 235
+\origpage{216}%
+of the form $\hbar\mathbf{b}$, because of the non-uniqueness of the quasi-momentum itself. Thus the initial and final quasi-momenta $\mathbf{p}$ and $\mathbf{p}'$ in any phonon collision process must be related by\fn{Processes in which the total quasi-momentum does not remain constant but changes by $\hbar\mathbf{b}$ are called \emph{Umklapp processes}.}
+\[\Sigma\mathbf{p} = \Sigma\mathbf{p}' + \hbar\mathbf{b}.\tag{71.4}\]
+Any number of identical phonons may be created simultaneously in the lattice. That is, any number of phonons may be in each of the phonon quantum states (in the classical picture, this corresponds to arbitrary wave intensity). This means that the phonon gas obeys Bose statistics. Since, furthermore, the total number of particles in this gas is not given and is itself determined by the equilibrium conditions, its chemical potential is zero (see \S{}63). The mean number of phonons in a given quantum state (with quasi-momentum $\mathbf{p}$ and energy $\varepsilon$) is therefore determined in thermal equilibrium by Planck's distribution function:
+\[\bar{n}_{\mathbf{p}} = 1/(e^{\varepsilon(\mathbf{p})/T} - 1).\tag{71.5}\]
+It may be noted that at high temperatures ($T \gg \varepsilon$) this expression becomes
+\[\bar{n}_{\mathbf{p}} = T/\varepsilon(\mathbf{p}),\tag{71.6}\]
+i.e.~the number of phonons in a given state is proportional to the temperature.
+
+The concept of phonons is a particular case of a more general one that is fundamental in the theory of quantum energy spectra of all macroscopic bodies. Any low excited state of a macroscopic body may be regarded in quantum mechanics as an assembly of separate \emph{elementary excitations}, which behave as quasi-particles moving in the volume occupied by the body. So long as the number of elementary excitations is sufficiently small, they do not ``interact'' with one another (i.e.~their energies are additive), and so the assembly of them may be regarded as an ideal gas of quasi-particles. It should again be emphasised that the concept of elementary excitations arises as a means of quantum description of the collective motion of the atoms in the body, and they cannot in any way be identified with the individual atoms or molecules.
+
+For phonons, their interaction corresponds (in the classical picture) to anharmonic vibrations of the atoms in the lattice. But, as already mentioned in \S{}64, these vibrations in solids are in practice always small, and are therefore ``almost harmonic''. The interaction of phonons in solids is therefore always weak in practice.
+
+% Source PDF 236
+\origpage{217}%
+In conclusion, we shall give the formulae for the thermodynamic quantities of a solid in terms of the phonon spectrum in it.
+
+The free energy of a solid in thermodynamic equilibrium is given by (64.1). Changing from summation to integration over a continuum of phonon states, we have
+\[F = N\varepsilon_0 + T \sum_{\alpha=1}^{3\nu} \int \log \left[ 1 - \exp \left( -\frac{\hbar\omega_\alpha(\mathbf{k})}{T} \right) \right] \frac{V \dd^3k}{(2\pi)^3}.\tag{71.7}\]
+where the summation is over all branches of the spectrum and the integration over the values of $\mathbf{k}$ in one reciprocal lattice cell.\fn{This formula has already been used in \S{}68 for the free energy contribution from the acoustic branches of the spectrum.} In terms of the number density of states $g_\alpha(\omega)$ in each branch of the spectrum, with a change to integration over frequencies, we can also write this formula as
+\[F = N\varepsilon_0 + TV \sum_{\alpha=1}^{3\nu} \int \log (1 - e^{-\hbar\omega/T}) g_\alpha(\omega) \dd \omega.\tag{71.8}\]
+The non-equilibrium macroscopic state of a solid is described by some non-equilibrium distribution of phonons among their quantum states, as for an ideal gas. The entropy of a body in such a state can be calculated by means of the formulae derived in \S{}55 (for a Bose gas). In particular, when there are many phonons in each state, the entropy is
+\[S = \sum_j G_j \log (eN_j/G_j),\]
+where $N_j$ is the number of phonons in a group of $G_j$ neighbouring states (see (55.8)). This case corresponds to high temperatures ($T \gg \Theta$).
+
+We can rewrite this formula in an integral form corresponding to the classical picture of thermal vibrations. The number of phonon states (of each branch of the spectrum) which correspond to the interval $\dd^3k$ of values of the wave vector and the space volume element $\dd V$ is
+\[\dd \tau = \frac{\dd^3k \dd V}{(2\pi)^3}.\]
+Let $U_\alpha(\mathbf{r}, \mathbf{k}) \dd \tau$ be the energy of thermal vibrations in the same phase-space element $\dd \tau$. The corresponding number of phonons is $U_\alpha(\mathbf{r}, \mathbf{k}) \dd \tau/\hbar\omega_\alpha(\mathbf{k})$. Substituting these expressions for $G_j$ and $N_j$ and changing to integration, we have the following formula for the entropy of a solid with a given non-equilibrium distribution of energy in the spectrum of thermal vibrations:
+\[S = \sum_{\alpha=1}^{3\nu} \int \log [eU_\alpha(\mathbf{r}, \mathbf{k})/\hbar\omega_\alpha(\mathbf{k})] \dd \tau.\tag{71.9}\]
+% Source PDF 237
+\origpage{218}%
+\section{Phonon creation and annihilation operators}
+
+We shall now show how the ideas defined in \S{}71 occur in the consistent quantisation of the lattice vibrations. The formulae obtained also have independent significance, since they form the basis for the mathematical formalism in the analysis of phonon interaction events.
+
+Any vibrational motion of the crystal lattice can be represented as a superposition of travelling plane waves.\fn{Exactly as for a free electromagnetic field (cf.~\emph{Fields}, \S{}52).} If the volume of the lattice is taken to be large but finite, the wave vector $\mathbf{k}$ will take a series of close but discrete values. The atomic displacements $\mathbf{u}_s(t, \mathbf{n})$ are then given by the discrete sum
+\[\mathbf{u}_s(t, \mathbf{n}) = \frac{1}{\sqrt{N}} \sum_{\alpha=1}^{3\nu} \sum_{\mathbf{k}} [a_{\mathbf{k}\alpha} \mathbf{e}_s^{(\alpha)}(\mathbf{k}) \e^{\ii \mathbf{k} \cdot \mathbf{r}_n} + a_{\mathbf{k}\alpha}^* \mathbf{e}_s^{(\alpha)*}(\mathbf{k}) \e^{-\ii \mathbf{k} \cdot \mathbf{r}_n}],\tag{72.1}\]
+where $N$ is the number of unit cells in the lattice. The summation is taken over all (non-equivalent) values of $\mathbf{k}$ and over all branches of the vibration spectrum; the remaining notation is as follows.
+
+The vectors $\mathbf{e}_s^{(\alpha)}$ in (72.1) are the vibration polarisation vectors, i.e.~the amplitudes which not only satisfy equations (69.7), but are now assumed normalised in a particular way. The normalisation condition is written (together with the orthogonality relations (69.11)) as
+\[\sum_{s=1}^\nu \frac{m_s}{m} \mathbf{e}_s^{(\alpha)}(\mathbf{k}) \cdot \mathbf{e}_s^{(\alpha')*}(\mathbf{k}) = \delta_{\alpha \alpha'},\tag{72.2}\]
+where $m = \Sigma m_s$ is the total mass of the atoms in one cell. The conditions (72.2) still leave arbitrary the common phase factor (independent of $s$) in the vectors $\mathbf{e}_s^{(\alpha)}$. This arbitrariness enables us to impose on the vectors the further conditions
+\[\mathbf{e}_s^{(\alpha)}(-\mathbf{k}) = \mathbf{e}_s^{(\alpha)*}(\mathbf{k});\tag{72.3}\]
+the possibility of such a choice is evident, since by (69.10) the vectors on each side of equation (72.3) satisfy the same equations.
+
+The coefficients $a_{\mathbf{k}\alpha}$ in (72.1) are functions of time, satisfying the equations
+\[\ddot{a}_{\mathbf{k}\alpha} + \omega_\alpha^2(\mathbf{k}) a_{\mathbf{k}\alpha} = 0,\tag{72.4}\]
+which are obtained by substituting (72.1) in equations (69.4). We put
+\[a_{\mathbf{k}\alpha} \propto \exp [-\ii \omega_\alpha(\mathbf{k})t];\tag{72.5}\]
+then each term in the sum depends only on the difference $\mathbf{k} \cdot \mathbf{r}_n - \omega_\alpha t$, i.e.~is a wave travelling in the direction of $\mathbf{k}$.
+
+% Source PDF 238
+\origpage{219}%
+The vibrational energy of the lattice is expressed in terms of the displacements and velocities of the atoms by
+\[E = \frac12\sum_{\mathbf n,s}m_s\dot{\mathbf u}_s^2(\mathbf n)
+ +\frac12\sum_{\substack{\mathbf n,\mathbf n'\\s,s'}}
+ \Lambda^{ss'}_{ik}(\mathbf n-\mathbf n')u_{si}(\mathbf n)u_{s'k}(\mathbf n').\tag{72.6}\]
+Here we substitute the expansion (72.1). All terms in the resulting sums that contain factors $\exp[\pm \ii(\mathbf{k} \pm \mathbf{k}') \cdot \mathbf{r}_{\mathbf{n}}]$ with $\mathbf{k} \pm \mathbf{k}' \neq 0$ vanish on summation over $\mathbf{n}$, since
+\[\begin{aligned} \sum_{\mathbf{n}} \e^{\ii \mathbf{q} \cdot \mathbf{r}_{\mathbf{n}}} &= N \quad \text{for } \mathbf{q} = 0, \\ &= 0 \quad \text{for } \mathbf{q} \neq 0, \end{aligned}\]
+where $\mathbf{q}$ takes all non-equivalent values (see \S{}133). Using also the conditions (72.2) and (72.3), we can transform the kinetic energy into
+\[\sum_{\alpha, \mathbf{k}} m\omega_{\alpha}^2 \{ a_{\mathbf{k}\alpha} a_{\mathbf{k}\alpha}^* + \frac{1}{2} (a_{\mathbf{k}\alpha} a_{-\mathbf{k}\alpha} + a_{\mathbf{k}\alpha}^* a_{-\mathbf{k}\alpha}^*) \}.\]
+The potential energy in (72.6) can be rewritten by means of the equations of motion (69.4), as
+\[-\frac{1}{2} \sum_{\mathbf{n}, s} m_s \ddot{\mathbf{u}}_s(\mathbf{n}) \cdot \mathbf{u}_s(\mathbf{n})\]
+and then transformed similarly; it then takes a form that differs from the kinetic energy only in the sign of the second term in the braces. Addition of the two parts of the energy gives
+\[E = \sum_{\alpha, \mathbf{k}} 2m\omega_{\alpha}^2(\mathbf{k}) |a_{\mathbf{k}\alpha}|^2.\tag{72.7}\]
+Thus the total energy of the lattice vibrations is expressed as the sum of the energies associated with each wave separately.
+
+Let us now carry out a transformation of the equations of motion of the lattice into the canonical equations of mechanics. To do so, we use real ``canonical variables'' $Q_{\mathbf{k}\alpha}$ and $P_{\mathbf{k}\alpha}$ defined by
+\[\begin{aligned} Q_{\mathbf{k}\alpha} &= \sqrt{m}(a_{\mathbf{k}\alpha} + a_{\mathbf{k}\alpha}^*), \\ P_{\mathbf{k}\alpha} &= -\ii \omega_{\alpha}(\mathbf{k}) \sqrt{m}(a_{\mathbf{k}\alpha} - a_{\mathbf{k}\alpha}^*) = \dot{Q}_{\mathbf{k}\alpha}. \end{aligned}\tag{72.8}\]
+Expressing $a_{\mathbf{k}\alpha}$ and $a_{\mathbf{k}\alpha}^*$ in terms of these and substituting in (72.7), we obtain the Hamiltonian of the lattice:
+\[H = \frac{1}{2} \sum_{\alpha, \mathbf{k}} [P_{\mathbf{k}\alpha}^2 + \omega_{\alpha}^2(\mathbf{k}) Q_{\mathbf{k}\alpha}^2].\tag{72.9}\]
+The Hamilton's equations $\partial H / \partial P_{\mathbf{k}\alpha} = \dot{Q}_{\mathbf{k}\alpha}$ are the same as $P_{\mathbf{k}\alpha} = \dot{Q}_{\mathbf{k}\alpha}$, and from $\partial H / \partial Q_{\mathbf{k}\alpha} = -\dot{P}_{\mathbf{k}\alpha}$ we obtain
+\[\ddot{Q}_{\mathbf{k}\alpha} + \omega_{\alpha}^2(\mathbf{k}) Q_{\mathbf{k}\alpha} = 0,\]
+which are the equations of motion of the lattice.
+
+% Source PDF 239
+\origpage{220}%
+Thus the Hamiltonian is represented as a sum of independent terms, each in the form of the Hamiltonian of a one-dimensional harmonic oscillator. This way of describing a classical vibrational motion makes evident the means of the transition to the quantum theory.\fn{As in the transition from the classical description of a free electromagnetic field to the quantum picture of photons (see \emph{RQT}, \S{}2).} We must now consider the canonical variables (the generalised coordinates $Q_{\mathbf{k}\alpha}$ and generalised momenta $P_{\mathbf{k}\alpha}$) as operators with the commutation rule
+\[\hat{P}_{\mathbf{k}\alpha} \hat{Q}_{\mathbf{k}\alpha} - \hat{Q}_{\mathbf{k}\alpha} \hat{P}_{\mathbf{k}\alpha} = -\ii \hbar.\tag{72.10}\]
+The Hamiltonian (72.9) is replaced by a similar operator, whose eigenvalues are known from quantum mechanics:
+\[E = \sum_{\alpha, \mathbf{k}} \hbar \omega_{\alpha} (\mathbf{k}) (n_{\mathbf{k}\alpha} + \frac{1}{2}), \quad n_{\mathbf{k}\alpha} = 0, 1, 2 \dots\tag{72.11}\]
+This formula enables us to define the concept of phonons as in \S{}71: the excited state of the lattice may be regarded as a set of elementary excitations (quasi-particles), each with an energy $\hbar \omega_{\alpha}(\mathbf{k})$ that is a definite function of the parameter (quasi-momentum) $\mathbf{k}$. The quantum numbers $n_{\mathbf{k}\alpha}$ then become the occupation numbers of the various quasi-particle states.\fn{The ``zero-point'' energy $\Sigma \frac{1}{2} \hbar \omega_{\alpha}$ which remains in (72.11) when all the $n_{\mathbf{k}\alpha} = 0$ is to be included in the ground-state energy of the body. It is finite (because the sum contains only a finite number of terms) and its existence does not here lead to any difficulties of principle (in contrast to quantum electrodynamics, where the sum $\Sigma \hbar \omega$ diverges).}
+
+In accordance with the known properties of the harmonic oscillator in quantum mechanics, the quantities $\omega_{\alpha}(\mathbf{k}) Q_{\mathbf{k}\alpha} \pm \ii P_{\mathbf{k}\alpha}$ have non-zero matrix elements only for transitions in which the numbers $n_{\mathbf{k}\alpha}$ change by unity (see \emph{Quantum Mechanics}, \S{}23). If we use the operators
+\[\begin{aligned} \hat{c}_{\mathbf{k}\alpha} &= \frac{1}{\sqrt{[2\hbar\omega_{\alpha}(\mathbf{k})]}} [\omega_{\alpha}(\mathbf{k}) \hat{Q}_{\mathbf{k}\alpha} + \ii \hat{P}_{\mathbf{k}\alpha}], \\ \hat{c}_{\mathbf{k}\alpha}^+ &= \frac{1}{\sqrt{[2\hbar\omega_{\alpha}(\mathbf{k})]}} [\omega_{\alpha}(\mathbf{k}) \hat{Q}_{\mathbf{k}\alpha} - \ii \hat{P}_{\mathbf{k}\alpha}], \end{aligned}\tag{72.12}\]
+the non-zero matrix elements are
+\[\begin{aligned} \langle n_{\mathbf{k}\alpha} - 1 | \hat{c}_{\mathbf{k}\alpha} | n_{\mathbf{k}\alpha} \rangle &= \langle n_{\mathbf{k}\alpha} | \hat{c}_{\mathbf{k}\alpha}^+ | n_{\mathbf{k}\alpha} - 1 \rangle \\ &= \sqrt{n_{\mathbf{k}\alpha}}. \end{aligned}\tag{72.13}\]
+The commutation rules for these operators are obtained from the definition (72.12) and the rule (72.10):
+\[\hat{c}_{\mathbf{k}\alpha} \hat{c}_{\mathbf{k}\alpha}^+ - \hat{c}_{\mathbf{k}\alpha}^+ \hat{c}_{\mathbf{k}\alpha} = 1.\tag{72.14}\]
+% Source PDF 240
+\origpage{221}%
+It is seen from (72.13) that, when acting on functions of the occupation numbers, the operators $\hat{c}_{\mathbf{k}\alpha}$ and $\hat{c}_{\mathbf{k}\alpha}^+$ are phonon annihilation and creation operators. The rule (72.14) corresponds to Bose statistics, as it should.
+
+Together with the quantities $c_{\mathbf{k}\alpha}$, the displacement vectors\fn{It is easily seen from the definitions (72.8) and (72.12) that the quantities $c_{\mathbf{k}\alpha}$ differ from the $a_{\mathbf{k}\alpha}$ only by a factor.} also become operators (in second quantisation):
+\[\hat{\mathbf u}_s(\mathbf{n}) = \sqrt{\frac{\hbar}{2mN}} \sum_{\alpha, \mathbf{k}} \frac{1}{\sqrt{[\omega_\alpha(\mathbf{k})]}} [\hat{c}_{\mathbf{k}\alpha} \mathbf{e}_s^{(\alpha)}(\mathbf{k}) \e^{\ii\mathbf{k} \cdot \mathbf{r}_n} + \hat{c}_{\mathbf{k}\alpha}^+ \mathbf{e}_s^{(\alpha)*}(\mathbf{k}) \e^{-\ii\mathbf{k} \cdot \mathbf{r}_n}].\tag{72.15}\]
+From this, the anharmonic terms in the Hamiltonian (terms of the third and higher powers in the displacements) can be expressed in terms of products of various numbers of phonon creation and annihilation operators. These terms represent the perturbation that leads to various phonon-scattering processes, with changes of the phonon occupation numbers.
+
+\section{Negative temperatures}
+
+Let us now consider some peculiar effects related to the properties of paramagnetic dielectrics. In such substances the atoms have angular momenta, and therefore magnetic moments, which are more or less freely oriented. The interaction of these moments (magnetic or exchange interaction, depending on their distance apart) brings about a new ``magnetic'' spectrum which is superposed on the ordinary dielectric spectrum.
+
+This new spectrum lies entirely within a finite interval of energy, of the order of magnitude of the energy of interaction of the magnetic moments of all the atoms of the body, lying at fixed distances apart at the crystal lattice sites; the amount of this energy per atom may be from tenths of a degree to hundreds of degrees. In this respect the magnetic energy spectrum is completely different from the ordinary spectra, which, owing to the presence of the kinetic energy of the particles, extend to arbitrarily high energy values.\fn{The electronic (including the magnetic) spectra of various categories of solids will be studied in Part 2. In this section we are considering only the purely thermodynamic consequences of the above-mentioned general property of the magnetic spectrum.}
+
+Because of this property we can consider an interval of temperatures large compared with the maximum possible interval of energy values per atom. The free energy $F_{\text{mag}}$ pertaining to the magnetic part of the spectrum is calculated in exactly the same way as in \S{}32.
+
+% Source PDF 241
+\origpage{222}%
+Let $E_n$ be the energy levels of the system of interacting moments. Then we have for the required partition function
+\[Z_{\text{mag}} = \sum_n e^{-E_n/T} \cong \sum_n \left(1 - \frac{E_n}{T} + \frac{E_n^2}{2T^2}\right).\]
+Here, as in \S{}32, a formal expansion in powers of the quantity $E_n/T$, which is not in general small, will give (after taking logarithms) an expansion in terms of a small quantity $\sim E_n/NT$, where $N$ is the number of atoms. The total number of levels in the spectrum under consideration is finite and equal to the number of all possible combinations of orientations of the atomic moments; for example, if all the moments are equal, this number is $g^N$, where $g$ is the number of possible orientations of an individual moment relative to the lattice. Taking the average here as the ordinary arithmetic mean, we can write $Z_{\text{mag}}$ as
+\[Z_{\text{mag}} = g^N \left(1 - \frac{1}{T} \bar{E}_n + \frac{1}{2T^2} \overline{E_n^2}\right).\]
+Finally, taking logarithms and again expanding in series with the same accuracy, we obtain for the free energy the expression
+\[\begin{aligned} F_{\text{mag}} &= -T \log Z_{\text{mag}} \\ &= -NT \log g + \bar{E}_n - \frac{1}{2T} \langle (E_n - \bar{E}_n)^2 \rangle. \end{aligned}\tag{73.1}\]
+Hence the entropy is
+\[S_{\text{mag}} = N \log g - \frac{1}{2T^2} \langle (E_n - \bar{E}_n)^2 \rangle,\tag{73.2}\]
+the energy
+\[E_{\text{mag}} = \bar{E}_n - \frac{1}{T} \langle (E_n - \bar{E}_n)^2 \rangle,\tag{73.3}\]
+and the specific heat
+\[C_{\text{mag}} = \frac{1}{T^2} \langle (E_n - \bar{E}_n)^2 \rangle.\tag{73.4}\]
+We shall regard the atomic magnetic moments fixed at the lattice sites and interacting with one another as a single isolated system, ignoring its interaction with the lattice vibrations, which is usually very weak. Formulae (73.1)--(73.4) determine the thermodynamic quantities for this system at high temperatures.
+
+The proof given in \S{}10 that the temperature is positive was based on the condition for the system to be stable with respect to the occurrence of internal
+% Source PDF 242
+\origpage{223}%
+macroscopic motions within it. But the system of moments here considered is by its nature incapable of macroscopic motion, and so the previous arguments do not apply to it; nor does the proof based on the normalisation condition for the Gibbs distribution (\S{}36), since in the present case the system has only a finite number of energy levels, themselves finite, and so the normalisation sum converges for any value of $T$.
+
+Thus we have the interesting result that the system of interacting moments may have either a positive or a negative temperature. Let us examine the properties of the system at various temperatures.
+
+At $T = 0$, the system is in its lowest quantum state, and its entropy is zero. As the temperature increases, the energy and entropy of the system increase monotonically. At $T = \infty$, the energy is $\bar{E}_n$ and the entropy reaches its maximum value $N \log g$; these values correspond to a distribution with equal probability over all quantum states of the system, which is the limit of the Gibbs distribution as $T \rightarrow \infty$.
+
+The temperature $T = -\infty$ is physically identical with $T = \infty$; the two values give the same distribution and the same values of the thermodynamic quantities for the system. A further increase in the energy of the system corresponds to an increase in the temperature from $T = -\infty$, with decreasing absolute magnitude since the temperature is negative. The entropy decreases monotonically (Fig.~10).\fn{The curve $S = S(E)$ is symmetrical near its maximum, but in general need not be symmetrical far from the maximum.} Finally, at $T = 0-$ the energy reaches its greatest
+\begin{figure}[htbp]
+  \centering\input{figures/fig010}
+  \caption{}\label{fig:10}
+\end{figure}
+value and the entropy returns to zero, the system then being in its highest quantum state.
+
+Thus the region of negative temperatures lies not ``below absolute zero'' but ``above infinity''. In this sense we can say that negative temperatures are ``higher'' than positive ones. This is in accordance with the fact that, when a system at a negative temperature interacts with one at a positive temperature (i.e.~the lattice vibrations), energy must pass from the former to the latter system; this is easily seen by the same method as that used in \S{}9 to discuss the exchange of energy between bodies at different temperatures.
+
+% Source PDF 243
+\origpage{224}%
+States with negative temperature can be attained in practice in a paramagnetic system of nuclear moments in a crystal where the relaxation time $t_2$ for the interaction between nuclear spins is very small compared with the relaxation time $t_1$ for the spin-lattice interaction (E. M. Purcell and R. V. Pound, 1951). Let the crystal be magnetised in a strong magnetic field, and let the direction of the field then be reversed so quickly that the spins ``cannot follow it''. The system is thus in a non-equilibrium state, with an energy which is obviously higher than $E_n$. During a time of the order of $t_2$, the system reaches an equilibrium state with the same energy. If the field is then adiabatically removed, the system remains in the equilibrium state, which will clearly have a negative temperature. The subsequent exchange of energy between the spin system and the lattice, whereby their temperatures are equalised, takes place in a time of the order of $t_1$.

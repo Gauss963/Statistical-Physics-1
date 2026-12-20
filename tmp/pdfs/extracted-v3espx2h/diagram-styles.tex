@@ -1,0 +1,71 @@
+% Shared palette and line weights for the numbered illustrations.
+\usetikzlibrary{intersections,decorations.markings,arrows.meta,calc,patterns,angles,quotes}
+\tikzset{
+ mechanics/.style={>=Stealth,semithick,font=\small,line cap=round,line join=round},
+ axisline/.style={->,Guide,thin},
+ track/.style={BodyBlue,thick},
+ vec/.style={->,ForceRed,thick},
+ alt/.style={->,FieldTeal,thick},
+ guide/.style={Guide,densely dashed,thin},
+ dim/.style={Stealth-Stealth,Guide,thin},
+ pt/.style={circle,fill=BodyBlue,inner sep=1.7pt},
+ ang/.style={AngleInk,thin,->},
+ motion/.style={postaction={decorate},decoration={markings,mark=at position #1 with {\arrow{Stealth}}}},
+ motion/.default=.55
+}
+
+% Pressure, temperature and composition axes.
+\newcommand{\phaseaxes}[4]{%
+  \draw[axisline] (0,0)--(#1,0) node[right] {$#3$};
+  \draw[axisline] (0,0)--(0,#2) node[above] {$#4$};}
+\tikzset{coex/.style={FieldTeal,thick},isotherm/.style={ForceRed,thick},
+  level/.style={FieldTeal!80,thin},
+  plotlabel/.style={inner sep=1.5pt,fill=white,text=black}}
+% In composition plots, the right and left edges denote pure phases.
+\newcommand{\mixaxes}[1]{%
+ \draw[Guide] (0,4.6) node[above] {$#1$} -- (0,0) -- (5,0) node[right] {$x$} -- (5,4.6);}
+\newcommand{\tier}[1]{%
+ \begin{scope}
+  \clip #1;
+  \fill[FieldTeal!5] (0,0) rectangle (6,5);
+  \foreach \ty in {.06,.22,...,4.95} {\draw[level] (0,\ty)--(6,\ty);}
+ \end{scope}}
+% Line conventions of section 99.
+\tikzset{
+ critical/.style={FieldTeal,very thick,dotted},
+ triple/.style={AngleInk,thick,dash pattern=on 5pt off 2pt on .8pt off 2pt},
+ equalx/.style={ForceRed,thick,dashed}}
+
+% Projected unit cells. A,B,D,E denote the origin and the three adjacent sites.
+\tikzset{site/.style={draw=BodyBlue,fill=white,circle,inner sep=1.42pt},
+  centre/.style={draw=ForceRed,fill=ForceRed,circle,inner sep=1.32pt},
+  lattice/.style={BodyBlue,semithick},
+  diagonal/.style={FieldTeal,thin,densely dashed}}
+\newcommand{\cellframe}[3]{%
+ \coordinate (A) at (0,0);
+ \coordinate (B) at #1;
+ \coordinate (D) at #2;
+ \coordinate (E) at #3;
+ \coordinate (C) at ($(B)+(D)$);
+ \coordinate (F) at ($(B)+(E)$);
+ \coordinate (G) at ($(C)+(E)$);
+ \coordinate (H) at ($(D)+(E)$);}
+\newcommand{\celledges}[1]{%
+ \draw[#1] (A)--(B)--(C)--(D)--cycle (E)--(F)--(G)--(H)--cycle
+ (A)--(E) (B)--(F) (C)--(G) (D)--(H);}
+\newcommand{\cellsites}{%
+ \foreach \s in {A,B,C,D,E,F,G,H} \node[site] at (\s) {};}
+\newcommand{\facecentre}[4]{%
+ \draw[diagonal] (#1)--(#3) (#2)--(#4);
+ \node[centre] at ($(#1)!.5!(#3)$) {};}
+\newcommand{\bravaiscell}[1]{%
+ \celledges{lattice}
+ \ifcase#1\relax
+ \or \facecentre{A}{B}{C}{D}\facecentre{E}{F}{G}{H}
+ \or \draw[diagonal] (A)--(G) (B)--(H) (C)--(E) (D)--(F);
+     \node[centre] at ($(A)!.5!(G)$) {};
+ \or \facecentre{A}{B}{C}{D}\facecentre{E}{F}{G}{H}
+     \facecentre{A}{B}{F}{E}\facecentre{B}{C}{G}{F}
+     \facecentre{C}{D}{H}{G}\facecentre{D}{A}{E}{H}
+ \fi
+ \cellsites}

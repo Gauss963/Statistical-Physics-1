@@ -1,0 +1,22 @@
+\begin{tikzpicture}[mechanics,scale=1.12]
+\phaseaxes{7.55}{5.95}{V}{P}
+\coordinate (K) at (3,3.58);
+\coordinate (b) at (1.41,2.62); \coordinate (c) at (2.06,1.78);
+\coordinate (d) at (3.83,3); \coordinate (e) at (4.52,2.62);
+\draw[track] (.76,1.02) .. controls (.87,1.6) and (1.1,2.14) .. (b)
+ .. controls (1.72,3.1) and (2.32,3.58) .. (K)
+ .. controls (3.73,3.58) and (4.17,3.08) .. (e)
+ .. controls (4.87,2.16) and (5.07,1.4) .. (5.98,.69);
+\draw[coex,dashed] (1.92,.84) node[below]{A} .. controls (1.96,1.22) and (2.02,1.53) .. (c)
+ .. controls (2.23,2.83) and (2.44,3.58) .. (K)
+ .. controls (3.41,3.58) and (3.67,3.34) .. (d)
+ .. controls (4.09,2.43) and (4.03,1.48) .. (4.4,.8) node[below]{B};
+\draw[isotherm] (.52,5.85) node[right,yshift=-9pt] {$a$} .. controls (.62,4.47) and (.92,3.39) .. (b)
+ .. controls (1.66,2.23) and (1.87,1.78) .. (c)
+ (d) .. controls (4.04,3) and (4.27,2.81) .. (e)
+ .. controls (5.17,2.12) and (5.95,1.46) .. (6.98,1.13) node[above left=3pt] {$f$};
+\draw[guide] (b)--(e);
+\foreach \z/\pos in {b/above,c/right,d/left,e/above right}
+  \fill (\z) circle (1.3pt) node[\pos=2pt] {$\z$};
+\node[above] at (K) {K};\node at (.69,2.62) {Liq.};\node at (6,2.4) {Gas};
+\end{tikzpicture}

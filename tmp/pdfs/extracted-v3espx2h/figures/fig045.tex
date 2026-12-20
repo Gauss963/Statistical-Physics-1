@@ -1,0 +1,45 @@
+\begin{tikzpicture}[mechanics,font=\footnotesize]
+\begin{scope}[xshift=0.00cm]
+\begin{scope}[x=0.78cm,y=0.91cm]
+\mixaxes{T}
+\node[below] at (2.5,0) {$P<P_C$};
+\def\region{(0,3.29) .. controls (.52,2.3) and (2.08,.92) .. (3.38,.92) .. controls (2.71,.92) and (2.18,2.27) .. (0,3.29)}
+\tier{\region --cycle}
+\draw[track] \region;
+\def\region{(3.38,.92) .. controls (3.72,.92) and (4.07,1.62) .. (5,1.77) .. controls (4.46,1.29) and (4.03,.92) .. (3.38,.92)}
+\tier{\region --cycle}
+\draw[track] \region;
+\node at (.53,1.93) {$\ell _1$};
+\node at (3.09,2.51) {$g$};
+\node at (3.35,.5) {$\ell $};
+\node at (4.63,.74) {$\ell _2$};
+\end{scope}
+\end{scope}
+\begin{scope}[xshift=4.98cm]
+\begin{scope}[x=0.78cm,y=0.91cm]
+\mixaxes{T}
+\node[below] at (2.5,0) {$P_C<P<P_A$};
+\def\region{(3.38,.92) .. controls (2.19,.92) and (.35,2.93) .. (1.27,3.02) .. controls (2.07,3.11) and (2.12,.92) .. (3.38,.92)}
+\tier{\region --cycle}
+\draw[track] \region;
+\def\region{(3.38,.92) .. controls (3.72,.92) and (4.07,1.62) .. (5,1.77) .. controls (4.46,1.29) and (4.03,.92) .. (3.38,.92)}
+\tier{\region --cycle}
+\draw[track] \region;
+\node at (.83,1.9) {$\ell _1$};
+\node at (3.3,2.58) {$g$};
+\node at (3.35,.5) {$\ell $};
+\node at (4.63,.74) {$\ell _2$};
+\end{scope}
+\end{scope}
+\begin{scope}[xshift=9.96cm]
+\begin{scope}[x=0.78cm,y=0.91cm]
+\mixaxes{T}
+\node[below] at (2.5,0) {$P_A<P<P_B$};
+\def\region{(5,2.21) .. controls (4.55,1.58) and (4.16,1.02) .. (3.91,1.24) .. controls (3.62,1.47) and (4.4,1.58) .. (5,2.21)}
+\tier{\region --cycle}
+\draw[track] \region;
+\node at (3.89,2.05) {$g$};
+\node at (4.61,.99) {$\ell _2$};
+\end{scope}
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+\begin{tikzpicture}[mechanics,scale=1.18]
+\draw[axisline] (0,-3.45)--(0,3.55) node[left] {$\kappa_z$};
+\draw[thin,Guide] (-1.8,0)--(1.8,0);
+\foreach \s in {1,-1}{
+  \begin{scope}[yscale=\s]
+  \draw[track] (-1.35,1.8) .. controls (-.99,1.06) and (-.84,.52) .. (-.84,0)
+        (1.35,1.8) .. controls (.99,1.06) and (.84,.52) .. (.84,0);
+  \draw[FieldTeal,thick,dashed] (-1,2.2)--(0,0)--(1,2.2);
+  \draw[ForceRed,thick,dashed] (-.83,2.8) .. controls (-.18,.58) and (.18,.58) .. (.83,2.8);
+  \begin{scope}
+    \clip (-1,1.86) rectangle (1,3.1);
+    \draw[ForceRed,thick] (-.83,2.8) .. controls (-.18,.58) and (.18,.58) .. (.83,2.8);
+    \draw[FieldTeal,thick] (-1,2.2)--(0,0)--(1,2.2);
+  \end{scope}
+  \foreach \r/\h/\col in {1.35/1.8/BodyBlue,1/2.2/FieldTeal,.83/2.8/ForceRed}{
+    \draw[thick,\col,dashed] (\r,\h) arc[start angle=0,end angle={180*\s},x radius=\r,y radius=.265*\r];
+    \draw[thick,\col] (\r,\h) arc[start angle=0,end angle={-180*\s},x radius=\r,y radius=.265*\r];
+  }
+  \end{scope}
+}
+\draw[thick,ForceRed] (.83,2.8) arc[start angle=0,end angle=180,x radius=.83,y radius=.22];
+\node[right,ForceRed] at (.89,2.85) {$\omega<\omega_0$};
+\node[right,FieldTeal] at (1.05,2.32) {$\omega=\omega_0$};
+\node[right,BodyBlue] at (1.4,1.8) {$\omega>\omega_0$};
+\end{tikzpicture}

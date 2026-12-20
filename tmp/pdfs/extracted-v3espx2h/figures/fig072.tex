@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[track] (-.73,-1.46) rectangle (.73,1.46);
+\draw[isotherm] (-.73,0)--(.73,0);
+\draw[track] (2.47,-1.46) rectangle (3.93,-.15);
+\draw[coex] (2.47,.15) rectangle (3.93,1.46);
+\draw[isotherm] (5.67,-1.46)--(7.13,-1.46)--(7.13,-.21)--(5.67,.21)
+ --(5.67,1.46)--(7.13,1.46)--(7.13,.21)--(5.67,-.21)--cycle;
+\foreach \x/\s in {3.2/+,6.4/-}\node at (\x,1.95) {$\s$};
+\foreach \x/\s in {0/a,3.2/b,6.4/c}\node at (\x,-1.96) {(\s)};
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\phaseaxes{5.5}{5.1}{T}{P}
+\coordinate (tr) at (3,1.95);
+\draw[guide] (0,1.95) node[left] {$P_{\rm tr}$} -- (tr) -- (3,0) node[below] {$T_{\rm tr}$};
+\draw[track] (1.52,1.05) .. controls (2,1.29) and (2.68,1.72) .. (tr);
+\draw[coex] (tr)--(3.23,3.92);
+\draw[isotherm] (tr) .. controls (3.9,2.05) and (4.61,2.35) .. (5.12,2.7);
+\path (tr) node[pt]{};
+\node at (3.65,1.52) {I};
+\node at (3.8,3.21) {II};
+\node at (1.91,2.46) {III};
+\end{tikzpicture}

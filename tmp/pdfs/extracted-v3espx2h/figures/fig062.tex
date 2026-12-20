@@ -1,0 +1,8 @@
+\begin{tikzpicture}[mechanics]
+\phaseaxes{6.22}{4.59}{\eta}{\Phi}
+\draw[Guide,thin] (0,-1.27)--(0,0);
+\draw[track] plot[domain=0:3.18,samples=75] (\x,{.135*\x^2+.021*\x^4});
+\draw[isotherm] plot[domain=0:4.78,samples=95] (\x,{-.246*\x^2+.018*\x^4});
+\node[BodyBlue] at (1.63,2.35) {$A>0$};
+\node[ForceRed] at (5.17,1.85) {$A<0$};
+\end{tikzpicture}

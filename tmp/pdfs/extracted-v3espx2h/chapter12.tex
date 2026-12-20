@@ -1,0 +1,1289 @@
+% Source PDF 352
+\chapter{Fluctuations}
+\origpage{333}%
+\section{The Gaussian distribution}
+
+\lead{It has} already been stressed several times that the physical quantities which describe a macroscopic body in equilibrium are, almost always, very nearly equal to their mean values. Nevertheless, deviations from the mean values, though small, do occur (quantities are said to \emph{fluctuate}), and the problem arises of finding the probability distribution of these deviations.
+
+Let us consider some closed system, and let $x$ be some physical quantity describing the system as a whole or some part of it (in the former case $x$ must not, of course, be a quantity which is strictly constant for a closed system, such as its energy). In what follows it will be convenient to suppose that the mean value $\bar{x}$ has already been subtracted from $x$, and so we shall everywhere assume that $\bar{x} = 0$.
+
+The discussion in \S{}7 has shown that, if the entropy of a system is formally regarded as a function of the exact values of the energies of the subsystems, the function $e^S$ will give the probability distribution for these energies (formula (7.17)). It is easy to see, however, that the discussion made no use of any specific properties of the energy. Similar arguments will therefore show that the probability for a quantity $x$ to have a value in the interval from $x$ to $x+\dd x$ is proportional to $e^{S(x)}$, where $S(x)$ is the entropy formally regarded as a function of the exact value of $x$. Denoting this probability by $w(x) \dd x$, we have\fn{This formula was first applied to the study of fluctuations by A. Einstein (1907).}
+\[w(x) = \text{constant} \times e^{S(x)}.\tag{110.1}\]
+Before proceeding to examine the consequences of this formula, let us consider its range of applicability. All the arguments leading to formula (110.1) tacitly assume that the quantity $x$ behaves classically.\fn{This does not mean, of course, that the whole system must be a classical one. Variables other than $x$ pertaining to the system may have quantum behaviour.} We must therefore find a condition which ensures that quantum effects are negligible.
+
+% Source PDF 353
+\origpage{334}%
+As we know from quantum mechanics, the relation $\Delta E \Delta x \sim \hbar \dot{x}$ exists between the quantum uncertainties of energy and of some quantity $x$, $\dot{x}$ being the classical rate of change of $x$ (see \emph{Quantum Mechanics}, \S{}16).
+
+Let $\tau$ be a time\fn{The time $\tau$ need not be the same as the relaxation time for equilibrium to be reached with respect to $x$, and may be less than this time if $x$ approaches $\bar{x}$ in an oscillatory manner. For example, if we consider the variation of pressure in a small region of the body (with linear dimensions $\sim a$), $\tau$ will be of the order of the period of acoustic vibrations with wavelength $\lambda \sim a$, i.e.~$\tau \sim a/c$, where $c$ is the velocity of sound.} expressing the rate of change of the quantity $x$ which is considered here and which has a non-equilibrium value; then $\dot{x} \sim x/\tau$, and so $\Delta E \Delta x \sim \hbar x/\tau$. It is clear that the quantity $x$ may be said to have a definite value only if its quantum uncertainty is small: $\Delta x \ll x$, whence $\Delta E \gg \hbar/\tau$. Thus the quantum uncertainty of energy must be large in comparison with $\hbar/\tau$. The entropy of the system will then have uncertainty $\Delta S \gg \hbar/\tau T$.
+
+If formula (110.1) is to be meaningful, it is clearly necessary for the uncertainty of entropy to be small compared with unity:
+\[T \gg \hbar/\tau, \quad \tau \gg \hbar/T.\tag{110.2}\]
+This is the required condition. When the temperature is too low or when the quantity $x$ varies too rapidly ($\tau$ is too small) the fluctuations cannot be treated thermodynamically, and the purely quantum fluctuations become of major importance.
+
+Let us now return to formula (110.1). The entropy $S$ has a maximum for $x = \bar{x} = 0$. Hence $\partial S / \partial x = 0$ and $\partial^2 S / \partial x^2 < 0$ for $x = 0$. In fluctuations the quantity $x$ is very small. Expanding $S(x)$ in powers of $x$ and retaining only terms of up to the second order, we obtain
+\[S(x) = S(0) - \frac{1}{2} \beta x^2,\tag{110.3}\]
+where $\beta$ is a positive constant. Substitution in (110.1) gives the probability distribution in the form
+\[w(x) \dd x = A e^{-\frac{1}{2} \beta x^2} \dd x.\]
+The normalisation constant $A$ is given by the condition $\int w(x) \dd x = 1$; although the expression for $w(x)$ is valid for small $x$, the integrand decreases so rapidly with increasing $|x|$ that the range of integration may be extended from $-\infty$ to $\infty$. The integration gives $A = \sqrt{(\beta/2\pi)}$.
+
+Thus the probability distribution of the various values of the fluctuation $x$ is given by the formula
+\[w(x) \dd x = \sqrt{(\beta/2\pi)} e^{-\frac{1}{2} \beta x^2} \dd x.\tag{110.4}\]
+% Source PDF 354
+\origpage{335}%
+Such a distribution is called a \emph{Gaussian distribution}. It has a maximum when $x = 0$ and decreases rapidly and symmetrically as $|x|$ increases on either side of the maximum.
+
+The mean square fluctuation is
+\[\langle x^2 \rangle = \int_{-\infty}^{\infty} x^2 w(x) \dd x = \frac{1}{\beta}.\tag{110.5}\]
+Thus we can write the Gaussian distribution in the form
+\[w(x) \dd x = \frac{1}{\sqrt{(2\pi\langle x^2 \rangle)}} \exp\left(-\frac{x^2}{2\langle x^2 \rangle}\right) \dd x.\tag{110.6}\]
+As we should expect, the smaller $\langle x^2 \rangle$, the sharper is the maximum of $w(x)$.
+
+Knowing the mean square $\langle x^2 \rangle$, we can find the corresponding quantity for any function $\phi(x)$. Since $x$ is small, we have\fn{It is, of course, implied that the function $\phi(x)$ does not vary greatly for values of $x \sim \langle x^2 \rangle^{1/2}$, and that the derivative $\dd \phi/\dd x$ is not zero at $x = 0$.}
+\[\langle (\Delta\phi)^2 \rangle = [(\dd \phi/\dd x)^2]_{x=0} \langle x^2 \rangle.\tag{110.7}\]
+\section{The Gaussian distribution for more than one variable}
+
+In \S{}110 we have discussed the probability of a deviation of any one thermodynamic quantity from its mean value, disregarding the values of other quantities.\fn{This means that the function $S(x)$ used in \S{}110 was the greatest possible value of the entropy for the given non-equilibrium value of $x$.} In a similar manner we can determine the probability of a simultaneous deviation of several thermodynamic quantities from their mean values. Let these deviations be denoted by $x_1, x_2, \dots, x_n$.
+
+We define the entropy $S(x_1, \dots, x_n)$ as a function of the quantities $x_1, x_2, \dots, x_n$ and write the probability distribution in the form $w \dd x_1 \dots \dd x_n$, with $w$ given by (110.1). Let $S$ be expanded in powers of the $x_i$; as far as the second-order terms, the difference $S - S_0$ is a negative-definite quadratic form:
+\[S - S_0 = -\frac{1}{2} \sum_{i,k=1}^n \beta_{ik} x_i x_k\]
+(clearly $\beta_{ik} = \beta_{ki}$). In the rest of this section we shall omit the summation sign, and summation from 1 to $n$ over all repeated suffixes will be implied. Thus we write
+\[S - S_0 = -\frac{1}{2} \beta_{ik} x_i x_k.\tag{111.1}\]
+% Source PDF 355
+\origpage{336}%
+Substituting this expression in (110.1), we obtain for the required probability distribution
+\[w = Ae^{-\frac{1}{2}\beta_{ik}x_ix_k}.\tag{111.2}\]
+The constant $A$ is determined from the normalisation condition
+\[\int w \, \dd x_1 \dots \dd x_n = 1.\]
+Here, for the same reason as in \S{}110, the integration over each $x_i$ can be taken from $-\infty$ to $\infty$. To calculate this integral we proceed as follows. The linear transformation
+\[x_i = a_{ik}x'_k\tag{111.3}\]
+of $x_1, x_2, \dots, x_n$ converts the quadratic form $\beta_{ik}x_ix_k$ into a sum of squares $x'_ix'_i$. In order that
+\[\beta_{ik}x_ix_k = x'_ix'_i \equiv x'_ix'_k\delta_{ik}\]
+should be valid, the transformation coefficients must satisfy the relations
+\[\beta_{ik}a_{il}a_{km} = \delta_{lm}.\tag{111.4}\]
+The determinant of the matrix of quantities on the left of this equation is the product of the determinant $\beta = |\beta_{ik}|$ and two determinants $a = |a_{ik}|$. The determinant $|\delta_{ik}| = 1$. The above relation therefore shows that
+\[\beta a^2 = 1.\tag{111.5}\]
+The Jacobian of the linear transformation from the variables $x_i$ to the $x'_i$ is a constant, the determinant $a$. After the transformation, therefore, the normalisation integral separates into a product of $n$ identical integrals and, using (111.5), we find
+\[Aa \left[ \int_{-\infty}^{\infty} \exp \left( -\frac{1}{2} x^{\prime 2} \right) \dd x' \right]^n = \frac{A}{\sqrt{\beta}} (2\pi)^{n/2} = 1.\]
+Thus we obtain finally the Gaussian distribution for more than one variable in the form
+\[w = \frac{\sqrt{\beta}}{(2\pi)^{n/2}} \exp \left( -\frac{1}{2} \beta_{ik}x_ix_k \right).\tag{111.6}\]
+Let us define the quantities
+\[X_i = -\partial S / \partial x_i = \beta_{ik}x_k,\tag{111.7}\]
+% Source PDF 356
+\origpage{337}%
+which we refer to as \emph{thermodynamically conjugate} to the $x_i$;\fn{Note that, with the linear relation (111.7), the conjugacy is reciprocal: if the same entropy is expressed in terms of the quantities $X_i$, then
+\[x_i = -\partial S / \partial X_i,\tag{111.7a}\]
+since, from (111.7),
+\[\dd S = -X_k \dd x_k = -\beta_{ki} x_i \dd x_k = -x_i \dd (\beta_{ik} x_k) = -x_i \dd X_i.\]} and let us determine the mean values of the products $x_i X_k$:
+\[\langle x_i X_k \rangle = \frac{\sqrt{\beta}}{(2\pi)^{n/2}} \int \dots \int x_i \beta_{kl} x_l \exp \left( -\frac{1}{2} \beta_{ik} x_i x_k \right) \dd x_1 \dots \dd x_n.\]
+To calculate the integral, let us assume for the moment that the mean values $\bar{x}_i$ are not zero but $x_{i0}$, say. Then in (111.6) $x_i$ must be replaced by $x_i - x_{i0}$, and the definition of the mean gives
+\[\bar{x}_i = \frac{\sqrt{\beta}}{(2\pi)^{n/2}} \int \dots \int x_i \exp \left[ -\frac{1}{2} \beta_{ik} (x_i - x_{i0}) (x_k - x_{k0}) \right] \dd x_1 \dots \dd x_n = x_{i0}.\]
+Differentiating this equation with respect to $x_{k0}$ and then again putting all the $x_{i0}$ equal to zero, we have $\delta_{ik}$ on the right and the required integral on the left.
+
+Thus we find
+\[\langle x_i X_k \rangle = \delta_{ik}.\tag{111.8}\]
+Substituting (111.7) gives $\beta_{kl} \langle x_l x_i \rangle = \delta_{ik}$, whence
+\[\langle x_i x_k \rangle = \beta^{-1}_{ik},\tag{111.9}\]
+where $\beta^{-1}_{ik}$ is an element of the matrix inverse to $\beta_{ik}$.
+
+Lastly, let us determine $\langle X_i X_k \rangle$. According to (111.7) and (111.8),
+\[\langle X_i X_k \rangle = \beta_{il} \langle x_l X_k \rangle = \beta_{il} \delta_{lk},\]
+i.e.
+\[\langle X_i X_k \rangle = \beta_{ik}.\tag{111.10}\]
+It is easy to determine also the mean square fluctuation of any function $\phi(x_1, \dots, x_n)$. Since the deviations from the mean values are small, $\Delta\phi = (\partial\phi/\partial x_i) \Delta x_i$, where the $\partial\phi/\partial x_i$ denote the values of the derivatives for $x_1 = \dots = x_n = 0$. Hence
+\[\langle (\Delta\phi)^2 \rangle = \frac{\partial\phi}{\partial x_i} \frac{\partial\phi}{\partial x_k} \langle x_i x_k \rangle = \frac{\partial\phi}{\partial x_i} \frac{\partial\phi}{\partial x_k} \beta^{-1}_{ik}.\tag{111.11}\]
+If the fluctuations of any two of the $x_i$ ($x_1$ and $x_2$, say) are statistically independent, the mean value $\langle x_1 x_2 \rangle$ is equal to the product of the mean
+% Source PDF 357
+\origpage{338}%
+values $\overline{x_1}$ and $\overline{x_2}$; since each of these is zero, so is $\langle x_1 x_2 \rangle$, and from (111.9) this implies that $\beta^{-1}_{12} = 0$. It is easy to see that for a Gaussian distribution the converse theorem is also valid: if $\langle x_1 x_2 \rangle = 0$ (i.e.~$\beta^{-1}_{12} = 0$), the fluctuations of $x_1$ and $x_2$ are statistically independent. For the probability distribution $w_{12}$ of the quantities $x_1$ and $x_2$ is obtained by integrating the distribution (111.6) over all the other $x_i$; the result is an expression of the form
+\[w_{12} = \text{constant} \times \exp \left\{ -\frac{1}{2} \beta'_{11} x_1^2 - \beta'_{12} x_1 x_2 - \frac{1}{2} \beta'_{22} x_2^2 \right\}\]
+(where the coefficients $\beta'_{ik}$ are in general different from the corresponding $\beta_{ik}$). Applying formula (111.9) to this distribution, we find that $\langle x_1 x_2 \rangle = \beta^{\prime -1}_{12}$. If $\langle x_1 x_2 \rangle = 0$, then $\beta^{\prime -1}_{12} = 0$. But for a matrix of order two the vanishing of the inverse matrix element $\beta^{\prime -1}_{12}$ implies that of the element $\beta'_{12}$.\fn{For a matrix of order two we have
+\[\beta^{-1}_{12} = \beta_{12} / (\beta_{12}^2 - \beta_{11} \beta_{22}).\]} Thus $w_{12}$ separates into a product of two independent Gaussian distributions for the quantities $x_1$ and $x_2$, which are therefore statistically independent.
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the mean value $\langle \exp(\alpha_i x_i) \rangle$, where the $\alpha_i$ are constants and the $x_i$ are fluctuating quantities subject to the Gaussian distribution (111.2).
+
+\solution We have to calculate the integral
+\[\langle \exp(\alpha_i x_i) \rangle = A \int \exp(\alpha_i x_i - \frac{1}{2} \beta_{ik} x_i x_k) \dd x_1 \dots \dd x_n.\]
+By the transformation (111.3) the exponent in the integrand becomes
+\[\begin{aligned} \alpha_i x_i - \frac{1}{2} \beta_{ik} x_i x_k &= \alpha_i a_{ik} x'_k - \frac{1}{2} x'_k x'_k \\ &= -\frac{1}{2} (x'_k - \alpha_i a_{ik})^2 + \frac{1}{2} \alpha_i a_{ik} \alpha_l a_{lk}, \end{aligned}\]
+and the integration then gives
+\[\langle \exp(\alpha_i x_i) \rangle = \exp \left( \frac{1}{2} \alpha_i \alpha_l a_{ik} a_{lk} \right).\]
+According to (111.4), $a_{ik} = a^{-1}_{km} \beta^{-1}_{mi}$ and so $a_{ik} a_{lk} = \beta^{-1}_{il}$. Thus, using (111.9), we have finally
+\[\langle \exp(\alpha_i x_i) \rangle = \exp \left( \frac{1}{2} \alpha_i \alpha_k \langle x_i x_k \rangle \right).\]
+\section{Fluctuations of the fundamental thermodynamic quantities}
+
+Let us now calculate the mean square fluctuations of the fundamental thermodynamic quantities, pertaining to any small part of a body. This small part must still, of course, contain a sufficient number of particles. At very
+% Source PDF 358
+\origpage{339}%
+low temperatures, however, this condition may be weaker than (110.2), which ensures that quantum fluctuations are absent, as assumed; in this case the minimum permissible dimensions of the parts of the body will be determined by the latter condition.\fn{For example, for pressure fluctuations the condition $\tau \gg \hbar/T$ with $\tau \sim a/c$ (see the third footnote to \S{}110) gives $a \gg \hbar c/T$.} To avoid misunderstanding, it should be emphasised that the degree of importance of quantum fluctuations has no bearing on the influence of quantum effects on the thermodynamic quantities (or equation of state) of the substance: the fluctuations may be classical while at the same time the equation of state is given by the formulae of quantum mechanics.
+
+For quantities such as energy and volume, which have a purely mechanical significance as well as a thermodynamic one, the concept of fluctuations is self-explanatory, but it needs more precise treatment for quantities such as entropy and temperature, whose definition necessarily involves considering the body over finite intervals of time. For example, let $S(E, V)$ be the equilibrium entropy of the body as a function of its (mean) energy and (mean) volume. By the fluctuation of entropy we shall mean the change in the function $S(E, V)$, formally regarded as a function of the exact (fluctuating) values of the energy and volume.
+
+As we have seen in the preceding sections, the probability $w$ of a fluctuation is proportional to $e^{S_t}$, where $S_t$ is the total entropy of a closed system, i.e.~of the body as a whole. We can equally well say that $w$ is proportional to $e^{\Delta S_t}$, where $\Delta S_t$ is the change in entropy in the fluctuation. According to (20.8) we have $\Delta S_t = -R_{\min}/T_0$, where $R_{\min}$ is the minimum work needed to carry out reversibly the given change in the thermodynamic quantities in the small part considered (relative to which the remainder of the body acts as a medium). Thus
+\[w \propto e^{-R_{\min}/T_0}.\tag{112.1}\]
+Here we substitute for $R_{\min}$ the expression
+\[R_{\min} = \Delta E - T_0 \Delta S + P_0 \Delta V,\]
+where $\Delta E, \Delta S, \Delta V$ are the changes in the energy, entropy and volume of the small part of the body in the fluctuation, and $T_0, P_0$ the temperature and pressure of the medium, i.e.~the equilibrium (mean) values of the temperature and pressure of the body. In what follows we shall omit the suffix zero from all quantities which are the coefficients of fluctuations; the equilibrium values will always be meant. Thus we have
+\[w \propto \exp \left( -\frac{\Delta E - T \Delta S + P \Delta V}{T} \right).\tag{112.2}\]
+% Source PDF 359
+\origpage{340}%
+We may note that in this form the expression (112.2) is applicable to any fluctuations, small or large (a large fluctuation here meaning one in which, for example, $\Delta E$ is comparable with the energy of the small part of the body, though of course still small compared with the energy of the whole body). The application of formula (112.2) to small fluctuations (which are those generally occurring) leads to the following results.
+
+Expanding $\Delta E$ in series, we obtain (cf.~\S{}21)
+\[\Delta E - T \Delta S + P \Delta V = \frac{1}{2} \left[ \frac{\partial^2 E}{\partial S^2} (\Delta S)^2 + 2 \frac{\partial^2 E}{\partial S \partial V} \Delta S \Delta V + \frac{\partial^2 E}{\partial V^2} (\Delta V)^2 \right].\]
+It is easily seen that this expression may be written as
+\[\frac{1}{2} \left[ \Delta S \Delta \left( \frac{\partial E}{\partial S} \right)_V + \Delta V \Delta \left( \frac{\partial E}{\partial V} \right)_S \right] = \frac{1}{2} (\Delta S \Delta T - \Delta P \Delta V).\]
+Thus we obtain the fluctuation probability (112.2) in the form
+\[w \propto \exp \left( \frac{\Delta P \Delta V - \Delta T \Delta S}{2T} \right).\tag{112.3}\]
+From this general formula we can find the fluctuations of various thermodynamic quantities. Let us first take $V$ and $T$ as independent variables. Then
+\[\begin{aligned} \Delta S &= \left( \frac{\partial S}{\partial T} \right)_V \Delta T + \left( \frac{\partial S}{\partial V} \right)_T \Delta V = \frac{C_v}{T} \Delta T + \left( \frac{\partial P}{\partial T} \right)_V \Delta V, \\ \Delta P &= \left( \frac{\partial P}{\partial T} \right)_V \Delta T + \left( \frac{\partial P}{\partial V} \right)_T \Delta V; \end{aligned}\]
+see (16.3). Substituting these expressions in the exponent in formula (112.3), we find that the terms in $\Delta V \Delta T$ cancel, leaving
+\[w \propto \exp \left\{ -\frac{C_v}{2T^2} (\Delta T)^2 + \frac{1}{2T} \left( \frac{\partial P}{\partial V} \right)_T (\Delta V)^2 \right\}.\tag{112.4}\]
+This expression separates into two factors, one depending only on $\Delta T$ and the other only on $\Delta V$. In other words, the fluctuations of temperature and of volume are statistically independent, so that
+\[\langle \Delta T \Delta V \rangle = 0.\tag{112.5}\]
+Comparing successively each of the two factors of (112.4) with the general formula (110.6) for the Gaussian distribution, we find the following expressions for the mean square fluctuations of temperature\fn{If $T$ is measured in degrees, $\langle (\Delta T)^2 \rangle = kT^2 / C_v$.} and volume:
+\[\langle (\Delta T)^2 \rangle = T^2 / C_v,\tag{112.6}\]
+\[\langle (\Delta V)^2 \rangle = -T(\partial V / \partial P)_T.\tag{112.7}\]
+% Source PDF 360
+\origpage{341}%
+These quantities are positive by virtue of the thermodynamic inequalities $C_v > 0$ and $(\partial P / \partial V)_T < 0$.
+
+Let us now take $P$ and $S$ as the independent variables in (112.3). Then
+\[\begin{aligned} \Delta V &= \left( \frac{\partial V}{\partial P} \right)_S \Delta P + \left( \frac{\partial V}{\partial S} \right)_P \Delta S, \\ \Delta T &= \left( \frac{\partial T}{\partial S} \right)_P \Delta S + \left( \frac{\partial T}{\partial P} \right)_S \Delta P = \frac{T}{C_p} \Delta S + \left( \frac{\partial T}{\partial P} \right)_S \Delta P. \end{aligned}\]
+From the formula $\dd W = T \dd S + V \dd P$,
+\[(\partial V / \partial S)_P = \partial^2 W / \partial P \partial S = (\partial T / \partial P)_S,\]
+and so
+\[\Delta V = \left( \frac{\partial V}{\partial P} \right)_S \Delta P + \left( \frac{\partial T}{\partial P} \right)_S \Delta S.\]
+Substitution of $\Delta V$ and $\Delta T$ in (112.3) gives
+\[w \propto \exp \left\{ \frac{1}{2T} \left( \frac{\partial V}{\partial P} \right)_S (\Delta P)^2 - \frac{1}{2C_p} (\Delta S)^2 \right\}.\tag{112.8}\]
+As in (112.4), this expression is a product of factors, one depending only on $\Delta P$ and the other only on $\Delta S$. In other words, the fluctuations of entropy and of pressure are statistically independent,\fn{The statistical independence of the pairs of quantities $T$, $V$ and $S$, $P$ is already obvious from the following argument. If we take $x_1 = \Delta S$ and $x_2 = \Delta V$ as the $x_i$ in the formulae in \S{}111, the corresponding $X_i$ will be $X_1 = \Delta T / T$, $X_2 = -\Delta P / T$ (see \S{}22). But $\langle x_i X_k \rangle = 0$ for $i \neq k$ according to the general formula (111.8), and this gives (112.5) and (112.9).} so that
+\[\langle \Delta S \Delta P \rangle = 0.\tag{112.9}\]
+For the mean square fluctuations of entropy and pressure we find
+\[\langle (\Delta S)^2 \rangle = C_p,\tag{112.10}\]
+\[\langle (\Delta P)^2 \rangle = -T(\partial P / \partial V)_S.\tag{112.11}\]
+These formulae show that the mean square fluctuations of additive thermodynamic quantities (volume and entropy) are proportional to the dimensions (the volume) of those parts of the body to which they relate. Accordingly the root-mean-square fluctuations of these quantities are proportional to the square root of the volume, and the relative fluctuations are inversely proportional to this square root, in agreement with the general results in \S{}2 (formula (2.5)). But for quantities such as temperature and pressure the r.m.s. fluctuations themselves are inversely proportional to the square root of the volume.
+
+Formula (112.7) determines the fluctuation of the volume of some part of the body, containing a certain number $N$ of particles. Dividing both sides by
+% Source PDF 361
+\origpage{342}%
+$N^2$, we find the volume fluctuation per particle:
+\[\langle (\Delta(V/N))^2 \rangle = -\frac{T}{N^2} \left( \frac{\partial V}{\partial P} \right)_T.\tag{112.12}\]
+This fluctuation must obviously be independent of whether we consider it for constant volume or for constant number of particles. From (112.12) we can therefore find the fluctuation of the number of particles in a fixed volume in the body. Since $V$ is then constant, we must put $\Delta(V/N) = V \Delta(1/N) = -(V/N^2) \Delta N$. Substitution in (112.12) gives
+\[\langle (\Delta N)^2 \rangle = -(TN^2/V^2)(\partial V/\partial P)_T.\tag{112.13}\]
+For certain calculations it is convenient to write this formula in a different form. Since the derivative $(\partial V/\partial P)_T$ is regarded as taken with $N$ constant, we write
+\[-\frac{N^2}{V^2} \left( \frac{\partial V}{\partial P} \right)_{T,N} = N \left( \frac{\partial}{\partial P} \frac{N}{V} \right)_{T,N}.\]
+The number of particles $N$, as a function of $P, T$ and $V$, must be of the form $N = V f(P, T)$, as shown by considerations of additivity (cf.~\S{}24); that is, $N/V$ is a function of $P$ and $T$ only, and it therefore does not matter whether $N/V$ is differentiated at constant $N$ or constant $V$. Hence we can write
+\[\begin{aligned} N \left( \frac{\partial}{\partial P} \frac{N}{V} \right)_{T,N} &= \frac{N}{V} \left( \frac{\partial N}{\partial P} \right)_{T,V} \\ &= \left( \frac{\partial N}{\partial P} \right)_{T,V} \left( \frac{\partial P}{\partial \mu} \right)_{T,V} = \left( \frac{\partial N}{\partial \mu} \right)_{T,V}, \end{aligned}\]
+where we have used the equation $N/V = (\partial P/\partial \mu)_{T,V}$, which follows from formula (24.14): $\dd \Omega = -V \dd P = -S \dd T - N \dd \mu$. Thus we have for the fluctuation of the number of particles the formula\fn{This formula can also be easily derived directly from the Gibbs distribution. According to the definition of the mean value,
+\[\bar{N} = e^{\Omega/T} \sum_N N e^{\mu N/T} \sum_n e^{-E_{nN}/T}.\]
+Differentiation of this expression with respect to $\mu$ (for constant $V$ and $T$) gives
+\[\frac{\partial \bar{N}}{\partial \mu} = \frac{1}{T} e^{\Omega/T} \sum_N \left( N^2 + N \frac{\partial \Omega}{\partial \mu} \right) e^{\mu N/T} \sum_n e^{-E_{nN}/T} = \frac{1}{T} \left( \langle N^2 \rangle + \bar{N} \frac{\partial \Omega}{\partial \mu} \right).\]
+But $\partial \Omega / \partial \mu = -\bar{N}$, and so
+\[\frac{\partial \bar{N}}{\partial \mu} = \frac{1}{T} (\langle N^2 \rangle - \bar{N}^2) = \frac{1}{T} \langle (\Delta N)^2 \rangle,\]
+which gives (112.14).
+We could also use the Gibbs distribution to derive expressions for the fluctuations of the other thermodynamic quantities.}
+\[\langle (\Delta N)^2 \rangle = T(\partial N/\partial \mu)_{T,V}.\tag{112.14}\]
+% Source PDF 362
+\origpage{343}%
+A body is characterised not only by the thermodynamic quantities considered above but also by the momentum $\mathbf{P}$ of its macroscopic motion relative to the medium. In a state of equilibrium there is no macroscopic motion, i.e.~$\mathbf{P} = 0$. Motion may, however, result from fluctuation; let us determine the probability of such a fluctuation. The minimum work $R_{\min}$ in this case is simply equal to the kinetic energy of the body: $R_{\min} = P^2/2M = \frac{1}{2}Mv^2$, where $M$ is its mass and $\mathbf{v} = \mathbf{P}/M$ the velocity of the macroscopic motion. Thus the required probability is
+\[w \propto e^{-Mv^2/2T}.\tag{112.15}\]
+It may be noted that the fluctuations of velocity are statistically independent of those of the other thermodynamic quantities. The mean square fluctuation of each Cartesian component of the velocity is equal to
+\[\langle (\Delta v_x)^2 \rangle = T/M,\tag{112.16}\]
+and is inversely proportional to the mass of the body.
+
+The foregoing formulae show that the mean square fluctuations of such quantities as energy, volume, pressure and velocity vanish at absolute zero (as the first power of the temperature). This is a general property of all thermodynamic quantities which also have a purely mechanical significance, but is not in general true of such purely thermodynamic quantities as entropy and temperature.
+
+Formula (112.6) for the fluctuations of temperature can also be interpreted from a different point of view. As we know, the concept of temperature may be introduced through the Gibbs distribution; it is then regarded as a parameter defining this distribution. As applied to an isolated body, the Gibbs distribution gives a complete description of the statistical properties, except for the inaccuracy that it leads to very small but non-zero fluctuations of the total energy of the body; these cannot in fact exist (see the end of \S{}28). Conversely, if the energy is regarded as a given quantity, we cannot assign a definite temperature to the body, and we must suppose that the temperature undergoes fluctuations in accordance with (112.6), where $C_v$ denotes the specific heat of the body as a whole. This quantity (112.6) obviously describes the accuracy with which the temperature of an isolated body can be defined.
+
+\problems
+
+\problem Find the mean square fluctuation of the energy (using $V$ and $T$ as independent variables).
+
+\solution We have
+\[\Delta E = \left( \frac{\partial E}{\partial V} \right)_T \Delta V + \left( \frac{\partial E}{\partial T} \right)_V \Delta T = \left[ T \left( \frac{\partial P}{\partial T} \right)_V - P \right] \Delta V + C_v \Delta T.\]
+
+% Source PDF 363
+\origpage{344}%
+Squaring and averaging, we obtain
+\[\langle (\Delta E)^2 \rangle = - \left[ T \left( \frac{\partial P}{\partial T} \right)_V - P \right]^2 T \left( \frac{\partial V}{\partial P} \right)_T + C_v T^2.\]
+\problem Find $\langle (\Delta W)^2 \rangle$ (with variables $P$ and $S$).
+
+\solution $\langle (\Delta W)^2 \rangle = -TV^2(\partial P/\partial V)_S + T^2 C_p$.
+
+\problem Find $\langle \Delta T \Delta P \rangle$ (with variables $V$ and $T$).
+
+\solution $\langle \Delta T \Delta P \rangle = (T^2/C_v)(\partial P/\partial T)_V$.
+
+\problem Find $\langle \Delta V \Delta P \rangle$ (with variables $V$ and $T$).
+
+\solution $\langle \Delta V \Delta P \rangle = -T$.
+
+\problem Find $\langle \Delta S \Delta V \rangle$ (with variables $V$ and $T$).
+
+\solution $\langle \Delta S \Delta V \rangle = (\partial V/\partial T)_P T$.
+
+\problem Find $\langle \Delta S \Delta T \rangle$ (with variables $V$ and $T$).
+
+\solution $\langle \Delta S \Delta T \rangle = T$.
+
+\problem Find the mean square fluctuation deviation of a simple pendulum suspended vertically.
+
+\solution Let $l$ be the length of the pendulum, $m$ its mass, and $\phi$ the angle of deviation from the vertical. The work $R_{\min}$ is here just the mechanical work done against gravity in the deviation of the pendulum; for small $\phi$, $R_{\min} = \frac{1}{2}mg \cdot l\phi^2$. Hence
+\[\langle \phi^2 \rangle = T/mgl.\]
+\problem Find the mean square fluctuation deviation of the points of a stretched string.
+
+\solution Let $l$ be the length of the string, and $F$ its tension. Let us take a point at a distance $x$ from one end of the string, and let $y$ be its transverse displacement. To determine $\langle y^2 \rangle$ we must consider the equilibrium form of the string when the displacement $y$ of the point $x$ is given; this consists of two straight segments from the fixed ends of the string to the point $x$, $y$. The work done in such a deformation of the string is
+\[R_{\min} = F[\sqrt{x^2+y^2}-x] + F[\sqrt{(l-x)^2+y^2} - (l-x)] \cong \frac{1}{2} Fy^2 \left( \frac{1}{x} + \frac{1}{l-x} \right).\]
+Thus the mean square is
+\[\langle y^2 \rangle = (T/Fl)x(l-x).\]
+\problem Determine the mean value of the product of the fluctuation displacements of two different points of the string.
+
+\solution Let $y_1, y_2$ be the transverse movements of points at distances $x_1, x_2$ from one end of the string (with $x_2 > x_1$). The equilibrium form for given $y_1, y_2$
+% Source PDF 364
+\origpage{345}%
+consists of three straight segments, and the work is
+\[R_{\min} = \frac{1}{2} F \left( y_1^2 \frac{x_2}{x_1(x_2-x_1)} + y_2^2 \frac{l-x_1}{(l-x_2)(x_2-x_1)} - 2y_1y_2 \frac{1}{x_2-x_1} \right);\]
+from formula (111.8) we then have
+\[\langle y_1 y_2 \rangle = (T/Fl) x_1 (l-x_2).\]
+\section{Fluctuations in an ideal gas}
+
+The mean square fluctuation of the number of particles within some relatively small volume in an ordinary ideal gas is found by substituting $V = NT/P$ in formula (112.13). This gives the simple result
+\[\langle (\Delta N)^2 \rangle = N.\tag{113.1}\]
+The relative fluctuation of the number of particles is therefore just the reciprocal square root of the mean number of particles:
+\[\frac{\langle (\Delta N)^2 \rangle^{1/2}}{N} = \frac{1}{\sqrt{N}}.\]
+In order to calculate the fluctuation of the number of particles in an ideal Bose or Fermi gas, we must use formula (112.14), with the expression (56.5) substituted for $N$ as a function of $\mu, T, V$, obtained by integrating the corresponding distribution function. We shall not pause to write out here the fairly lengthy expressions which result, but simply note the following point. We have seen that, in a Bose gas at temperatures $T < T_0$ (see \S{}62), the pressure is independent of the volume, i.e.~the compressibility becomes infinite. According to formula (112.13) this would imply that the fluctuations of number of particles also become infinite. This means that, in calculating fluctuations in a Bose gas, the interaction between its particles cannot be neglected at low temperatures, however weak this interaction may be. When the interaction, which must exist in any actual gas, is taken into account, the resulting fluctuations are finite.
+
+Next, let us examine fluctuations in the distribution of the gas particles over the various quantum states. We again consider the quantum states of the particles (including different states of their translational motion); let $n_k$ be their occupation numbers.
+
+Let us consider an assembly of $n_k$ particles in the $k$th quantum state. Since this set of particles is statistically independent of the remaining particles in the gas (cf.~\S{}37), we can apply formula (112.14) to it:
+\[\langle (\Delta n_k)^2 \rangle = T \frac{\partial \overline{n_k}}{\partial \mu}.\tag{113.2}\]
+% Source PDF 365
+\origpage{346}%
+For a Fermi gas we must substitute
+\[\overline{n_k} = \frac{1}{e^{(\varepsilon_k - \mu)/T} + 1}.\]
+The differentiation gives
+\[\langle (\Delta n_k)^2 \rangle = \overline{n_k}(1 - \overline{n_k}).\tag{113.3}\]
+Similarly, for a Bose gas
+\[\langle (\Delta n_k)^2 \rangle = \overline{n_k}(1 + \overline{n_k}).\tag{113.4}\]
+For a Boltzmann gas the substitution $\overline{n_k} = e^{(\mu - \varepsilon_k)/T}$ naturally gives
+\[\langle (\Delta n_k)^2 \rangle = \overline{n_k},\tag{113.5}\]
+which is obtained from both (113.3) and (113.4) when $\overline{n_k} \ll 1$.
+
+Summation of (113.3) or (113.4) over a group of $G_j$ neighbouring states containing altogether $N_j = \sum n_k$ particles gives, by virtue of the statistical independence (already mentioned) of the fluctuations of the various $n_k$,
+\[\langle (\Delta N_j)^2 \rangle = G_j \overline{n_j} (1 \mp \overline{n_j}) = \overline{N_j} (1 \mp \overline{N_j}/G_j),\tag{113.6}\]
+where $\overline{n_j}$ is the common value of the neighbouring $\overline{n_k}$, and $\overline{N_j} = \overline{n_j} G_j$.
+
+These formulae can be applied, in particular, to black-body radiation (an equilibrium Bose gas of photons), for which we must put $\mu = 0$ in (113.4). Let us consider the set of quantum states for the photon (in a volume $V$) with neighbouring frequencies in a small interval $\Delta\omega_j$. The number of such states is $G_j = V\omega_j^2 \Delta\omega_j / \pi^2 c^3$; see (63.3). The total energy of the quanta in this frequency interval is $E_{\Delta\omega_j} = N_j \hbar\omega_j$. Multiplying (113.6) by $(\hbar\omega_j)^2$ and omitting the suffix $j$, we obtain the following expression for the fluctuation of the energy $E_{\Delta\omega}$ of black-body radiation in a given frequency interval $\Delta\omega$:
+\[\langle (\Delta E_{\Delta\omega})^2 \rangle = \hbar\omega \cdot E_{\Delta\omega} + \pi^2 c^3 (E_{\Delta\omega})^2 / V\omega^2 \Delta\omega,\tag{113.7}\]
+a relation first derived by A. Einstein (1909).
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine $\langle (\Delta N)^2 \rangle$ for an electron gas at temperatures much lower than the degeneracy temperature.
+
+\solution In calculating $(\partial N / \partial \mu)_{T,V}$ we can use the expression (57.3) for $\mu$ at absolute zero. A simple calculation gives
+\[\langle (\Delta N)^2 \rangle = \frac{3^{1/3} m T}{\pi^{4/3} \hbar^2} \left( \frac{N}{V} \right)^{1/3} V.\]
+
+% Source PDF 366
+\origpage{347}%
+\section{Poisson's formula}
+
+Knowing the mean square fluctuation of the number of particles in a given volume of gas (113.1), we can write down the corresponding Gaussian probability distribution for fluctuations in this number of particles:
+\[w(N) \dd N = \frac{1}{\sqrt{(2\pi\bar{N})}} \exp \left\{ -\frac{(N-\bar{N})^2}{2\bar{N}} \right\} \dd N.\tag{114.1}\]
+This formula is, however, valid only for small fluctuations: the deviation $N-\bar{N}$ must be small compared with the number $\bar{N}$ itself.
+
+If the volume selected in the gas is sufficiently small, the number of particles in it is small, and we may also consider large fluctuations, where $N-N$ becomes comparable with $\bar{N}$. This problem is meaningful only for a Boltzmann gas, since in a Fermi or Bose gas the probability of such fluctuations can become appreciable only in volumes so small that quantum fluctuations become important.
+
+The solution of this problem is most simply found as follows. Let $V_0$ and $N_0$ be the total volume of the gas and the number of particles in it, and $V$ a part of the volume, small compared with $V_0$. Since the gas is uniform, the probability that any given particle is in the volume $V$ is obviously just the ratio $V/V_0$, and the probability that $N$ given particles are simultaneously present in it is $(V/V_0)^N$. Similarly, the probability that a particle is not in the volume $V$ is $(V_0-V)/V_0$, and the same probability for $N_0-N$ given particles simultaneously is $[(V_0-V)/V_0]^{N_0-N}$. The probability $w_N$ that the volume $V$ contains $N$ molecules in all is therefore given by
+\[w_N = \frac{N_0!}{N!(N_0-N)!} \left( \frac{V}{V_0} \right)^N \left( 1 - \frac{V}{V_0} \right)^{N_0-N},\tag{114.2}\]
+where a factor has been included which gives the number of possible ways of choosing $N$ out of $N_0$ particles.
+
+In the case under consideration, $V \ll V_0$, and the number $N$, though it may differ considerably from its mean value $\bar{N}$, is of course assumed small compared with the total number $N_0$ of particles in the gas. Then we may put $N_0! \cong (N_0-N)! N_0^N$ and neglect $N$ in the exponent $N_0-N$, obtaining
+\[w_N = \frac{1}{N!} \left( \frac{N_0 V}{V_0} \right)^N \left( 1 - \frac{V}{V_0} \right)^{N_0}.\]
+But $N_0 V/V_0$ is just the mean number $\bar{N}$ of particles in the volume $V$. Hence
+\[w_N = \frac{\bar{N}^N}{N!} \left( 1 - \frac{\bar{N}}{N_0} \right)^{N_0}.\]
+
+% Source PDF 367
+\origpage{348}%
+Finally, using the well-known formula
+\[\lim_{n \rightarrow \infty} \left(1 - \frac{x}{n}\right)^n = e^{-x},\]
+we replace $(1 - \bar{N}/N_0)^{N_0}$ with $N_0$ large by $e^{-\bar{N}}$ and obtain the required probability distribution in the form\fn{For small fluctuations ($|N - \bar{N}| \ll \bar{N}$ with $\bar{N}$ large), this formula naturally becomes (114.1). This is easily seen by using Stirling's asymptotic expression for the factorial of a large number $N$, $N! = \sqrt{(2\pi N) \cdot N^N e^{-N}}$, and expanding $\log w_n$ in powers of $N - \bar{N}$.}
+\[w_N = \frac{\bar{N}^N e^{-\bar{N}}}{N!}.\tag{114.3}\]
+This is called \emph{Poisson's formula}. It is easily seen to satisfy the normalisation condition
+\[\sum_{N=0}^{\infty} w_N = 1.\]
+From this distribution we can calculate the mean square fluctuation of the number of particles:
+\[\begin{aligned} \langle N^2 \rangle &= \sum_{N=0}^{\infty} N^2 w_N = e^{-\bar{N}} \sum_{N=1}^{\infty} \frac{\bar{N}^N N}{(N-1)!} \\ &= e^{-\bar{N}} \sum_{N=2}^{\infty} \frac{\bar{N}^N}{(N-2)!} + e^{-\bar{N}} \sum_{N=1}^{\infty} \frac{\bar{N}^N}{(N-1)!} = \bar{N}^2 + \bar{N}. \end{aligned}\]
+Hence we find as before
+\[\langle (\Delta N)^2 \rangle = \langle N^2 \rangle - \bar{N}^2 = \bar{N},\tag{114.4}\]
+and the mean square fluctuation of the number of particles is equal to $\bar{N}$ for any value of $\bar{N}$, and not only for large values.
+
+We may note that formula (114.3) can also be derived directly from the Gibbs distribution. According to the latter, the distribution of $N$ gas particles, considered simultaneously, among various quantum states is given by the expression $\exp \{(\Omega + \mu N - \Sigma \varepsilon_k)/T\}$, where $\Sigma \varepsilon_k$ is the sum of the energies of the individual particles. To derive the required probability $w_N$ we must sum this expression over all particle states belonging to a given volume $V$. If we sum over the states of each particle independently, the result must be divided by $N!$ (cf.~\S{}41), giving
+\[w_N = \frac{e^{\Omega/T}}{N!} \left( \sum_k e^{(\mu - \varepsilon_k)/T} \right)^N = \frac{e^{\Omega/T}}{N!} \left( \sum_k \bar{n}_k \right)^N.\]
+
+% Source PDF 368
+\origpage{349}%
+The sum is just the mean number $\bar{N}$ of particles in the volume considered. Thus we find
+\[w_N = \text{constant} \times \bar{N}^N / N!,\]
+and the normalisation condition then shows that the constant is $e^{-\bar{N}}$,\fn{That is, $\Omega = -PV = -NT$, in accordance with the equation of state of an ideal gas.} giving again formula (114.3).
+
+\section{Fluctuations in solutions}
+
+The fluctuations of thermodynamic quantities in solutions can be calculated by the same method as that used in \S{}112 for fluctuations in bodies consisting of identical particles. The calculations are considerably simplified by the following argument.
+
+Let us take some small part of the solution, containing a given number $N$ of solvent molecules, and try to calculate the mean fluctuation of the number $n$ of solute molecules in that part of the solution or, what is the same thing, the fluctuation of the concentration $c = n/N$ in that part. To do so, we must consider the most complete equilibrium of the solution that is possible for a given non-equilibrium value of $n$; cf.~the first footnote to \S{}111. Taking a given value of the concentration does not affect the establishment of equilibrium between the small part considered and the remainder of the solution as regards exchange of energy between them or change in their volumes. The former means (see \S{}9) that the temperature remains constant throughout the solution; the latter means that the pressure remains constant throughout the solution (\S{}12). Thus to calculate the mean square $\langle (\Delta c)^2 \rangle$, it is sufficient to consider the fluctuations of concentration occurring at constant temperature and pressure.
+
+This fact in itself signifies that the fluctuations of concentration are statistically independent of those of temperature and pressure, i.e.\fn{This may be more rigorously proved by the method indicated in the third footnote to \S{}112. Using the formula $\dd E = T \dd S - P \dd V + \mu' \dd n$ (with $N$ constant), we can rewrite (96.1) as
+\[\dd R_{\min } = (T - T_0) \dd S - (P - P_0) \dd V + (\mu' - \mu_0) \dd n.\]
+Thus, if we take $x_1 = \Delta S$, $x_2 = \Delta V$, $x_3 = \Delta n$, then $X_1 = \Delta T/T$, $X_2 = -\Delta P/T$, $X_3 = \Delta \mu'/T$ are thermodynamically conjugate to them. The equations (115.1) then follow, since $\langle x_3 X_1 \rangle = 0$, $\langle x_3 X_2 \rangle = 0$.}
+\[\langle \Delta T \Delta c \rangle = 0, \quad \langle \Delta c \Delta P \rangle = 0.\tag{115.1}\]
+% Source PDF 369
+\origpage{350}%
+The minimum work necessary to change the number $n$ by $\Delta n$ at constant pressure and temperature is, by (96.1), $R_{\min} = \Delta\Phi - \mu' \Delta n$, where $\mu'$ is the chemical potential of the solute. Expanding $\Delta\Phi$ in powers of $\Delta n$, we have
+\[\Delta\Phi \cong \left( \frac{\partial \Phi}{\partial n} \right)_{P,T} \Delta n + \left( \frac{\partial^2 \Phi}{\partial n^2} \right)_{P,T} \cdot \frac{1}{2} (\Delta n)^2 = \mu' \Delta n + \left( \frac{\partial \mu'}{\partial n} \right)_{P,T} \cdot \frac{1}{2} (\Delta n)^2,\]
+and hence
+\[R_{\min} = \frac{1}{2} \left( \frac{\partial \mu'}{\partial n} \right)_{P,T} (\Delta n)^2.\]
+Substituting this expression in the general formula (112.1) and comparing with the Gaussian distribution formula (110.5), we obtain for the required mean square of the fluctuation of the number $n$
+\[\langle (\Delta n)^2 \rangle = \frac{T}{(\partial \mu' / \partial n)_{P,T}},\tag{115.2}\]
+or, dividing by $N^2$, for the mean square fluctuation of concentration
+\[\langle (\Delta c)^2 \rangle = \frac{T}{N(\partial \mu' / \partial c)_{P,T}}.\tag{115.3}\]
+The latter expression is inversely proportional to the amount of matter ($N$) in the small part considered, as it should be (see the discussion following (112.11)).
+
+For weak solutions, $\partial \mu' / \partial n = T/n$, and formula (115.2) gives
+\[\langle (\Delta n)^2 \rangle = n.\tag{115.4}\]
+It should be noticed that there is a complete analogy (as was to be expected) with formula (113.1) for the fluctuations of the number of particles in an ideal gas.
+
+\section{Spatial correlation of density fluctuations}
+
+The statement that in a homogeneous isotropic medium (gas or liquid) all positions of the particles in space are equally probable applies to any one particle on condition that all other particles can occupy arbitrary positions, and is not, of course, in contradiction with the fact that the interaction between different particles must cause some correlation in their positions. If we consider, say, two particles simultaneously, then for a given position of one particle the various positions of the other will not be equally probable.
+
+Let $n(\mathbf{r})$ denote the exact (fluctuating) number density of particles. The product $n \dd V$ is the number of particles present in a volume element $\dd V$ at
+% Source PDF 370
+\origpage{351}%
+a given instant. To represent the correlation between the positions of particles at two points in space, we use the spatial correlation function of the density fluctuations:
+\[\langle \Delta n_1 \Delta n_2 \rangle = \overline{n_1 n_2} - \bar{n}^2,\tag{116.1}\]
+where $\Delta n = n - \bar{n}$ and the suffixes 1 and 2 denote the values of $n(\mathbf{r})$ at two points $\mathbf{r}_1$ and $\mathbf{r}_2$. In a homogeneous isotropic medium, the correlation function depends only on the magnitude $r = |\mathbf{r}_2 - \mathbf{r}_1|$ of the distance between these points. When $r \rightarrow \infty$, the fluctuations at the points $\mathbf{r}_1$ and $\mathbf{r}_2$ become statistically independent, and the correlation function therefore tends to zero.
+
+It is useful to clarify the significance of this correlation function in the following way. Since the volume $\dd V$ is infinitesimal, it cannot contain more than one particle at a time; the probability of finding two particles in it at once is an infinitesimal quantity of a higher order. The mean number of particles $\bar{n}$ $\dd V$ is therefore also the probability that a particle is present in $\dd V$. Let $\bar{n}w_{12}(r)$ $\dd V_2$ denote the probability that there is a particle in the volume element $\dd V_2$ when there is one in $\dd V_1$ ($w_{12} \rightarrow 1$ as $r \rightarrow \infty$). It is evident from the foregoing that the mean value
+\[\langle n_1 \dd V_1 \cdot n_2 \dd V_2 \rangle = \bar{n} \dd V_1 \cdot \bar{n}w_{12} \dd V_2.\]
+Hence $\langle n_1 n_2 \rangle = w_{12} \bar{n}^2$. In this equation, valid when $\mathbf{r}_1 \neq \mathbf{r}_2$, we cannot, however, go to the limit $\mathbf{r}_2 \rightarrow \mathbf{r}_1$, since the derivation ignores the fact that, if the points 1 and 2 coincide, a particle in $\dd V_1$ is also in $\dd V_2$. A relation which takes account of this is clearly
+\[\langle n_1 n_2 \rangle = \bar{n}^2 w_{12} + \bar{n} \delta(\mathbf{r}_2 - \mathbf{r}_1).\tag{116.2}\]
+For let us take a small volume $\Delta V$, multiply (116.2) by $\dd V_1 \dd V_2$, and integrate over $\Delta V$. The term $\bar{n}^2 w_{12}$ then gives a second-order small quantity (proportional to $(\Delta V)^2$); the term containing the delta function gives a first-order quantity, $\bar{n} \Delta V$, as it should, since (to the first order) the small volume can only contain either no particle or one particle.
+
+The delta-function term is conveniently separated also from the correlation function (116.1), by writing the latter as
+\[\langle \Delta n_1 \Delta n_2 \rangle = \bar{n} \delta(\mathbf{r}_2 - \mathbf{r}_1) + \bar{n} \nu(r),\tag{116.3}\]
+where
+\[\nu(r) = \bar{n}[w_{12}(r) - 1].\tag{116.4}\]
+The term ``correlation function'' will be applied to both the original quantity $\langle \Delta n_1 \Delta n_2 \rangle$ and the function $\nu(r)$.\fn{The function $\nu(r)$ differs from $\omega_{12}(r)$ in \S{}79 as regards the normalisation: $\bar{n}\omega_{12} = \nu$.}
+
+% Source PDF 371
+\origpage{352}%
+Let us now integrate (116.3) with respect to $V_1$ and $V_2$ over a finite volume $V$. With $N$ the total number of particles in this volume (so that $\bar{n}V = \bar{N}$), we find
+\[\langle (\Delta N)^2 \rangle = \bar{N} + \bar{n} \int \int \nu(r) \dd V_1 \dd V_2,\]
+or changing from the integration over $V_1$ and $V_2$ to one over the coordinates of one particle and the relative coordinates $\mathbf{r} = \mathbf{r}_2 - \mathbf{r}_1$,
+\[\int \nu \dd V = \frac{\langle (\Delta N)^2 \rangle}{\bar{N}} - 1.\tag{116.5}\]
+Thus the integral of the correlation function over a certain volume is expressed in terms of the mean square fluctuation of the total number of particles in that volume. Using for the latter the thermodynamic formula (112.13), we can express the integral in terms of the thermodynamic quantities:
+\[\int \nu \dd V = -\frac{TN}{V^2} \left( \frac{\partial V}{\partial P} \right)_T - 1.\tag{116.6}\]
+In an ordinary (classical) ideal gas this gives $\int \nu \dd V = 0$, as it should: in such a gas there is no correlation between the positions of different particles, since they do not interact with one another, either directly or by exchange interaction as in a quantum ideal gas.
+
+On the other hand, in a liquid (far from the critical point) the first term in (116.6) is small compared with unity, because the compressibility of a liquid is small. In this case the integral is close to $-1$.\fn{The value $-1$ corresponds, as it were, to the mutual impenetrability of the liquid particles, regarded as closely packed solid spheres.} The principal interaction forces between the liquid particles have a range of the order of the molecular dimensions $a$. When these forces are taken into account, the correlation function $\nu(r)$ decreases exponentially with increasing distance, the exponent being $\sim -r/a$.\fn{There are also, however, weak longer-range (van der Waals) interaction forces, which give rise to a term in the correlation function that decreases less rapidly (by a power law) with increasing distance (see Part 2).}
+
+Since the fluctuations of density and temperature are statistically independent, the temperature may be regarded as constant in considering the fluctuations of density. The total volume of the body is also constant, by definition. Under these conditions the minimum work needed to bring the body out of equilibrium is equal to the change $\Delta F_t$ in the total free energy of the body, so that the probability of the fluctuation may be written as
+\[w \propto e^{-\Delta F_t/T}.\tag{116.7}\]
+The change $\Delta F_t$ due to the density fluctuations can be put in the form
+\[\Delta F_t = \frac{1}{2} \int \int \phi(r) \Delta n_1 \Delta n_2 \dd V_1 \dd V_2.\tag{116.8}\]
+% Source PDF 372
+\origpage{353}%
+We shall show how the correlation function $\nu(r)$ may be found from the function $\phi(r)$.\fn{In mathematical parlance, $\phi(r)$ is the second variational derivative of $\Delta F^t$ with respect to $n(\mathbf{r})$.}
+
+Let us consider a body of large but finite volume $V$, and expand $\Delta n$ as a Fourier series:
+\[\Delta n = \sum_{\mathbf{k}} \Delta n_{\mathbf{k}} \e^{\ii \mathbf{k} \cdot \mathbf{r}}, \quad \Delta n_{\mathbf{k}} = \frac{1}{V} \int \Delta n \cdot \e^{-\ii \mathbf{k} \cdot \mathbf{r}} \dd V;\tag{116.9}\]
+since $\Delta n$ is real, $\Delta n_{-\mathbf{k}} = \Delta n_{\mathbf{k}}^*$. When these expressions are substituted in (116.8) and the integration is carried out, all the terms containing products $\Delta n_{\mathbf{k}} \Delta n_{\mathbf{k}'} \e^{\ii (\mathbf{k}+\mathbf{k}') \cdot \mathbf{r}}$ with $\mathbf{k}' \neq -\mathbf{k}$ give zero, and the result is
+\[\Delta F_t = \frac{1}{2} V \sum_{\mathbf{k}} |\Delta n_{\mathbf{k}}|^2 \phi(k),\tag{116.10}\]
+where the same letter $\phi$ with the new argument $k$ denotes the Fourier component of $\phi(r)$:
+\[\phi(k) = \int \phi(r) \e^{-\ii \mathbf{k} \cdot \mathbf{r}} \dd V.\tag{116.11}\]
+Since each term in the sum (116.10) depends on only one of the $\Delta n_{\mathbf{k}}$, the fluctuations of the different $\Delta n_{\mathbf{k}}$ are statistically independent. Each square $|\Delta n_{\mathbf{k}}|^2$ appears in the sum twice (for $\pm \mathbf{k}$), so that the probability distribution for its fluctuations is
+\[w \propto \exp \left\{ -\frac{V}{T} \phi(k) |\Delta n_{\mathbf{k}}|^2 \right\}.\]
+Lastly, since $|\Delta n_{\mathbf{k}}|^2$ is the sum of the squares of two independent quantities ($\Delta n_{\mathbf{k}}$ being complex), we find from this for the mean square fluctuation
+\[\langle |\Delta n_{\mathbf{k}}|^2 \rangle = T/V \phi(k).\tag{116.12}\]
+Multiplying both sides of (116.3) by $\exp(-\ii \mathbf{k} \cdot \mathbf{r}) = \exp[-\ii \mathbf{k} \cdot (\mathbf{r}_2 - \mathbf{r}_1)]$ and again integrating with respect to $V_1$ and $V_2$, we have
+\[\langle |\Delta n_{\mathbf{k}}|^2 \rangle = \bar{n}[1 + \nu(k)]/V, \quad \nu(k) = \int \nu(r) \e^{-\ii \mathbf{k} \cdot \mathbf{r}} \dd V.\tag{116.13}\]
+Substitution of (116.12) finally gives the required result
+\[\nu(k) = \frac{T}{\bar{n}\phi(k)} - 1.\tag{116.14}\]
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the first term in an expansion of the correlation function for a rarefied gas in powers of $N/V$.
+
+% Source PDF 373
+\origpage{354}%
+\solution We start from formula (79.2). In the first approximation, we can assume that all particles except for two specified ones are far apart and their interaction is negligible, so that the integration gives $V^{N-2}$. To the same accuracy, $F = F_{id}$. The result is
+\[\nu(r) = \bar{n}[e^{-U(r)/T} - 1],\]
+where $U(r)$ is the interaction energy for two gas particles.
+
+It may be noted that substituting this expression in (79.1) gives as the energy of the gas
+\[\begin{aligned} E &= E_{id} + \frac{N^2}{2V^2} V \int U\left(1 + \frac{\nu}{\bar{n}}\right) \dd V \\ &= E_{id} + \frac{N^2}{2V} \int Ue^{-U/T} \dd V. \end{aligned}\]
+This result is, of course, in agreement with formulae (74.4) and (74.5) for the free energy of a slightly non-ideal gas.
+
+\section{Correlation of density fluctuations in a degenerate gas}
+
+As already mentioned in \S{}116, in a classical ideal gas there is no correlation between the positions of the various particles. In quantum mechanics, however, such a correlation exists, because particles in an ideal gas interact indirectly, on account of the principle of symmetry of wave functions.\fn{The correlation of fluctuations in a Fermi gas was considered by V. S. Fursov (1937), and in a Bose gas by A. D. Galanin (1940).}
+
+The problem of determining the correlation function in a degenerate gas can be most simply solved by the second quantisation method, which has already been used in \S{}80 to calculate the energy of an electron gas. In this method, the particle number density corresponds to the operator
+\[\hat n(\mathbf{r}) = \hat{\psi}^+(\mathbf{r})\hat{\psi}(\mathbf{r});\]
+on substitution of the $\psi$-operators (80.5), it is expressed by the sum
+\[\hat n(\mathbf{r}) = \sum_{\sigma, \sigma', \mathbf{p}, \mathbf{p}'} \hat{a}_{\mathbf{p}\sigma}^+ \hat{a}_{\mathbf{p}'\sigma'} \psi_{\mathbf{p}\sigma}^*(\mathbf{r}) \psi_{\mathbf{p}'\sigma'}(\mathbf{r}),\tag{117.1}\]
+where the summation is taken over all values of the momenta $\mathbf{p}$ and $\mathbf{p}'$ (for free particles in the volume $V$) and over the spin components $\sigma, \sigma'$.\fn{It may be recalled that the wave functions of a particle having spin are spinors, and that the product of wave functions in (117.1) is in fact the ``scalar product'' of covariant and contravariant spinors with the appropriate summation over spinor indices; the latter should not be confused with the suffixes $\sigma$ and $\sigma'$ which denote the eigenvalues of the spin component in the states concerned.} However, since the spin wave functions for different values of $\sigma$ are orthogonal, only
+% Source PDF 374
+\origpage{355}%
+the terms in the sum that have $\sigma = \sigma'$ are in fact non-zero. In the products $\psi_{\mathbf{p}\sigma}^* \psi_{\mathbf{p}'\sigma}$, the normalised spin factors give unity, so that the wave functions can be written simply as coordinate plane waves:
+\[\psi_{\mathbf{p}} = \frac{1}{\sqrt{V}} \e^{\ii (\mathbf{p} \cdot \mathbf{r}/\hbar)}.\tag{117.2}\]
+It is easily seen that the diagonal terms ($\mathbf{p} = \mathbf{p}'$) of the sum (117.1) give just the mean density $\bar{n}$: since the operator $\hat{a}_{\mathbf{p}\sigma}^+ \hat{a}_{\mathbf{p}\sigma}$ is simply the number $n_{\mathbf{p}\sigma}$ of particles in the corresponding quantum state, the sum of these terms is
+\[\frac{1}{V} \sum_{\sigma, \mathbf{p}} n_{\mathbf{p}\sigma} = \frac{N}{V} = \bar{n}.\]
+We can therefore write
+\[\begin{aligned} \Delta \hat n &= \hat n(\mathbf{r}) - \bar{n} \\ &= \sum'_{\sigma, \mathbf{p}, \mathbf{p}'} \hat{a}_{\mathbf{p}\sigma}^+ \hat{a}_{\mathbf{p}'\sigma} \psi_{\mathbf{p}}^* \psi_{\mathbf{p}'}, \end{aligned}\tag{117.3}\]
+where the prime to the summation sign denotes that the diagonal terms are to be omitted. Using this expression, we can easily calculate the required mean value $\langle \Delta n_1 \Delta n_2 \rangle$.
+
+This mean value is calculated in two stages. First of all, the quantum averaging over the states of the particles is to be carried out. This amounts to taking the corresponding diagonal matrix element of the quantity concerned. Multiplying together the two operators (117.3), which belong to two different points $\mathbf{r}_1$ and $\mathbf{r}_2$, we obtain a sum of terms containing various products of the operators $\hat{a}_{\mathbf{p}\sigma}$ and $\hat{a}_{\mathbf{p}\sigma}^+$ taken four at a time. But among these products only those which contain two pairs of operators $\hat{a}_{\mathbf{p}\sigma}$ and $\hat{a}_{\mathbf{p}\sigma}^+$ with the same suffixes have non-zero diagonal matrix elements, i.e.~the relevant terms are
+\[\sum'_{\sigma, \mathbf{p}, \mathbf{p}'} \hat{a}_{\mathbf{p}\sigma}^+ \hat{a}_{\mathbf{p}'\sigma} \hat{a}_{\mathbf{p}'\sigma}^+ \hat{a}_{\mathbf{p}\sigma} \psi_{\mathbf{p}}^*(\mathbf{r}_1) \psi_{\mathbf{p}'}(\mathbf{r}_1) \psi_{\mathbf{p}'}^*(\mathbf{r}_2) \psi_{\mathbf{p}}(\mathbf{r}_2).\]
+These terms form diagonal matrices with
+\[\hat{a}_{\mathbf{p}'\sigma} \hat{a}_{\mathbf{p}'\sigma}^+ = 1 \mp n_{\mathbf{p}'\sigma}, \quad \hat{a}_{\mathbf{p}\sigma}^+ \hat{a}_{\mathbf{p}\sigma} = n_{\mathbf{p}\sigma};\]
+here and henceforward, the upper sign refers to the case of Fermi statistics and the lower sign to that of Bose statistics. Substituting also the functions $\psi_{\mathbf{p}}$ (117.2), we obtain
+\[\frac{1}{V^2} \sum'_{\sigma, \mathbf{p}, \mathbf{p}'} (1 \mp n_{\mathbf{p}'\sigma}) n_{\mathbf{p}\sigma} \e^{\ii (\mathbf{p} - \mathbf{p}') \cdot (\mathbf{r}_2 - \mathbf{r}_1)/\hbar}.\]
+This expression must now be averaged in the statistical sense, i.e.~over the equilibrium distribution of particles among the various quantum states. Since particles in different quantum states behave independently of one another, the numbers $n_{\mathbf{p}\sigma}$ and $n_{\mathbf{p}'\sigma}$ are averaged independently. The required
+% Source PDF 375
+\origpage{356}%
+mean value is thus found to be
+\[\langle \Delta n_1 \Delta n_2 \rangle = \frac{1}{V^2} \sum'_{\sigma, \mathbf{p}, \mathbf{p}'} (1 \mp \overline{n_{\mathbf{p}'\sigma}}) \overline{n_{\mathbf{p}\sigma}} \e^{\ii (\mathbf{p}-\mathbf{p}') \cdot (\mathbf{r}_2 - \mathbf{r}_1)/\hbar}.\tag{117.4}\]
+We now change in the usual way from summation over $\mathbf{p}$ and $\mathbf{p}'$ to integration over $V \dd^3p V \dd^3p'/(2\pi\hbar)^6$; the restriction $\mathbf{p} \neq \mathbf{p}'$ then becomes unimportant. The integral separates into two parts, of which the first is
+\[\sum_{\sigma} \int \overline{n_{\mathbf{p}\sigma}} \e^{\ii (\mathbf{p}-\mathbf{p}') \cdot (\mathbf{r}_2 - \mathbf{r}_1)/\hbar} \frac{\dd^3p \dd^3p'}{(2\pi\hbar)^6}.\]
+The integration over $\dd^3p'/(2\pi\hbar)^3$ gives the delta function $\delta(\mathbf{r}_2 - \mathbf{r}_1)$, which enables us to put $\mathbf{r}_2 - \mathbf{r}_1 = 0$ in the remaining integrand; this leaves
+\[\delta(\mathbf{r}_2 - \mathbf{r}_1) \sum_{\sigma} \int \overline{n_{\mathbf{p}\sigma}} \frac{\dd^3p}{(2\pi\hbar)^3} = \bar{n} \delta(\mathbf{r}_2 - \mathbf{r}_1).\]
+This is just the first term in (116.3). The correlation function (the second term in (116.3)) is therefore
+\[\nu(r) = \mp \frac{1}{\bar n} \sum_{\sigma} \left| \int \e^{\ii \mathbf{p} \cdot \mathbf{r}/\hbar} \overline{n_{\mathbf{p}\sigma}} \frac{\dd^3p}{(2\pi\hbar)^3} \right|^2.\tag{117.5}\]
+In a gas in equilibrium, the distribution of particles among quantum states is given by the Fermi or Bose distribution formula:
+\[\overline{n_{\mathbf{p}\sigma}} \equiv \overline{n_{\mathbf{p}}} = [e^{(\varepsilon-\mu)/T} \pm 1]^{-1}.\tag{117.6}\]
+These numbers are independent of $\sigma$; the summation over $\sigma$ in (117.5) therefore gives simply a factor $g = 2s+1$ (where $s$ is the spin of the particle). Thus we have finally the following formula for the correlation function:\fn{For a Bose gas, this formula applies only to temperatures above the Bose-Einstein condensation point (see Problem 4).}
+\[\nu(r) = \mp \frac{g}{\bar{n}} \left| \int \frac{\e^{\ii \mathbf{p} \cdot \mathbf{r}/\hbar}}{e^{(\varepsilon-\mu)/T} \pm 1} \frac{\dd^3p}{(2\pi\hbar)^3} \right|^2,\tag{117.7}\]
+or, after integration over the directions of $\mathbf{p}$,
+\[\nu(r) = \mp \frac{g}{4\pi^4 \bar{n} r^2 \hbar^4} \left| \int_0^{\infty} \frac{\sin(pr/\hbar) p \dd p}{e^{(\varepsilon-\mu)/T} \pm 1} \right|^2.\tag{117.8}\]
+We may also state a formula for the mean squares of the Fourier components of the density fluctuations, which is easily obtained by substituting $\nu(r)$ from (117.7) in the general formula (116.13) and integrating over the coordinates:\fn{The Fourier components $\Delta n_{\mathbf{k}}$ of the gas density fluctuations should not be confused with the particle quantum state occupation numbers $\bar{n}_{\mathbf{p}}$.}
+\[\langle |\Delta n_{\mathbf{k}}|^2 \rangle = \frac{g}{V} \int \overline{n_{\mathbf{p}}} (1 \mp \overline{n_{\mathbf{p}+\hbar\mathbf{k}}}) \frac{\dd^3p}{(2\pi\hbar)^3}.\tag{117.9}\]
+% Source PDF 376
+\origpage{357}%
+Formula (117.7) shows first of all that for a Fermi gas $\nu(r) < 0$, but for a Bose gas $\nu(r) > 0$. In other words, in a Bose gas the presence of a particle at some point in space increases the probability that another particle is near that point, i.e.~the particles ``attract'' one another; in a Fermi gas, on the contrary, they ``repel'' one another (cf.~the remark at the end of \S{}56).
+
+In accordance with the discussion at the beginning of this section, if we go to the limit of classical mechanics, the correlation function tends to zero: as $\hbar \rightarrow 0$, the frequency of the oscillating factor $\exp(\ii \mathbf{p} \cdot \mathbf{r}/\hbar)$ in the integrand in (117.7) increases without limit, and the integral tends to zero.
+
+As $r \rightarrow 0$, the function $\nu(r)$ tends to a constant limit:
+\[\nu(0) = \mp \frac{g}{\bar n} \left| \int \bar n_{\mathbf p}\frac{\dd^3p}{(2\pi\hbar)^3} \right|^2 = \mp \frac{\bar n}{g}.\tag{117.10}\]
+Let us apply the formula (117.8) to a Fermi gas at $T = 0$. In this case the distribution function is a step function: $\bar{n}_p = 1$ for $p < p_F$ and $\bar{n}_p = 0$ for $p > p_F$, where $p_F = \hbar(6\pi^2\bar{n}/g)^{1/3}$ is the limiting momentum. We therefore find
+\[\nu(r) = - \frac{g}{4\pi^4\hbar^4\bar{n}r^2} \left| \int_0^{p_F} p \sin \frac{pr}{\hbar} \dd p \right|^2.\]
+Let us take fairly large distances, assuming that $p_F r/\hbar \gg 1$. Accordingly, we retain only the term in the lowest power of $1/r$ in the integral:
+\[\nu(r) = - \frac{3\hbar}{2\pi^2 p_F r^4} \cos^2 \frac{p_F r}{\hbar}.\]
+The squared cosine varies rapidly over distances $\Delta r$ that are small in comparison with the distances considered. Averaging over such a distance, we find
+\[\nu(r) = - 3\hbar/4\pi^2 p_F r^4.\tag{117.11}\]
+\problems
+
+\problem Determine the mean square of the Fourier component (with small wave numbers: $k \ll p_F/\hbar$) of the density fluctuations in a Fermi gas at $T = 0$.
+
+\solution The integrand in (117.9) is non-zero (and equal to unity) only at points where $\bar{n}_p = 1$, $\bar{n}_{\mathbf p+\hbar\mathbf{k}} = 0$, i.e.~at points in a sphere of radius $p_F$ and also not in a similar sphere whose centre is shifted by $\hbar\mathbf{k}$. A calculation of the volume of this region when $\hbar k \ll p_F$ gives
+\[\begin{aligned} \langle |\Delta n_{\mathbf{k}}|^2 \rangle &= \pi g k p_F^2 / (2\pi)^3 \hbar^2 V \\ &= 3k\hbar\bar{n}/4p_F V. \end{aligned}\]
+\problem Determine the correlation function for a Fermi gas at temperatures small compared with the degeneracy temperature.
+
+% Source PDF 377
+\origpage{358}%
+\solution In the integral in (117.8) we put $\mu \cong \varepsilon_F = p_F^2/2m$ and transform it as follows:
+\[I = \int_0^{\infty} \frac{p \sin(pr/\hbar) \dd p}{e^{(\varepsilon-\varepsilon_F)/T}+1} = -\hbar \frac{\partial}{\partial r} \int_0^{\infty} \frac{\cos(pr/\hbar) \dd p}{e^{(\varepsilon-\varepsilon_F)/T}+1}.\]
+Integration by parts is followed by a change to the variable $x = p_F(p-p_F)/mT$. Since $T$ is small, the integrand decreases rapidly with increasing $|x|$, and the integral over $x$ can therefore be extended from $-\infty$ to $\infty$:
+\[\begin{aligned} I &= -\hbar^2 \frac{\partial}{\partial r} \frac{1}{r} \int_{-\infty}^{\infty} \sin\left(\frac{p_F r}{\hbar} + \lambda x r\right) \frac{\dd x}{(e^x + 1)(e^{-x} + 1)} \\ &= -\hbar^2 \frac{\partial}{\partial r} \left\{ \frac{\sin p_F r / \hbar}{r} \int_{-\infty}^{\infty} \e^{\ii \lambda r x} \frac{\dd x}{(e^x + 1)(e^{-x} + 1)} \right\}, \end{aligned}\]
+where $\lambda = mT/\hbar p_F$. The resulting integral is transformed by the substitution $1/(e^x + 1) = u$ into Euler's beta integral, giving
+\[I = \hbar^2 \frac{\partial}{\partial r} \left\{ \frac{\pi \lambda}{\sinh \pi \lambda r} \sin \frac{p_F r}{\hbar} \right\}.\]
+For distances $r \gg \hbar/p_F$, averaging the rapidly varying squared cosine, we have finally
+\[\nu(r) = -\frac{3(mT)^2}{4\hbar p_F^3 r^2} \sinh^{-2}\left(\frac{\pi m T r}{\hbar p_F}\right)^2.\]
+As $T \rightarrow 0$, this becomes (117.11). In the asymptotic region, where $p_F r / \hbar$ is large compared with $\varepsilon_F/T$ as well as with unity, we find
+\[\nu(r) = -\frac{3(mT)^2}{\hbar p_F^3 r^2} \exp\left(-\frac{2\pi m T r}{\hbar p_F}\right).\]
+\problem Determine the correlation function for a Bose gas at large distances ($r \gg \hbar/\sqrt{(mT)}$) for temperatures above the point $T_0$ at which Bose-Einstein condensation begins, but close to this point.
+
+\solution Near the point $T_0$, the chemical potential $|\mu|$ is small (see \S{}62, Problem). The integral in (117.7), which we denote by $I$, is then determined by small values of $p$: $\varepsilon/T \sim p^2/mT \sim |\mu|/T \ll 1$. Hence, expanding the integrand in powers of $\varepsilon$ and $\mu$, we find\fn{A Fourier transformation formula is used:
+\[\int \frac{e^{-\kappa r}}{r} \e^{-\ii \mathbf{k} \cdot \mathbf{r}} \dd V = \frac{4\pi}{\kappa^2 + k^2}, \quad \int \frac{\e^{\ii \mathbf{k} \cdot \mathbf{r}}}{\kappa^2 + k^2} \frac{\dd^3k}{(2\pi)^3} = \frac{e^{-\kappa r}}{4\pi r}.\]
+This is most simply derived by noticing that the function $\phi = e^{-\kappa r}/r$ satisfies the differential equation
+\[\Delta\phi - \kappa^2 \phi = -4\pi \delta(\mathbf{r}).\]
+Multiplying this by $\e^{-\ii \mathbf{k} \cdot \mathbf{r}}$ and integrating over all space (with twofold integration by parts in the first term), we obtain the required result.}
+\[I \cong T \int \frac{\e^{\ii \mathbf{p} \cdot \mathbf{r}/\hbar}}{p^2/2m + |\mu|} \frac{\dd^3p}{(2\pi\hbar)^3} = \frac{mT}{2\pi\hbar^2 r} \exp\left\{-r \frac{(2m|\mu|)^{1/2}}{\hbar}\right\}.\]
+
+% Source PDF 378
+\origpage{359}%
+Finally
+\[\nu(r) = \frac{gm^2 T^2}{4\pi^2 \bar{n} \hbar^4 r^2} \exp \left\{ -r \frac{2(2m|\mu|)^{1/2}}{\hbar} \right\}.\]
+\problem Determine the correlation function for a Bose gas with $T < T_0$.
+
+\solution For $T < T_0$, a finite fraction of the number of particles ($N_{\varepsilon=0}$) is in states with $\mathbf{p} = 0$ (the condensate). Returning to the expression (117.4), we must first (before changing from summation to integration) separate the terms with $\mathbf{p}$ or $\mathbf{p}' = 0$, noting that the number of particles in each quantum state with $\mathbf{p} = 0$ is $n_{\mathbf p=0} = N_{\varepsilon=0}/g$. The sum is then transformed as in the text, and instead of (117.7) we find
+\[\nu(r) = \frac{2n_0}{\bar n} I + \frac{g}{\bar n} I^2, \quad I = \int \e^{\ii \mathbf{p} \cdot \mathbf{r}/\hbar} \bar{n}_{\mathbf{p}} \frac{\dd^3p}{(2\pi\hbar)^3},\]
+where $n_0 = N_{\varepsilon=0}/g$; $\bar{n}$ is given by the Bose distribution formula with $\mu = 0$:
+\[\bar{n} = [e^{\varepsilon/T} - 1]^{-1}.\]
+At distances $r \gg \hbar/\sqrt{(mT)}$, the integral $I = mT/2\pi\hbar^2 r$ (from Problem 3 with $\mu = 0$), so that
+\[\nu(r) = \frac{mTn_0}{\pi\hbar^2 r} + \frac{gm^2 T^2}{4\pi^2 \bar{n} \hbar^4 r^2};\]
+the second term may be neglected if $T$ is not too close to $T_0$ (and so $n_0$ is not too small). In the opposite case, at distances $r \ll \hbar/\sqrt{(mT)}$, the integral
+\[I \cong \int \bar{n}_{\mathbf{p}} \frac{\dd^3p}{(2\pi\hbar)^3} = \frac{\bar{n} - n_0}{g},\]
+so that
+\[\nu(r) \cong \nu(0) = (\bar{n}^2 - n_0^2)/g\bar{n}.\]
+Note that the integral $\int \nu \dd V$ for a Bose gas diverges if $T < T_0$, and the calculation from (116.5) would therefore lead to an infinite value of the fluctuation of the number of particles, in accordance with the comment in \S{}113.
+
+\section{Correlations of fluctuations in time}
+
+Let us consider a physical quantity which describes a closed system in thermodynamic equilibrium, or part of such a system. (In the former case, the quantity must not be one that by definition remains constant for a closed
+% Source PDF 379
+\origpage{360}%
+system, such as the energy.) This quantity will undergo small variations in time, fluctuating about its mean value. Let $x(t)$ again denote the difference between the quantity and its mean value (so that $\bar{x} = 0$).
+
+There is some correlation between the values of $x(t)$ at different instants; this means that the value of $x$ at a given instant $t$ affects the probabilities of its various values at a later instant $t'$. In the same way as for the spatial correlation discussed in the preceding sections, we can characterise the time correlation by the mean value of the product $\langle x(t) x(t') \rangle$. The averaging here is, as usual, understood in a statistical sense, i.e.~as an averaging over the probabilities of all possible values of the quantity $x$ at the times $t$ and $t'$. As has been mentioned in \S{}1, this statistical averaging is equivalent to a time averaging---in this case over one of the times $t$ and $t'$ for a given difference $t - t'$. The quantity thus obtained,
+\[\phi(t' - t) = \langle x(t) x(t') \rangle,\tag{118.1}\]
+depends only on the difference $t' - t$, and the definition may therefore also be written
+\[\phi(t) = \langle x(0) x(t) \rangle.\tag{118.2}\]
+As the time difference increases without limit, the correlation clearly tends to zero, and accordingly the function $\phi(t)$ likewise tends to zero. Note also that, because of the obvious symmetry of the definition (118.1) as regards the interchange of $t$ and $t'$, the function $\phi(t)$ is even:
+\[\phi(t) = \phi(-t).\tag{118.3}\]
+By regarding $x(t)$ as a function of time, we have implicitly assumed that it behaves classically. The definition given above can, however, be put in a form that is applicable to quantum variables also. To do this, we must consider in place of the quantity $x$ its quantum-mechanical time-dependent (Heisenberg) operator $\hat{x}(t)$. The operators $\hat{x}(t)$ and $\hat{x}(t')$ relating to different instants do not in general commute, and the correlation function must now be defined as
+\[\phi(t' - t) = \frac{1}{2} \langle \hat{x}(t) \hat{x}(t') + \hat{x}(t') \hat{x}(t) \rangle,\tag{118.4}\]
+where the averaging is with respect to the exact quantum state.\fn{It may be again mentioned that, according to the basic principles of statistical physics, the result of the averaging does not depend on whether it is done mechanically with respect to the exact wave function of a stationary state of the system, or statistically by means of the Gibbs distribution. The only difference is that in the former case the result is expressed in terms of the energy of the body, and in the latter case as a function of its temperature.}
+
+Let us assume that the quantity $x$ is such that by specifying a definite value of it (considerably greater than the mean fluctuation $\langle x^2 \rangle^{1/2}$) one could
+% Source PDF 380
+\origpage{361}%
+characterise a definite state of partial equilibrium. That is, the relaxation time for the establishment of partial equilibrium for a given value of $x$ is assumed to be much less than that required to reach the equilibrium value of $x$ itself. This condition is satisfied for a wide class of quantities of physical interest. The fluctuations of such quantities will be said to be \emph{quasi-stationary}.\fn{This term is more appropriate than \emph{thermodynamic}, as used in the previous edition of the book.} In the rest of this section we shall consider fluctuations of this type and, moreover, shall assume the quantity $x$ to be classical.\fn{The final formulae for the quasi-stationary fluctuations of quantum variables are obtained from that for classical variables by a simple modification described in \S{}124 (see (124.19)).}
+
+We shall also assume that, as complete equilibrium is approached, no other deviations from equilibrium arise in the system which would require the use of further quantities to describe them. In other words, at every instant the state of the non-equilibrium system must be entirely defined by the value of $x$; a more general case will be discussed in \S{}119.
+
+Let the quantity $x$ have at some instant $t$ a value which is large compared with the mean fluctuation, i.e.~the system be far from equilibrium. Then we can say that at subsequent instants the system will tend to reach the equilibrium state, and accordingly $x$ will decrease. Under the assumptions made, its rate of change will be at every instant entirely defined by the value of $x$ at that instant: $\dot{x} = \dot{x}(x)$. If $x$ is still comparatively small, then $\dot{x}(x)$ can be expanded in powers of $x$, keeping only the linear term:
+\[\dd x/\dd t = -\lambda x,\tag{118.5}\]
+where $\lambda$ is a positive constant; there is no zero-order term in this expansion, since the rate of change $\dd x/\dd t$ must be zero in complete equilibrium (i.e.~at $x = 0$). Equation (118.5) is the linearised macroscopic ``equation of motion'' of the non-equilibrium system, describing its relaxation process (the physical nature of which depends entirely on the nature of the quantity $x$). The constant $1/\lambda$ determines the order of magnitude of the relaxation time for the establishment of complete equilibrium.
+
+Returning to fluctuations in an equilibrium system, let us define a quantity $\xi_x(t)$ as the mean value of $x$ at an instant $t > 0$ with the condition that it had some given value $x$ at the prior instant $t = 0$; such a mean value is in general not zero. Evidently the correlation function $\phi(t)$ may be written in terms of $\xi_x(t)$ as
+\[\phi(t) = \langle x\xi_x(t) \rangle,\tag{118.6}\]
+where the averaging is only over the probabilities of the various values of $x$ at the initial instant $t = 0$.
+
+% Source PDF 381
+\origpage{362}%
+For values of $\xi_x$ large compared with the mean fluctuation, it follows from (118.5) that also
+\[\dd \xi_x(t)/\dd t = -\lambda\xi_x(t), \quad t > 0.\tag{118.7}\]
+Taking into account the fact that $\xi_x(t)$ is an averaged quantity, we must expect that this equation is true even when $\xi_x$ is not large. Integrating (118.7) we find, since $\xi_x(0) = x$ by definition,
+\[\xi_x(t) = xe^{-\lambda t},\]
+and finally, substituting in (118.6), we obtain a formula for the time correlation function:
+\[\phi(t) = \langle x^2 \rangle e^{-\lambda t}\]
+This formula as it stands is, however, valid only for $t > 0$, since in its derivation (equation (118.7)) we have assumed that the instant $t$ is later than $t = 0$. On the other hand, since $\phi(t)$ is an even function, we can write the final formula as
+\[\phi(t) = \langle x^2 \rangle e^{-\lambda|t|} = (1/\beta) e^{-\lambda|t|},\tag{118.8}\]
+with $\langle x^2 \rangle$ from (110.5), and it is then applicable for both positive and negative $t$. This function has two different derivatives at $t = 0$, the reason being that we are considering time intervals long compared with the time for the establishment of partial equilibrium (equilibrium with a given value of $x$). The consideration of short times, which is not possible within the ``quasi-stationary'' theory, would of course give $\dd \phi/\dd t = 0$ for $t = 0$, as must be true for any even function of $t$ that has a continuous derivative.
+
+The above theory can also be formulated in another way that may have certain advantages.
+
+The equation $\dot{x} = -\lambda x$ for the quantity $x$ itself (rather than its mean value $\xi_x$) is valid, as already mentioned, only when $x$ is large compared with the mean fluctuation of $x$. For arbitrary values of $x$, we write
+\[\dot{x} = -\lambda x + y,\tag{118.9}\]
+thus defining a new quantity $y$. Although the magnitude of the oscillations of $y$ does not change with time, when $x$ is large (in the sense already defined) $y$ is relatively small and may be neglected in equation (118.9). It is necessary to regard the quantity $y$ thus defined (called the \emph{random force}) as the source of the fluctuations of $x$. The correlation function of the random force, $\langle y(0)y(t) \rangle$, must be specified in such a way as to lead to the correct result (118.8) for $\langle x(0)x(t) \rangle$. To do so, we must put
+\[\langle y(0)y(t) \rangle = 2\lambda\langle x^2 \rangle \delta(t) = (2\lambda/\beta) \delta(t).\tag{118.10}\]
+% Source PDF 382
+\origpage{363}%
+This is easily seen by writing the solution of equation (118.9):
+\[x(t) = e^{-\lambda t} \int_{-\infty}^t y(\tau) e^{\lambda \tau} \dd \tau,\]
+and averaging the product $x(0)x(t)$ after expressing it as a double integral.
+
+The vanishing of the expression (118.10) when $t \neq 0$ signifies that the values of $y(t)$ at different instants are uncorrelated. In reality, of course, this statement is an approximation and signifies only that the values of $y(t)$ are correlated over time intervals of the order of the time for partial equilibrium to be established (equilibrium with a given value of $x$), which, as already mentioned, is regarded as negligibly small in the theory given here.
+
+\section{Time correlations of the fluctuations of more than one variable}
+
+The results obtained in \S{}118 can be generalised to fluctuations in which several quantities $x_1, x_2, \dots, x_n$ simultaneously deviate from their equilibrium values. We shall again suppose that the latter have been subtracted, so that each mean value $\bar{x}_i = 0$.
+
+The correlation functions for the fluctuations of these quantities are defined (in the classical theory) as
+\[\phi_{ik}(t' - t) = \langle x_i(t') x_k(t) \rangle.\tag{119.1}\]
+By virtue of this definition, they have the obvious symmetry property
+\[\phi_{ik}(t) = \phi_{ki}(-t).\tag{119.2}\]
+There is, however, another symmetry property of the correlation functions, which has a profound physical significance. It arises from the symmetry under time reversal of the equations of mechanics which describe the motion of the particles in the body.\fn{The system is assumed to be not in a magnetic field and not rotating as a whole (see \S{}120).} Because of this symmetry, it does not matter which of the quantities $x_i$ and $x_k$ is taken at the earlier or later instant in the averaging. Hence $\langle x_i(t') x_k(t) \rangle = \langle x_i(t) x_k(t') \rangle$, i.e.
+\[\phi_{ik}(t) = \phi_{ik}(-t).\tag{119.3}\]
+From (119.2) and (119.3) it also follows that $\phi_{ki}(t) = \phi_{ki}(t)$.
+
+In this derivation we have tacitly assumed that the quantities $x_i$ themselves are unaffected by time reversal. There are, however, quantities which change sign under time reversal, for instance quantities proportional to the velocities of some macroscopic motions. If both quantities $x_i$ and $x_k$ have this property,
+% Source PDF 383
+\origpage{364}%
+the relation (119.3) is again valid, but if only one of the two changes sign the symmetry under time reversal implies that $\langle x_i(t') x_k(t) \rangle = -\langle x_i(t) x_k(t') \rangle$, i. e.
+\[\phi_{ik}(t) = -\phi_{ik}(-t).\tag{119.4}\]
+Together with (119.2), this gives $\phi_{ik}(t) = -\phi_{ki}(t)$.
+
+We shall now assume, as in \S{}118, that the fluctuations are quasi-stationary, i. e. that the set of values of $x_1, \dots, x_n$ (outside the limits of their mean fluctuations) determines a macroscopic state of partial equilibrium. As complete equilibrium is approached, the $x_i$ vary with time; we assume that the set of functions $x_i(t)$ completely describes this process, and that no other deviations from equilibrium occur in it. Then the rates of change of the $x_i$ in any non-equilibrium state are functions of the values $x_1, \dots, x_n$ in that state:
+\[\dot{x}_i = \dot{x}_i(x_1, \dots, x_n).\tag{119.5}\]
+If the system is in a state fairly close to complete equilibrium, i.e.~if the $x_i$ may be regarded as small, the functions (119.5) may be expanded in powers of the $x_i$ as far as the first order, i.e.~as the linear sums
+\[\dot{x}_i = -\lambda_{ik}x_k\tag{119.6}\]
+with constant coefficients $\lambda_{ik}$; these expressions are the generalisation of (118.5).\fn{As in \S{}111, summation from 1 to $n$ over repeated Latin suffixes is implied.}
+
+From this we can go to the equations for the correlation functions in the same way as in \S{}118. We define the mean values $\xi_i(t)$ of the quantities $x_i$ at a time $t > 0$ for given values of all the $x_1, x_2, \dots$ at the earlier time $t = 0$; these values themselves are, for brevity, omitted from the notation $\xi_i(t)$. These quantities satisfy the same equations (119.6):
+\[\dot{\xi}_i = -\lambda_{ik}\xi_k,\tag{119.7}\]
+and do so for arbitrarily small values of $\xi_i(t)$ as well as for those which are large compared with the mean fluctuations. The correlation functions are obtained from the $\xi_i(t)$ by multiplying by $x_l = x_l(0)$ and averaging with respect to the probabilities of the various values of $x_l$: $\phi_{il}(t) = \langle \xi_i(t)x_l \rangle$. This operation performed on equation (119.7) gives
+\[\frac{\dd }{\dd t} \phi_{il}(t) = -\lambda_{ik}\phi_{kl}(t), \quad (t > 0)\tag{119.8}\]
+the suffix $l$ in these equations being a free suffix.
+
+As already mentioned, equations (119.6) are just the linearised macroscopic ``equations of motion'' of the non-equilibrium system, describing its
+% Source PDF 384
+\origpage{365}%
+relaxation process. We see that the set of equations for the correlation functions of the fluctuations is obtained by simply replacing the quantities $x_i(t)$ in these ``equations of motion'' by functions $\phi_{il}(t)$ with a free suffix $l$ that takes all values from 1 to $n$. The equations thus obtained refer to times $t > 0$, and are to be integrated with the ``initial condition''
+\[\phi_{ik}(0) = \langle x_i(0) x_k(0) \rangle \equiv \langle x_i x_k \rangle = \beta^{-1}_{ik};\tag{119.9}\]
+the mean values $\langle x_i x_k \rangle$ must be equal to their known values (111.9). For times $t < 0$, the correlation functions are then found directly from their symmetry properties.
+
+\section{The symmetry of the kinetic coefficients}
+
+Let us return to the macroscopic equations (119.6), which describe the relaxation of a slightly non-equilibrium system:\fn{In particular applications, cases occur where the complete equilibrium which is being approached depends on external parameters (such as volume or external field) which themselves vary slowly with time; the equilibrium (mean) values of the quantities considered therefore vary also. If this variation is sufficiently slow, we can again use the relations derived here, except that the mean values $\bar{x}_i$ cannot be regarded as always equal to zero. If they are denoted by $x_i^{(0)}$, then (120.1) must be replaced by
+\[\dot{x}_i = -\lambda_{ik}(x_k - x_k^{(0)}).\tag{120.1a}\]}
+\[\dot{x}_i = -\lambda_{ik} x_k.\tag{120.1}\]
+These equations have a deep-lying internal symmetry, which becomes explicit only when the right-hand sides are expressed not in terms of the macroscopic quantities $x_i$ themselves (whose rates of change are on the left-hand sides) but in terms of the thermodynamically conjugate quantities
+\[X_i = -\partial S / \partial x_i,\tag{120.2}\]
+which have already been used in \S{}111. In a state of equilibrium, the entropy of the system is a maximum, so that all the $X_i = 0$. If $x_1, x_2, \dots$ are not zero but comparatively small (i.e.~in slightly non-equilibrium states of the system), the $X_i$ may be expressed as linear functions:
+\[X_i = \beta_{ik} x_k.\tag{120.3}\]
+The constant coefficients $\beta_{ik}$ are the first derivatives of the $X_i$, i.e.~the second derivatives of $S$, and therefore
+\[\beta_{ik} = \beta_{ki}.\tag{120.4}\]
+% Source PDF 385
+\origpage{366}%
+If we express the quantities $x_i$ in terms of the $X_i$ from (120.3) and substitute in (120.1), we obtain the relaxation equations in the form
+\[\dot{x}_i = -\gamma_{ik}X_k,\tag{120.5}\]
+where
+\[\gamma_{ik} = \lambda_{il}\beta^{-1}_{lk}\tag{120.6}\]
+are new constants called \emph{kinetic coefficients}. We shall now prove the \emph{principle of the symmetry of the kinetic coefficients} or \emph{Onsager's principle} (L. Onsager, 1931), according to which
+\[\gamma_{ik} = \gamma_{ki}.\tag{120.7}\]
+The proof is based on the fact mentioned in \S{}119 that similar equations (120.1) and (120.5) are satisfied by the quantities that describe fluctuations in an equilibrium system. We define mean values $\xi_i(t)$ of the fluctuating quantities $x_i$, and mean values $\Xi_i(t)$ of the $X_i$, at a time $t$, for given values of $x_1, x_2, \dots$ at $t = 0$; then
+\[\dot{\xi}_i = -\gamma_{ik}\Xi_k. \quad (t > 0)\tag{120.8}\]
+We now make use of the symmetry of the fluctuations (in an equilibrium system) under time reversal, expressed by the relation (119.3), which may be written
+\[\langle x_i(t) x_k(0) \rangle = \langle x_i(0) x_k(t) \rangle,\tag{120.9}\]
+or, with the $\xi_i(t)$,
+\[\langle \xi_i(t) x_k \rangle = \langle x_i \xi_k(t) \rangle,\tag{120.10}\]
+where the averaging is with respect to the probabilities of the various values of all the $x_i$ at $t = 0$. We differentiate this equation with respect to $t$ and substitute the derivatives $\dot{\xi}_i$ from (120.8):
+\[\gamma_{il}\langle \Xi_l(t) x_k \rangle = \gamma_{kl}\langle x_i \Xi_l(t) \rangle.\]
+When $t = 0$, the $\Xi_l$ are evidently equal to $X_l(0)$; hence, putting $t = 0$ in the above equation, we get
+\[\gamma_{il}\langle X_l x_k \rangle = \gamma_{kl}\langle X_l x_i \rangle,\]
+where the two factors in the averaged products are taken at the same instant. From (111.8), such mean values $\langle X_l x_k \rangle = \delta_{lk}$, and we arrive at the required result (120.7).\fn{Here it would be incorrect to use instead of (120.9) the relation (119.2), which gives $\langle x_l(0) x_k(t) \rangle = \langle x_l(-t) x_k(0) \rangle$. It can be shown that differentiating this equation with respect to $t$ and then putting $t = 0$ gives (with the use of (120.9)) $\langle \dot{x}_l x_k \rangle = 0$. In reality, however, the functions $\phi_{ik}(t)$ (like $\phi(t)$ in \S{}118) have in this approximation two different derivatives at $t = 0$, according as $t \rightarrow +0$ or $t \rightarrow -0$.}
+
+% Source PDF 386
+\origpage{367}%
+The following two comments should, however, be made regarding this result. The proof depends on the symmetry of the equations of motion with respect to time, and the formulation of this symmetry is somewhat altered for fluctuations in a uniformly rotating body and for bodies in an external magnetic field: in these cases the symmetry under time reversal holds only if the sign of the angular velocity of rotation $\bm{\Omega}$ or of the magnetic field $\mathbf{H}$ is simultaneously changed. Thus in these cases the kinetic coefficients depend on $\bm{\Omega}$ or $\mathbf{H}$ as parameter, and we have the relations
+\[\gamma_{ik}(\bm{\Omega}) = \gamma_{ki}(-\bm{\Omega}), \quad \gamma_{ik}(\mathbf{H}) = \gamma_{ki}(-\mathbf{H}).\tag{120.11}\]
+Moreover, it has been assumed in the derivation that the quantities $x_i$ and $x_k$ are unaffected by time reversal. The relation (120.9), and therefore the result (120.7), remain valid if both quantities change sign under time reversal (are both proportional to the velocities of some macroscopic motions). But if one of $x_i$ and $x_k$ changes sign and the other remains unchanged, the derivation must start from (119.4) instead of (119.3), and the principle of the symmetry of the kinetic coefficients is formulated as
+\[\gamma_{ik} = -\gamma_{ki}.\tag{120.12}\]
+Exactly similar results are valid for the kinetic coefficients $\zeta_{ik}$ which appear in the relaxation equations when these are put in the form thermodynamically conjugate to equations (120.5):
+\[\dot{X}_i = -\zeta_{ik}x_k, \quad \zeta_{ik} = \beta_{il}\lambda_{lk}.\tag{120.13}\]
+The coefficients $\zeta_{ik}$ have symmetry properties similar to those of the $\gamma_{ik}$. This can be seen by a corresponding derivation, but is in any case evident because of the reciprocal relation between the quantities $x_i$ and $X_i$; see the second footnote to \S{}111.
+
+If all the quantities $x_1, \dots, x_n$ behave in the same way under time reversal, so that the matrix of the $\gamma_{ik}$ is entirely symmetrical, the rates $\dot{x}_i$ can be represented as derivatives
+\[\dot{x}_i = -\partial f / \partial X_i, \quad f = \frac{1}{2}\gamma_{ik}X_iX_k,\tag{120.14}\]
+of a quadratic function of the $X_i$ with coefficients $\gamma_{ik}$.
+
+The importance of the function $f$ is due to the fact that it determines the rate of change of the entropy of the system:
+\[\dot{S} = (\partial S / \partial x_i)\dot{x}_i = -X_i\dot{x}_i = X_i \partial f / \partial X_i,\]
+and, since $f$ is a quadratic function of the $X_i$, Euler's theorem gives
+\[\dot{S} = 2f.\tag{120.15}\]
+% Source PDF 387
+\origpage{368}%
+As equilibrium is approached, the entropy increases to a maximum. The quadratic form $f$ must therefore be positive-definite, and this imposes certain conditions on the coefficients $\gamma_{ik}$. The function $f$ may also be expressed in terms of the $x_i$, and its derivatives then give the rates $\dot{X}_i$:
+\[\dot{X}_i = -\partial f / \partial x_i, \quad f = \frac{1}{2} \zeta_{ik} x_i x_k.\tag{120.16}\]
+Here, of course, we have as before $\dot{S} = -x_i \dot{X}_i = 2f$.
+
+For a system consisting of a body in an external medium we can transform (120.15) by using the fact that the change in entropy of a closed system in a deviation from equilibrium is $-R_{\min}/T_0$, where $R_{\min}$ is the minimum work needed to bring the system from the equilibrium state into the one considered (see (20.8)).\fn{Owing to this relation between the change of the entropy and $R_{\min}$, the $X_i$ can also be defined as
+\[X_i = (1/T_0) \partial R_{\min} / \partial x_i,\tag{120.2a}\]
+which is sometimes more convenient than (120.2); cf.~(22.7).} Putting also $R_{\min} = \Delta E - T_0 \Delta S + P_0 \Delta V$ (where $E$, $S$ and $V$ relate to the body, and $T_0$, $P_0$ are the temperature and pressure of the medium), we obtain
+\[\dot{E} - T_0 \dot{S} + P_0 \dot{V} = -2f T_0.\tag{120.17}\]
+In particular, if the deviation from equilibrium occurs with the temperature and pressure of the body constant and equal to $T_0$ and $P_0$,
+\[\dot{\Phi} = -2f T,\tag{120.18}\]
+and at constant temperature and volume
+\[\dot{F} = -2f T.\tag{120.19}\]
+\section{The dissipative function}
+
+The macroscopic motion of bodies surrounded by an external medium is in general accompanied by irreversible frictional processes, which ultimately bring the motion to a stop. The kinetic energy of the bodies is thereby converted into heat and is said to be \emph{dissipated}.
+
+A purely mechanical treatment of such a motion is clearly impossible: since the energy of macroscopic motion is converted into the energy of thermal motion of the molecules of the body and the medium, such a treatment would require the setting up of the equations of motion for all these molecules. The problem of setting up equations of motion in the medium which contain only the ``macroscopic'' coordinates of the bodies is therefore a problem of statistical physics.
+
+% Source PDF 388
+\origpage{369}%
+This problem, however, cannot be solved in a general form. Since the internal motion of the atoms in a body depends not only on the motion of the body at a given instant but also on the previous history of the motion, the equations of motion will in general contain not only the macroscopic coordinates $Q_1, Q_2, \dots, Q_s$ of the bodies and their first and second time derivatives but also all the higher-order derivatives (more precisely, the functions $Q_i(t)$ are subject to some integral operator). The Lagrangian for the macroscopic motion of the system does not then exist, of course, and the equations of motion will be entirely different in different cases.
+
+The equations of motion can be derived in a general form if it may be assumed that the state of the system at a given instant is completely determined by the values of the coordinates $Q_i$ and velocities $\dot{Q}_i$, and that the higher-order derivatives may be neglected; a more precise criterion of smallness has to be established in each particular case. We shall further suppose that the velocities $\dot{Q}_i$ are themselves so small that their higher powers may be neglected, and finally that the motion consists of small oscillations about certain equilibrium positions. The latter is the case usually met with in this connection. We shall assume the coordinates $Q_i$ to be chosen so that $Q_i = 0$ in the equilibrium position. Then the kinetic energy $K(\dot{Q}_i)$ of the system will be a quadratic function of the velocities $\dot{Q}_i$ and independent of the coordinates $Q_i$ themselves; the potential energy $U(Q_i)$ due to the external forces will be a quadratic function of the coordinates $Q_i$.
+
+We define the generalised momenta $P_i$ in the usual way:
+\[P_i = \partial K(\dot{Q}_i)/\partial \dot{Q}_i.\tag{121.1}\]
+These equations define the momenta as linear combinations of the velocities; using them to express the velocities in terms of the momenta and substituting in the kinetic energy, we obtain the latter as a quadratic function of the momenta, with
+\[\dot{Q}_i = \partial K(P_i)/\partial P_i.\tag{121.2}\]
+If the dissipative processes are entirely neglected, the equations of motion will be as in ordinary mechanics, according to which the time derivatives of the momenta are equal to the corresponding generalised forces:
+\[\dot{P}_i = -\partial U/\partial Q_i.\tag{121.3}\]
+First of all, let us note that equations (121.2), (121.3) are in formal agreement with the principle of the symmetry of the kinetic coefficients, if the quantities $x_1, x_2, \dots, x_{2s}$ defined in \S{}120 are taken as the coordinates $Q_i$ and momenta $P_i$. For the minimum work needed to bring the bodies from a state of rest in their equilibrium positions to the positions $Q_i$ with momenta $P_i$ is $R_{\min} = K(P_i) + U(Q_i)$. The quantities $X_1, X_2, \dots, X_{2s}$ will
+% Source PDF 389
+\origpage{370}%
+therefore be the derivatives (see the previous footnote)
+\[X_{Q_i} = (1/T) \partial R_{\min }/\partial Q_i = (1/T) \partial U/\partial Q_i,\]
+\[X_{P_i} = (1/T) \partial R_{\min }/\partial P_i = (1/T) \partial K/\partial P_i\]
+and equations (121.2), (121.3) will correspond to the relations (120.5) with $\gamma_{Q_i P_i} = -T = -\gamma_{P_i Q_i}$ in accordance with the rule (120.12); this is a case where one quantity ($Q_i$) remains invariant under time reversal but the other ($P_i$) changes sign.
+
+In accordance with the general relations (120.5), we can now write the equations of motion allowing for dissipative processes, by adding to the right-hand sides of equations (121.2), (121.3) certain linear combinations of the quantities $X_{Q_i}$, $X_{P_i}$, such that the required symmetry of the kinetic coefficients is maintained. It is easy to see, however, that equations (121.2) must be left unchanged, since they are simply a consequence of the definition (121.1) of the momenta and do not depend on the presence or absence of dissipative processes. This shows that the terms added to equations (121.3) can only be linear combinations of the quantities $X_{P_i}$ (i.e.~of the derivatives $\partial K/\partial P_i$), since otherwise the symmetry of the kinetic coefficients would be violated.
+
+Thus we have a set of equations of the form
+\[\dot{P}_i = -\frac{\partial U}{\partial Q_i} - \sum_{k=1}^s \gamma_{ik} \frac{\partial K}{\partial P_k},\]
+where the constant coefficients $\gamma_{ik}$ are related by
+\[\gamma_{ik} = \gamma_{ki}.\tag{121.4}\]
+Putting $\partial K/\partial P_k = \dot{Q}_k$, we have finally
+\[\dot{P}_i = -\frac{\partial U}{\partial Q_i} - \sum_{k=1}^s \gamma_{ik} \dot{Q}_k.\tag{121.5}\]
+These are the required equations of motion. We see that the presence of dissipative processes leads, in this approximation, to the appearance of \emph{frictional forces} which are linear functions of the velocities. Owing to the relation (121.4) these forces can be written as the derivatives, with respect to the corresponding velocities, of the quadratic function
+\[f = \frac{1}{2} \sum_{i,k} \gamma_{ik} \dot{Q}_i \dot{Q}_k,\tag{121.6}\]
+which is called the \emph{dissipative function}. Then
+\[\dot{P}_i = -\frac{\partial U}{\partial Q_i} - \frac{\partial f}{\partial \dot Q_i}.\tag{121.7}\]
+% Source PDF 390
+\origpage{371}%
+Using the Lagrangian $L = K - U$, we can write these equations of motion as
+\[\frac{\dd }{\dd t} \left( \frac{\partial L}{\partial \dot Q_i} \right) - \frac{\partial L}{\partial Q_i} = - \frac{\partial f}{\partial \dot Q_i},\tag{121.8}\]
+which differs from the usual form of Lagrange's equations by the presence of the derivative of the dissipative function on the right.
+
+The existence of friction causes a decrease in the total mechanical energy $K + U$ of the moving bodies. In accordance with the general results of \S{}120, the rate of decrease is determined by the dissipative function. This will be proved afresh here, since there is some difference in the notation used in the present section. We have
+\[\frac{\dd }{\dd t} (K + U) = \sum_{i=1}^s \left( \frac{\partial K}{\partial P_i} \dot{P}_i + \frac{\partial U}{\partial Q_i} \dot{Q}_i \right) = \sum_i \dot{Q}_i \left( \dot{P}_i + \frac{\partial U}{\partial Q_i} \right),\]
+or, substituting (121.7) and using the fact that the dissipative function is quadratic,
+\[\frac{\dd }{\dd t} (K + U) = - \sum_i \dot{Q}_i \frac{\partial f}{\partial \dot Q_i} = -2f,\tag{121.9}\]
+as it should be.
+
+Finally, we may mention that, when there is an external magnetic field, the equations of motion again take the form (121.5), but (121.4) is replaced by
+\[\gamma_{ik}(\mathbf{H}) = \gamma_{ki}(-\mathbf{H}).\]
+As a result, there is no dissipative function whose derivatives determine the frictional forces. The equations of motion therefore cannot be written in the form (121.7).
+
+\section{Spectral resolution of fluctuations}
+
+The spectral resolution of a fluctuating quantity $x(t)$ is defined by the usual Fourier expansion formulae:
+\[x_w = \int_{-\infty}^{\infty} x(t) \e^{\ii \omega t} \dd t,\tag{122.1}\]
+and conversely
+\[x(t) = \int_{-\infty}^{\infty} x_w \e^{-\ii \omega t} \frac{\dd \omega}{2\pi}.\tag{122.2}\]
+It should be noted that the integral (122.1) in fact diverges, since $x(t)$ does not tend to zero as $|t| \rightarrow \infty$. This is unimportant, however, as regards the
+% Source PDF 391
+\origpage{372}%
+formal derivations below, whose purpose is to calculate the mean squares, which are certainly finite.\fn{We follow S. M. Rytov in the treatment of the spectral resolution of fluctuations.}
+
+Substituting (122.2) in the definition (118.1) of the correlation function, we obtain
+\[\begin{aligned}\phi(t' - t) &= \langle x(t') x(t) \rangle \\ &= \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} \langle x_{\omega} x_{\omega'} \rangle \e^{-\ii (\omega t + \omega' t')} \frac{\dd \omega \dd \omega'}{(2\pi)^2}.\end{aligned}\tag{122.3}\]
+If this integral is to be a function of the difference $t - t'$ only, the integrand must contain a delta function of $\omega + \omega'$, i.e.~we must have
+\[\langle x_{\omega} x_{\omega'} \rangle = 2\pi(x^2)_{\omega} \delta(\omega + \omega').\tag{122.4}\]
+This relation is to be regarded as the definition of the quantity symbolically denoted by $(x^2)_{\omega}$. Although the quantities $x_{\omega}$ are complex, $(x^2)_{\omega}$ is clearly real. The expression (122.4) is zero except when $\omega' = -\omega$, and is symmetrical with respect to interchange of $\omega$ and $\omega'$; hence $(x^2)_{\omega} = (x^2)_{-\omega}$; and a change in the sign of $\omega$ is equivalent to taking the complex conjugate.
+
+Substituting (122.4) in (122.3) and eliminating the delta function by integrating with respect to $\omega$, we find
+\[\phi(t) = \int_{-\infty}^{\infty} (x^2)_{\omega} \e^{-\ii \omega t} \frac{\dd \omega}{2\pi}.\tag{122.5}\]
+In particular, $\phi(0)$ is the mean square of the fluctuating quantity:
+\[\langle x^2 \rangle = \int_{-\infty}^{\infty} (x^2)_{\omega} \frac{\dd \omega}{2\pi} = \int_0^{\infty} 2(x^2)_{\omega} \frac{\dd \omega}{2\pi}.\tag{122.6}\]
+We see that the spectral density of the mean square fluctuation is just the quantity $(x^2)_{\omega}$, or $2(x^2)_{\omega}$ if the integral is taken only over positive frequencies. The same quantity is also, by (122.5), the Fourier component of the correlation function. Conversely
+\[(x^2)_{\omega} = \int_{-\infty}^{\infty} \phi(t) \e^{\ii \omega t} \dd t.\tag{122.7}\]
+In the formulae given above, $x(t)$ has been regarded as a classical quantity. For a quantum variable, the expansions (122.1) and (122.2) must relate to
+% Source PDF 392
+\origpage{373}%
+a time-dependent operator $\hat{x}(t)$, and the spectral density $(x^2)_\omega$ is defined by
+\[\frac{1}{2} \langle \hat{x}_\omega \hat{x}_{\omega'} + \hat{x}_{\omega'} \hat{x}_\omega \rangle = 2\pi(x^2)_\omega \delta(\omega + \omega')\tag{122.8}\]
+instead of (122.4).
+
+The expression (118.8) was obtained for the correlation function of quasi-stationary fluctuations of a single quantity. An elementary integration gives as its spectral resolution
+\[(x^2)_\omega = \frac{1}{\beta} \left[ \frac{1}{\lambda - \ii \omega} + \frac{1}{\lambda + \ii \omega} \right] = \frac{2\lambda}{\beta(\omega^2 + \lambda^2)}.\tag{122.9}\]
+In accordance with the physical significance of the approximation, which corresponds to quasi-stationary fluctuations, this expression is valid only for frequencies small compared with the reciprocal of the time for partial equilibrium to be established.
+
+In terms of the random force $y(t)$ defined at the end of \S{}118, the time dependence of the fluctuating quantity $x$ is described by the equation $\dot{x} = -\lambda x + y$. Multiplying by $\e^{\ii \omega t}$ and integrating with respect to $t$ from $-\infty$ to $\infty$ (the term $\dot{x}\e^{\ii \omega t}$ being integrated by parts\fn{The terms in $x(\pm \infty)$ are to be omitted; they occur because, as mentioned above, the integrals (122.1) are actually divergent. Formally, they are still unimportant in the calculation of the average $\langle y_\omega y_{\omega'} \rangle$, since they are finite when $\omega' = -\omega$ and can be omitted in comparison with the principal (delta function) term.}), we obtain $(\lambda - \ii \omega)x_\omega = y_\omega$. Hence it is evident that we must put
+\[(y^2)_\omega = (\omega^2 + \lambda^2)(x^2)_\omega = 2\lambda/\beta.\tag{122.10}\]
+This expression can also, of course, be obtained directly from (118.10). The presence of $\delta(t)$ in (118.10) corresponds to the fact that $(y^2)_\omega$ is independent of $\omega$ in (122.10).
+
+The above formulae can be immediately generalised to the simultaneous fluctuations of several thermodynamic variables. The corresponding correlation functions $\phi_{ik}(t)$ have been determined in \S{}119. The components of their spectral resolution are
+\[\begin{aligned} (x_i x_k)_\omega &= \int_{-\infty}^{\infty} \phi_{ik}(t) \e^{\ii \omega t} \dd t \\ &\equiv \int_{-\infty}^{\infty} \langle x_i(t) x_k(0) \rangle \e^{\ii \omega t} \dd t, \end{aligned}\tag{122.11}\]
+and instead of (122.4) we have
+\[\langle x_{i\omega} x_{k\omega'} \rangle = 2\pi(x_i x_k)_\omega \delta(\omega + \omega');\tag{122.12}\]
+the order of the factors in $(x_i x_k)_\omega$ is significant.
+
+% Source PDF 393
+\origpage{374}%
+A change in the sign of the time is equivalent to the change $\omega \rightarrow -\omega$ in the spectral resolution, which in turn implies taking the complex conjugate of $(x_i x_k)_\omega$. The equation $\phi_{ik}(t) = \phi_{ki}(-t)$ (119.2) therefore shows that
+\[(x_i x_k)_\omega = (x_k x_i)_{-\omega} = (x_k x_i)_\omega^*.\tag{122.13}\]
+The symmetry of the fluctuations under time reversal, expressed by equation (119.3) or (119.4), is written in terms of the spectral resolution as
+\[(x_i x_k)_\omega = \pm (x_i x_k)_{-\omega} = \pm (x_i x_k)_\omega^*,\tag{122.14}\]
+where the $+$ and $-$ signs respectively relate to cases where $x_i$ and $x_k$ behave similarly or differently under time reversal; in the former case, therefore, $(x_i x_k)_\omega$ is real and symmetrical in the suffixes $i$ and $k$, while in the latter case it is imaginary and antisymmetrical.
+
+The equations (119.8) are satisfied by the correlation functions of quasi-stationary fluctuations. They are easily solved by means of the spectral resolution.
+
+Since the equations (119.8) refer only to times $t > 0$, we shall apply to them a ``one-sided'' Fourier transformation, multiplying by $\e^{\ii \omega t}$ and integrating with respect to $t$ from 0 to $\infty$. The term $\e^{\ii \omega t} \dot\phi_{il}(t)$ is integrated by parts; since $\phi_{il}(\infty) = 0$, we have
+\[-\phi_{il}(0) - \ii \omega(x_i x_l)_\omega^{(+)} = -\lambda_{ik}(x_k x_l)_\omega^{(+)},\]
+with the notation
+\[(x_i x_l)_\omega^{(+)} = \int_0^\infty \phi_{il}(t) \e^{\ii \omega t} \dd t.\tag{122.15}\]
+The value of $\phi_{il}(0)$ is determined by the ``initial condition'' (119.9); hence
+\[(\lambda_{ik} - \ii \omega\delta_{ik})(x_k x_l)_\omega^{(+)} = \beta^{-1}_{il},\]
+or
+\[(\zeta_{ik} - \ii \omega\beta_{ik})(x_k x_l)_\omega^{(+)} = \delta_{il},\]
+where the coefficients $\lambda_{ik}$ have been replaced by the kinetic coefficients $\zeta_{ik} = \beta_{il}\lambda_{lk}$ (see (120.13)), which are more convenient because of their symmetry. The solution of these algebraic equations is
+\[(x_k x_l)_\omega^{(+)} = (\zeta - \ii \omega\beta)^{-1}_{kl},\]
+where the index $-1$ denotes the inverse matrix.
+
+On the other hand, the desired components of the spectral resolution (122.11) are expressed in terms of the components of the ``one-sided'' expansion (122.15) by
+\[(x_i x_k)_\omega = (x_i x_k)_\omega^{(+)} + (x_k x_i)_\omega^{(+)*};\tag{122.16}\]
+% Source PDF 394
+\origpage{375}%
+this is easily seen by writing the integral from $-\infty$ to $\infty$ as a sum of two integrals from $-\infty$ to 0 and from 0 to $\infty$, replacing $t$ by $-t$ in the first, and using the symmetry property (119.2). Thus we have finally
+\[(x_i x_k)_\omega = (\zeta - \ii \omega\beta)^{-1}_{ik} + (\zeta + \ii \omega\beta)^{-1}_{ki}.\tag{122.17}\]
+By the symmetry properties of the matrices $\zeta_{ik}$ and $\beta_{ik}$, the quantities (122.17) necessarily have the properties (122.13) and (122.14).\fn{The matrix of the quantities $\beta_{ik}$ is always symmetrical. But, if certain $x_i$ and $x_k$ behave differently under time reversal, the corresponding $\beta_{ik} = 0$. This follows because $\beta_{ik}$ is the coefficient of the product $x_i x_k$ in the quadratic form (111.1) which determines the change of entropy in a deviation from equilibrium. Since the entropy is invariant under time reversal, while the product $x_i x_k$ changes sign, the entropy cannot contain any such term, and we must have $\beta_{ik} = 0$.}
+
+The results obtained above can be put in a different form by using in the relaxation equations ``random forces'' in the same way as was done at the end of \S{}118 for a single fluctuating quantity. The correlation properties of these forces take an especially simple form if they are brought into the equations written in terms of thermodynamically conjugate quantities, as in (120.5) or (120.13). For example, with random forces $Y_i$, the equations (120.13) become
+\[\dot{X}_i = -\zeta_{ik}x_k + Y_i;\tag{122.18}\]
+the quantities $Y_i$ may be neglected when the $x_i$ exceed their mean fluctuations. As in the derivation of (122.10), a simple calculation gives for the spectral resolution of the correlation functions of the random forces
+\[(Y_i Y_k)_\omega = \zeta_{ik} + \zeta_{ki}.\tag{122.19}\]
+As in (122.10), these are independent of the frequency.
+
+If random forces $y_i$ are used in equation (120.5),
+\[\dot{x}_i = -\gamma_{ik}X_k + y_i,\tag{122.20}\]
+their correlation function is given by the analogous formula
+\[(y_i y_k)_\omega = \gamma_{ik} + \gamma_{ki}.\tag{122.21}\]
+This is obvious without further calculations if we again use the reciprocity of the relation between the $x_i$ and the $X_i$ (see the second footnote to \S{}111). The advantage of formulae (122.19) and (122.21) is that they involve the elements of the matrices $\zeta_{ik}$ and $\gamma_{ik}$ themselves, and not of their inverses.\fn{Since the expressions (122.19) and (122.21) are independent of the frequency, it follows (as with (122.10) for a single fluctuating quantity) that the correlation functions $\langle Y_i(t) Y_k(0) \rangle$ and $\langle y_i(t) y_k(0) \rangle$ themselves contain a delta function of time:
+\[\langle y_i(t) y_k(0) \rangle = (\gamma_{ik} + \gamma_{ki}) \delta(t).\tag{122.21a}\]}
+
+% Source PDF 395
+\origpage{376}%
+As an example of the use of the above formulae, let us consider fluctuations of a one-dimensional oscillator, i.e.~a body which is at rest in the equilibrium position ($Q = 0$) but capable of executing small oscillations in some macroscopic coordinate $Q$. Because of fluctuations, the coordinate $Q$ will in fact undergo deviations from the value $Q = 0$. The mean square of this deviation is determined directly from the coefficient in the quasi-elastic force which acts on the body during a deviation.
+
+We write the potential energy of the oscillator in the form $U = \frac{1}{2}m\omega_0^2Q^2$, where $m$ is the ``mass'' (i.e.~the coefficient of proportionality between the generalised momentum $P$ and the velocity $\dot{Q} : P = m\dot{Q}$), and $\omega_0$ the natural frequency of the oscillator (in the absence of friction). Then the mean square fluctuation is (cf.~\S{}112, Problem 7)
+\[\langle Q^2 \rangle = T/m\omega_0^2.\tag{122.22}\]
+The spectral resolution of the fluctuations in the coordinate will be obtained for the general case where the oscillations are accompanied by friction.
+
+The equations of motion of an oscillator with friction are
+\[\dot{Q} = P/m,\tag{122.23}\]
+\[\dot{P} = -m\omega_0^2Q - \gamma P/m,\tag{122.24}\]
+where $-\gamma P/m = -\gamma\dot{Q}$ is the frictional force. As shown in \S{}121, if $Q$ and $P$ are taken as $x_1$ and $x_2$, the corresponding $X_1$ and $X_2$ are $m\omega_0^2Q/T$ and $P/mT$. Equations (122.23) and (122.24) then represent the relations $\dot{x}_i = -\gamma_{ik}X_k$, so that
+\[\gamma_{11} = 0, \quad \gamma_{12} = -\gamma_{21} = -T, \quad \gamma_{22} = \gamma T.\]
+In order to apply these equations to the fluctuations, we write (122.24) as
+\[\dot{P} = -m\omega_0^2Q - \gamma P/m + y,\tag{122.25}\]
+with the random force $y$ on the right; equation (122.23), which is the definition of the momentum, must be left unchanged. According to (122.21) we have immediately the spectral density of the fluctuations of the random force
+\[(y^2)_\omega = 2\gamma_{22} = 2\gamma T.\tag{122.26}\]
+Finally, in order to derive the required $(Q^2)_\omega$, we substitute $P = m\dot{Q}$ in (122.25), obtaining
+\[m\ddot{Q} + \gamma\dot{Q} + m\omega_0^2Q = y.\tag{122.27}\]
+Multiplying by $\e^{\ii \omega t}$ and integrating over time, we find
+\[(-m\omega^2 - \ii \omega\gamma + m\omega_0^2)Q_\omega = y_\omega,\]
+and hence finally
+\[(Q^2)_\omega = 2\gamma T / [m^2(\omega^2 - \omega_0^2)^2 + \omega^2\gamma^2].\tag{122.28}\]
+% Source PDF 396
+\origpage{377}%
+\section{The generalised susceptibility}
+
+It is not possible to derive a general formula for the spectral distribution of arbitrary fluctuations analogous to formula (122.9) for the quasi-stationary fluctuations, but in many cases it is possible to relate the properties of fluctuations to quantities describing the behaviour of the body under certain external interactions. These may be fluctuations of either classical or quantum quantities.
+
+Physical quantities of this type have the property that for each of them there exists an external interaction described by the presence, in the Hamiltonian of the body, of a perturbing operator of the type
+\[\hat V = -\hat{x}f(t),\tag{123.1}\]
+where $\hat{x}$ is the operator of the physical quantity concerned, and the perturbing \emph{generalised force} $f$ is a given function of time.
+
+The quantum mean value $\bar{x}$ is not zero when such a perturbation is present (whereas $\bar{x} = 0$ in the equilibrium state in the absence of the perturbation), and it can be written in the form $\hat{\alpha}f$, where $\hat{\alpha}$ is a linear integral operator whose effect on the function $f(t)$ is given by a formula of the type
+\[\bar{x}(t) = \hat{\alpha}f = \int_0^{\infty} \alpha(\tau) f(t-\tau) \dd \tau,\tag{123.2}\]
+$\alpha(\tau)$ being a function of time which depends on the properties of the body. The value of $\bar{x}$ at time $t$ can, of course, depend only on the values of the force $f$ at previous (not subsequent) times; the expression (123.2) satisfies this requirement. The quantity $\bar{x}(t)$ is called the \emph{response} of the system to the perturbation.
+
+Any perturbation depending on time can be reduced by means of a Fourier expansion to a set of monochromatic components with a time dependence $\e^{-\ii \omega t}$. Substituting in (123.2) $f$ and $\bar{x}$ in the forms $f_\omega \e^{-\ii \omega t}$ and $\bar{x}_\omega \e^{-\ii \omega t}$, we find as the relation between the Fourier components of the force and the response
+\[\bar{x}_\omega = \alpha(\omega)f_\omega,\tag{123.3}\]
+where the function $\alpha(\omega)$ is given by
+\[\alpha(\omega) = \int_0^{\infty} \alpha(t)\e^{\ii \omega t} \dd t.\tag{123.4}\]
+If this function is specified, the behaviour of the body under the perturbation in question is completely determined. We shall call\fn{For example, $f$ may be an electric field and $x$ the electric dipole moment acquired by the body in that field. Then $\alpha$ is the electric polarisability of the body.} $\alpha(\omega)$ the \emph{generalised}
+
+% Source PDF 397
+\origpage{378}%
+\emph{susceptibility.} It plays a fundamental part in the theory described below, since, as we shall see, the fluctuations of the quantity $x$ can be expressed in terms of it.\fn{The quantity $\alpha(\omega)$ thus defined is more convenient than the quantity $Z(\omega) = -1/\ii \omega\alpha(\omega)$, called the \emph{generalised impedance}, which is the coefficient in the relation $f_\omega = Z(\omega)\dot{\bar{x}}_\omega$.}
+
+The function $\alpha(\omega)$ is in general complex. Let its real and imaginary parts be denoted by $\alpha'$ and $\alpha''$:
+\[\alpha(\omega) = \alpha'(\omega) + \ii \alpha''(\omega).\tag{123.5}\]
+The definition (123.4) shows immediately that
+\[\alpha(-\omega) = \alpha^*(\omega).\tag{123.6}\]
+Separating the real and imaginary parts, we find
+\[\alpha'(-\omega) = \alpha'(\omega), \quad \alpha''(-\omega) = -\alpha''(\omega),\tag{123.7}\]
+i.e.~$\alpha'(\omega)$ is an even function of the frequency, and $\alpha''$ an odd function. When $\omega = 0$ the function $\alpha''(\omega)$ changes sign, passing through zero (or in some cases through infinity).
+
+It should be emphasised that the property (123.6) simply expresses the fact that the response $\bar{x}$ must be real for any real force $f$. If the function $f$ is purely monochromatic and is given by the real expression
+\[f(t) = \operatorname{Re} f_0 \e^{-\ii \omega t} = \frac{1}{2}(f_0 \e^{-\ii \omega t} + f_0^* \e^{\ii \omega t}),\tag{123.8}\]
+then by applying the operator $\alpha$ to each of the two terms we obtain
+\[\bar{x} = \frac{1}{2}[\alpha(\omega)f_0 \e^{-\ii \omega t} + \alpha(-\omega)f_0^* \e^{\ii \omega t}];\tag{123.9}\]
+the condition for this expression to be real is just (123.6).
+
+As $\omega \rightarrow \infty$, the function $\alpha(\omega)$ tends to a real finite limit $\alpha_\infty$. For definiteness we shall suppose below that this limit is zero; a non-zero $\alpha_\infty$ requires only some obvious slight changes in some of the formulae.
+
+The change in state of the body as a result of the ``force'' $f$ is accompanied by absorption (dissipation) of energy; the source of this energy is the external interaction, and after absorption in the body it is converted into heat. This dissipation also can be expressed in terms of the quantity $\alpha$. To do so, we use the equation $\dd E/\dd t = \overline{\partial\hat H/\partial t}$, which states that the time derivative of the mean energy of the body is equal to the mean value of the partial derivative of the Hamiltonian of the body with respect to time (see \S{}11). Since only the perturbation $\hat{V}$ in the Hamiltonian depends explicitly on the time, we have
+\[\dd E/\dd t = -\bar{x} \dd f/\dd t.\tag{123.10}\]
+% Source PDF 398
+\origpage{379}%
+This relation is of importance in applications of the theory under discussion. If we know the expression for the change in energy in a particular process, a comparison with (123.10) will show which quantity is to be interpreted as the ``force'' $f$ with respect to a given variable $x$.
+
+Substituting $\bar{x}$ and $f$ from (123.8) and (123.9) in (123.10) and averaging over time, we find the mean energy $Q$ dissipated per unit time in the system under a monochromatic perturbation. The terms containing $e^{\pm 2\ii \omega t}$ vanish on averaging, and we obtain\fn{If the function $f(t)$ is not purely monochromatic but the perturbation acts over a finite time ($f \rightarrow 0$ as $|t| \rightarrow \infty$), the total energy dissipation in the whole time is expressed in terms of the Fourier component of the perturbation by the integral
+\[\begin{aligned} \int_{-\infty}^{\infty} Q \dd t &= - \int_{-\infty}^{\infty} \ii \omega\alpha(\omega) |f_{\omega}|^2 \frac{\dd \omega}{2\pi} \\ &= \int_0^{\infty} 2\omega\alpha''(\omega) |f_{\omega}|^2 \frac{\dd \omega}{2\pi}. \end{aligned}\]}
+\[Q = \frac{1}{4} \ii \omega(\alpha^* - \alpha) |f_0|^2 = \frac{1}{2} \omega \alpha''(\omega) |f_0|^2.\tag{123.11}\]
+From this we see that the imaginary part of the susceptibility determines the dissipation of energy. Since any actual process is always accompanied by some dissipation ($Q > 0$), we reach the important conclusion that, for all positive values of the variable $\omega$, the function $\alpha''$ is positive and not zero.
+
+It is possible to derive some very general relations concerning the function $\alpha(\omega)$ by using the methods of the theory of functions of a complex variable. We regard $\omega$ as a complex variable ($\omega = \omega' + \ii \omega''$) and consider the properties of the function $\alpha(\omega)$ in the upper half of the $\omega$-plane. From the definition (123.4) and the fact that $\alpha(t)$ is finite for all positive $t$, it follows that $\alpha(\omega)$ is a one-valued regular function everywhere in the upper half-plane. For, when $\omega'' > 0$, the integrand in (123.4) includes the exponentially decreasing factor $\e^{-\ii \omega''}$ and, since the function $\alpha(t)$ is finite throughout the range of integration, the integral converges. The function $\alpha(\omega)$ has no singularity on the real axis ($\omega'' = 0$), except possibly at the origin.\fn{In the lower half-plane, the definition (123.4) is invalid, since the integral diverges. Hence the function $\alpha(\omega)$ can be defined in the lower half-plane only as the analytical continuation of the expression (123.4) from the upper half-plane, and in general has singularities in this region.} It is useful to notice that the conclusion that $\alpha(\omega)$ is regular in the upper half-plane is, physically, a consequence of the causality principle. Owing to this principle, the integration in (123.2) is taken only over times previous to $t$, and the range of
+% Source PDF 399
+\origpage{380}%
+integration in (123.4) therefore extends from 0 to $\infty$ rather than from $-\infty$ to $\infty$.
+
+It is evident also from the definition (123.4) that
+\[\alpha(-\omega^*) = \alpha^*(\omega).\tag{123.12}\]
+This generalises the relation (123.6) for real $\omega$. In particular, for purely imaginary $\omega$ we have $\alpha(\ii \omega'') = \alpha^*(\ii \omega'')$, i.e.~the function $\alpha(\omega)$ is real on the imaginary axis.
+
+We shall prove the following theorem. The function $\alpha(\omega)$ does not take real values at any finite point in the upper half-plane except on the imaginary axis, where it decreases monotonically from a positive value $\alpha_0 > 0$ at $\omega = \ii 0$ to zero at $\omega = i\infty$. Hence, in particular, it will follow that the function $\alpha(\omega)$ has no zeros in the upper half-plane.
+
+To prove the theorem\fn{The proof given here is due to N. N. Me\u{\i}man.} we use a theorem from the theory of functions of a complex variable, according to which the integral
+\[\frac{1}{2\pi\ii} \int \frac{\dd \alpha(\omega)}{\dd \omega} \frac{\dd \omega}{\alpha(\omega) - a},\tag{123.13}\]
+taken round some closed contour $C$, is equal to the difference between the number of zeros and the number of poles of the function $\alpha(\omega) - a$ in the region bounded by the contour. Let $a$ be a real number and let $C$ be taken as a contour consisting of the real axis and an infinite semicircle in the upper half-plane (Fig.~53). Let us first suppose that $\alpha_0$ is finite. Since in the upper
+\begin{figure}[htbp]
+  \centering\input{figures/fig053}
+  \caption{}\label{fig:53}
+\end{figure}
+half-plane the function $\alpha(\omega)$ has no pole, the same is true of $\alpha(\omega) - a$, and the integral in question gives simply the number of zeros of the difference $\alpha - a$, i.e.~the number of points at which $\alpha(\omega)$ takes the real value $a$.
+
+% Source PDF 400
+\origpage{381}%
+To calculate the integral, we write it as
+\[\frac{1}{2\pi\ii} \int_{C'} \frac{\dd \alpha}{\alpha - a},\]
+the integration being round a contour $C'$ in the plane of the complex variable $\alpha$ which is the map of the contour $C$ in the $\omega$-plane. The whole infinite semi-circle is mapped on to the point $\alpha = 0$, and the origin ($\omega = 0$) is mapped on to another real point $\alpha_0$. The right and left halves of the real axis of $\omega$ are mapped in the $\alpha$-plane on to some very complicated (generally self-intersecting) curves which are entirely in the upper and lower half-planes respectively. It is important to note that these curves nowhere meet the real axis (except at $\alpha = 0$ and $\alpha = \alpha_0$), since $\alpha$ does not take real values for any real finite $\omega$ except $\omega = 0$. Because of this property of the contour $C'$, the total change of the argument of the complex number $\alpha - a$ on passing round $C'$ is $2\pi$ (if $a$ lies between 0 and $\alpha_0$ as shown in Fig.~53) or zero (if $a$ lies outside that range), whatever the number of self-intersections of the contour. Hence it follows that the expression (123.13) is equal to 1 if $0 < a < \alpha_0$ and zero for any other value of $a$.
+
+Thus we conclude that the function $\alpha(\omega)$ takes, in the upper half-plane of $\omega$, each real value of $a$ in this range once only, and values outside this range not at all. Hence we can deduce first of all that on the imaginary axis, where the function $\alpha(\omega)$ is real, it cannot have either a maximum or a minimum, since otherwise it would take some values at least twice. Consequently, $\alpha(\omega)$ varies monotonically on the imaginary axis, taking on that axis, and nowhere else, all real values from $\alpha_0$ to zero once only.
+
+If $\alpha_0 = \infty$ (i.e.~$\alpha(\omega)$ has a pole at the point $\omega = 0$), the above proof is affected only in that on passing along the real axis (in the $\omega$-plane) it is necessary to avoid the origin by means of an infinitesimal semicircle above it. The change in the contour $C'$ in Fig.~53 can be regarded as the result of moving $\alpha_0$ to infinity. The function $\alpha(\omega)$ then decreases monotonically from $\infty$ to 0 on the imaginary axis.
+
+Let us now derive a formula relating the real and imaginary parts of the function $\alpha(\omega)$. To do so, we choose some real positive value $\omega_0$ of $\omega$ and integrate the expression $\alpha/(\omega - \omega_0)$ round the contour shown in Fig.~54. This
+\begin{figure}[htbp]
+  \centering\input{figures/fig054}
+  \caption{}\label{fig:54}
+\end{figure}
+
+% Source PDF 401
+\origpage{382}%
+contour includes the whole of the real axis, indented upwards at the point $\omega = \omega_0 > 0$ (and also at the point $\omega = 0$ if the latter is a pole of the function $\alpha(\omega)$), and is completed by an infinite semicircle. At infinity, $\alpha \rightarrow 0$, and the function $\alpha/(\omega - \omega_0)$ therefore tends to zero more rapidly than $1/\omega$. The integral
+\[\int_C \frac{\alpha(\omega)}{\omega - \omega_0} \dd \omega\]
+consequently converges; and since $\alpha(\omega)$ is regular in the upper half-plane, and the point $\omega = \omega_0$ has been excluded from the region of integration, the function $\alpha/(\omega - \omega_0)$ is analytic everywhere inside the contour $C$, and the integral is therefore zero.
+
+The integral along the infinite semicircle is also zero. The point $\omega_0$ is avoided by means of an infinitesimal semicircle whose radius $\rho$ tends to zero. The direction of integration is clockwise, and the contribution to the integral is $-\ii \pi\alpha(\omega_0)$. If $\alpha_0$ is finite, the indentation at the origin is unnecessary, and the integration along the whole real axis therefore gives
+\[\lim_{\rho \rightarrow 0} \left\{ \int_{-\infty}^{\omega_0 - \rho} \frac{\alpha}{\omega - \omega_0} \dd \omega + \int_{\omega_0 + \rho}^{\infty} \frac{\alpha}{\omega - \omega_0} \dd \omega \right\} - \ii \pi\alpha(\omega_0) = 0.\]
+The first term is the principal value of the integral from $-\infty$ to $\infty$. Indicating this in the usual way, we have
+\[\ii \pi\alpha(\omega_0) = P \int_{-\infty}^{\infty} \frac{\alpha}{\omega - \omega_0} \dd \omega.\tag{123.14}\]
+Here the variable of integration $\omega$ takes only real values. We replace it by $\xi$, call the given real value $\omega$ instead of $\omega_0$, and write the function $\alpha(\omega)$ of the real variable $\omega$ in the form $\alpha = \alpha' + \ii \alpha''$. Taking the real and imaginary parts of (123.14), we obtain the following two formulae:
+\[\alpha'(\omega) = \frac{1}{\pi} P \int_{-\infty}^{\infty} \frac{\alpha''(\xi)}{\xi - \omega} \dd \xi,\tag{123.15}\]
+\[\alpha''(\omega) = -\frac{1}{\pi} P \int_{-\infty}^{\infty} \frac{\alpha'(\xi)}{\xi - \omega} \dd \xi,\tag{123.16}\]
+called the \emph{dispersion relations} and first derived by H. A. Kramers and R. de L. Kronig (1927). It should be emphasised that the only essential property of the function $\alpha(\omega)$ used in the proof is that it is regular in the
+% Source PDF 402
+\origpage{383}%
+upper half-plane.\fn{The property $\alpha \rightarrow 0$ as $\omega \rightarrow \infty$ is not essential: if the limit $\alpha_\infty$ were other than zero, we should simply take $\alpha - \alpha_\infty$ in place of $\alpha$, with corresponding obvious changes in formulae (123.15), (123.16). See also \S{}126, Problem.} Hence we can say that Kramers and Kronig's formulae, like this property of $\alpha(\omega)$, are a direct consequence of the causality principle.
+
+Using the fact that $\alpha''(\xi)$ is an odd function, we can rewrite (123.15) as
+\[\alpha'(\omega) = \frac{1}{\pi} P \int_0^\infty \frac{\alpha''(\xi)}{\xi - \omega} \dd \xi + \frac{1}{\pi} P \int_0^\infty \frac{\alpha''(\xi)}{\xi + \omega} \dd \xi,\]
+or
+\[\alpha'(\omega) = \frac{2}{\pi} P \int_0^\infty \frac{\xi \alpha''(\xi)}{\xi^2 - \omega^2} \dd \xi.\tag{123.17}\]
+If the function $\alpha(\omega)$ has a pole at the point $\omega = 0$, near which $\alpha = iA/\omega$, the semicircle avoiding this pole gives a further real term $-A/\omega$, which must be added to the left-hand side of equation (123.14). Thus formula (123.16) becomes
+\[\alpha''(\omega) = -\frac{1}{\pi} P \int_{-\infty}^\infty \frac{\alpha'(\xi)}{\xi - \omega} \dd \xi + \frac{A}{\omega},\tag{123.18}\]
+but (123.15) and (123.17) remain unchanged.
+
+We may also derive a formula which expresses the values of $\alpha(\omega)$ on the positive imaginary axis in terms of the values of $\alpha''(\omega)$ on the real axis. To do so, we consider the integral
+\[\int \frac{\omega \alpha(\omega)}{\omega^2 + \omega_0^2} \dd \omega\]
+taken along a contour consisting of the real axis and an infinite semicircle in the upper half-plane ($\omega_0$ being a real number). This integral can be expressed in terms of the residue of the integrand at the pole $\omega = \ii \omega_0$. The integral along the infinite semicircle is zero, and so we have
+\[\int_{-\infty}^\infty \frac{\omega \alpha(\omega)}{\omega^2 + \omega_0^2} \dd \omega = \ii \pi \alpha(\ii \omega_0).\]
+On the left-hand side the real part of the integral is zero, since the integrand is an odd function. Replacing $\omega$ by $\xi$ and $\omega_0$ by $\omega$, we have finally
+\[\alpha(\ii \omega) = \frac{2}{\pi} \int_0^\infty \frac{\xi \alpha''(\xi)}{\omega^2 + \xi^2} \dd \xi.\tag{123.19}\]
+% Source PDF 403
+\origpage{384}%
+Integration of this with respect to $\omega$ gives
+\[\int_0^\infty \alpha(\ii \omega) \dd \omega = \int_0^\infty \alpha''(\omega) \dd \omega.\tag{123.20}\]
+\section{The fluctuation-dissipation theorem}
+
+Let us now proceed to calculations which are designed to relate the fluctuations of a quantity $x$ to the generalised susceptibility defined in \S{}123.
+
+Let a body to which the quantity $x$ refers be in a particular ($n$th) stationary state. The mean value (122.8) is calculated as the corresponding diagonal matrix element
+\[\frac{1}{2}(\hat{x}_\omega \hat{x}_{\omega'} + \hat{x}_{\omega'} \hat{x}_\omega)_{nn} = \frac{1}{2} \sum_m [(x_\omega)_{nm} (x_{\omega'})_{mn} + (x_{\omega'})_{nm} (x_\omega)_{mn}],\tag{124.1}\]
+where the summation is over the whole spectrum of energy levels; since the operator $\hat{x}_\omega$ is complex, the two terms in the brackets are not equal.
+
+The time dependence of the operator $\hat{x}(t)$ means that its matrix elements must be calculated by means of the time-dependent wave functions. We therefore have
+\[(x_\omega)_{nm} = \int_{-\infty}^{\infty} x_{nm} \e^{\ii (\omega_{nm} + \omega)t} \dd t = 2\pi x_{nm} \delta(\omega_{nm} + \omega),\tag{124.2}\]
+where $x_{nm}$ is the ordinary time-independent matrix element of the operator $\hat{x}$, expressed in terms of the coordinates of the particles of the body, and $\omega_{nm} = (E_n - E_m)/\hbar$ is the frequency of the transition between the states $n$ and $m$. Thus
+\[\begin{aligned} \frac{1}{2}(\hat{x}_\omega \hat{x}_{\omega'} + \hat{x}_{\omega'} \hat{x}_\omega)_{nn} &= 2\pi^2 \sum_m |x_{nm}|^2 [\delta(\omega_{nm} + \omega) \delta(\omega_{mn} + \omega') \\ &\quad + \delta(\omega_{nm} + \omega') \delta(\omega_{mn} + \omega)], \end{aligned}\]
+where we have used the fact that $x_{nm} = x_{mn}^*$, since $x$ is real. The products of delta functions in the brackets can clearly be written as
+\[\delta(\omega_{nm} + \omega) \delta(\omega + \omega') + \delta(\omega_{mn} + \omega) \delta(\omega + \omega').\]
+A comparison with (122.8) then gives
+\[(x^2)_\omega = \pi \sum_m |x_{nm}|^2 [\delta(\omega + \omega_{nm}) + \delta(\omega + \omega_{mn})].\tag{124.3}\]
+The following comment may be made concerning the way in which this expression is written. Although the energy levels of a macroscopic body are, strictly speaking, discrete, they are so close together that in practice they form a continuous spectrum. Formula (124.3) may be written without the
+% Source PDF 404
+\origpage{385}%
+delta functions if it is averaged over small frequency intervals (which nevertheless contain many levels). If $\Gamma(E)$ is the number of energy levels less than $E$, then
+\[(x^2)_\omega = \pi\hbar |x_{nm}|^2 \left[ \frac{\dd \Gamma}{\dd E_m} + \frac{\dd \Gamma}{\dd E_m'} \right],\tag{124.4}\]
+where $E_m = E_n + \hbar\omega$, $E_m' = E_n - \hbar\omega$.
+
+Let us now assume that the body is subject to a periodic perturbation (with frequency $\omega$), described by the operator
+\[\hat{V} = -f\hat{x} = -\frac{1}{2}(f_0\e^{-\ii \omega t} + f_0^*\e^{\ii \omega t})\hat{x}.\tag{124.5}\]
+Under the effect of the perturbation the system makes transitions, and the probability (per unit time) of the transition $n \rightarrow m$ is given by
+\[w_{mn} = \frac{\pi |f_0|^2}{2\hbar^2} |x_{nm}|^2 \{ \delta(\omega + \omega_{mn}) + \delta(\omega + \omega_{nm}) \};\tag{124.6}\]
+see \emph{Quantum Mechanics}, \S{}42. The two terms in this formula correspond to those in (124.5). In each transition the system absorbs or emits a quantum $\hbar\omega_{mn}$. The sum
+\[Q = \sum_m w_{mn}\hbar\omega_{mn}\]
+is the mean energy absorbed by the body per unit time; this energy is supplied by the external perturbation, and after absorption in the body it is dissipated there. Substitution of (124.6) gives
+\[Q = \frac{\pi}{2\hbar} |f_0|^2 \sum_m |x_{nm}|^2 \{ \delta(\omega + \omega_{mn}) + \delta(\omega + \omega_{nm}) \} \omega_{mn}\]
+or, since the delta functions are zero except when their argument is zero,
+\[Q = \frac{\pi}{2\hbar} \omega |f_0|^2 \sum_m |x_{nm}|^2 \{ \delta(\omega + \omega_{nm}) - \delta(\omega + \omega_{mn}) \}.\tag{124.7}\]
+Comparison of (124.7) and (123.11) gives
+\[\alpha''(\omega) = \frac{\pi}{\hbar} \sum_m |x_{nm}|^2 \{ \delta(\omega + \omega_{nm}) - \delta(\omega + \omega_{mn}) \}.\tag{124.8}\]
+The quantities $(x^2)_\omega$ and $\alpha''$ thus calculated are related in a simple manner but the relation appears only when these quantities are expressed in terms of the temperature of the body. To do this, we average by means of the Gibbs distribution (cf.~the first footnote to \S{}118). For $(x^2)_\omega$ we have
+\[(x^2)_\omega = \pi \sum_{n,m} \rho_n |x_{nm}|^2 \{ \delta(\omega + \omega_{nm}) + \delta(\omega + \omega_{mn}) \},\]
+% Source PDF 405
+\origpage{386}%
+where for brevity we have put $\rho_n = e^{(F-E_n)/T}$, $E_n$ denoting the energy levels of the body and $F$ its free energy. Since the summation is now over both suffixes $m$ and $n$, these can be interchanged. If this is done in the second term, we obtain
+\[\begin{aligned} (x^2)_\omega &= \pi \sum_{m,n} (\rho_n + \rho_m) |x_{nm}|^2 \delta(\omega + \omega_{nm}) \\ &= \pi \sum_{m,n} \rho_n (1 + e^{\hbar\omega_{nm}/T}) |x_{nm}|^2 \delta(\omega + \omega_{nm}) \end{aligned}\]
+or, because of the delta function in the summand,
+\[(x^2)_\omega = \pi(1 + e^{-\hbar\omega/T}) \sum_{m,n} \rho_n |x_{nm}|^2 \delta(\omega + \omega_{nm}).\]
+In an exactly similar manner we obtain
+\[\alpha'' = \frac{\pi}{\hbar} (1 - e^{-\hbar\omega/T}) \sum_{m,n} \rho_n |x_{nm}|^2 \delta(\omega + \omega_{nm}).\]
+A comparison of these two expressions gives
+\[(x^2)_\omega = \hbar\alpha'' \coth \frac{\hbar\omega}{2T} = 2\hbar\alpha'' \left\{ \frac{1}{2} + \frac{1}{e^{\hbar\omega/T} - 1} \right\}.\tag{124.9}\]
+The mean square of the fluctuating quantity itself is given by the integral
+\[\langle x^2 \rangle = \frac{\hbar}{\pi} \int_0^\infty \alpha''(\omega) \coth \frac{\hbar\omega}{2T} \dd \omega.\tag{124.10}\]
+These important formulae constitute the \emph{fluctuation-dissipation theorem} (FDT), established by H. B. Callen and T. A. Welton (1951). They relate the fluctuations of physical quantities to the dissipative properties of the system when it is subject to an external interaction. It should be noted that the factor in the braces in (124.9) is the mean energy (in units of $\hbar\omega$) of an oscillator at temperature $T$; the term $\frac{1}{2}$ corresponds to the zero-point oscillations.
+
+As at the end of \S{}118 the results obtained above can be written in a different form by formally regarding the spontaneous fluctuations of the quantity $x$ as due to the action of some fictitious random forces. It is convenient to write the formulae in terms of the Fourier components $x_\omega$ and $f_\omega$ as if $x$ were a classical quantity. The relation between them is
+\[x_\omega = \alpha(\omega)f_\omega,\tag{124.11}\]
+similarly to (123.3), and the mean square fluctuations can then be written in the form
+\[\langle x_\omega x_{\omega'} \rangle = \alpha(\omega) \alpha(\omega') \langle f_\omega f_{\omega'} \rangle,\]
+% Source PDF 406
+\origpage{387}%
+or with the spectral densities of fluctuations, by the definition (122.4):
+\[\begin{aligned}(x^2)_{\omega} &= \alpha(\omega) \alpha(-\omega) (f^2)_{\omega} \\ &= |\alpha(\omega)|^2 (f^2)_{\omega}.\end{aligned}\]
+The spectral density of the mean square of the random force is accordingly, from (124.9),
+\[(f^2)_{\omega} = \frac{\hbar\alpha''(\omega)}{|\alpha(\omega)|^2} \coth \frac{\hbar\omega}{2T}.\tag{124.12}\]
+This treatment may offer certain advantages in particular applications of the theory.
+
+The derivation of the FDT is based on regarding the external interaction (124.5) as a small perturbation; this also ensures that the response of the system is linear (there is a linear relation between $\bar{x}$ and the force $f$). It should be emphasised, however, that this does not imply any physical restrictions on the permissible values of the mean fluctuation of $x$ itself. The smallness of the interaction can always be achieved by making sufficiently small the auxiliary quantity $f$, which does not appear in the final formulation of the FDT. Thus, for the class of physical quantities $x$ under consideration, the properties of their fluctuations (in a system in thermodynamic equilibrium) are entirely determined by the response of the system to an infinitesimal external interaction.
+
+At temperatures $T \gg \hbar\omega$ we have $\coth(\hbar\omega/2T) \approx 2T/\hbar\omega$, and formula (124.9) becomes
+\[(x^2)_{\omega} = (2T/\omega) \alpha''(\omega).\tag{124.13}\]
+The constant $\hbar$ no longer appears, in accordance with the fact that under these conditions the fluctuations are classical.
+
+If the inequality $T \gg \hbar\omega$ is valid for all frequencies of importance (those for which $\alpha''(\omega)$ is significantly different from zero), then we can take the classical limit in the integral formula (124.10) also:
+\[\langle x^2 \rangle = \frac{2T}{\pi} \int_0^{\infty} \frac{\alpha''(\omega)}{\omega} \dd \omega.\]
+But from (123.17) this integral can be expressed in terms of the static value $\alpha'(0) = \alpha(0)$, and hence\fn{This expression can also be derived directly from the Gibbs distribution in classical statistics. Let $x = x(q, p)$ be a classical quantity. With a term $-xf$ ($f$ constant) in the energy of the system, the mean value of $x$ is
+\[\bar{x} = \int x(q, p) \exp \left\{ \frac{F - E(q, p) + x(q, p)f}{T} \right\} \dd q \dd p.\]
+By definition, $\alpha(0) = \dd \bar{x}/\dd f$ when $f \rightarrow 0$; differentiating the above expression, we find
+\[\alpha(0) = \frac{1}{T} \int x^2 \exp \left( \frac{F-E}{T} \right) \dd q \dd p = \frac{1}{T} \langle x^2 \rangle;\]
+the free energy $F$ also depends on $f$, but the term in the derivative $\partial F / \partial f$ disappears when we put $f = 0$, i.e.~$\bar{x} = 0$.}
+\[\langle x^2 \rangle = T\alpha(0).\tag{124.14}\]
+% Source PDF 407
+\origpage{388}%
+Lastly, let us consider the relationship between these results and the theory of quasi-stationary fluctuations (\S{}118). First of all, we note that, if $x$ is such that its fluctuations are small in the sense implied in \S{}110 (i.e.~the expansion (110.3) of the entropy is permissible), the mean square $\langle x^2 \rangle = 1/\beta$. A comparison with (124.14) shows that for such a quantity
+\[\alpha(0) = 1/\beta T.\tag{124.15}\]
+Next, let $x$ be a quantity of the class whose fluctuations are quasi-stationary. We assume that the body is subject to the action of a static force $f$. This causes a displacement of the equilibrium state, in which $\bar{x}$ is now not zero but $\alpha(0)f = f/\beta T$. The macroscopic equation of the relaxation of a system far from equilibrium will then have the form
+\[\dot{x} = -\lambda(x - f/\beta T),\tag{124.16}\]
+which differs from $\dot{x} = -\lambda x$ (118.5) in that $\dot{x}$ is zero not when $x = 0$ but when $x = f/\beta T$.
+
+Equation (124.16) may be regarded as valid also when the body is subject to the action of a time-dependent perturbation, provided that the period of variation of the force $f(t)$ is large compared with the time for the establishment of the partial equilibrium corresponding to any given value of $x$. If $f(t)$ is a periodic function of time with frequency $\omega$, the macroscopic value of $x(t)$ will vary with the same frequency. Substituting in equation (124.16) $f(t)$ and $x(t)$ in the form (123.8), (123.9) and separating the terms in $\e^{-\ii \omega t}$ and $\e^{\ii \omega t}$, we obtain
+\[-\ii \omega\alpha(\omega)f_0 = -\lambda\alpha(\omega)f_0 + (\lambda/\beta T)f_0,\]
+whence
+\[\alpha(\omega) = \lambda/\beta T(\lambda - \ii \omega).\tag{124.17}\]
+According to the FDT (124.9), we then have
+\[(x^2)_\omega = \frac{2\lambda}{\beta(\lambda^2 + \omega^2)} \frac{\hbar\omega}{2T} \coth \frac{\hbar\omega}{2T}.\tag{124.18}\]
+
+% Source PDF 408
+\origpage{389}%
+This result generalises formula (122.9), which relates to fluctuations of a classical quantity. The expression (124.18) differs from (122.9) by a factor
+\[\frac{\hbar\omega}{2T} \coth \frac{\hbar\omega}{2T},\tag{124.19}\]
+which tends to unity in the classical limit ($\hbar\omega \ll T$).
+
+Equation (124.16) can also be viewed in another way: not as the macroscopic equation of motion of a system far from equilibrium (under an external interaction), but as the equation for the fluctuations of the quantity $x(t)$ in an equilibrium closed system under the action of the random force $f$. In this interpretation, it corresponds to equation (118.9), and the two definitions of the random force differ only by a factor: $y = \lambda f/T\beta$. The spectral density $(y^2)_\omega$ is found by substituting (124.17) in (124.12):
+\[(y^2)_\omega = \frac{2\lambda}{\beta} \frac{\hbar\omega}{2T} \coth \frac{\hbar\omega}{2T},\tag{124.20}\]
+which differs from the previous expression (122.10) by the same factor (124.19).
+
+\section{The fluctuation-dissipation theorem for more than one variable}
+
+The FDT can easily be generalised to the case where several fluctuating quantities $x_i$ are considered simultaneously. The generalised susceptibilities in such a case are determined from the response of the system to a perturbation having the form
+\[\hat V = -\hat{x}_i f_i(t),\tag{125.1}\]
+and are the coefficients in the linear relation between the Fourier components of the mean values $\overline{x_i}(t)$ and the generalised forces $f_i(t)$:
+\[\overline{x_{i\omega}} = \alpha_{ik}(\omega) f_{k\omega}.\tag{125.2}\]
+The change in the energy of the system is expressed in terms of the external perturbation by
+\[\dot{E} = -\dot f_i \overline{x_i}.\tag{125.3}\]
+This formula, like (123.10), is generally used in particular applications of the theory to establish the actual relationship between the quantities $x_i$ and $f_i$.
+
+The spectral densities of fluctuations are defined in terms of the mean values of the symmetrised operator products:
+\[\frac{1}{2} \langle \hat{x}_{i\omega} \hat{x}_{k\omega'} + \hat{x}_{k\omega'} \hat{x}_{i\omega} \rangle = 2\pi(x_i x_k)_\omega \delta(\omega + \omega'),\tag{125.4}\]
+% Source PDF 409
+\origpage{390}%
+which generalise the expression (122.8). A calculation of this mean value as the diagonal ($nm$) matrix element, as in the derivation of (124.3), gives the result
+\[\begin{aligned} (x_i x_k)_\omega = \pi \sum_m \{ & (x_i)_{nm} (x_k)_{mn} \delta(\omega + \omega_{nm}) \\ & + (x_k)_{nm} (x_i)_{mn} \delta(\omega + \omega_{mn}) \}. \end{aligned}\tag{125.5}\]
+Let a periodic perturbation with
+\[f_i(t) = \frac{1}{2} (f_{0i} \e^{-\ii \omega t} + f_{0i}^* \e^{\ii \omega t})\tag{125.6}\]
+act on the system. The response is
+\[\bar{x}_i(t) = \frac{1}{2} [\alpha_{ik}(\omega) f_{0k} \e^{-\ii \omega t} + \alpha_{ik}^*(\omega) f_{0k}^* \e^{\ii \omega t}].\tag{125.7}\]
+Substituting these two equations in (125.3) and averaging over the period of the perturbation, we obtain instead of (123.11) the following expression for the energy dissipation:
+\[Q = \frac{1}{4} \ii \omega (\alpha_{ik}^* - \alpha_{ki}) f_{0i} f_{0k}^*.\tag{125.8}\]
+On the other hand, a calculation similar to the derivation of (124.7) gives
+\[\begin{aligned} Q = \frac{\pi}{2\hbar} \omega \sum_m f_{0i} f_{0k}^* [& (x_i)_{mn} (x_k)_{nm} \delta(\omega + \omega_{nm}) \\ & - (x_i)_{nm} (x_k)_{mn} \delta(\omega + \omega_{mn})], \end{aligned}\]
+and a comparison with (125.8) shows that
+\[\begin{aligned} \alpha_{ik}^* - \alpha_{ki} = & -\frac{2\pi\ii}{\hbar} \sum_m [(x_i)_{mn} (x_k)_{nm} \delta(\omega + \omega_{nm}) \\ & - (x_i)_{nm} (x_k)_{mn} \delta(\omega + \omega_{mn})]. \end{aligned}\tag{125.9}\]
+Finally, averaging (125.5) and (125.9) over the Gibbs distribution as in \S{}124, we find the following generalisation of the FDT (124.9):
+\[(x_i x_k)_\omega = \frac{1}{2} \ii \hbar (\alpha_{ki}^* - \alpha_{ik}) \coth(\hbar\omega/2T).\tag{125.10}\]
+As in formulae (124.11) and (124.12), we can express (125.10) in terms of fictitious random forces whose action would give a result equivalent to the spontaneous fluctuations of the $x_i$. To do so, we write
+\[x_{i\omega} = \alpha_{ik} f_{k\omega}, \quad f_{i\omega} = \alpha^{-1}_{ik} x_{k\omega}\tag{125.11}\]
+and
+\[(f_i f_k)_\omega = \alpha^{-1}_{il}\alpha^{-1}_{km}(x_l x_m)_\omega.\]
+Substitution of (125.10) gives
+\[(f_i f_k)_\omega = \frac{1}{2} \ii \hbar (\alpha^{-1}_{ik} - \alpha^{-1*}_{ki}) \coth(\hbar\omega/2T).\tag{125.12}\]
+% Source PDF 410
+\origpage{391}%
+From these results we can draw some conclusions concerning the symmetry properties of the generalised susceptibilities $\alpha_{ik}(\omega)$ (H. B. Callen, M. L. Barasch, J. L. Jackson and R. F. Greene, 1952). Let us first suppose that the quantities $x_i$ and $x_k$ are invariant under time reversal; then their operators $\hat{x}_i$ and $\hat{x}_k$ are real. We shall also suppose that the body has no magnetic structure (see the first footnote to \S{}128) and is not in an external magnetic field; then the wave functions of its stationary states are also real,\fn{The exact energy levels of a system of interacting particles can be degenerate only with respect to the directions of the total angular momentum of the system. This source of degeneracy can be eliminated by assuming the body to be enclosed in a vessel with immovable walls. The energy levels of the body will not then be degenerate, and so the corresponding exact wave functions can be taken as real.} and consequently so are the matrix elements of the quantities $x$. Since the matrices $x_{nm}$ are Hermitian, we have $x_{nm} = x_{mn}^* = x_{mn}$. Then the right-hand side of (125.9), and consequently the left-hand side, are symmetrical in the suffixes $i$ and $k$. Hence $\alpha_{ik}^* - \alpha_{ki} = \alpha_{ki}^* - \alpha_{ik}$ or $\alpha_{ik} + \alpha_{ik}^* = \alpha_{ki} + \alpha_{ki}^*$, i.e.~we conclude that the real part of $\alpha_{ik}$ is symmetric.
+
+But the real and imaginary parts ($\alpha_{ik}'$ and $\alpha_{ik}''$) of each $\alpha_{ik}$ are related by linear integral equations, namely Kramers and Kronig's formulae. Hence the symmetry of $\alpha_{ik}'$ implies that of $\alpha_{ik}''$ and therefore that of $\alpha_{ik}$ itself. Our final result is therefore
+\[\alpha_{ik}(\omega) = \alpha_{ki}(\omega).\tag{125.13}\]
+These relationships are somewhat modified if the body is in an external magnetic field $\mathbf{H}$. The wave functions of a system in a magnetic field are not real, but have the property $\psi^*(\mathbf{H}) = \psi(-\mathbf{H})$. Accordingly the matrix elements of the quantities $x$ are such that $x_{nm}(\mathbf{H}) = x_{mn}(-\mathbf{H})$, and the expression on the right of (125.9) is unchanged, when the suffixes $i$ and $k$ are transposed, only if the sign of $\mathbf{H}$ is simultaneously changed. We therefore obtain the relation
+\[\alpha_{ik}^*(\mathbf{H}) - \alpha_{ki}(\mathbf{H}) = \alpha_{ki}^*(-\mathbf{H}) - \alpha_{ik}(-\mathbf{H}).\]
+Another relation is given by Kramers and Kronig's formula (123.14), according to which
+\[\alpha_{ki} = \ii \hat{J}(\alpha_{ki}),\]
+where $\hat{J}$ is a real linear operator. Adding this to the Hermitian conjugate equation $\alpha_{ik}^* = -\ii \hat{J}(\alpha_{ik}^*)$, we obtain
+\[\alpha_{ik}^* + \alpha_{ki} = -\ii \hat{J}(\alpha_{ik}^* - \alpha_{ki});\]
+here all the $\alpha_{ik}$ are, of course, taken for a fixed value of $\mathbf{H}$. Hence we see that, if the difference $\alpha_{ik}^* - \alpha_{ki}$ has a particular symmetry property, then so has
+% Source PDF 411
+\origpage{392}%
+the sum $\alpha_{ik}^* + \alpha_{ki}$, and therefore $\alpha_{ik}$ itself. Thus
+\[\alpha_{ik}(\omega; \mathbf{H}) = \alpha_{ki}(\omega; -\mathbf{H}).\tag{125.14}\]
+Finally, let the quantities $x$ include some which change sign under time reversal. The operator corresponding to such a quantity is purely imaginary, and so $x_{nm} = x_{mn}^* = -x_{mn}$. If the two quantities $x_i, x_k$ are both of this kind, the derivation of (125.13) is unaffected, but if only one of them changes sign under time reversal, the right-hand side of equation (125.9) changes sign when the suffixes $i, k$ are interchanged. Accordingly (125.13) becomes
+\[\alpha_{ik}(\omega) = -\alpha_{ki}(\omega).\tag{125.15}\]
+For a body in a magnetic field we have
+\[\alpha_{ik}(\omega; \mathbf{H}) = -\alpha_{ki}(\omega; -\mathbf{H}).\tag{125.16}\]
+All these relations can, of course, be derived also from formula (125.10) as a consequence of the symmetry of the fluctuations with respect to time. For example, if the two quantities $x_i$ and $x_k$ behave in the same way under time reversal, then the symmetry mentioned implies that $(x_i x_k)_\omega$ is real and symmetric in the suffixes $i$ and $k$ (see \S{}122). Then the right-hand side of (125.10) must also be symmetric in these suffixes, and we return to the result (125.13). This derivation of the symmetry properties of the generalised susceptibilities is analogous to that of the principle of the symmetry of the kinetic coefficients in \S{}120; we shall see below that formulae (125.13)--(125.16) may be regarded as a generalisation of that principle.
+
+The relation between the generalised susceptibilities and the kinetic coefficients is shown by comparing the FDT with the theory of quasi-stationary fluctuations of several variables. We shall give the relevant formulae without reiterating all the arguments similar to those at the end of \S{}124 for the case of a single variable.
+
+The static values of the susceptibilities are related to the entropy expansion coefficients $\beta_{ik}$ by
+\[T\alpha_{ik}(0) = \beta^{-1}_{ik}.\]
+The displacement of the equilibrium state when static forces $f_k$ act on the system is therefore given by
+\[\bar{x}_i = \alpha_{ik}(0)f_k = \beta^{-1}_{ik}f_k/T, \quad \bar{X}_i = \beta_{ik}\bar{x}_k = f_i/T.\]
+The macroscopic equations of motion of a non-equilibrium system under the action of quasi-static forces $f_k(t)$ may be written
+\[\dot{x}_i = -\gamma_{ik}(X_k - f_k/T),\tag{125.17}\]
+which differs from (120.5) in that $X_k$ is replaced by $X_k - f_k/T$.
+
+% Source PDF 412
+\origpage{393}%
+Substituting in (125.17) $x_i(t)$ and $f_i(t)$ as the periodic functions (125.6), (125.7) (with the $X_k$ written as the linear combinations $X_k = \beta_{kl}x_l$), we obtain
+\[-\ii \omega\alpha_{im}f_{0m} = -\gamma_{ik}\beta_{kl}\alpha_{lm}f_{0m} + \frac{1}{T}\gamma_{im}f_{0m},\]
+whence, since the $f_{0m}$ are arbitrary, we have the relations
+\[-\ii \omega\alpha_{im} + \gamma_{ik}\beta_{kl}\alpha_{lm} = \frac{1}{T}\gamma_{im}\]
+or
+\[\alpha_{ik} = \frac{1}{T}(\beta - \ii \omega\gamma^{-1})^{-1}_{ik}.\tag{125.18}\]
+These are the required relations between the $\alpha_{ik}$ and the kinetic coefficients $\gamma_{ik}$.
+
+The quantities $\beta_{ik}$ are by definition symmetric with respect to their suffixes (being the derivatives $-\partial^2 S / \partial x_i \partial x_k$). Hence the symmetry of the $\alpha_{ik}$ implies that of the $\gamma_{ik}$, i.e.~the ordinary principle of the symmetry of the kinetic coefficients.
+
+Regarding the $f_k$ in equations (125.17) as random forces, and substituting (125.18) in (125.12), we obtain
+\[(f_i f_k)_\omega = \frac{\hbar\omega T}{2} (\gamma^{-1}_{ik} + \gamma^{-1}_{ki}) \coth \frac{\hbar\omega}{2T}.\]
+If the random forces $y_i$ are defined as in (122.20), then $y_i = \gamma_{ik}f_k/T$, and their spectral distribution is
+\[(y_i y_k)_\omega = \frac{\hbar\omega}{2T} (\gamma_{ik} + \gamma_{ki}) \coth \frac{\hbar\omega}{2T}.\tag{125.19}\]
+This relation differs from formula (122.21) by the same factor (124.19), which tends to unity in the classical limit.
+
+\section{The operator form of the generalised susceptibility}
+
+The FDT can also be regarded from the opposite side, taking equation (124.9) from right to left and writing $(x^2)_\omega$ explicitly as the Fourier component of the correlation function:
+\[\alpha''(\omega) = \frac{1}{2\hbar} \tanh \frac{\hbar\omega}{2T} \int_{-\infty}^{\infty} \e^{\ii \omega t} \langle \hat{x}(0) \hat{x}(t) + \hat{x}(t) \hat{x}(0) \rangle \dd t.\tag{126.1}\]
+% Source PDF 413
+\origpage{394}%
+In this form, the equation in principle allows the function $\alpha''(\omega)$ to be calculated from the microscopic properties of the system. Its disadvantage is that it gives directly only the imaginary part of $\alpha(\omega)$, not the whole function. A similar formula can be obtained that does not suffer from this disadvantage. To derive it, we make a direct quantum-mechanical calculation of the mean value $\bar{x}$ in the perturbed system, with the perturbation operator (124.5).\fn{This is more direct than using Kramers and Kronig's relations to find $\alpha'(\omega)$, and thence $\alpha(\omega)$, from $\alpha''(\omega)$.}
+
+Let $\Psi_n^{(0)}$ be the wave functions of the unperturbed system. Following the general method (see \emph{Quantum Mechanics}, \S{}40), we seek the wave functions of the perturbed system in the first approximation as
+\[\Psi_n = \Psi_n^{(0)} + \sum_m a_{mn} \Psi_m^{(0)},\tag{126.2}\]
+where the coefficients $a_{mn}$ satisfy the equations
+\[\ii \hbar \frac{\dd a_{mn}}{\dd t} = V_{mn} \e^{\ii \omega_{mn}t} = -\frac{1}{2} x_{mn} \e^{\ii \omega_{mn}t} (f_0 \e^{-\ii \omega t} + f_0^* \e^{\ii \omega t}).\]
+In solving this, we must assume that the perturbation is ``adiabatically'' applied until the time $t$ from $t = -\infty$ (cf.~\emph{Quantum Mechanics}, \S{}43); this means that we must put $\omega \rightarrow \omega \mp \ii 0$ in the factors $\e^{\pm \ii \omega t}$ (where $\ii 0$ denotes $\ii \delta$ with $\delta \rightarrow +0$). Then
+\[a_{mn} = \frac{1}{2\hbar} x_{mn} \e^{\ii \omega_{mn}t} \left[ \frac{f_0 \e^{-\ii \omega t}}{\omega_{mn} - \omega - \ii 0} + \frac{f_0^* \e^{\ii \omega t}}{\omega_{mn} + \omega + \ii 0} \right].\tag{126.3}\]
+With the function $\Psi_n$ thus found, we calculate the mean value $\bar{x}$ as the corresponding diagonal matrix element of the operator $\hat{x}$. In the same approximation,
+\[\begin{aligned} \bar{x} &= \int \Psi_n^* \hat{x} \Psi_n \dd q \\ &= \sum_m (a_{mn} x_{nm} \e^{\ii \omega_{nm}t} + a_{mn}^* x_{mn} \e^{\ii \omega_{mn}t}) \\ &= \frac{1}{2\hbar} \sum_m x_{mn} x_{nm} \left[ \frac{1}{\omega_{mn} - \omega - \ii 0} + \frac{1}{\omega_{mn} + \omega + \ii 0} \right] f_0 \e^{-\ii \omega t} \\ &\quad + \text{complex conjugate.} \end{aligned}\]
+Comparison of this result with the definition (123.9) shows that
+\[\alpha(\omega) = \frac{1}{\hbar} \sum_m |x_{mn}|^2 \left[ \frac{1}{\omega_{mn} - \omega - \ii 0} + \frac{1}{\omega_{mn} + \omega + \ii 0} \right].\tag{126.4}\]
+% Source PDF 414
+\origpage{395}%
+The real and imaginary parts of this expression can be separated by means of the formula
+\[\frac{1}{x \pm \ii 0} = P \frac{1}{x} \mp \ii \pi \delta(x);\tag{126.5}\]
+see \emph{Quantum Mechanics}, (43.10). For $\alpha''(\omega)$ we recover, of course, the previous result (124.8).
+
+It is easy to see that the expression (126.4) is the Fourier transform of the function
+\[\alpha(t) = \begin{cases} (\ii/\hbar) \langle \hat{x}(t) \hat{x}(0) - \hat{x}(0) \hat{x}(t) \rangle, & t > 0, \\ 0, & t < 0 \end{cases}\tag{126.6}\]
+(as with the correlation function, this mean value depends, of course, only on the difference between the times at which the two operators $\hat{x}(t)$ are taken). For, calculating the function (126.6) as the diagonal matrix element with respect to the $n$th stationary state of the (unperturbed) system, we have for $t > 0$
+\[\begin{aligned} \alpha(t) &= \frac{\ii}{\hbar} \sum_m [x_{nm}(t) x_{mn}(0) - x_{nm}(0) x_{mn}(t)] \\ &= \frac{\ii}{\hbar} \sum_m |x_{nm}|^2 [\e^{\ii \omega_{nm}t} - \e^{\ii \omega_{mn}t}], \end{aligned}\]
+where the change to time-independent matrix elements is made by the usual rule:
+\[x_{nm}(t) = x_{nm} \e^{\ii \omega_{nm}t}.\]
+Since the function $\alpha(t)$ is zero except when $t > 0$, its Fourier transform is calculated as\fn{The integral is calculated by deflecting the contour of integration (in the complex $t$-plane) upwards or downwards according to the sign of $\omega$, i.e.~replacing $t$ by $i(1+\ii \delta \text{ sgn } \omega)$ and then making $\delta \rightarrow +0$.}
+\[\int_0^\infty \e^{\ii \omega t} \dd t = \frac{\ii}{\omega + \ii 0},\tag{126.7}\]
+and is the same as (126.4).
+
+Thus we have as the final result
+\[\alpha(\omega) = \frac{\ii}{\hbar} \int_0^\infty \e^{\ii \omega t} \langle \hat{x}(t) \hat{x}(0) - \hat{x}(0) \hat{x}(t) \rangle \dd t\tag{126.8}\]
+(R. Kubo, 1956). Being valid for averaging over any given stationary state of the system, this formula also remains unchanged after averaging over the Gibbs distribution.
+
+% Source PDF 415
+\origpage{396}%
+The generalised susceptibilities $\alpha_{ik}(\omega)$ which determine the response of the system to a perturbation affecting several quantities $x_i$ are given by a similar formula,
+\[\alpha_{ik}(\omega) = \frac{\ii}{\hbar} \int_0^{\infty} \e^{\ii \omega t} \langle x_i(t) x_k(0) - x_k(0) x_i(t) \rangle \dd t.\tag{126.9}\]
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the asymptotic form of $\alpha(\omega)$ for $\omega \rightarrow \infty$, if $\alpha(\infty) = 0$.
+
+\solution When $\omega \rightarrow \infty$, small values of $t$ are important in (126.8). Putting $\hat x(t) \cong \hat x(0) + t\dot{\hat{x}}(0)$, we find
+\[\alpha(\omega) \cong \frac{\ii}{\hbar} \langle \dot{\hat{x}}\hat x - \hat x\dot{\hat{x}} \rangle \int_0^{\infty} t \e^{\ii \omega t} \dd t,\]
+the uniform argument $t = 0$ of the operators being omitted. The integral is calculated by differentiating (126.7) with respect to $\omega$, and gives
+\[\alpha(\omega) \cong - \frac{\ii}{\hbar \omega^2} \langle \dot{\hat{x}}\hat x - \hat x\dot{\hat{x}} \rangle;\tag{1}\]
+this formula is valid if the mean value of the commutator is other than zero.
+
+The expression (1), being an even function of $\omega$, is real, so that it is the asymptotic form of $\alpha'(\omega)$. From (123.15) we have with $\omega \rightarrow \infty$
+\[\alpha'(\omega) \cong - \frac{2}{\pi \omega^2} \int_0^{\infty} \xi \alpha''(\xi) \dd \xi,\]
+using the fact that $\alpha''(\xi)$ is odd. Comparison with (1) gives the following ``sum rule'' for $\alpha''(\omega)$;
+\[\int_0^{\infty} \omega \alpha''(\omega) \dd \omega = \frac{\ii \pi}{2\hbar} \langle \dot{\hat{x}}\hat x - \hat x\dot{\hat{x}} \rangle.\tag{2}\]
+\section{Fluctuations in the curvature of long molecules}
+
+In ordinary molecules, the strong interaction between atoms reduces the thermal motion within molecules to small oscillations of the atoms about their equilibrium positions, which have practically no effect on the shape of the molecule. Molecules consisting of very long chains of atoms (e.g.~long polymer hydrocarbon chains) behave quite differently, however. The great length of the molecule, together with the relative weakness of the forces tend%
+% Source PDF 416
+\origpage{397}%
+ing to preserve the equilibrium straight shape of the molecule, means that the fluctuation curvature of the molecule may become very large and even cause the molecule to coil up. The great length of the molecule enables us to consider it as a kind of macroscopic linear system, and statistical methods may be used in order to calculate the mean values of quantities describing its curvature (S. E. Bresler and Ya. I. Frenkel', 1939).\fn{In the theory given here, the molecule is regarded as an isolated system, its interaction with neighbouring molecules being neglected. In a solid or liquid substance this interaction may, of course, have a considerable effect on the shape of the molecules. Although the applicability of the results to actual substances is therefore very limited, their derivation is of considerable methodological interest.}
+
+We shall consider molecules having a uniform structure along their length. Being concerned only with their shape, we can regard such molecules as uniform continuous threads. The shape of a thread is defined by specifying at each point in it the ``curvature vector'' $\bm{\rho}$, which is along the principal normal to the curve and equal in magnitude to the reciprocal of the radius of curvature.
+
+The curvature of the molecule is in general small at each point; since the molecule is of great length this does not, of course, exclude very large relative movements of distant points of it. For small values of the vector $\bm{\rho}$, the free energy per unit length of the curved molecule can be expanded in powers of the components of this vector. Since the free energy is a minimum in the equilibrium position (the straight shape, with $\bm{\rho} = 0$ at every point) linear terms do not appear in the expansion, and we have
+\[F = F_0 + \frac{1}{2} \sum_{i,k} a_{ik} \rho_i \rho_k,\tag{127.1}\]
+where the values of the coefficients $a_{ik}$ represent the properties of the straight molecule (its resistance to curvature) and are constant along its length, since the molecule is assumed homogeneous.
+
+The vector $\bm{\rho}$ is in the plane normal to the line of the molecule at the point considered, and has two independent components in that plane. Accordingly, the set of constants $a_{ik}$ forms a symmetrical tensor of dimension two and rank two in this plane. We refer this to its principal axes, and denote its principal values by $a_1$, $a_2$; the thread which represents the molecule need not be axially symmetrical in its properties, and so $a_1$ and $a_2$ need not be equal. The expression (127.1) then becomes
+\[F = F_0 + \frac{1}{2} (a_1 \rho_1^2 + a_2 \rho_2^2),\]
+where $\rho_1$ and $\rho_2$ are the components of $\bm{\rho}$ in the direction of the corresponding principal axes.
+
+% Source PDF 417
+\origpage{398}%
+Finally, integrating over the whole length of the molecule, we find the total change in its free energy due to a slight curvature:
+\[\Delta F_t = \frac{1}{2} \int (a_1 \rho_1^2 + a_2 \rho_2^2) \dd l,\tag{127.2}\]
+where $l$ is a coordinate along the thread. It is clear that $a_1$ and $a_2$ are necessarily positive.
+
+Let $\mathbf{t}_a$ and $\mathbf{t}_b$ be unit vectors along the tangents at two points $a$ and $b$ on the thread separated by a section of length $l$, and let $\theta = \theta(l)$ denote the angle between these tangents, i.e.~$\mathbf{t}_a \cdot \mathbf{t}_b = \cos \theta$.
+
+Let us first consider a curvature so slight that the angle $\theta$ is small even for distant points. We draw two planes through the vector $\mathbf{t}_a$ and the two principal axes of the tensor $a_{ik}$ in the normal plane (at the point $a$). For small $\theta$, the square of this angle may be written
+\[\theta^2 = \theta_1^2 + \theta_2^2,\tag{127.3}\]
+where $\theta_1$ and $\theta_2$ are the angles of rotation of the vector $\mathbf{t}_b$ relative to $\mathbf{t}_a$ in these two planes. The components of the curvature vector are related to the functions $\theta_1(l)$ and $\theta_2(l)$ by $\rho_1 = \dd \theta_1(l)/\dd l$, $\rho_2 = \dd \theta_2(l)/\dd l$, and the change in the free energy due to the curvature of the molecule may be written
+\[\Delta F_t = \frac{1}{2} \int \left[ a_1 \left( \frac{\dd \theta_1}{\dd l} \right)^2 + a_2 \left( \frac{\dd \theta_2}{\dd l} \right)^2 \right] \dd l.\tag{127.4}\]
+In calculating the probability of a fluctuation with given values of $\theta_1(l) = \theta_1$ and $\theta_2(l) = \theta_2$ for a particular $l$, we must consider the most complete equilibrium possible for given $\theta_1$ and $\theta_2$ (see the first footnote to \S{}111). That is, we must determine the minimum possible value of the free energy for given $\theta_1$ and $\theta_2$. An integral of the form
+\[\int_0^l \left( \frac{\dd \theta_1}{\dd l} \right)^2 \dd l\]
+for given values of the function $\theta_1(l)$ at both limits ($\theta_1(0) = 0$, $\theta_1(l) = \theta_1$) has a minimum value if $\theta_1(l)$ varies linearly. Then
+\[\Delta F_t = \frac{a_1 \theta_1^2}{2l} + \frac{a_2 \theta_2^2}{2l};\]
+the fluctuation probability $w \propto e^{-\Delta F_t/T}$ (see (116.7)), and so we obtain for the mean squares of the two angles
+\[\langle \theta_1^2 \rangle = lT/a_1, \quad \langle \theta_2^2 \rangle = lT/a_2.\]
+
+% Source PDF 418
+\origpage{399}%
+The mean square of the angle $\theta(l)$ under consideration is
+\[\langle \theta^2 \rangle = lT \left( \frac{1}{a_1} + \frac{1}{a_2} \right).\tag{127.5}\]
+In this approximation it is, as we should expect, proportional to the length of the section of the molecule between the two points.
+
+Curvature with large values of the angles $\theta(l)$ may now be treated as follows. The angles between the tangents $\mathbf{t}_a$, $\mathbf{t}_b$, $\mathbf{t}_c$ at three points $a$, $b$, $c$ on the thread are related by the trigonometrical formula
+\[\cos \theta_{ac} = \cos \theta_{ab} \cos \theta_{bc} - \sin \theta_{ab} \sin \theta_{bc} \cos \phi,\]
+where $\phi$ is the angle between the planes $(\mathbf{t}_a, \mathbf{t}_b)$ and $(\mathbf{t}_b, \mathbf{t}_c)$. Averaging this formula and bearing in mind that, in the approximation considered, the fluctuations of curvature of the sections $ab$ and $bc$ of the molecule (for a given direction of the tangent $\mathbf{t}_b$ at the middle point) are statistically independent, we obtain
+\[\begin{aligned} \langle \cos \theta_{ac} \rangle &= \langle \cos \theta_{ab} \cos \theta_{bc} \rangle \\ &= \langle \cos \theta_{ab} \rangle \langle \cos \theta_{bc} \rangle; \end{aligned}\]
+the term containing $\cos \phi$ gives zero on averaging.
+
+This relation shows that the mean value $\langle \cos \theta(l) \rangle$ must be a multiplicative function of the length $l$ of the section of the molecule between two given points. But for small $\theta(l)$ we must have, according to (127.5),
+\[\langle \cos \theta(l) \rangle \cong 1 - \frac{1}{2} \langle \theta^2 \rangle = 1 - lT/a,\]
+with the notation $2/a = 1/a_1 + 1/a_2$. The function which satisfies both these conditions is
+\[\langle \cos \theta \rangle = e^{-lT/a},\tag{127.6}\]
+and this is the required formula. For large distances $l$, the mean value $\langle \cos \theta \rangle \cong 0$, in accordance with the statistical independence of the directions of sufficiently distant parts of the molecule.
+
+By means of formula (127.6) it is easy to determine the mean square of the distance $R$ (measured in a straight line) between the two ends of the molecule. If $\mathbf{t}(l)$ is a unit vector along the tangent at an arbitrary point in the molecule, the radius vector between its ends is
+\[\mathbf{R} = \int_0^L \mathbf{t}(l) \dd l,\]
+where $L$ is the total length of the molecule. Writing the square of this integral as a double integral and averaging, we obtain
+\[\langle R^2 \rangle = \int_0^L \int_0^L \mathbf{t}(l_1) \cdot \mathbf{t}(l_2) \dd l_1 \dd l_2 = \int_0^L \int_0^L e^{-T|l_1 - l_2|/a} \dd l_1 \dd l_2.\]
+
+% Source PDF 419
+\origpage{400}%
+The calculation of the integral gives the final formula
+\[\langle R^2 \rangle = 2 \left( \frac{a}{T} \right)^2 \left( \frac{LT}{a} - 1 + e^{-LT/a} \right).\tag{127.7}\]
+For low temperatures ($LT \ll a$) this becomes
+\[\langle R^2 \rangle = L^2(1 - LT/3a);\tag{127.8}\]
+as $T \rightarrow 0$ the mean square $\langle R^2 \rangle$ tends to the square of the total length of the molecule, as it should. If $LT \gg a$ (high temperatures or great lengths $L$),
+\[\langle R^2 \rangle = 2La/T.\tag{127.9}\]
+Then $\langle R^2 \rangle$ is proportional to the length of the molecule, and as $L$ increases the ratio $\langle R^2 \rangle/L^2$ tends to zero.

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[mechanics]
+\def\boundary{(-2.75,-3.46) .. controls (-2.4,-1.28) and (-1.51,0) .. (0,0)
+ .. controls (1.67,0) and (3.44,-1.55) .. (4.07,-3.46)}
+\begin{scope}
+ \clip \boundary --cycle;
+ \fill[FieldTeal!6] (-3,-3.46) rectangle (4.2,0);
+ \foreach \y in {1,...,11} \draw[level] (-3,-.304*\y)--(4.2,-.304*\y);
+\end{scope}
+\draw[track] \boundary;
+\draw[Guide] (-3.05,0)--(4.41,0) node[below] {$\eta$} (0,-4.07)--(0,.92) node[left] {$t$};
+\draw[isotherm] (0,0)--(.72,-3.54) node[below right] {$\eta_1+\eta_2$};
+\node[below] at (-2.75,-3.46) {$\eta_2$};
+\node[below] at (4.07,-3.46) {$\eta_1$};
+\end{tikzpicture}

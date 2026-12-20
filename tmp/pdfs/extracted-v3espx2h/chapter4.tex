@@ -1,0 +1,894 @@
+% Source PDF 130
+\chapter{Ideal Gases}
+\origpage{111}%
+\section{The Boltzmann distribution}
+
+\lead{One} of the most important subjects of study in statistical physics is an \emph{ideal gas}. By this is meant a gas in which the interaction between the particles (molecules) is so weak as to be negligible. Physically, this approximation may be allowable either because the interaction of the particles is small whatever the distances between them or because the gas is sufficiently rarefied. In the latter case, which is the more important, the rarefaction of the gas results in its molecules' being almost always at considerable distances apart, such that the interaction forces are quite small.
+
+The absence of interaction between the molecules enables the quantum-mechanics problem of determining the energy levels $E_n$ of the gas as a whole to be reduced to that of determining the energy levels of a single molecule. These levels will be denoted by $\varepsilon_k$, the suffix $k$ representing the set of quantum numbers which define the state of the molecule. The energies $E_n$ are then given by the sums of the energies of the various molecules.
+
+It must be remembered, however, that, even when there is no direct force interaction, quantum mechanics gives a peculiar mutual effect of particles that are in the same quantum state (called the \emph{exchange effect}). For example, if the particles obey Fermi statistics, this effect has the result that no more than one particle can be in each quantum state at one time;\fn{It should be emphasised that, when speaking of the quantum state of an individual particle, we shall always refer to states which are fully determined by a set of values of all the quantum numbers (including the orientation of the angular momentum of the particle, if any). These should not be confused with the quantum energy levels; several different quantum states correspond to a given energy level if the latter is degenerate.} a similar effect but in a different form occurs for particles which obey Bose statistics.
+
+Let $n_k$ be the number of particles in a gas which are in the $k$th quantum state; the numbers $n_k$ are called the \emph{occupation numbers} of the various quantum states. Let us consider the problem of calculating the mean values $\bar{n}_k$ of these numbers, and take in particular the extremely important case where for all $k$
+\[\bar{n}_k \ll 1.\tag{37.1}\]
+% Source PDF 131
+\origpage{112}%
+Physically this case corresponds to a sufficiently rarefied gas. We shall later establish a criterion which ensures the fulfilment of this condition, but it may be mentioned immediately that it is in practice satisfied for all ordinary molecular or atomic gases. The condition would be violated only at such high densities that the matter concerned certainly could not be regarded as an ideal gas.
+
+The condition $\overline{n_k} \ll 1$ for the mean occupation numbers signifies that in fact not more than one particle is in each quantum state at any instant. Consequently, we may neglect not only the direct forces of interaction of the particles but also their indirect quantum interactions mentioned above. This in turn enables us to apply the Gibbs distribution formula to the individual molecules. For the Gibbs distribution has been derived for bodies which are relatively small, but at the same time macroscopic, parts of large closed systems. The macroscopic nature of these bodies made it possible to regard them as quasi-closed, i.e.~to neglect to some extent their interaction with other parts of the system. In the case under consideration the separate molecules of the gas are quasi-closed, although they are certainly not macroscopic bodies.
+
+Applying the Gibbs distribution formula to the gas molecules, we can say that the probability that a molecule is in the $k$th state is proportional to $e^{-\varepsilon_k/T}$, and therefore so is the mean number $\overline{n_k}$ of molecules in that state, i.e.
+\[\overline{n_k} = ae^{-\varepsilon_k/T},\tag{37.2}\]
+where $a$ is a constant given by the normalisation condition
+\[\sum_k \overline{n_k} = N\tag{37.3}\]
+($N$ being the total number of particles in the gas). The distribution of molecules of an ideal gas among the various states that is given by formula (37.2) is called the \emph{Boltzmann distribution}; it was discovered by Boltzmann for classical statistics in 1877.
+
+The constant coefficient in (37.2) can be expressed in terms of the thermodynamic quantities for the gas. To do this we shall give another derivation of the formula, based on the application of the Gibbs distribution to the assembly of all particles in the gas that are in a given quantum state. We are able to do this (even if the numbers $n_k$ are not small) since there is no direct force of interaction between these particles and the remainder (or between any of the particles in an ideal gas), and the quantum exchange effects occur only for particles in the same state. Putting $E = n_k \varepsilon_k$, $N = n_k$ and adding the suffix $k$ to $\Omega$ in the general formula for the Gibbs distribution for a variable number of particles (35.2), we find the probability distribution for various values of $n_k$ as
+\[w_{n_k} = e^{(\Omega_k + n_k(\mu - \varepsilon_k))/T}.\tag{37.4}\]
+% Source PDF 132
+\origpage{113}%
+In particular, $w_0 = e^{\Omega_k/T}$ is the probability that there are no particles in the state concerned. In the case of interest here, for which $\bar{n}_k \ll 1$, the probability $w_0$ is almost unity, and so in the expression $w_1 = e^{(\Omega_k + \mu - \varepsilon_k)/T}$ for the probability of finding one particle in the $k$th state we can put $e^{\Omega_k/T} = 1$ to within terms of a higher order of smallness. Then $w_1 = e^{(\mu - \varepsilon_k)/T}$. The probabilities of values $n_k > 1$ must be taken as zero in the same approximation. Hence
+\[\bar{n}_k = \sum_{n_k} w_{n_k} n_k = w_1 \cdot 1,\]
+and we have the Boltzmann distribution in the form
+\[\bar{n}_k = e^{(\mu - \varepsilon_k)/T}.\tag{37.5}\]
+Thus the coefficient in (37.2) is expressed in terms of the chemical potential of the gas.
+
+\section{The Boltzmann distribution in classical statistics}
+
+If the motion of gas molecules (and of the atoms in them) were subject to classical mechanics, we could use, instead of the distribution over quantum states, the distribution of molecules in phase space, i.e.~over momenta and coordinates. Let $\dd N$ be the mean number of molecules ``contained'' in a volume element of phase space of the molecule, $\dd p \dd q = \dd p_1 \dots \dd p_r \dd q_1 \dots \dd q_r$ ($r$ being the number of degrees of freedom of the molecule). We may write this as
+\[\dd N = n(p, q) \dd \tau, \quad \dd \tau = \dd p \dd q / (2\pi\hbar)^r\tag{38.1}\]
+and call $n(p, q)$ the density in phase space (although $\dd \tau$ differs by a factor $(2\pi\hbar)^{-r}$ from the volume element in phase space). We then have, instead of (37.5),
+\[n(p, q) = e^{(\mu - \varepsilon(p, q))/T},\tag{38.2}\]
+where $\varepsilon(p, q)$ is the energy of the molecule as a function of the coordinates and momenta of its atoms.
+
+Usually, however, it is not the entire motion of the molecule which is quasi-classical, but only the motion corresponding to some of its degrees of freedom. In particular, in a gas which is not in an external field, the translational motion of molecules is always quasi-classical. The kinetic energy of the translational motion then appears in the energy $\varepsilon_k$ of the molecule as an independent term, while the remaining part of the energy does not involve the coordinates $x, y, z$ and momenta $p_x, p_y, p_z$ of the centre of mass of the molecule. This enables us to separate from the general formula for the Boltzmann distribution a factor which gives the distribution of the gas molecules with
+% Source PDF 133
+\origpage{114}%
+respect to these variables. The distribution of the molecules in the volume occupied by the gas is clearly just a uniform distribution, and we obtain for the number of molecules per unit volume with momenta (of the translational motion) in given intervals $\dd p_x$, $\dd p_y$, $\dd p_z$ the Maxwellian distribution:
+\[\dd N_p = \frac{N}{V(2\pi mT)^{3/2}} \exp [-(p_x^2 + p_y^2 + p_z^2)/(2mT)] \dd p_x \dd p_y \dd p_z,\tag{38.3}\]
+\[\dd N_v = \frac{N}{V} \frac{m^{3/2}}{(2\pi T)^{3/2}} \exp [-m(v_x^2 + v_y^2 + v_z^2)/(2T)] \dd v_x \dd v_y \dd v_z\tag{38.4}\]
+($m$ being the mass of a molecule), normalised to $N/V$ particles per unit volume.
+
+Let us next consider a gas in an external field, in which the potential energy of a molecule depends only on the coordinates of its centre of mass: $u = u(x, y, z)$ (for example, a gravitational field). If, as always occurs in practice, the translational motion in this field is quasi-classical, then $u(x, y, z)$ appears in the energy of the molecule as an independent term. The Maxwellian distribution for the velocities of the molecules remains unchanged, of course, while the distribution for the coordinates of the centre of mass is given by the formula
+\[\dd N_r = n_0 e^{-u(x, y, z)/T} \dd V.\tag{38.5}\]
+This formula gives the number of molecules in an element of volume $\dd V = \dd x \dd y \dd z$; the quantity
+\[n(\mathbf{r}) = n_0 e^{-u(x, y, z)/T}\tag{38.6}\]
+is the number density of the particles. The constant $n_0$ is the density at points where $u = 0$. Formula (38.6) is called \emph{Boltzmann's formula}.
+
+In particular, in a uniform gravitational field along the $z$-axis, $u = mgz$, and the gas density distribution is given by the \emph{barometric formula}
+\[n(z) = n_0 e^{-mgz/T},\tag{38.7}\]
+where $n_0$ is the density at the level $z = 0$.
+
+At large distances from the Earth, its gravitational field must be described by the exact Newtonian expression, the potential energy $u$ vanishing at infinity. According to formula (38.6) the gas density should remain finite and not zero at infinity, but a finite quantity of gas cannot be distributed in an infinite volume with a density which is nowhere zero. This means that in a gravitational field a gas (such as the atmosphere) cannot be in equilibrium and must be continuously dissipated into space.
+
+% Source PDF 134
+\origpage{115}%
+\problems
+
+\problem Find the density of gas in a cylinder of radius $R$ and length $l$ rotating about its axis with angular velocity $\Omega$, there being a total of $N$ molecules in the cylinder.
+
+\solution It has been mentioned in \S{}34 that the rotation of a body as a whole is equivalent to the presence of an external field with potential energy $-\frac{1}{2}m\Omega^2r^2$ (where $r$ is the distance from the axis of rotation). The gas density is therefore
+\[n(r) = Ae^{m\Omega^2r^2/2T}.\]
+Normalisation gives
+\[n(r) = \frac{Nm\Omega^2e^{m\Omega^2r^2/2T}}{2\pi T l(e^{m\Omega^2r^2/2T} - 1)}.\]
+\problem Find the momentum distribution of particles for a relativistic ideal gas.
+
+\solution The energy of a relativistic particle is given in terms of its momentum by $\varepsilon = c\sqrt{(m^2c^2 + p^2)}$, where $c$ is the velocity of light. The normalised momentum distribution is
+\[\dd N_p = \frac{N}{V} \frac{\exp\{-c\sqrt{(m^2c^2 + p^2)}/T\}}{2(T/mc^2)^2 K_1(mc^2/T) + (T/mc^2)K_0(mc^2/T)} \frac{\dd p_x \dd p_y \dd p_z}{4\pi(mc)^3},\]
+where $K_0$ and $K_1$ are Macdonald functions (Hankel functions of imaginary argument). In the calculation of the normalisation integral the following formulae are used:
+\[\int_0^\infty e^{-z \cosh t} \sinh^2 t \dd t = K_1(z)/z,\]
+\[K_1'(z) = -K_1(z)/z - K_0(z).\]
+\section{Molecular collisions}
+
+The molecules of a gas enclosed in a vessel collide with its walls as they move. Let us calculate the mean number of impacts between the molecules of a gas and a unit area of the wall per unit time.
+
+We take an element of surface area of the vessel wall and define a coordinate system with the $z$-axis perpendicular to this element, which may then be written as $\dd x \dd y$. Of the molecules* in the gas, those which reach the vessel wall in unit time, i.e.~collide with it, are just those whose $z$ coordinate does not exceed the component $v_z$ of their velocity along that axis (which, of course, must also be directed towards the wall, not away from it).
+
+The number $\dd \nu_{\mathbf v}$ of collisions of molecules per unit time (and per unit area of the wall surface), in which the velocity components are in given intervals $\dd v_x$, $\dd v_y$, $\dd v_z$ is therefore obtained by multiplying the distribution (38.4) by
+% Source PDF 135
+\origpage{116}%
+the volume of a cylinder of unit base area and height $v_z$:
+\[\dd \nu_{\mathbf v} = \frac{N}{V} \left( \frac{m}{2\pi T} \right)^{3/2} \exp [-m(v_x^2 + v_y^2 + v_z^2)/(2T)] \times v_z \dd v_x \dd v_y \dd v_z.\tag{39.1}\]
+From this we easily find the total number $\nu$ of impacts of gas molecules on unit area of the vessel wall per unit time. To do so, we integrate (39.1) over all velocities $v_z$ from 0 to $\infty$ and over $v_x$ and $v_y$ from $-\infty$ to $\infty$; integration over $v_z$ from $-\infty$ to 0 is not required, since when $v_z < 0$ the molecule is travelling away from the wall, and so does not collide with it. Hence
+\[\nu = \frac{N}{V} \sqrt{\frac{T}{2\pi m}} = \frac{P}{\sqrt{(2\pi mT)}};\tag{39.2}\]
+here we have expressed the density of the gas in terms of its pressure by means of Clapeyron's equation.
+
+Formula (39.1) may be written in spherical polar coordinates in velocity space, using instead of $v_x$, $v_y$, $v_z$ the absolute magnitude $v$ of the velocity and the polar angles $\theta$ and $\phi$ which define its direction. Taking the polar axis along the $z$-axis, we have $v_z = v \cos \theta$ and
+\[\dd \nu_{\mathbf v} = \frac{N}{V} \left( \frac{m}{2\pi T} \right)^{3/2} e^{-mv^2/2T} v^3 \sin \theta \cos \theta \dd \theta \dd \phi \dd v.\tag{39.3}\]
+Let us now consider collisions between gas molecules. To do this, we must first find the velocity distribution of the molecules (the term velocity everywhere referring to the velocity of the centre of mass) relative to one another. We take any one gas molecule and consider the motion of all the other molecules relative to it, i.e.~consider for each molecule not its absolute velocity $v$ (relative to the walls of the vessel) but its velocity $v'$ relative to some other molecule. That is, instead of dealing with individual molecules, we always consider the relative motion of a pair of molecules, ignoring the motion of their common centre of mass.
+
+We know from mechanics that the energy of the relative motion of two particles of masses $m_1$ and $m_2$ is $\frac{1}{2}m'v^{\prime 2}$, where $m' = m_1m_2/(m_1 + m_2)$ is their ``reduced mass'' and $v'$ their relative velocity. The relative-velocity distribution of the molecules of an ideal gas therefore has the same form as the absolute-velocity distribution, except that $m$ is replaced by the reduced mass $m'$. Since all the molecules are alike, $m' = \frac{1}{2}m$, and the number of molecules per unit volume with a velocity relative to the selected molecule between $v'$ and $v' + \dd v'$ is
+\[\dd N_{v'} = \frac{N}{V} \frac{\pi}{2} \left( \frac{m}{\pi T} \right)^{3/2} e^{-mv^{\prime 2}/4T} v^{\prime 2} \dd v'.\tag{39.4}\]
+% Source PDF 136
+\origpage{117}%
+A collision between molecules may be accompanied by various processes: deflection (scattering) through a certain angle, dissociation into atoms, and so on. The processes which occur in collisions are usually described by their \emph{cross-sections}. The cross-section for a particular process which occurs in collisions between a given particle and others is the ratio of the probability of such a collision per unit time to the particle flux density (the latter being the number of such particles per unit volume multiplied by their velocity). The number of collisions (per unit time) between this and other particles which are accompanied by a certain process with cross-section $\sigma$ is therefore
+\[\nu' = \frac{N}{V} \frac{\pi}{2} \left( \frac{m}{\pi T} \right)^{3/2} \int_0^\infty e^{-mv^{\prime 2}/4T} \sigma v^{\prime 3} \dd v'.\tag{39.5}\]
+The total number of such collisions per unit time throughout the volume of the gas is obviously $\nu'N/2$.
+
+\problems
+
+\problem Find the number of impacts of gas molecules on unit area of the wall per unit time for which the angle between the direction of the velocity of the molecule and the normal to the surface lies between $\theta$ and $\theta + \dd \theta$.
+
+\solution 
+\[\dd \nu_\theta = \frac{N}{V} \left( \frac{2T}{m\pi} \right)^{1/2} \sin \theta \cos \theta \dd \theta.\]
+\problem Find the number of impacts of gas molecules on unit area of the wall per unit time for which the absolute magnitude of the velocity lies between $v$ and $v + \dd v$.
+
+\solution 
+\[\dd \nu_v = \frac{N}{V} \pi \left( \frac{m}{2\pi T} \right)^{3/2} e^{-mv^2/2T} v^3 \dd v.\]
+\problem Find the total kinetic energy $E_{\text{inc}}$ of the gas molecules striking unit area of the wall per unit time.
+
+\solution 
+\[E_{\text{inc}} = \frac{N}{V} \sqrt{\frac{2T^3}{m\pi}} = P \sqrt{\frac{2T}{m\pi}}.\]
+\problem Find the number of collisions between one molecule and the rest per unit time, assuming the molecules to be rigid spheres of radius $r$.
+
+\solution The cross-section for collisions between molecules is then $\sigma = \pi(2r)^2 = 4\pi r^2$ (since a collision occurs whenever two molecules pass at a distance less than $2r$). Substitution in (39.5) gives
+\[\nu = 16r^2 \sqrt{\frac{\pi T}{m}} \frac{N}{V} = 16r^2 \sqrt{\frac{\pi}{mT}} P.\]
+
+% Source PDF 137
+\origpage{118}%
+\section{Ideal gases not in equilibrium}
+
+The Boltzmann distribution can also be derived, in a quite different manner, directly from the condition of maximum entropy of the gas as a whole, regarded as a closed system. This derivation is of considerable interest in itself, since it is based on a method whereby the entropy of gas in any non-equilibrium macroscopic state may be calculated.
+
+Any macroscopic state of an ideal gas may be described as follows. Let us distribute all the quantum states of an individual particle of the gas among groups each containing neighbouring states (which, in particular, have neighbouring energy values), both the number of states in each group and the number of particles in these states being still very large. Let the groups of states be numbered $j = 1, 2, \dots$, and let $G_j$ be the number of states in group $j$, and $N_j$ the number of particles in these states. Then the set of numbers $N_j$ will completely describe the macroscopic state of the gas.
+
+The problem of calculating the entropy of the gas reduces to that of determining the statistical weight $\Delta\Gamma$ of a given macroscopic state, i.e.~the number of microscopic ways in which this state can be realised. Regarding each group of $N_j$ particles as an independent system and denoting its statistical weight by $\Delta\Gamma_j$, we can write
+\[\Delta\Gamma = \prod_j \Delta\Gamma_j.\tag{40.1}\]
+Thus the problem reduces to that of calculating the $\Delta\Gamma_j$.
+
+In Boltzmann statistics the mean occupation numbers of all quantum states are small in comparison with unity. This means that the numbers of particles $N_j$ must be small compared with the numbers of states $G_j$ ($N_j \ll G_j$), but of course themselves still large. As has been explained in \S{}37, the smallness of the mean occupation numbers enables us to suppose that all the particles are entirely independently distributed among the various states. Placing each of the $N_j$ particles in one of the $G_j$ states, we obtain altogether $G_j^{N_j}$ possible distributions, but among these the distributions which differ only by a permutation of particles are identical, since the particles themselves are identical. The number of permutations of $N_j$ particles is $N_j!$, and so the statistical weight of the distribution of $N_j$ particles among $G_j$ states is
+\[\Delta\Gamma_j = G_j^{N_j}/N_j!.\tag{40.2}\]
+The entropy of the gas is calculated as the logarithm of the statistical weight:
+\[S = \log \Delta\Gamma = \Sigma \log \Delta\Gamma_j.\]
+Substitution of (40.2) gives
+\[S = \sum_j (N_j \log G_j - \log N_j!).\]
+
+% Source PDF 138
+\origpage{119}%
+Since the numbers $N_j$ are large, we can use the approximate formula\fn{When $N$ is large, the sum $\log N! = \log 1 + \log 2 + \dots + \log N$ may be approximately replaced by the integral
+\[\int_0^N \log x \cdot \dd x,\]
+which leads to (40.3).}
+\[\log N! \cong N \log (N/e),\tag{40.3}\]
+obtaining
+\[S = \sum_j N_j \log (eG_j/N_j).\tag{40.4}\]
+This formula gives the solution of the problem, determining the entropy of an ideal gas in any macroscopic state defined by the set of numbers $N_j$. It may be rewritten by using the mean numbers $\bar{n}_j$ of particles in each of the quantum states in group $j$: $\bar{n}_j = N_j/G_j$. Then
+\[S = \sum_j G_j \bar{n}_j \log (e/\bar{n}_j).\tag{40.5}\]
+If the motion of the particles is quasi-classical, then in this formula we can change to the particle distribution in phase space. Let the phase space of a particle be divided into regions $\Delta p^{(j)} \Delta q^{(j)}$, each of which is small but nevertheless contains a large number of particles. The numbers of quantum states belonging to these regions are
+\[G_j = \Delta p^{(j)} \Delta q^{(j)} / (2\pi\hbar)^r = \Delta \tau^{(j)},\tag{40.6}\]
+where $r$ is the number of degrees of freedom of the particle; the numbers of particles in these states may be written as $N_j = n(p, q) \Delta \tau^{(j)}$, where $n(p, q)$ is the particle density distribution in phase space. We substitute these expressions in (40.5), and use the fact that the regions $\Delta \tau^{(j)}$ are small in size and large in number to replace the summation over $j$ by integration over the whole phase space of the particle:
+\[S = \int n \log (e/n) \dd \tau.\tag{40.7}\]
+In a state of equilibrium, the entropy must be a maximum (as applied to the ideal gas, this statement is sometimes called \emph{Boltzmann's H theorem}). We shall show how this condition may be used to find the distribution function for the gas particles in a state of statistical equilibrium. The problem is to find $\bar{n}_j$ such that the sum (40.5) has the maximum value possible under the subsidiary conditions
+\[\begin{aligned} \sum_j N_j &= \sum_j G_j \bar{n}_j = N, \\ \sum_j \varepsilon_j N_j &= \sum_j \varepsilon_j G_j \bar{n}_j = E, \end{aligned}\]
+% Source PDF 139
+\origpage{120}%
+which express the constancy of the total number of particles $N$ and of the total energy $E$ of the gas. Following the usual method of Lagrange's undetermined multipliers, we have to equate to zero the derivatives
+\[\partial(S + \alpha N + \beta E) / \partial \bar{n}_j = 0,\tag{40.8}\]
+where $\alpha$ and $\beta$ are constants. Effecting the differentiation, we find
+\[G_j(-\log \bar{n}_j + \alpha + \beta \varepsilon_j) = 0,\]
+whence $\log \bar{n}_j = \alpha + \beta \varepsilon_j$, or
+\[\bar{n}_j = e^{\alpha + \beta \varepsilon_j}.\]
+This is just the Boltzmann distribution, the constants $\alpha$ and $\beta$ being given in terms of $T$ and $\mu$ by $\alpha = \mu/T$, $\beta = -1/T$.\fn{These values of $\alpha$ and $\beta$ could have been foreseen: equations (40.8) can be written as a relation between differentials, $\dd S + \alpha \dd N + \beta \dd E = 0$, which must be the same as the differential of the internal energy at constant volume, $\dd E = T \dd S + \mu \dd N$.}
+
+\section{The free energy of an ideal Boltzmann gas}
+
+We may use the general formula (31.3)
+\[F = -T \log \sum_n e^{-E_n/T}\tag{41.1}\]
+to calculate the free energy of an ideal gas which obeys Boltzmann statistics.
+
+Writing the energy $E_n$ as a sum of energies $\varepsilon_k$, we can reduce the summation over all states of a gas to summation over all states of an individual molecule. Each state of the gas is defined by a set of $N$ values of $\varepsilon_k$ (where $N$ is the number of molecules in the gas), which in the Boltzmann case may be regarded as all different (there being not more than one molecule in each molecular state). Writing $e^{-E_n/T}$ as a product of factors $e^{-\varepsilon_k/T}$ for each molecule and summing independently over all states of each molecule, we should obtain
+\[\left( \sum_k e^{-\varepsilon_k/T} \right)^N.\tag{41.2}\]
+The set of possible values of $\varepsilon_k$ is the same for each molecule of the gas, and so the sums $\sum e^{-\varepsilon_k/T}$ are also the same.
+
+The following point must be borne in mind, however. Each set of $N$ different values $\varepsilon_k$ which differs only in the distribution of the identical gas molecules over the levels $\varepsilon_k$ corresponds to the same quantum state of the gas. But in the partition function in formula (41.1) each state must be included
+% Source PDF 140
+\origpage{121}%
+only once.\fn{See the second footnote to \S{}31.} We must therefore again divide the expression (41.2) by the number of possible permutations of $N$ molecules, i.e.~by $N!$.\fn{Here it is important that in Boltzmann statistics the terms containing the same $\varepsilon_k$ in (41.2) are of negligible significance.} Thus
+\[\sum_n e^{-E_n/T} = \frac{1}{N!} \left( \sum_k e^{-\varepsilon_k/T} \right)^N.\tag{41.3}\]
+Substitution of this expression in (41.1) gives
+\[F = -TN \log \sum_k e^{-\varepsilon_k/T} + T \log N!.\]
+Since $N$ is very large, we can use the formula (40.3) for $\log N!$. This gives the formula
+\[F = -NT \log \left[ (e/N) \sum_k e^{-\varepsilon_k/T} \right],\tag{41.4}\]
+which enables us to calculate the free energy of any gas consisting of identical particles obeying Boltzmann statistics.
+
+In classical statistics, formula (41.4) must be written in the form
+\[F = -NT \log \left[ (e/N) \int e^{-\varepsilon(p, q)/T} \dd \tau \right];\tag{41.5}\]
+the integration is taken over the phase space of the molecule, and $\dd \tau$ is defined by (38.1).
+
+\section{The equation of state of an ideal gas}
+
+It has already been mentioned in \S{}38 that the translational motion of the molecules in a gas is always quasi-classical; the energy of a molecule may be written in the form
+\[\varepsilon_k(p_x, p_y, p_z) = (p_x^2 + p_y^2 + p_z^2)/2m + \varepsilon'_k,\tag{42.1}\]
+where the first term is the kinetic energy of the translational motion, and $\varepsilon'_k$ denotes the energy levels corresponding to the rotation and internal state of the molecule; $\varepsilon'_k$ is independent of the velocities and coordinates of the centre of mass of the molecule (assuming that there is no external field).
+
+The partition function in the logarithm in formula (41.4) must now be replaced by the expression
+\[\sum_k \frac{1}{(2\pi\hbar)^3} \int \int \exp [-\varepsilon_k(\mathbf{p})/T] \dd^3p \dd V = V(mT/2\pi\hbar^2)^{3/2} \sum_k e^{-\varepsilon'_k/T};\tag{42.2}\]
+% Source PDF 141
+\origpage{122}%
+the integration over $V$ ($\dd V = \dd x \dd y \dd z$) is over the whole volume of the gas. For the free energy we obtain
+\[F = -NT \log \left[ \frac{eV}{N} \left( \frac{mT}{2\pi\hbar^2} \right)^{3/2} \sum_k e^{-\varepsilon'_k/T} \right].\tag{42.3}\]
+The sum in (42.3) cannot, of course, be calculated in a general form without any assumptions as to the properties of the molecules, but an important fact is that it depends only on the temperature. The dependence of the free energy on the volume is therefore entirely determined by formula (42.3), and so we can derive from it various important general results concerning the properties of an ideal gas (which is not in an external field).
+
+Separating in (42.3) the term containing the volume, we may write this formula as
+\[F = -NT \log (eV/N) + Nf(T),\tag{42.4}\]
+where $f(T)$ is some function of the temperature. Hence the pressure of the gas is $P = -\partial F / \partial V = NT/V$, or
+\[PV = NT.\tag{42.5}\]
+Thus we have the familiar equation of state of an ideal gas (Clapeyron's equation). If the temperature is measured in degrees, then\fn{For a gram-molecule of gas ($N = 6.023 \times 10^{23} = \text{Avogadro's number}$), the product $R = Nk$ is called the \emph{gas constant}: $R = 8.314 \times 10^7 \text{ erg/\dd eg}$.}
+\[PV = NkT.\tag{42.5a}\]
+Knowing $F$, we can find the other thermodynamic quantities also. For example, the thermodynamic potential is
+\[\Phi = -NT \log (eV/N) + Nf(T) + PV.\]
+Substituting $V = NT/P$ according to (42.5) (since $\Phi$ must be expressed as a function of $P$ and $T$) and using a new function of temperature $\chi(T) = f(T) - T \log T$, we obtain
+\[\Phi = NT \log P + N\chi(T).\tag{42.6}\]
+The entropy is defined as
+\[S = -\partial F / \partial T = N \log (eV/N) - Nf'(T),\tag{42.7}\]
+or, as a function of $P$ and $T$,
+\[S = -\partial \Phi / \partial T = -N \log P - N\chi'(T).\tag{42.8}\]
+% Source PDF 142
+\origpage{123}%
+Finally, the energy is
+\[E = F + TS = Nf(T) - NTf'(T).\tag{42.9}\]
+We see that the energy is a function only of the temperature of the gas (and the same is true of the heat function $W = E + PV = E + NT$). This is evident \emph{a priori}: since the molecules of an ideal gas are assumed not to interact, the change in their mean distance apart when the total volume of the gas varies cannot affect its energy.
+
+As well as $E$ and $W$, the specific heats $C_v = (\partial E/\partial T)_V$ and $C_p = (\partial W/\partial T)_P$ are functions only of the temperature. In what follows it will be convenient to use the specific heats per molecule, denoted by lower-case letter $c$:
+\[C_v = Nc_v, \quad C_p = Nc_p.\tag{42.10}\]
+Since for an ideal gas $W - E = NT$, the difference $c_p - c_v$ has a fixed value:\fn{Since the specific heat is the derivative of the energy (quantity of heat) with respect to temperature, $C$ must be replaced by $C/k$ in the formulae when ordinary units (degrees) are used. For example, formula (42.11) in ordinary units becomes $c_p - c_v = k$.}
+\[c_p - c_v = 1.\tag{42.11}\]
+\problems
+
+\problem Find the work done on an ideal gas in an isothermal change of volume from $V_1$ to $V_2$ (or of pressure from $P_1$ to $P_2$).
+
+\solution The required work $R$ is equal to the change in the free energy of the gas, and from (42.4) we have
+\[R = F_2 - F_1 = NT \log(V_1/V_2) = NT \log(P_2/P_1).\]
+The quantity of heat absorbed in this process is
+\[Q = T(S_2 - S_1) = NT \log(V_2/V_1).\]
+The latter result also follows directly from the fact that $R + Q$ is the change of energy and is equal to zero for an isothermal process in an ideal gas.
+
+\problem Two vessels contain two identical ideal gases at the same temperature $T$ and with equal numbers of particles $N$ but at different pressures $P_1$ and $P_2$. The vessels are then connected. Find the change in entropy.
+
+\solution Before the vessels are connected, the entropy of the two gases is equal to the sum of their entropies, $S_0 = -N \log(P_1 P_2) - 2N\chi'(T)$. After the connection, the temperature of the gases remains the same (as follows from the conservation of energy for the two gases). The pressure is given by the relation
+\[\frac{1}{P} = \frac{V_1 + V_2}{2NT} = \frac{1}{2} \left( \frac{1}{P_1} + \frac{1}{P_2} \right).\]
+
+% Source PDF 143
+\origpage{124}%
+The entropy is now
+\[S = 2N \log \frac{P_1 + P_2}{2P_1 P_2} - 2N\chi'(T).\]
+The change in entropy is therefore
+\[\Delta S = N \log \frac{(P_1 + P_2)^2}{4P_1 P_2}.\]
+\problem Find the energy of an ideal gas in a cylindrical vessel of radius $R$ and length $l$ rotating about its axis with angular velocity $\Omega$.
+
+\solution According to \S{}34, the rotation is equivalent to the presence of an external ``centrifugal'' field with potential energy $u = -\frac{1}{2}m\Omega^2 r^2$ ($r$ being the distance of a particle from the axis of rotation).
+
+When an external field is present, the integrand in (42.2) contains an extra factor $e^{-u/T}$, and so in the argument of the logarithm in (42.3) the volume $V$ is replaced by the integral $\int e^{-u/T} \dd V$. Thus
+\[F = F_0 - NT \log \frac{1}{V} \int e^{-u/T} \dd V,\]
+where $F_0$ is the free energy of the gas in the absence of the external field.
+
+In the present case this formula for the free energy becomes (in a rotating coordinate system)
+\[\begin{aligned} F' &= F_0 - NT \log \frac{1}{\pi R^2 l} \int_0^l \int_0^R e^{m\Omega^2 r^2/2T} 2\pi r \dd r \dd z \\ &= F_0 - NT \log \left[ \frac{2T}{m\Omega^2 R^2} (e^{m\Omega^2 R^2/2T} - 1) \right]. \end{aligned}\]
+The angular momentum of the gas is
+\[\begin{aligned} M &= -\partial F' / \partial \Omega \\ &= -\frac{2NT}{\Omega} + \frac{NmR^2\Omega}{1 - e^{-m\Omega^2 R^2/2T}}. \end{aligned}\]
+The energy in a system rotating with the body is
+\[E' = F' - T \partial F' / \partial T = E_0 - \frac{Nm\Omega^2 R^2}{2(1 - e^{-m\Omega^2 R^2/2T})} + NT,\]
+and in a fixed system of coordinates (see (26.5))
+\[E = E' + M\Omega = E_0 + \frac{Nm\Omega^2 R^2}{2(1 - e^{-m\Omega^2 R^2/2T})} - NT,\]
+where $E_0$ is the energy of the gas at rest.
+
+% Source PDF 144
+\origpage{125}%
+\section{Ideal gases with constant specific heat}
+
+We shall see later that in many important cases the specific heat of a gas is constant, independent of temperature, over a greater or smaller temperature interval. For this reason we shall now calculate in a general form the thermodynamic quantities for such a gas.
+
+On differentiating the expression (42.9) for the energy, we find that the function $f(T)$ is related to the specific heat $c_v$ by $-Tf''(T) = c_v$. Integration of this relation gives
+\[f(T) = -c_v T \log T - \zeta T + \varepsilon_0,\]
+where $\zeta$ and $\varepsilon_0$ are constants. Substitution in (42.4) gives for the free energy the final expression
+\[F = N\varepsilon_0 - NT \log(eV/N) - Nc_v T \log T - N\zeta T.\tag{43.1}\]
+The constant $\zeta$ is called the \emph{chemical constant} of the gas. For the energy we have
+\[E = N\varepsilon_0 + Nc_v T,\tag{43.2}\]
+a linear function of the temperature.
+
+The thermodynamic potential $\Phi$ of the gas is obtained by adding to (43.1) the quantity $PV = NT$, the volume of the gas being expressed in terms of the pressure and the temperature. The result is
+\[\Phi = N\varepsilon_0 + NT \log P - Nc_p T \log T - N\zeta T.\tag{43.3}\]
+The heat function $W = E + PV$ is
+\[W = N\varepsilon_0 + Nc_p T.\tag{43.4}\]
+Finally, differentiating (43.1) and (43.3) with respect to temperature, we obtain the entropy in terms of $T$ and $V$ and of $T$ and $P$ respectively:
+\[S = N \log(eV/N) + Nc_v \log T + (\zeta + c_v)N,\tag{43.5}\]
+\[S = -N \log P + Nc_p \log T + (\zeta + c_p)N.\tag{43.6}\]
+From these expressions for the entropy we can, in particular, derive immediately a relation (called the \emph{Poisson adiabatic}) between the volume, temperature and pressure of an ideal gas (of constant specific heat) undergoing adiabatic expansion or compression. Since the entropy remains constant in an adiabatic process, we have from (43.6) $-N \log P + Nc_p \log T = \text{constant}$, whence $T^{c_p}/P = \text{constant}$ or, using (42.11),
+\[T^\gamma P^{1-\gamma} = \text{constant},\tag{43.7}\]
+% Source PDF 145
+\origpage{126}%
+where $\gamma$ denotes the constant ratio
+\[\gamma = c_p/c_v.\tag{43.8}\]
+Using also the equation of state $PV = NT$, we obtain relations between $T$ and $V$, and $P$ and $V$:
+\[TV^{\gamma-1} = \text{constant}, \quad PV^\gamma = \text{constant}.\tag{43.9}\]
+\problems
+
+\problem Two identical ideal gases at the same pressure $P$ and containing the same number of particles $N$ but at different temperatures $T_1$ and $T_2$ are in vessels with volumes $V_1$ and $V_2$. The vessels are then connected. Find the change in entropy.
+
+\solution Before the vessels are connected, the entropy of the two gases, equal to the sum of their entropies, is by (43.6) $S_0 = -2N \log P + Nc_p \log(T_1 T_2)$.\fn{We everywhere omit the constant terms in the entropy and energy which are unimportant in the solution of problems.} After the connection, the temperatures of the gases become equal. The sum of the energies of the two gases remains constant. Using the expression (43.2) for the energy, we find $T = \frac{1}{2}(T_1 + T_2)$, where $T$ is the final temperature.
+
+After the connection, the gas contains $2N$ particles and occupies a volume $V_1 + V_2 = N(T_1 + T_2)/P$. Its pressure is then $2NT/(V_1 + V_2) = P$, i.e.~the same as before. The entropy is
+\[S = -2N \log P + 2Nc_p \log \left( \frac{1}{2} T_1 + \frac{1}{2} T_2 \right),\]
+and the change in entropy is
+\[\begin{aligned} \Delta S &= S - S_0 \\ &= Nc_p \log \frac{(T_1 + T_2)^2}{4T_1 T_2}. \end{aligned}\]
+\problem Find the work done on an ideal gas in adiabatic compression.
+
+\solution In an adiabatic process the quantity of heat $Q = 0$, and so $R = E_2 - E_1$, where $E_2 - E_1$ is the change in energy during the process. According to (43.2) $R = Nc_v(T_2 - T_1)$, where $T_1$ and $T_2$ are the gas temperatures before and after the process. $R$ can be expressed in terms of the initial and final volumes $V_1$ and $V_2$ by means of the relation (43.9):
+\[\begin{aligned} R &= Nc_v T_1 [(V_1/V_2)^{\gamma-1} - 1] \\ &= Nc_v T_2 [1 - (V_2/V_1)^{\gamma-1}], \end{aligned}\]
+\problem Find the quantity of heat gained by a gas in an \emph{isochoric} process, i.e.~one which occurs at constant volume.
+
+\solution Since in this case the work $R = 0$, we have
+\[Q = E_2 - E_1 = Nc_v(T_2 - T_1).\]
+
+% Source PDF 146
+\origpage{127}%
+\problem Find the work done and quantity of heat gained in an \emph{isobaric} process, i.e.~one which occurs at constant pressure.
+
+\solution At constant pressure
+\[R = -P(V_2 - V_1), \quad Q = W_2 - W_1,\]
+whence
+\[R = N(T_1 - T_2), \quad Q = Nc_p(T_2 - T_1).\]
+\problem Find the work done on a gas and the quantity of heat which it gains in compression from volume $V_1$ to $V_2$ in accordance with the equation $PV^n = a$ (a \emph{polytropic} process).
+
+\solution The work is
+\[R = - \int_{V_1}^{V_2} P \, \dd V = \frac{a}{n-1} (V_2^{1-n} - V_1^{1-n}).\]
+Since the sum of the quantity of heat gained and the work done is equal to the total change in energy, we have $Q = Nc_v(T_2 - T_1) - R$, and since $T = PV/N = (a/N)V^{1-n}$,
+\[Q = a \left( c_v + \frac{1}{1-n} \right) (V_2^{1-n} - V_1^{1-n}).\]
+\problem Find the work done on an ideal gas and the quantity of heat which it gains on going through a cyclic process (i.e.~one in which it returns to its initial state at the end of the process), consisting of two isochoric and two isobaric processes: the gas goes from a state with pressure and volume $P_1$, $V_1$ to states $P_1$, $V_2$; $P_2$, $V_2$; $P_2$, $V_1$; $P_1$, $V_1$ again.
+
+\solution The change in energy in a cyclic process is zero, since the initial and final states are the same. The work done and the quantity of heat gained in such a process are therefore the same with opposite signs ($R = -Q$). In order to find $R$ in the present case, we note that in isochoric processes the work done is zero, and for the two isobaric processes it is respectively $-P_1(V_2 - V_1)$ and $-P_2(V_1 - V_2)$. Thus $R = (V_2 - V_1)(P_2 - P_1)$.
+
+\problem The same as Problem 6, but for a cyclic process consisting of two isochoric and two isothermal processes, the successive volumes and temperatures of the gas being $V_1$, $T_1$; $V_1$, $T_2$; $V_2$, $T_2$; $V_2$, $T_1$; $V_1$, $T_1$.
+
+\solution 
+\[R = (T_2 - T_1) N \log(V_1/V_2).\]
+\problem The same as Problem 6, but for a cyclic process consisting of two isothermal and two adiabatic processes, the successive entropies, temperatures and pressures being $S_1$, $T_1$, $P_1$; $S_1$, $T_2$; $S_2$, $T_2$, $P_2$; $S_2$, $T_1$; $S_1$, $T_1$, $P_1$.
+
+\solution 
+\[\begin{aligned} Q &= (T_2 - T_1)(S_2 - S_1) \\ &= (T_2 - T_1) [N \log(P_1/P_2) + Nc_p \log(T_2/T_1)]. \end{aligned}\]
+% Source PDF 147
+\origpage{128}%
+\problem The same as Problem 6, but for a cyclic process consisting of two isobaric and two isothermal processes, the successive states being $P_1,T_1$; $P_1,T_2$; $P_2,T_2$; $P_2,T_1$; $P_1,T_1$.
+
+\solution The work done on the gas in the isobaric processes is (see Problem 4) $N(T_1 - T_2)$ and $N(T_2 - T_1)$, and that in the isothermal processes is $NT_2 \log(P_2/P_1)$ and $NT_1 \log(P_1/P_2)$. The sum of these is $R = N(T_2 - T_1) \log(P_2/P_1)$.
+
+\problem The same as Problem 6, but for a cyclic process consisting of two isobaric and two adiabatic processes, the successive states being $P_1,S_1,T_1$; $P_1,S_2$; $P_2,S_2,T_2$; $P_2,S_1$; $P_1,S_1,T_1$.
+
+\solution The temperature in the second state is $T_2(P_2/P_1)^{(1-\gamma)/\gamma}$, and in the fourth state $T_1(P_1/P_2)^{(1-\gamma)/\gamma}$; these are obtained from $T_1$ and $T_2$ by means of (43.7). The quantity of heat gained by the gas in adiabatic processes is zero, and in the isobaric processes it is (see Problem 4)
+\[Nc_p[T_2(P_2/P_1)^{(1-\gamma)/\gamma} - T_1] \quad \text{and}\]
+\[Nc_p[T_1(P_1/P_2)^{(1-\gamma)/\gamma} - T_2].\]
+Hence
+\[Q = Nc_p T_1 [(P_1/P_2)^{(1-\gamma)/\gamma} - 1] + Nc_p T_2 [(P_2/P_1)^{(1-\gamma)/\gamma} - 1].\]
+\problem The same as Problem 6, but for a cyclic process consisting of two isochoric and two adiabatic processes, the successive states being $V_1,S_1,T_1$; $V_1,S_2$; $V_2,S_2,T_2$; $V_2,S_1$; $V_1,S_1,T_1$.
+
+\solution Using the result of Problem 2, we find
+\[R = Nc_v T_2 [1 - (V_2/V_1)^{\gamma-1}] + Nc_v T_1 [1 - (V_1/V_2)^{\gamma-1}].\]
+\problem Determine the maximum work that can be obtained by connecting vessels containing two identical ideal gases at the same temperature $T_0$ and with equal numbers of particles $N$ but having different volumes $V_1$ and $V_2$.
+
+\solution The maximum work is done if the process occurs reversibly (i.e.~if the entropy remains constant), and is equal to the difference between the energies before and after the process (\S{}19). Before the connection of the vessels, the entropy of the two gases is equal to the sum of their entropies, i.e.~by (43.5)
+\[S_0 = N \log(e^2 V_1 V_2 / N^2) + 2Nc_v \log T_0.\]
+After the connection we have a gas consisting of $2N$ particles occupying a volume $V_1 + V_2$ at some temperature $T$. Its entropy is
+\[S = 2N \log [e(V_1 + V_2)/2N] + 2Nc_v \log T.\]
+Equating $S_0$ and $S$ gives the temperature $T$:
+\[T = T_0 \left[ \frac{4V_1 V_2}{(V_1 + V_2)^2} \right]^{(\gamma-1)/2}.\]
+The energy of the two gases before and after the connection is $E_0 = 2Nc_v T_0$ and $E = 2Nc_v T$ respectively. The maximum work is therefore
+\[R_{\max} = E_0 - E = 2Nc_v(T_0 - T) = 2Nc_v T_0 \left[ 1 - \left( \frac{4V_1 V_2}{(V_1 + V_2)^2} \right)^{(\gamma-1)/2} \right].\]
+
+% Source PDF 148
+\origpage{129}%
+\problem The same as Problem 12, but for gases with the same pressure $P_0$ and different temperatures $T_1$ and $T_2$ before the connection of the vessels.
+
+\solution We have similarly
+\[R_{\max} = Nc_v \left\{ T_1 + T_2 - 2^\gamma \sqrt{(T_1 T_2)} \left[ \frac{T_1 T_2}{(T_1 + T_2)^2} \right]^{(\gamma-1)/2} \right\}.\]
+\problem Find the minimum work that must be done on an ideal gas in order to compress it from pressure $P_1$ to $P_2$ at a constant temperature equal to that of the surrounding medium ($T = T_0$).
+
+\solution According to (20.2) the minimum work is $R_{\min} = (E_2 - E_1) - T_0(S_2 - S_1) + P_0(V_2 - V_1)$, where the suffixes 1 and 2 refer to the gas before and after compression. In the present case the energy $E$ is unchanged (since the temperature is constant), i.e.~$E_2 - E_1 = 0$. Using (43.6), we find the change of entropy corresponding to the change of pressure from $P_1$ to $P_2$: $S_2 - S_1 = N \log(P_1/P_2)$, and the change of volume is $V_2 - V_1 = NT_0(1/P_2 - 1/P_1)$. Hence
+\[R_{\min} = NT_0 \left[ \log \frac{P_2}{P_1} + P_0 \left( \frac{1}{P_2} - \frac{1}{P_1} \right) \right].\]
+\problem Determine the maximum work which can be obtained from an ideal gas cooled from temperature $T$ to the temperature of the medium $T_0$ at constant volume.
+
+\solution From the general formula (20.3),
+\[R_{\max} = Nc_v(T - T_0) + Nc_v T_0 \log(T_0/T).\]
+\problem The same as Problem 15, but for a gas cooled from temperature $T$ to the temperature of the medium $T_0$ and at the same time expanding from pressure $P$ to the pressure of the medium $P_0$.
+
+\solution 
+\[R_{\max} = Nc_v(T - T_0) + NT_0 \log(P/P_0) + Nc_p T_0 \log(T_0/T) + N(TP_0/P - T_0).\]
+\problem Gas at temperature $T_0$ flows from a large thermally isolated reservoir into an empty thermally isolated vessel, the gas pressure in the reservoir remaining constant. Find the change in the gas temperature.
+
+\solution The energy $E$ of the gas in the vessel consists of the energy $E_0$ which it had in the reservoir and the work done on it to ``expel'' it from the reservoir. Since the state of the gas in the reservoir may be regarded as steady, we have the condition $W_0 = E$ (cf.~\S{}18). The gas temperature in the vessel is therefore $T = \gamma T_0$.
+
+\section{The law of equipartition}
+
+Before going on to calculate in detail the thermodynamic quantities for gases, making allowance for the various quantum effects, it is useful to consider the same problem from the point of view of purely classical statistics.
+
+% Source PDF 149
+\origpage{130}%
+We shall see later when and to what extent the results obtained are applicable to actual gases.
+
+A molecule is a configuration of atoms executing small oscillations about certain equilibrium positions which correspond to minimum potential energy of their interaction. The potential energy is then of the form
+\[u = \varepsilon_0 + \sum_{i,k=1}^{r_{\mathrm{vib}}} a_{ik} q_i q_k,\]
+where $\varepsilon_0$ is the potential energy of interaction of the atoms when they are all in their equilibrium positions; the second term is a quadratic function of the coordinates which give the deviations of the atoms from their equilibrium positions. The number $r_{\mathrm{vib}}$ of coordinates in this function is the number of vibrational degrees of freedom of the molecule.
+
+This number can be determined from the number $n$ of atoms in the molecule. A molecule containing $n$ atoms has a total of $3n$ degrees of freedom. Three of these correspond to the translational motion of the molecule as a whole, and three to its rotation as a whole. If all the atoms are collinear (and in particular for a diatomic molecule) there are only two rotational degrees of freedom. Thus a non-linear molecule of $n$ atoms has $3n-6$ vibrational degrees of freedom, and a linear one has $3n-5$. For $n = 1$ there are, of course, no vibrational degrees of freedom, since all three degrees of freedom of an atom correspond to translational motion.
+
+The total energy $\varepsilon$ of the molecule is the sum of the potential and kinetic energies. The latter is a quadratic function of all the momenta, and these are equal in number to the full $3n$ degrees of freedom of the molecule. The energy $\varepsilon$ is therefore of the form $\varepsilon = \varepsilon_0 + f_{\text{II}}(p, q)$, where $f_{\text{II}}(p, q)$ is a quadratic function of the momenta and coordinates; the total number of variables in this function is $l = 6n-6$ (for a non-linear molecule) or $6n-5$ (for a linear molecule); in a monatomic gas, $l = 3$, since the coordinates do not appear at all in the expression for the energy.
+
+Substituting this expression for the energy in (41.5) we have
+\[F = -NT \log \frac{e \cdot e^{-\varepsilon_0/T}}{N} \int e^{-f_{\text{II}}(p, q)/T} \dd \tau.\]
+In order to find the dependence on temperature of the integral in this formula we substitute $p = p' \sqrt{T}$, $q = q' \sqrt{T}$ for all the $l$ variables on which the function $f_{\text{II}}(p, q)$ depends. Since this function is quadratic, $f_{\text{II}}(p, q) = T f_{\text{II}}(p', q')$, and $T$ cancels in the exponent of the integrand. The transformation of the differentials of these variables in $\dd \tau$ gives a factor $T^{l/2}$, which can be taken outside the integral. The integration over the vibrational coordinates $q$ is taken over the range of values corresponding to vibrations in which the atoms remain within the molecule. However, since the integrand diminishes
+% Source PDF 150
+\origpage{131}%
+rapidly with increasing $q$, the integration may be extended to the whole range from $-\infty$ to $\infty$, as well as over all the momenta. The above-mentioned change of variables then leaves the limits of integration unaltered, and the whole integral is a constant independent of temperature. Using also the fact that the integration with respect to the coordinates of the centre of mass of the molecule gives the volume $V$ occupied by the gas, we obtain for the free energy an expression of the form
+\[F = -NT \log(AVe^{-\varepsilon_0/T} T^{l/2}/N),\]
+where $A$ is a constant. Expanding the logarithm, we have an expression of exactly the type (43.1) with a constant specific heat equal to
+\[c_v = \frac{1}{2}l.\tag{44.1}\]
+The specific heat $c_p = c_v + 1$ is accordingly
+\[c_p = \frac{1}{2}(l + 2).\tag{44.2}\]
+Thus we see that a purely classical ideal gas must have a constant specific heat. Formula (44.1) enables us to state the following rule. Each variable in the energy $\varepsilon(p, q)$ of the molecule gives an equal contribution of $\frac{1}{2}$ to the specific heat $c_v$ of the gas ($\frac{1}{2}k$ in ordinary units) or, what is the same thing, an equal contribution of $\frac{1}{2}T$ to its energy. This is called the \emph{law of equipartition}.
+
+Since for the translational and rotational degrees of freedom the energy $\varepsilon(p, q)$ contains only the corresponding momenta, we can say that each of these degrees of freedom gives a contribution of $\frac{1}{2}$ to the specific heat. Each vibrational degree of freedom corresponds to two variables (coordinate and momentum) in the energy $\varepsilon(p, q)$, and its contribution to the specific heat is 1.
+
+For the model considered here it is easy to find a general formula for the energy distribution of the gas molecules. For convenience we shall measure the energy of a molecule from the value $\varepsilon_0$, i.e.~omit this constant from the expression for $\varepsilon(p, q)$. Let us consider the volume in the phase space of the molecule whose points correspond to values of $\varepsilon(p, q)$ not exceeding a given value $\varepsilon$, i.e.~determine the integral $\tau(\varepsilon) = \int \dd \tau$ taken over the region $\varepsilon(p, q) \leq \varepsilon$. According to the foregoing discussion, $\varepsilon(p, q)$ is a quadratic function of $l$ variables. We replace those $l$ quantities $p, q$ on which the energy $\varepsilon(p, q)$ depends by new variables $p' = p/\sqrt{\varepsilon}$, $q' = q/\sqrt{\varepsilon}$. Then the condition $\varepsilon(p, q) \leq \varepsilon$ becomes $\varepsilon(p', q') \leq 1$, and $\int \dd \tau$ becomes $\varepsilon^{l/2} \int \dd \tau'$. The integral $\int \dd \tau'$ is clearly independent of $\varepsilon$, and so $\tau = \text{constant} \times \varepsilon^{l/2}$, whence $\dd \tau(\varepsilon) = \text{constant} \times \varepsilon^{l/2-1} \dd \varepsilon$ and the energy probability distribution is
+\[\dd w_\varepsilon = Ae^{-\varepsilon/T} \varepsilon^{l/2-1} \dd \varepsilon.\]
+
+% Source PDF 151
+\origpage{132}%
+Determining $A$ from the normalisation condition, we find
+\[\dd w_\varepsilon = \frac{1}{T^{l/2}\Gamma(\frac12 l)}e^{-\varepsilon/T}\varepsilon^{l/2-1}\dd\varepsilon.\tag{44.3}\]
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the specific heat of an ideal gas in the extreme relativistic case, where the energy of a particle is related to its momentum by $\varepsilon = cp$, $c$ being the velocity of light.
+
+\solution According to (41.5) we have
+\[F = -NT \log \frac{eV}{N(2\pi\hbar)^3} \int_0^\infty e^{-cp/T} \cdot 4\pi p^2 \dd p\]
+or, after carrying out the integration,
+\[F = -NT \log (AVT^3/N),\]
+where $A$ is a constant. The specific heat is therefore $c_v = 3$, which is twice the value for a non-relativistic monatomic gas.
+
+\section{Monatomic ideal gases}
+
+The complete calculation of the free energy (and therefore of the other thermodynamic quantities) for an ideal gas requires a calculation of the specific form of the partition function in the logarithm in (42.3),
+\[Z = \sum_k e^{-\varepsilon_k'/T}.\]
+Here $\varepsilon_k'$ are the energy levels of the atom or molecule (the kinetic energy of the translational motion of the particle being excluded). If the summation is taken only over all the different energy levels, it must be remembered that a level may be degenerate, and in this case the corresponding term must appear in the sum over all states as many times as the degree of degeneracy. Let this be $g_k$. The degree of degeneracy of the level is often called in this connection its \emph{statistical weight}. Omitting for brevity the prime in $\varepsilon_k'$, we can write the partition function concerned in the form
+\[Z = \sum_k g_k e^{-\varepsilon_k/T}.\tag{45.1}\]
+The free energy of the gas is
+\[F = -NT \log \left[ \frac{eV}{N} \left( \frac{mT}{2\pi\hbar^2} \right)^{3/2} Z \right].\tag{45.2}\]
+% Source PDF 152
+\origpage{133}%
+Turning now to the consideration of monatomic gases, we must first of all make the following important comment. As the gas temperature increases, so does the number of atoms in excited states, including the states of the continuous spectrum, which correspond to ionisation of the atom. When the temperature is not too high, the relative number of ionised atoms in the gas is negligible, but the gas is almost completely ionised at temperatures $T$ of the order of the ionisation energy $I_{\text{ion}}$, and not only for $T \gg I_{\text{ion}}$ (see \S{}104). Thus a non-ionised gas can reasonably be considered only at temperatures such that $T \ll I_{\text{ion}}$.\fn{For different atoms the temperature $I_{\text{ion}}/k$ lies between $5 \times 10^4$ degrees (alkali metal atoms) and $28 \times 10^4$ degrees (helium).}
+
+The atomic terms (neglecting their fine structure) are so situated that the separation between the ground state and the first excited level is comparable with the ionisation energy. At temperatures $T \ll I_{\text{ion}}$, the gas will therefore be practically free not only of ionised atoms but also of excited atoms, and so all the atoms may be regarded as being in the ground state.
+
+Let us first consider the simplest case, that of atoms which in their ground state have neither orbital angular momentum nor spin ($L = S = 0$), such as the atoms of the inert gases. The ground state is not degenerate, and the partition function reduces to a single term, $Z = e^{-\varepsilon_0/T}$. For monatomic gases it is customary to put $\varepsilon_0 = 0$, i.e.~to measure the energy from the ground state of the atom, so that $Z = 1$. Expanding the logarithm in (45.2) as a sum of logarithms, we obtain for the free energy an expression of the type (43.1), with constant specific heat
+\[c_v = \frac{3}{2}\tag{45.3}\]
+and chemical constant
+\[\zeta = \frac{3}{2} \log \frac{m}{2\pi\hbar^2}\tag{45.4}\]
+(O. Sackur and H. Tetrode, 1912).
+
+This value of the specific heat is due entirely to the translational degrees of freedom of the atom ($\frac{1}{2}$ for each degree of freedom); it will be remembered that the translational motion of the gas particles is always quasi-classical. The ``electronic degrees of freedom'' under these conditions (no excited atoms in the gas) have, of course, no effect on the thermodynamic quantities.\fn{The electronic part of the thermodynamic quantities, naturally, can never be treated classically. In this connection we may note the fact (which in essence has been tacitly assumed already) that in classical statistics the atoms must be regarded as particles without internal structure. The impossibility of applying to effects within the atom a statistics based on classical mechanics is further shown by the absurd result obtained on substituting the interaction energy between the electrons and the atomic nucleus in the classical distribution formulae. This energy is of the form $-a/r$, where $r$ is the distance of the electron from the nucleus and $a$ is a constant. The substitution would give a factor $e^{a/rT}$ in the distribution, which becomes infinite for $r = 0$. This would mean that all the electrons would have to ``fall'' into the nucleus in thermal equilibrium.}
+
+% Source PDF 153
+\origpage{134}%
+These expressions enable us to deduce a criterion for the validity of Boltzmann statistics. In this statistics it is assumed that
+\[\bar{n}_k = e^{(\mu - \varepsilon_k)/T} \ll 1\]
+(see (37.1)). It is clearly sufficient to require the fulfilment of the condition
+\[e^{\mu/T} \ll 1.\]
+For the chemical potential $\mu = \Phi/N$ we have from (43.3), with $c_v$ and $\zeta$ given by (45.3) and (45.4),
+\[\begin{aligned} \mu &= T \log \left[ \frac{P}{T^{5/2}} \left( \frac{2\pi\hbar^2}{m} \right)^{3/2} \right] \\ &= T \log \left[ \frac{N}{V} \left( \frac{2\pi\hbar^2}{mT} \right)^{3/2} \right]. \end{aligned}\tag{45.5}\]
+Thus we obtain the condition
+\[(N/V)(\hbar^2/mT)^{3/2} \ll 1.\tag{45.6}\]
+For a given temperature, this condition requires that the gas should be sufficiently rarefied. Substitution of numerical values shows that in practice, for any atomic (or molecular) gas, this condition can be violated only at densities where the interaction of the particles becomes important and the gas can in any case no longer be regarded as ideal.
+
+It is useful to note the following intuitive interpretation of the above condition. Since the majority of atoms have energies of the order of $T$, and therefore momenta of the order of $\sqrt{(mT)}$, we can say that all the atoms occupy in phase space a volume of the order of $V(mT)^{3/2}$, corresponding to $\sim V(mT)^{3/2}/\hbar^3$ quantum states. In the Boltzmann case this number must be large compared with the number $N$ of particles, and hence we have (45.6).
+
+Finally, we may make the following comment. The formulae derived in this section appear at first sight to contradict Nernst's theorem, since neither the entropy nor the specific heat is zero at $T = 0$. However, it must be remembered that, under the conditions for which Nernst's theorem is stated, all actual gases condense at sufficiently low temperatures. For Nernst's theorem requires that the entropy of a body should tend to zero at $T = 0$ for a fixed value of its volume. But as $T \rightarrow 0$ the saturated vapour pressure of all
+% Source PDF 154
+\origpage{135}%
+substances becomes arbitrarily small, so that a fixed finite quantity of matter in a fixed finite volume cannot remain gaseous as $T \rightarrow 0$.
+
+If we consider a model of a gas, possible in principle, which consists of mutually repulsive particles, then, although such a gas will never condense, at sufficiently low temperatures Boltzmann statistics ceases to be valid, and the application of Fermi or Bose statistics leads, as we shall see later, to expressions which are in agreement with Nernst's theorem.
+
+\section{Monatomic gases. The effect of the electronic angular momentum}
+
+If only one of the angular momenta $L$ and $S$ is non-zero in the ground state of the atom, then this state again has no fine structure. In practice the absence of fine structure of the ground state is always due to a zero orbital angular momentum; the spin $S$ is sometimes not zero (for example, atoms in the vapour of alkali metals).
+
+A level with spin $S$ is $(2S+1)$-fold degenerate. The only difference as compared with the case discussed in \S{}45 is that the partition function $Z$ is now $2S+1$ instead of 1, and so the chemical constant (45.4) is increased by the quantity\fn{We may write out for reference the formula for the chemical potential of a monatomic ideal gas with statistical weight (degree of degeneracy) of the ground state $g$:
+\[\mu = T \log \left[ \frac{P}{gT^{5/2}} \left( \frac{2\pi\hbar^2}{m} \right)^{3/2} \right] = T \log \left[ \frac{N}{gV} \left( \frac{2\pi\hbar^2}{mT} \right)^{3/2} \right].\tag{46.1a}\]
+This applies also to a Boltzmann gas of elementary particles; for instance, in an electron gas $g = 2$.}
+\[\zeta_S = \log(2S+1).\tag{46.1}\]
+If the ground term of an atom has a fine structure, it must be remembered that the intervals in this structure may generally be comparable with $T$, and so all the components of the fine structure of the ground state must be taken into account in the partition function.
+
+The fine-structure components differ in the value of the total angular momentum of the atom (with given orbital angular momentum $L$ and spin $S$). Let these levels, measured from the lowest of them, be denoted by $\varepsilon_J$. Each level with a given $J$ is $(2J+1)$-fold degenerate with respect to orientations of the total angular momentum.\fn{We assume that Russell-Saunders coupling is valid in the atom; see \emph{Quantum Mechanics}, \S{}72.} The partition function therefore becomes
+\[Z = \sum_J (2J+1) e^{-\varepsilon_J/T};\tag{46.2}\]
+% Source PDF 155
+\origpage{136}%
+the summation is taken over all possible values of $J$ for the given $L$ and $S$. We obtain for the free energy
+\[F = -NT \log \left[ \frac{eV}{N} \left( \frac{mT}{2\pi\hbar^2} \right)^{3/2} \sum_J (2J+1) e^{-\varepsilon_J/T} \right].\tag{46.3}\]
+This expression becomes considerably simpler in two limiting cases. Let us assume that the temperature is so high that $T$ is large in comparison with all the fine-structure intervals: $T \gg \varepsilon_J$. Then we can put $e^{-\varepsilon_J/T} \cong 1$, and $Z$ becomes simply the total number of fine-structure components $(2S+1)(2L+1)$. The expression for the free energy involves the constant specific heat $c_v = \frac{3}{2}$ as before, and the quantity
+\[\zeta_{SL} = \log [(2S+1)(2L+1)]\tag{46.4}\]
+is added to the chemical constant (45.4).
+
+Similar expressions for the thermodynamic quantities (with a different $\zeta$) are obtained in the opposite limiting case where $T$ is small compared with the fine-structure intervals.\fn{As examples, the quantities $\varepsilon_J/k$ for the components of the triplet ground state of the oxygen atom are 230\textdegree{} and 320\textdegree{}; for those of the quintet ground state of the iron atom they are between 600\textdegree{} and 1400\textdegree{}; and for the doublet ground state of the chlorine atom 1300\textdegree{}.} In this case all terms may be neglected in the sum (46.2) except the one with $\varepsilon_J = 0$ (the lowest component of the fine structure, i.e.~the ground state of the atom). In consequence the quantity added to the chemical constant (45.4) is
+\[\zeta_J = \log (2J+1),\tag{46.5}\]
+where $J$ is the total angular momentum of the atom in the ground state.
+
+Thus, when the ground term of the atom has fine structure, the specific heat of the gas at sufficiently low and sufficiently high temperatures has the same constant value, but in the intermediate range it depends on the temperature and passes through a maximum. It must be borne in mind, however, that for gases concerned in practice (heavy-metal vapours, atomic oxygen, etc.) only the range of high temperatures, where the specific heat becomes constant, is of importance.
+
+So far we have ignored the possibility that the atom has a non-zero nuclear spin $i$. The existence of such a spin causes the \emph{hyperfine splitting} of atomic levels. The intervals in this structure are, however, so small that they may be neglected in comparison with $T$ at all temperatures where the gas remains a gas.\fn{The temperatures corresponding to the hyperfine structure intervals of various atoms range from 0.1\textdegree{} to 1.5\textdegree{}.} In calculating the partition function, the energy differences between the
+% Source PDF 156
+\origpage{137}%
+hyperfine multiplet components may be entirely neglected, and the splitting need be taken into account only as increasing the degree of degeneracy of each level (and therefore the sum $Z$) by a factor $2i+1$. Accordingly, the free energy contains an additional ``nuclear'' term
+\[F_{\text{nuc}} = -NT \log(2i+1).\tag{46.6}\]
+This term does not affect the specific heat of the gas (the corresponding energy $E_{\text{nuc}} = 0$) and simply changes the entropy by $S_{\text{nuc}} = N \log(2i+1)$, and the chemical constant by $\zeta_{\text{nuc}} = \log(2i+1)$.
+
+Because the interaction between the nuclear spin and the electron shells is extremely weak, the ``nuclear'' part of the thermodynamic quantities usually plays no part in the various thermal processes and does not appear in the equations. We shall therefore omit these terms, as is usually done; in other words, we shall measure the entropy not from zero but from the value $S_{\text{nuc}}$ due to the nuclear spins.
+
+\section{Diatomic gases with molecules of unlike atoms. Rotation of molecules}
+
+Turning now to the calculation of the thermodynamic quantities for a diatomic gas, we may point out first of all that, just as monatomic gases can reasonably be considered only for temperatures $T$ which are small compared with the ionisation energy, a diatomic gas can be regarded as such only if $T$ is small compared with the dissociation energy of the molecule.\fn{As examples, the temperatures $I_{\text{diss}}/k$ for some diatomic molecules are $\text{H}_2$ 52,000\textdegree{}, $\text{N}_2$ 113,000\textdegree{}, $\text{O}_2$ 59,000\textdegree{}, $\text{Cl}_2$ 29,000\textdegree{}, $\text{NO}$ 61,000\textdegree{}, $\text{CO}$ 98,000\textdegree{}.} This in turn means that only the lowest electronic state of the molecule need be retained in the partition function.
+
+Let us begin with the most important case, where the gas molecule in the lowest electronic state has neither spin nor orbital angular momentum about the axis ($S = 0$, $\Lambda = 0$); such an electronic term has, of course, no fine structure. We must also distinguish molecules composed of unlike atoms (including different isotopes of the same element) from those composed of like atoms, since the latter case has certain specific properties. In the present section we shall assume that the molecule consists of unlike atoms.
+
+The energy level of a diatomic molecule is, to a certain approximation, the sum of three independent parts: the electron energy (which includes also the energy of the Coulomb interaction of the nuclei in their equilibrium position and will be measured from the sum of the energies of the separated atoms), the rotational energy, and the vibrational energy of the nuclei within the molecule. For a singlet electronic state, these levels may be written (see
+% Source PDF 157
+\origpage{138}%
+\emph{Quantum Mechanics}, \S{}82)
+\[\varepsilon_{vK} = \varepsilon_0 + \hbar\omega(v + \frac{1}{2}) + \hbar^2 K(K+1)/2I,\tag{47.1}\]
+where $\varepsilon_0$ is the electron energy, $\hbar\omega$ the vibrational quantum, $v$ the vibrational quantum number, $K$ the rotational quantum number (angular momentum of the molecule), $I = m'r_0^2$ the moment of inertia of the molecule ($m' = m_1m_2/(m_1+m_2)$ is the reduced mass of the two atoms and $r_0$ the equilibrium value of the distance between the nuclei).
+
+When the expression (47.1) is substituted in the partition function, the latter is resolved into three independent factors:
+\[Z = e^{-\varepsilon_0/T} Z_{\mathrm{rot}} Z_{\text{vib}},\tag{47.2}\]
+where the ``rotational'' and ``vibrational'' sums are defined by
+\[Z_{\mathrm{rot}} = \sum_{K=0}^{\infty} (2K+1) e^{-\hbar^2 K(K+1)/2TI},\tag{47.3}\]
+\[Z_{\text{vib}} = \sum_{v=0}^{\infty} e^{-\hbar\omega(v+\tfrac12)/T},\tag{47.4}\]
+the factor $2K+1$ in $Z_{\mathrm{rot}}$ taking account of the degeneracy of the rotational levels with respect to the orientations of the angular momentum $K$. Accordingly, the free energy is the sum of three parts:
+\[F = -NT \log \left[ \frac{eV}{N} \left( \frac{mT}{2\pi\hbar^2} \right)^{3/2} \right] + F_{\mathrm{rot}} + F_{\text{vib}} + N\varepsilon_0,\tag{47.5}\]
+where $m = m_1 + m_2$ is the mass of the molecule. The first term may be called the \emph{translational part} $F_{\tr }$ (since it arises from the degrees of freedom of the translational motion of the molecules), and
+\[F_{\mathrm{rot}} = -NT \log Z_{\mathrm{rot}}, \quad F_{\text{vib}} = -NT \log Z_{\text{vib}}\tag{47.6}\]
+the \emph{rotational} and \emph{vibrational} parts. The translational part is always given by a formula of the type (43.1) with a constant specific heat $c_{\tr } = \frac{3}{2}$ and chemical constant
+\[\zeta_{\tr } = \frac{3}{2} \log \frac{m}{2\pi\hbar^2}.\tag{47.7}\]
+The total specific heat of the gas is the sum of several terms:
+\[\begin{aligned} c_v &= c_{\tr } + c_{\mathrm{rot}} + c_{\text{vib}}, \\ c_p &= c_{\tr } + c_{\mathrm{rot}} + c_{\text{vib}} + 1, \end{aligned}\tag{47.8}\]
+% Source PDF 158
+\origpage{139}%
+which arise respectively from the thermal excitation of the translational motion of the molecule, its rotation and the vibrations of atoms within the molecule.
+
+Let us next calculate the rotational free energy. If the temperature is so high that $T \gg \hbar^2/2I$ (i.e.~the ``rotational quantum'' $\hbar^2/2I$ is small compared with $T$),\fn{In practice this condition is always satisfied for all gases except the two isotopes of hydrogen. As examples, the values of $\hbar^2/2kI$ are: $\text{H}_2$ 85.4\textdegree{}, $\text{D}_2$ 43\textdegree{}, $\text{HD}$ 64\textdegree{}, $\text{N}_2$ 2.9\textdegree{}, $\text{O}_2$ 2.1\textdegree{}, $\text{Cl}_2$ 0.36\textdegree{}, $\text{NO}$ 2.4\textdegree{}, $\text{HCl}$ 15.2\textdegree{}.} then the terms with large $K$ are the most important in the sum (47.3). For large values of $K$, the rotation of the molecule is quasi-classical. In this case, therefore, the partition function $Z_{\mathrm{rot}}$ can be replaced by the corresponding classical integral:
+\[Z_{\mathrm{rot}} = \int e^{-\varepsilon(\mathbf{M})/T} \dd \tau_{\mathrm{rot}},\tag{47.9}\]
+where $\varepsilon(\mathbf{M})$ is the classical expression for the kinetic energy of rotation as a function of the angular momentum $\mathbf{M}$. Using a system of coordinates $\xi, \eta, \zeta$ rotating with the molecule, with the $\zeta$-axis along the axis of the molecule, and bearing in mind that a diatomic molecule has two rotational degrees of freedom and the rotational angular momentum of a linear mechanical system is perpendicular to its axis, we can write
+\[\varepsilon(\mathbf{M}) = (M_\xi^2 + M_\eta^2)/2I.\]
+The element $\dd \tau_{\mathrm{rot}}$ is the product of the differentials $\dd M_\xi, \dd M_\eta$ and the differentials $\dd \phi_\xi, \dd \phi_\eta$ of the ``generalised coordinates'' corresponding to $M_\xi, M_\eta$ (i.e.~the infinitesimal angles of rotation about the $\xi$ and $\eta$ axes), divided by $(2\pi\hbar)^2$.\fn{It must be remembered that this notation is to some extent arbitrary, since $\dd \phi_\xi$ and $\dd \phi_\eta$ are not total differentials of any function of the position of the axes.} The product of two infinitesimal angles of rotation about the $\xi$ and $\eta$ axes is just the element of solid angle $\dd o_\zeta$ for the direction of the third axis $\zeta$, and integration over the solid angle gives $4\pi$. Thus\fn{This value of $Z_{\mathrm{rot}}$ can also be derived in another way: assuming that the numbers $K$ in the sum (47.3) are large and replacing the summation by integration with respect to $K$, we have
+\[Z_{\mathrm{rot}} \cong \int_0^\infty 2Ke^{-K^2 \hbar^2/2IT} \dd K = 2TI/\hbar^2.\]}
+\[Z_{\mathrm{rot}} = \frac{4\pi}{(2\pi\hbar)^2} \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} \exp \left[ -\frac{1}{2TI} (M_\xi^2 + M_\eta^2) \right] \dd M_\xi \dd M_\eta = 2TI/\hbar^2.\]
+Hence the free energy is
+\[F_{\mathrm{rot}} = -NT \log T - NT \log (2I/\hbar^2).\tag{47.10}\]
+% Source PDF 159
+\origpage{140}%
+Thus, at the relatively high temperatures under consideration, the rotational part of the specific heat is a constant, $c_{\mathrm{rot}} = 1$, in accordance with the general results of the classical treatment in \S{}44 ($\frac{1}{2}$ for each rotational degree of freedom). The rotational part of the chemical constant is $\zeta_{\mathrm{rot}} = \log(2I/\hbar^2)$. We shall see below that there is a considerable range of temperatures over which the condition $T \gg \hbar^2/2I$ holds and at the same time the vibrational part of the free energy, and therefore the vibrational part of the specific heat, are zero. Over this range the specific heat of a diatomic gas $c_v = c_{\tr } + c_{\mathrm{rot}}$ i.e.
+\[c_v = \frac{5}{2}, \quad c_p = \frac{7}{2},\tag{47.11}\]
+and the chemical constant $\zeta = \zeta_{\tr } + \zeta_{\mathrm{rot}}$:
+\[\zeta = \log[(2I/\hbar^5)(m/2\pi)^{3/2}].\tag{47.12}\]
+In the opposite limiting case of low temperatures, $T \ll \hbar^2/2I$, it is sufficient to retain the first two terms of the sum:
+\[Z_{\mathrm{rot}} = 1 + 3e^{-\hbar^2/IT},\]
+and for the free energy we have in the same approximation
+\[F_{\mathrm{rot}} = -3NTe^{-\hbar^2/IT}.\tag{47.13}\]
+Hence the entropy is
+\[S_{\mathrm{rot}} = \frac{3N\hbar^2}{IT} e^{-\hbar^2/IT} (1 + IT/\hbar^2)\tag{47.14}\]
+and the specific heat is
+\[C_{\mathrm{rot}} = 3N(\hbar^2/IT)^2 e^{-\hbar^2/IT}.\tag{47.15}\]
+Thus the rotational entropy and specific heat of the gas tend to zero essentially exponentially as $T \rightarrow 0$. At low temperatures, therefore, a diatomic gas behaves like a monatomic one; both the specific heat and the chemical constant have the same values as in a monatomic gas of particles of mass $m$.
+
+In the general case of arbitrary temperatures the sum $Z_{\mathrm{rot}}$ must be calculated numerically. Fig.~4 shows $c_{\mathrm{rot}}$ as a function of $2TI/\hbar^2$. The rotational specific heat has a maximum of 1.1 at $T = 0.81(\hbar^2/2I)$, and then tends asymptotically to the classical value 1.\fn{An asymptotic expansion of the thermodynamic quantities for large values of $2TI/\hbar^2$ may be obtained. The first two terms of the expansion for the specific heat are
+\[c_{\mathrm{rot}} = 1 + \frac{1}{45} \left( \frac{\hbar^2}{2TI} \right)^2.\]
+It must be remembered, however, that this expansion gives only a poor approximation to the function $c_{\mathrm{rot}}(T)$.}
+
+% Source PDF 160
+\origpage{141}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig004}
+  \caption{}\label{fig:4}
+\end{figure}
+\section{Diatomic gases with molecules of like atoms. Rotation of molecules}
+
+Diatomic molecules consisting of like atoms have certain specific properties which necessitate changes in some of the formulae derived in \S{}47.
+
+First of all, let us consider the limiting case of high temperatures, where a classical treatment is possible. Since the two nuclei are identical, two opposite positions of the axis of the molecule (differing only in that the two nuclei are interchanged) now correspond to the same physical state of the molecule. The classical partition function (47.9) must therefore be halved, and so the chemical constant becomes
+\[\zeta_{\mathrm{rot}} = \log(I/\hbar^2);\tag{48.1}\]
+accordingly the factor 2 disappears from the argument of the logarithm in the sum $\zeta_{\tr } + \zeta_{\mathrm{rot}}$ (47.12).
+
+More important changes are needed at temperatures where the quantum treatment has to be used. Since in practice the entire problem is of interest only in its application to the two isotopes of hydrogen (H\textsubscript{2} and D\textsubscript{2}), we shall consider these gases in what follows. The requirement of quantum-mechanical symmetry in the nuclei (see \emph{Quantum Mechanics}, \S{}86) results in the electronic state ${}^1\Sigma_g^+$ (the ground term of the hydrogen molecule) having rotational levels of different nuclear spin degeneracy for even and odd values of $K$: levels with even and odd $K$ respectively occur only for even and odd total spin of the two nuclei, and have relative degrees of degeneracy $g_g = i/(2i+1)$, $g_u = (i+1)/(2i+1)$ for a half-integral spin $i$ of the nuclei, and $g_g = (i+1)/(2i+1)$, $g_u = i/(2i+1)$ for integral $i$. For hydrogen there is an accepted terminology whereby the molecules in states of greater nuclear statistical weight are called \emph{orthohydrogen} molecules, and those in states of smaller
+% Source PDF 161
+\origpage{142}%
+statistical weight are called \emph{parahydrogen} molecules. Thus for the $\mathrm{H}_2$ and $\mathrm{D}_2$ molecules the statistical weights are
+\[\mathrm{H}_2 \left( i = \frac{1}{2} \right) \begin{cases} \text{ortho} & g_u = \frac{3}{4}, \\ \text{para} & g_g = \frac{1}{4}, \end{cases} \quad \mathrm{D}_2 \left( i = 1 \right) \begin{cases} \text{ortho} & g_g = \frac{2}{3}, \\ \text{para} & g_u = \frac{1}{3}. \end{cases}\]
+The suffix $g$ denotes that the molecule has an even total nuclear spin (0 for $\mathrm{H}_2$, 0 or 2 for $\mathrm{D}_2$) and even rotational angular momenta $K$; the suffix $u$ signifies odd total nuclear spins (1 for $\mathrm{H}_2$ and $\mathrm{D}_2$) and odd values of $K$.
+
+Whereas, in molecules with unlike nuclei, the nuclear degrees of degeneracy of all the rotational levels are the same, and so the allowance for this degeneracy simply gives an unimportant change in the chemical constant, here it causes a change in the form of the partition function, which must now be written\fn{The normalisation of the nuclear statistical weights which we use (such that $g_g + g_u = 1$) signifies that the entropy is measured from $\log(2i+1)^2$, in accordance with the condition stated at the end of \S{}46.}
+\[Z_{\mathrm{rot}} = g_g Z_g + g_u Z_u,\tag{48.2}\]
+where
+\[Z_g = \sum_{K=0,2, \dots} (2K+1) e^{-\hbar^2 K(K+1)/2IT},\tag{48.3}\]
+\[Z_u = \sum_{K=1,3, \dots} (2K+1) e^{-\hbar^2 K(K+1)/2IT}.\]
+Similarly the free energy becomes
+\[F_{\mathrm{rot}} = -NT \log (g_g Z_g + g_u Z_u),\tag{48.4}\]
+and the remaining thermodynamic quantities are likewise changed. At high temperatures,
+\[Z_g \cong Z_u \cong \frac{1}{2} Z_{\mathrm{rot}} = TI/\hbar^2,\]
+so that the previous classical expression is obtained for the free energy, as it should be.
+
+As $T \rightarrow 0$ the sum $Z_g$ tends to unity and $Z_u$ tends exponentially to zero; at low temperatures, therefore, the gas behaves as if monatomic (the specific heat $c_{\mathrm{rot}} = 0$) and the chemical constant simply contains a nuclear part $\zeta_{\text{nuc}} = \log g_g$.
+
+The above formulae relate, of course, to a gas in complete thermal equilibrium. In such a gas the ratio of the numbers of molecules of parahydrogen and orthohydrogen is a definite function of temperature, which from the Boltzmann distribution is
+\[x_{\mathrm{H}_2} = N_{\text{ortho-}\mathrm{H}_2} / N_{\text{para-}\mathrm{H}_2} = g_u Z_u / g_g Z_g = 3Z_u / Z_g,\tag{48.5}\]
+\[1/x_{\mathrm{D}_2} = N_{\text{ortho-}\mathrm{D}_2} / N_{\text{para-}\mathrm{D}_2} = g_g Z_g / g_u Z_u = 2Z_g / Z_u.\]
+
+% Source PDF 162
+\origpage{143}%
+As the temperature varies from 0 to $\infty$, the ratio $x_{\mathrm{H}_2}$, varies from 0 to 3, and $x_{\mathrm{D}_2}$ from 0 to $\frac{1}{2}$ (at $T = 0$ all the molecules are, of course, in the state with the lowest value of $K$, namely $K = 0$, corresponding to pure para-H\textsubscript{2} and ortho-D\textsubscript{2}).
+
+It must be borne in mind, however, that the probability of a change in the total nuclear spin in a collision between molecules is very small. The molecules of orthohydrogen and parahydrogen consequently behave practically as different modifications of hydrogen and are not\fn{In the absence of suitable catalysts.} converted into each other. In practice, therefore, we are concerned not with a gas in equilibrium but with a non-equilibrium mixture of the ortho and para modifications, the relative amounts of which have given constant values.\fn{For an ordinary gas which has been at room temperature for a considerable time the ratios are $x_{\mathrm{H}_2} = 3$, $x_{\mathrm{D}_2} = \frac{1}{2}$.} The free energy of such a mixture is equal to the sum of the free energies of the two components.
+
+In particular, for $x = \infty$ (pure ortho-H\textsubscript{2} or para-D\textsubscript{2}) we have
+\[F_{\mathrm{rot}} = -NT \log(g_u Z_u).\]
+At low temperatures ($\hbar^2/2IT \gg 1$) only the first term in the sum need be retained in $Z_u$, so that $Z_u = 3e^{-\hbar^2/IT}$, and the free energy is
+\[F_{\mathrm{rot}} = N\hbar^2/I - NT \log(3g_u).\]
+This means that the gas will behave as if monatomic ($c_{\mathrm{rot}} = 0$), the chemical constant including an additional term $\log(3g_u)$, and the energy a constant term $N\hbar^2/I$, corresponding to the rotational energy of all the molecules, with $K = 1$.
+
+\section{Diatomic gases. Vibrations of atoms}
+
+The vibrational part of the thermodynamic quantities for a gas becomes important at considerably higher temperatures than the rotational part, because the intervals in the vibrational structure of the terms are large compared with those in the rotational structure.\fn{As examples, the values of $\hbar\omega/k$ for some diatomic gases are H\textsubscript{2} 6100\textdegree{}, N\textsubscript{2} 3340\textdegree{}, O\textsubscript{2} 2230\textdegree{}, NO 2690\textdegree{}, HCl 4140\textdegree{}.}
+
+We shall suppose, however, that the temperature is not large enough to excite the very high vibrational levels. Then the vibrations are small, and therefore harmonic, and the energy levels are given by the usual expression $\hbar\omega(v + \frac{1}{2})$ as in (47.4).
+
+The calculation of the vibrational partition function $Z_{\mathrm{vib}}$ (47.4) is elementary. Owing to the very rapid convergence of the series, the summation
+% Source PDF 163
+\origpage{144}%
+may be formally extended to $v = \infty$. We shall measure the energy of the molecule from the lowest vibrational level ($v = 0$), i.e.~include $\frac{1}{2}\hbar\omega$ in the constant $\varepsilon_0$ in (47.1). Then
+\[Z_{\text{vib}} = \sum_{v=0}^{\infty} e^{-\hbar\omega v/T} = 1/(1 - e^{-\hbar\omega/T}),\]
+and hence the free energy is
+\[F_{\text{vib}} = NT \log(1 - e^{-\hbar\omega/T}),\tag{49.1}\]
+the entropy
+\[S_{\text{vib}} = -N \log(1 - e^{-\hbar\omega/T}) + N\hbar\omega/T(e^{\hbar\omega/T} - 1),\tag{49.2}\]
+the energy
+\[E_{\text{vib}} = N\hbar\omega/(e^{\hbar\omega/T} - 1),\tag{49.3}\]
+and the specific heat
+\[c_{\text{vib}} = \left(\frac{\hbar\omega}{T}\right)^2 \frac{e^{\hbar\omega/T}}{(e^{\hbar\omega/T} - 1)^2}.\tag{49.4}\]
+Figure 5 shows $c_{\text{vib}}$ as a function of $T/\hbar\omega$.
+\begin{figure}[htbp]
+  \centering\input{figures/fig005}
+  \caption{}\label{fig:5}
+\end{figure}
+At low temperatures ($\hbar\omega \gg T$) all these quantities tend exponentially to zero:
+\[\begin{aligned} F_{\text{vib}} &= -NTe^{-\hbar\omega/T}, \\ c_{\text{vib}} &= (\hbar\omega/T)^2 e^{-\hbar\omega/T}. \end{aligned}\tag{49.5}\]
+At high temperatures ($\hbar\omega \ll T$) we have
+\[F_{\text{vib}} = -NT \log T + NT \log(\hbar\omega) - N \cdot \frac{1}{2}\hbar\omega,\tag{49.6}\]
+corresponding to a constant specific heat $c_{\text{vib}} = 1$\fn{Again in accordance with the classical results of \S{}44.} and a chemical constant
+% Source PDF 164
+\origpage{145}%
+$\zeta_{\text{vib}} = -\log(\hbar\omega)$. Adding these to the values (47.11), (47.12), we find that at temperatures $T \gg \hbar\omega$ the total specific heat of a diatomic gas is\fn{As Fig.~5 shows, $c_{\text{vib}}$ actually approaches its limiting value of 1 when $T \cong \hbar\omega$; for $T/\hbar\omega = 1$, $c_{\text{vib}} = 0.93$. As a practical condition for the applicability of the classical expressions we may write $T \gg \hbar\omega/3$.}
+\[c_v = \frac{7}{2}, \quad c_p = \frac{9}{2},\tag{49.7}\]
+and the chemical constant is
+\[\zeta = \log \left[ \frac{(2)I}{\omega\hbar^6} \left( \frac{m}{2\pi} \right)^{3/2} \right];\tag{49.8}\]
+the factor (2) must be omitted for molecules consisting of like atoms. The first two terms in the expansion of $E_{\text{vib}}$ are
+\[E_{\text{vib}} = NT - \frac{1}{2}N\hbar\omega.\tag{49.9}\]
+The constant term $-\frac{1}{2}N\hbar\omega$ appears here because the energy is measured from the lowest quantum level (i.e.~from the energy of the ``zero-point'' vibrations), whereas the classical energy would have to be measured from the minimum of the potential energy.
+
+The expression (49.6) for the free energy can also be derived classically, of course, since for $T \gg \hbar\omega$ the important quantum numbers $v$ are the large ones, where the motion is quasi-classical. The classical energy of small oscillations of frequency $\omega$ is
+\[\varepsilon_{\text{vib}}(p, q) = \frac{p^2}{2m'} + \frac{1}{2} m'\omega^2 q^2,\]
+where $m'$ is the reduced mass. The integration with this expression for $\varepsilon$ gives for the partition function
+\[Z_{\text{vib}} = \frac{1}{2\pi\hbar} \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} e^{-\varepsilon_{\text{vib}}/T} \dd p \dd q = T/\hbar\omega,\tag{49.10}\]
+which corresponds to (49.6);\fn{The same result is obtained on replacing the summation over $v$ by an integration.} owing to the rapid convergence of the integral the integration with respect to $q$ may be taken from $-\infty$ to $\infty$.
+
+At sufficiently high temperatures, when vibrations with large $v$ are excited, the anharmonicity of the vibrations and their interaction with the rotation of the molecule may become important. These effects are in principle of the same order of magnitude. Since $v$ is large, the corresponding correction to the thermodynamic quantities may be determined classically.
+
+% Source PDF 165
+\origpage{146}%
+Let us consider a molecule as a mechanical system of two particles interacting in accordance with the law $U(r)$ in a coordinate system in which their centre of mass is at rest. The energy (Hamiltonian) which gives a precise classical description of the rotation and vibrations of the system is the sum of the kinetic energy (the energy of a particle with the reduced mass $m'$) and the potential energy $U(r)$. The partition function, after integration over the momenta, reduces to an integral over the coordinates: $\int e^{-U(r)/T} \dd V$, and after integration over the angles (in spherical polar coordinates) there remains the integral
+\[\int_0^{\infty} e^{-U(r)/T} r^2 \dd r.\]
+The approximation corresponding to independent harmonic vibrations and rotation of the molecule is obtained by putting $U(r) = U_0 + \frac{1}{2}m'\omega^2(r-r_0)^2$ and, in the integration, replacing the slowly varying factor $r^2$ by $r_0^2$, where $r_0$ is the equilibrium distance between the particles: $U_0 = U(r_0)$. In order to take into account the anharmonicity of the vibrations and their interaction with the rotation we now write
+\[U(r) = U_0 + \frac{1}{2}m'\omega^2r_0^2(\xi^2 - \alpha\xi^3 + \beta\xi^4),\tag{49.11}\]
+where $\xi = r/r_0 - 1$, and $\alpha$ and $\beta$ are constants,\fn{These constants can be expressed in terms of the spectroscopic constants of the molecule; see \emph{Quantum Mechanics}, \S{}82.} and then expand the whole integrand in powers of $\xi$, separating the factor $\exp\{-(U_0 + \frac{1}{2}m'\omega^2r_0^2\xi^2)/T\}$. In the expansion, only those terms need be retained which after integration give the highest and next highest powers of the temperature; the integration over $\xi$ is taken from $-\infty$ to $\infty$. The zero-order term in the expansion gives the usual value of the partition function, and the remaining terms give the required correction. Omitting the calculations, we shall state the final result for the correction to the free energy:
+\[F_{\text{anh}} = -NT^2 \frac{1}{2I\omega^2} \left[ 1 + 3\alpha - \frac{3}{2}\beta + \frac{15}{8}\alpha^2 \right].\tag{49.12}\]
+Thus the anharmonicity of the vibrations and their interaction with the rotation give a correction to the free energy which is proportional to the square of the temperature. Accordingly the specific heat has a further term proportional to the first power of the temperature.
+
+\section{Diatomic gases. The effect of the electronic angular momentum}
+
+Some types of molecule, though not many, have a non-zero orbital angular momentum or spin in their electronic ground state.
+
+% Source PDF 166
+\origpage{147}%
+The presence of a non-zero orbital angular momentum $\Lambda$ causes a twofold degeneracy of the electronic term, corresponding to the two possible directions of this angular momentum with respect to the axis of the molecule.\fn{Strictly speaking, the term is split into two levels (\emph{$\Lambda$-doubling}), but the separation between these is so small that it may be entirely neglected here.} This affects the thermodynamic quantities: because of the doubling of the partition function, a quantity
+\[\zeta_\Lambda = \log 2\tag{50.1}\]
+is added to the chemical constant.
+
+The presence of a non-zero spin $S$ causes a splitting into $2S+1$ levels, but the intervals in this fine structure are so small (when $\Lambda = 0$) that they can always be neglected in calculating the thermodynamic quantities. The presence of the spin simply increases the degree of degeneracy of each level by a factor $2S+1$, and so the chemical constant is increased by
+\[\zeta_S = \log(2S+1).\tag{50.2}\]
+The fine structure which occurs when $S \neq 0$, $\Lambda \neq 0$ requires special consideration. Here the fine-structure intervals may reach values which have to be taken into account in calculating the thermodynamic quantities. We shall derive the formulae for the case of a doublet electron term.\fn{This case occurs for NO; the electronic ground state of the NO molecule is the doublet $\Pi_{1/2, 3/2}$ with width $\Delta = 178^\circ$. Each component of the doublet is doubly degenerate.
+An unusual case occurs for oxygen. The electronic ground state of the $\mathrm{O}_2$ molecule is a very narrow triplet $^3\Sigma$, the width of which may be neglected, but it happens by chance that the next (excited) state $^1\Delta$ (doubly degenerate) is relatively near, at $\Delta = 11,300^\circ$, and at high temperatures it may be excited, with a consequent effect on the thermodynamic quantities.} Each component of the electron doublet has its vibrational and rotational structure, the parameters of which may be regarded as the same for each component. The partition function (47.2) therefore contains a further factor
+\[Z_{\mathrm{el}} = g_0 + g_1 e^{-\Delta/T},\]
+where $g_0, g_1$ are the degrees of degeneracy of the components of the doublet, and $\Delta$ their separation. The free energy must accordingly contain an ``electronic part''
+\[F_{\mathrm{el}} = -NT \log(g_0 + g_1 e^{-\Delta/T}).\tag{50.3}\]
+% Source PDF 167
+\origpage{148}%
+We may also give the ``electronic'' specific heat which must be added to the other parts of the specific heat:
+\[c_{\mathrm{el}} = \frac{(\Delta/T)^2}{[1 + (g_0/g_1)e^{\Delta/T}][1 + (g_1/g_0)e^{-\Delta/T}]}.\tag{50.4}\]
+In the limits $T \rightarrow 0$ and $T \rightarrow \infty$, $c_{\mathrm{el}}$ is of course zero, and it has a maximum at some temperature $T \sim \Delta$.
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the correction to the free energy for oxygen due to the first excited electronic state of the $\mathrm{O}_2$ molecule (see the last footnote). The temperature is large compared with the vibrational quantum, but small compared with the distance $\Delta$ between the ground state $^3\Sigma$ and the excited state $^1\Delta$.
+
+\solution The partition function is
+\[Z = 3 \frac{T}{\hbar\omega} \frac{TI}{\hbar^2} + 2e^{-\Delta/T} \frac{T}{\hbar\omega'} \frac{TI'}{\hbar^2},\]
+where the two terms on the right are the partition functions for the ground and excited states, each of which is the product of electronic, vibrational and rotational factors. The required correction to the free energy is therefore.
+\[F_{{}^1\Delta} = -NT \log \left( 1 + \frac{2\omega r_0^{\prime 2}}{3\omega' r_0^2} e^{-\Delta/T} \right) \cong -NT \cdot \frac{2\omega r_0^{\prime 2}}{3\omega' r_0^2} e^{-\Delta/T},\]
+where $\omega, r_0, \omega', r_0'$ are the frequencies and equilibrium distances between the nuclei in the ground and excited electronic states.
+
+\section{Polyatomic gases}
+
+The free energy of a polyatomic gas, like that of a diatomic gas, can be written as the sum of translational, rotational and vibrational parts. The translational part, as before, is characterised by values of the specific heat and chemical constant
+\[c_{\mathrm{tr}} = \frac{3}{2}, \quad \zeta_{\mathrm{tr}} = \frac{3}{2} \log(m/2\pi\hbar^2).\tag{51.1}\]
+Owing to the large moments of inertia of polyatomic molecules (and the corresponding smallness of their rotational quanta) their rotation may always be treated classically.\fn{Rotation quantisation effects would be observable only in methane $\mathrm{CH}_4$, where they should occur at temperatures of about $50^\circ\mathrm{K}$; see the Problem at the end of this section.} The polyatomic molecule has three rotational degrees
+% Source PDF 168
+\origpage{149}%
+of freedom and three principal moments of inertia $I_1$, $I_2$, $I_3$, which are in general different; its kinetic energy of rotation is therefore
+\[\varepsilon_{\mathrm{rot}} = \frac{M_\xi^2}{2I_1} + \frac{M_\eta^2}{2I_2} + \frac{M_\zeta^2}{2I_3},\tag{51.2}\]
+where $\xi$, $\eta$, $\zeta$ are coordinates in a rotating system whose axes coincide with the principal axes of inertia of the molecule; for the present we disregard the special case of molecules consisting of collinear atoms. This expression is to be substituted in the partition function
+\[Z_{\mathrm{rot}} = \int' e^{-\varepsilon_{\mathrm{rot}}/T} \dd \tau_{\mathrm{rot}},\tag{51.3}\]
+where
+\[\dd \tau_{\mathrm{rot}} = \frac{1}{(2\pi\hbar)^3} \dd M_\xi \dd M_\eta \dd M_\zeta \dd \phi_\xi \dd \phi_\eta \dd \phi_\zeta,\]
+and the prime denotes, as usual, that the integration is to be taken only over the physically different orientations of the molecule.
+
+If the molecule has axes of symmetry, rotations about these axes leave the molecule unchanged, and amount to an interchange of identical atoms. It is clear that the number of physically indistinguishable orientations of the molecule is equal to the number of possible different rotations about the axes of symmetry, including a rotation through $360^\circ$ (the identical transformation). Denoting this number\fn{For instance, in $\text{H}_2\text{O}$ (an isosceles triangle) $\sigma = 2$, in $\text{NH}_3$ (an equilateral triangular pyramid) $\sigma = 3$, in $\text{CH}_4$ (a tetrahedron) $\sigma = 12$, and in $\text{C}_6\text{H}_6$ (a regular hexagon) $\sigma = 12$.} by $\sigma$, we can take the integration in (51.3) simply over all orientations and divide by $\sigma$.
+
+In the product $\dd \phi_\xi \dd \phi_\eta \dd \phi_\zeta$ of three infinitesimal angles of rotation, $\dd \phi_\xi \dd \phi_\eta$ may be regarded as an element $\dd o_\zeta$ of solid angle for directions of the $\zeta$-axis. The integration over $o_\zeta$ is independent of that over rotations $\dd \phi_\zeta$ about the $\zeta$-axis, and gives $4\pi$. The integration over $\phi_\zeta$ gives a further $2\pi$. Integrating also over $M_\xi$, $M_\eta$, $M_\zeta$ from $-\infty$ to $\infty$, we finally have
+\[Z_{\mathrm{rot}} = \frac{8\pi^2}{\sigma(2\pi\hbar)^3} (2\pi T)^{3/2} (I_1 I_2 I_3)^{1/2} = (2T)^{3/2} (\pi I_1 I_2 I_3)^{1/2} / \sigma \hbar^3.\]
+Hence the free energy is
+\[F = - \frac{3}{2} NT \log T - NT \log \frac{(8\pi I_1 I_2 I_3)^{1/2}}{\sigma \hbar^3}.\tag{51.4}\]
+Thus we have for the rotational specific heat, in accordance with \S{}44,
+\[c_{\mathrm{rot}} = \frac{3}{2},\tag{51.5}\]
+% Source PDF 169
+\origpage{150}%
+and the chemical constant is
+\[\zeta_{\mathrm{rot}} = \log \frac{(8\pi I_1 I_2 I_3)^{1/2}}{\sigma \hbar^3}.\tag{51.6}\]
+For a \emph{linear molecule}, i.e.~one where all the atoms are collinear, there are, as in the diatomic molecule, only two rotational degrees of freedom and one moment of inertia $I$. The rotational specific heat and the chemical constant are, as in a diatomic gas,
+\[c_{\mathrm{rot}} = 1, \quad \zeta_{\mathrm{rot}} = \log(2I/\sigma \hbar^2),\tag{51.7}\]
+where $\sigma = 1$ for an asymmetric molecule (such as NNO) and $\sigma = 2$ for a molecule symmetrical about its midpoint (such as OCO).
+
+The vibrational part of the free energy of a polyatomic gas is calculated in a similar way to that for a diatomic gas, given above. The only difference is that a polyatomic molecule has not one but several vibrational degrees of freedom: a non-linear molecule of $n$ atoms clearly has $r_{\text{vib}} = 3n - 6$ vibrational degrees of freedom, while for a linear molecule of $n$ atoms $r_{\text{vib}} = 3n - 5$ (see \S{}44). The number of vibrational degrees of freedom determines the number of \emph{normal modes of vibration} of the molecule, to each of which there corresponds a frequency $\omega_\alpha$ (the suffix $\alpha$ numbering the normal modes). It must be remembered that some of the frequencies $\omega_\alpha$ may be equal, in which case the frequency concerned is said to be \emph{degenerate}.
+
+In the harmonic approximation, where the vibrations are assumed small (only temperatures for which this is so will be considered), all the normal modes are independent, and the vibrational energy is the sum of the energies of the individual modes. The vibrational partition function therefore falls into a product of partition functions of the individual modes, and the free energy $F_{\text{vib}}$ is a sum of expressions of the type (49.1):
+\[F_{\text{vib}} = NT \sum_\alpha \log(1 - e^{-\hbar\omega_\alpha/T}).\tag{51.8}\]
+Each frequency appears in this sum a number of times equal to its degeneracy. Similar sums are obtained for the vibrational parts of the other thermodynamic quantities.
+
+Each of the normal modes gives, in its own classical limit ($T \gg \hbar\omega_\alpha$), a contribution $c_{\text{vib}}^{(\alpha)} = 1$ to the specific heat; for $T$ greater than the greatest $\hbar\omega_\alpha$ we should obtain
+\[c_{\text{vib}} = r_{\text{vib}}.\tag{51.9}\]
+In practice, however, this limit is not reached, since polyatomic molecules usually decompose at considerably lower temperatures.
+
+The various frequencies $\omega_\alpha$ for a polyatomic molecule generally range over a very wide interval. As the temperature increases, the various normal modes
+% Source PDF 170
+\origpage{151}%
+successively contribute to the specific heat. In consequence the specific heat of polyatomic gases may often be regarded as approximately constant over fairly wide intervals of temperature.
+
+We may mention the possibility of a curious change from vibration to rotation, an instance of which is afforded by the ethane molecule $\text{C}_2\text{H}_6$. This molecule consists of two $\text{CH}_3$ groups at a certain distance apart and oriented in a certain way to each other. One of the normal vibrations of the molecule is a ``torsional'' vibration, in which one of the $\text{CH}_3$ groups is twisted relative to the other. As the energy of the vibrations increases, their amplitude increases and ultimately, at sufficiently high temperatures, the vibration becomes a free rotation. The contribution of this degree of freedom to the specific heat, which is approximately 1 when the vibrations are fully excited, therefore begins to decrease as the temperature increases further, approaching asymptotically the value $\frac{1}{2}$ typical of a rotation.
+
+Finally, it may be mentioned that, if the molecule has a non-zero spin $S$ (for example, the molecules $\text{NO}_2$ and $\text{ClO}_2$), the chemical constant includes a term
+\[\zeta_S = \log(2S + 1).\tag{51.10}\]
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the rotational partition function for methane at low temperatures.
+
+\solution As already mentioned in the first footnote to this section, a quantum calculation of $Z_{\mathrm{rot}}$ for methane is required at sufficiently low temperatures.
+
+The $\text{CH}_4$ molecule is a tetrahedron of the spherical-top type, and so its rotational levels are $\hbar^2 J(J+1)/2I$, where $I$ is the common value of the three principal moments of inertia, and $J$ the rotational quantum number. Since the spin $i$ of the H nucleus is $\frac{1}{2}$, and that of the $\text{C}^{12}$ nucleus is zero, the total nuclear spin of the $\text{CH}_4$ molecule may be 0, 1 or 2, the corresponding nuclear statistical weights being 1, 3 or 5; see \emph{Quantum Mechanics}, \S{}105, Problem 5. For any given value of $J$ there are definite numbers of states corresponding to values of the total nuclear spin. The following table gives these numbers for the first five values of $J$.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.13}
+\setlength{\tabcolsep}{13pt}
+\begin{tabular}{cccc}
+\hline
+Nuclear spin & 0 & 1 & 2\\ \hline
+$J=0$ & --- & --- & 1\\
+$1$ & --- & 1 & ---\\
+$2$ & 2 & 1 & ---\\
+$3$ & --- & 2 & 1\\
+$4$ & 2 & 2 & 1\\ \hline
+\end{tabular}
+\end{center}
+The value of the sum $Z_{\mathrm{rot}}$ which is obtained by taking into account the total degree of degeneracy with respect to orientations of the rotational angular momentum and nuclear spin must be divided by 16 if the entropy is to be measured from the value $\log(2i+1)^4 = \log 16$ (cf.~the first footnote to \S{}48). The result is
+\[Z_{\mathrm{rot}} = \frac{5}{16} + \frac{9}{16} e^{-\hbar^2/IT} + \frac{25}{16} e^{-3\hbar^2/IT} + \frac{77}{16} e^{-6\hbar^2/IT} + \frac{117}{16} e^{-10\hbar^2/IT} + \dots\]
+% Source PDF 171
+\origpage{152}%
+\section{Magnetism of gases}
+
+A body in an external magnetic field $\mathbf{H}$ is characterised by a further macroscopic quantity, the magnetic moment $\mathfrak M$ which it acquires in the field. For an ideal gas, this is $\mathfrak M = N\overline{\mathfrak m}$ (where $\overline{\mathfrak m}$ is the mean magnetic moment of an individual atom or molecule), and so its calculation calls for a consideration only of the behaviour of these individual particles of the gas in the magnetic field. Note also that, since the magnetisation of a rarefied medium such as a gas is small in proportion to its density, we can neglect the influence of the medium on the field, i.e.~assume that the field acting on each particle is just the external field $\mathbf{H}$.
+
+The change in the Hamiltonian of the gas corresponding to a small change $\delta \mathbf{H}$ in the external field is $\delta \hat{H} = -\hat{\mathfrak M} \cdot \delta \mathbf{H}$, where $\hat{\mathfrak M}$ is the operator of the magnetic moment of the gas.\fn{In classical mechanics, the small change in the Lagrangian of a system of particles due to a change $\delta \mathbf{H}$ in the field is $\delta L = \mathfrak M(q, \dot{q}) \cdot \delta \mathbf{H}$, where $\mathfrak M(q, \dot{q})$ is the magnetic moment of the system as a function of its dynamical variables, the coordinates and velocities: see \emph{Fields}, (45.3). The change in the Hamiltonian for given coordinates $q$ and momenta $p$ differs from $\delta L$ only in sign (see \emph{Mechanics}, (40.7)): $\delta H = -\mathfrak M(q, p) \cdot \delta \mathbf{H}$. In quantum mechanics there is a corresponding expression for the change in the Hamiltonian, $\hat{\mathfrak M}$ being the magnetic moment operator expressed in terms of the coordinates and momentum operators (and spins) of the particles.} According to (15.11) (cf.~also (11.4)), in which the external parameter $\lambda$ is now to be taken as the field $\mathbf{H}$, we therefore have
+\[\mathfrak M = -(\partial F / \partial \mathbf{H})_{T,V,N}.\tag{52.1}\]
+In calculating the free energy of the gas in the magnetic field, we must first determine the corrections, due to the field, to the energy levels of the gas particles. Let us first assume that the gas is monatomic. The Hamiltonian of an atom in a magnetic field is
+\[\hat{H} = \hat{H}_0 - \hat{\mathfrak m} \cdot \mathbf{H} + \frac{e^2}{8mc^2} \sum_a (\mathbf{H} \times \mathbf{r}_a)^2,\tag{52.2}\]
+where $\hat{H}_0$ is the Hamiltonian of the atom in the absence of the field, $e$ and $m$ the electron charge and mass, $\mathbf{r}_a$ the electron coordinates (the summation being over all the electrons), $\hat{\mathfrak m} = -\beta(2\mathbf{S} + \mathbf{L})$ is the operator of the ``intrinsic'' magnetic moment of the atom ($\mathbf{S}$ and $\mathbf{L}$ being its spin and orbital angular momentum operators), and $\beta = |e|\hbar/2mc$ is the Bohr magneton (see \emph{Quantum Mechanics}, \S{}113). Regarding the second and third terms in (52.2) as a small perturbation relative to $\hat{H}_0$, we can determine the correction to the energy levels as far as the terms quadratic in the field. It is
+\[\Delta \varepsilon_k \equiv \varepsilon_k - \varepsilon_k^{(0)} = -A_k H - \frac{1}{2} B_k H^2,\tag{52.3}\]
+% Source PDF 172
+\origpage{153}%
+where
+\[A_k = (\mathfrak{m}_z)_{kk},\tag{52.4}\]
+\[B_k = 2 \sum_{k'}' \frac{|(\mathfrak{m}_z)_{kk'}|^2}{\varepsilon_{k'}^{(0)} - \varepsilon_k^{(0)}} - \frac{e^2}{4mc^2} \sum_a (x_a^2 + y_a^2)_{kk},\tag{52.5}\]
+and the $z$-axis is along $\mathbf H$; the first term in (52.5) results in the second order of perturbation theory from the term linear in $H$ in (52.2), and the second term in the first order, from the quadratic term in the Hamiltonian.
+
+In calculating the free energy, we shall assume that the gas temperature is not too low, so that $\Delta \varepsilon_k \ll T$. Then the partition function can be expanded in powers of $H$, and as far as the quadratic terms we have
+\[Z \equiv \sum_k e^{-\varepsilon_k/T} = \sum_k e^{-\varepsilon_k^{(0)}/T} \left[ 1 + \frac{A_k H}{T} + \frac{A_k^2 H^2}{2T^2} + \frac{B_k H^2}{2T} \right].\]
+The summation over $k$ includes in particular an averaging over directions of the intrinsic magnetic moment $\mathfrak m$ of the atom (on which the unperturbed levels do not depend); from symmetry it is evident that the mean value $\bar{A}$ is zero, leaving
+\[Z = \left[ 1 + \frac{H^2}{2T} \left( \frac{\overline{A^2}}{T} + \bar{B} \right) \right] \sum_k e^{-\varepsilon_k^{(0)}/T},\]
+where the bar denotes averaging over the Boltzmann distribution unperturbed by the field. Substituting this expression in (41.4) and then differentiating the free energy with respect to $\mathbf H$, we obtain the magnetic moment in the form $\mathfrak M = N\chi\mathbf H$, where
+\[\chi = \frac{1}{T} \overline{A^2} + \bar{B}\tag{52.6}\]
+is the molecular magnetic susceptibility of the gas (J. H. Van Vleck, 1927). Let us consider some particular cases.
+
+We shall suppose that the temperature $T$ is small in comparison with the interval between the ground state and even the nearest excited level (including the fine-structure components of the ground state). Then we can say that only the ground state of the atom ($k = 0$) contributes to the mean values $\overline{A^2}$ and $\bar{B}$.
+
+In the simplest case, where the atom (in the ground state) has neither spin nor orbital angular momentum (for example, the atoms of the inert gases), all matrix elements of the intrinsic magnetic moment of the atom are also zero. Then $A_0 = 0$, and only the second term in $B_0$ is non-zero. Because the wave function of a state with $L = S = 0$ is spherically symmetrical, the diagonal matrix elements (i.e.~the mean values with respect to the state of
+% Source PDF 173
+\origpage{154}%
+the atom) are $(x_a^2)_{00} = (y_a^2)_{00} = \frac{1}{3}(r_a^2)_{00}$. The result is
+\[\chi = -\frac{e^2}{6mc^2} \sum_a (r_a^2)_{00},\tag{52.7}\]
+i.e.~the gas is diamagnetic and its susceptibility is independent of the temperature (P. Langevin, 1905).\fn{Note that this diamagnetism, already mentioned in \emph{Quantum Mechanics}, \S{}113, is a quantum effect. Although the quantum constant does not appear explicitly in (52.7), it in fact determines the ``size'' of the atom. In classical statistics, there are no macroscopic magnetic properties of matter, since in classical mechanics the Hamiltonian function of a system in a magnetic field differs from that in the absence of the field only in that the particle momenta $\mathbf{p}$ are replaced by $\mathbf{P} - e\mathbf{A}(\mathbf{r})/c$, where $\mathbf{P}$ are the generalised momenta and $\mathbf{A}(\mathbf{r})$ is the vector potential of the field. In the partition function, the integration is over all momenta $\mathbf{P}$ (and coordinates $\mathbf{r}$). After a change of variables, with integration over $\mathbf{p} = \mathbf{P} - e\mathbf{A}/c$ instead of over $\mathbf{P}$, we find that the partition function does not involve the magnetic field, and this therefore does not appear in any of the thermodynamic quantities.}
+
+However, if the intrinsic magnetic moment of the atom is not zero, then $A_0 \neq 0$ and (with the assumption made above about the temperature) the first term in (52.6) is large compared with the second term. A calculation according to the definition (52.4) gives
+\[A_0 = -\beta g M_J, \quad g = 1 + \frac{J(J+1) - L(L+1) + S(S+1)}{2J(J+1)},\]
+where $g$ is the Landé factor and $M_J$ the projection of the total angular momentum $J$ of the atom (see \emph{Quantum Mechanics}, \S{}113). The averaging in (52.6) is equivalent to averaging over the values of $M_J$. Since
+\[\overline{M_J^2} = \frac{1}{2J+1} \sum_{M_J=-J}^J M_J^2 = \frac{1}{3} J(J+1),\]
+we find
+\[\chi = \frac{\beta^2 g^2}{3T} J(J+1).\tag{52.8}\]
+Thus the gas is paramagnetic and its susceptibility follows Curie's law, being inversely proportional to the temperature (P. Langevin, 1905).\fn{Formula (52.8) can be applied not only to a gas, but also to a solid or a liquid where the magnetic moments of the atoms can for any reason be regarded as ``free''. This is true, for instance, of the magnetism of rare-earth elements in solid salts and in solutions. The paramagnetism of these ions is due to the incomplete 4f shell. These relatively deep electrons are screened from the influence of neighbouring atoms by electrons further out, and the ions can therefore behave magnetically like atoms of a rarefied gas.}
+
+% Source PDF 174
+\origpage{155}%
+If the orbital angular momentum and the spin of the atom are not zero, but equal in magnitude ($L = S \neq 0$), and combine to give a total angular momentum $J = 0$, then the diagonal matrix elements of the intrinsic magnetic moment are zero, whereas the non-diagonal ones (for transitions $L, S, J \rightarrow L, S, J \pm 1$ within a multiplet) are not zero. Then $A_0 = 0$, and the second (diamagnetic) term in $B_0$ (52.5) is small compared with the first term, whose denominators contain the relatively small spacings of the ground-state fine structure. Here $B_0 > 0$: for the ground state in each term of the sum over $k'$, both the numerator and the denominator are positive. Thus in this case the gas is paramagnetic and its susceptibility is independent of the temperature: $\chi = B_0$ (J. H. Van Vleck, 1928).\fn{This case occurs for the $\text{Eu}^{+++}$ ions in europium salts (see the previous footnote).}
+
+The magnetic susceptibility of molecular gases may be calculated similarly. At ordinary temperatures the rotation of the molecules is classical. The matrix elements of the magnetic moment may therefore be calculated first for fixed nuclei, and the averaging over orientations of the molecule then carried out as if it were a rigid classical magnetic dipole (see the following Problems).\fn{The magnetic moment arising from the motion of the nuclei is very small in comparison with the electronic magnetic moment, and may therefore always be neglected.}
+
+\problems
+
+\problem Determine the magnetic susceptibility of a monatomic gas when the fine-structure spacing of the ground state of the atom is small in comparison with $T$.
+
+\solution In this case the averaging in (52.6) must be taken over all the components of the ground state multiplet of the atom, and the Boltzmann factors $\exp(-\varepsilon_k^{(0)}/T)$ may be taken as equal for all components. Then
+\[\overline{A^2} = \overline{|\langle JM_J | \mathfrak{m}_z | JM_J \rangle|^2},\]
+where the averaging is over all values of $J$ and $M_J$ (for given values of $S$ and $L$). The result of such an averaging, however, does not depend on whether it is carried out before or after the angular momenta $S$ and $L$ are added to give $J$. It may therefore be calculated as
+\[\overline{A^2} = \overline{|\langle M_L M_S | \mathfrak{m}_z | M_L M_S \rangle|^2}\]
+with independent averaging over $M_L$ and $M_S$. Since
+\[\overline{M_S M_L} = \overline{M_S}\,\overline{M_L} = 0, \quad \overline{M_S^2} = \frac{1}{3}S(S+1), \quad \overline{M_L^2} = \frac{1}{3}L(L+1),\]
+we find
+\[\overline{A^2} = \beta^2 [4S(S+1) + L(L+1)].\]
+
+% Source PDF 175
+\origpage{156}%
+In the expression (52.5) for $\bar{B}$, the second term may be neglected. The first term (which might be large because its denominators, the multiplet spacings, are small) gives zero on averaging over the components of the multiplet: in the sum
+\[\sum' \frac{|\langle JM_J | \mathfrak{m}_z | J' M'_J \rangle|^2}{\varepsilon_{J'}^{(0)} - \varepsilon_J^{(0)}},\]
+which is now taken over all numbers $J, J', M_J, M'_J$, the terms which differ by the interchange of $J$ and $J'$ cancel. The susceptibility is therefore
+\[\chi = \frac{\beta^2}{3T} [4S(S+1) + L(L+1)].\]
+\problem Determine the magnetic susceptibility of a diatomic gas when the fine-structure spacings of the electron ground state of the molecule are large in comparison with $T$.\fn{At ordinary temperatures the multiplet spacings are certainly large in comparison with the rotational structure of the levels, so that the molecular term belongs to case $a$ coupling (see \emph{Quantum Mechanics}, \S{}83).}
+
+\solution In this case it is sufficient to consider only the ground level of the molecule, i.e.~the lowest component of the ground-state multiplet. The mean value of the magnetic moment of the molecule in a state where the projections of the orbital angular momentum and the spin on the axis of the molecule are $\Lambda$ and $\Sigma$ is
+\[\langle \Lambda \Sigma | \mathfrak m | \Lambda \Sigma \rangle = -\beta\mathbf n(\Lambda + 2\Sigma),\]
+where $\mathbf n$ is the unit vector along the axis of the molecule. For classical rotation, $\overline{n_z^2} = \frac{1}{3}$, and the magnetic susceptibility is
+\[\chi = \frac{\beta^2}{3T} (\Lambda + 2\Sigma)^2.\]
+\problem The same as Problem 2, but with the fine-structure spacings small in comparison with $T$ (molecular term case b).
+
+\solution In this case the averaging must be taken over all components of the multiplet. The diagonal matrix elements of the $z$-component of the magnetic moment for given values of $\Lambda$ and the spin $z$-component $M_S$ are
+\[\langle \Lambda M_S | \mathfrak{m}_z | \Lambda M_S \rangle = -\beta(n_z \Lambda + 2M_S).\]
+Averaging the square of this over the values of $M_S$ and the directions of $\mathbf n$, we find the susceptibility
+\[\chi = \frac{\beta^2}{3T} [\Lambda^2 + 4S(S+1)].\]
+\problem Determine the magnetic susceptibility of the gas NO. The electron ground term of the molecule is $^2\Pi$ (i.e.~$\Lambda = 1, S = \frac{1}{2}$), and the spacing $\Delta$ between
+% Source PDF 176
+\origpage{157}%
+the doublet components is comparable\fn{It is $180^\circ$. The lower and upper doublet components correspond to axial spin components $\Sigma = -\frac{1}{2}$ and $+\frac{1}{2}$ respectively. The term is case a.} to the temperature $T$ (J. H. Van Vleck, 1928).
+
+\solution Here, in the averaging in (52.6), we have to take account of both components of the doublet level with different Boltzmann factors. The diagonal matrix elements of the magnetic moment for the two states $|\Lambda\Sigma\rangle$ are
+\[\langle 1, -\frac{1}{2} | \mathbf{L} + 2\mathbf{S} | 1, -\frac{1}{2} \rangle = 1\mathbf{n} - 2 \cdot \frac{1}{2} \mathbf{n} = 0,\]
+\[\langle 1, \frac{1}{2} | \mathbf{L} + 2\mathbf{S} | 1, \frac{1}{2} \rangle = 2\mathbf{n}.\]
+Hence
+\[\overline{A^2} = \frac{4\beta^2}{3} \frac{e^{-\Delta/T}}{1+e^{-\Delta/T}}.\]
+The operator $\hat{\mathbf{L}}$ has non-zero matrix elements for transitions between these two states, since $\Sigma$ changes in the transition but not $\Lambda$. The non-diagonal matrix elements of the operator $2\hat{\mathbf{S}}_z$ are
+\[\langle 1, \frac{1}{2} | 2\mathbf{S}_z | 1, -\frac{1}{2} \rangle = \langle 1, -\frac{1}{2} | 2\mathbf{S}_z | 1, \frac{1}{2} \rangle = -1 \cdot \sin \theta,\]
+where $\theta$ is the angle between $\mathbf{n}$ and the $z$-axis.\fn{The operator $\hat{\mathbf{S}} = \frac{1}{2}\bm{\sigma}$, where $\bm{\sigma}$ represents the Pauli matrices with quantisation along the axis of the molecule, i.e.
+\[\sigma_\zeta = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}\]
+if the coordinates are $\xi, \eta, \zeta$ with the $\zeta$-axis along $\mathbf{n}$.} According to (52.5) (where we again neglect the second term),
+\[\bar B = \frac{2\beta^2}{\Delta} \cdot \frac{2}{3} \frac{1-e^{-\Delta/T}}{1+e^{-\Delta/T}},\]
+the factor $\frac{2}{3}$ coming from the averaging of $\sin^2 \theta$. The complete expression for the susceptibility becomes
+\[\chi = \frac{\beta^2}{3T} f(\Delta/T), \quad f(x) = \frac{4[1-e^{-x}(1-x)]}{x(1+e^{-x})}.\]

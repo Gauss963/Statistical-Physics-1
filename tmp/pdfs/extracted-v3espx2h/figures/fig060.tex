@@ -1,0 +1,17 @@
+% Cubic barium titanate.
+\begin{tikzpicture}[mechanics]
+\cellframe{(3.7,0)}{(1.37,1.08)}{(0,3.7)}
+\celledges{Guide}
+\foreach \n in {A,B,C,D,E,F,G,H} \fill[BodyBlue] (\n) circle (3pt);
+\foreach \a/\b in {A/C,E/G,A/F,B/G,D/G,A/H}{
+ \begin{scope}[shift={($(\a)!.5!(\b)$)}]
+  \draw[ForceRed,fill=white] (0,0) circle (3pt);
+  \fill[ForceRed] (-3pt,0) arc(180:360:3pt)--cycle;
+ \end{scope}}
+\node[FieldTeal] at ($(A)!.5!(G)$) {\large$\oplus$};
+\fill[BodyBlue] (.5,-.65) circle(3pt) node[right=5pt,text=black]{Ba};
+\draw[ForceRed,fill=white] (2.25,-.65) circle(3pt) node[right=5pt,text=black]{O};
+\fill[ForceRed] (2.25cm-3pt,-.65) arc(180:360:3pt)--cycle;
+\node[FieldTeal] at (3.94,-.65) {\large$\oplus$};
+\node[right] at (4.08,-.65) {Ti};
+\end{tikzpicture}

@@ -44,8 +44,8 @@ In the great majority of the known instances of phase transitions of the second 
 For brevity we shall arbitrarily call the more symmetrical phase simply the symmetrical one, and the less symmetrical phase the unsymmetrical one.
 
 To describe quantitatively the change in the structure of the body when it passes through the phase transition point, we can define a quantity $\eta$, called the \emph{order parameter}, in such a way that it takes non-zero (positive or negative) values in the unsymmetrical phase and is zero in the symmetrical phase. For instance, in transitions where the atoms are displaced from their positions in the symmetrical phase, $\eta$ may be taken as the amount of this displacement. For transitions with a change in the ordering of the crystal (e.g.~in the CuZn alloy mentioned above), the parameter $\eta$ may be defined as
-\[\eta = (w_{Cu} - w_{Zn})/(w_{Cu} + w_{Zn}),\]
-where $w_{Cu}$ and $w_{Zn}$ are the probabilities of finding a copper atom and a zinc atom respectively at any given lattice site. For magnetic transitions, $\eta$ may be taken as the macroscopic magnetic moment per unit volume of a ferromagnet or the magnetic moment of the sub-lattice for an antiferromagnet.
+\[\eta = (w_{\mathrm{Cu}} - w_{\mathrm{Zn}})/(w_{\mathrm{Cu}} + w_{\mathrm{Zn}}),\]
+where $w_{\mathrm{Cu}}$ and $w_{\mathrm{Zn}}$ are the probabilities of finding a copper atom and a zinc atom respectively at any given lattice site. For magnetic transitions, $\eta$ may be taken as the macroscopic magnetic moment per unit volume of a ferromagnet or the magnetic moment of the sub-lattice for an antiferromagnet.
 
 It must again be emphasised that the symmetry of the body is changed (namely, increased) only when $\eta$ becomes exactly zero; any non-zero value of the order parameter, however small, brings about a lowering of the
 % Source PDF 469
@@ -169,15 +169,15 @@ We may note that in the derivation of this relation no assumption has been made 
 \section{Effect of an external field on a phase transition}
 
 Let us now consider how the properties of a phase transition change when the body is subjected to an external field whose action depends on the value of the parameter $\eta$. Without specifying the physical nature of this field, we may formulate in general terms the assumptions made about it. These amount to asserting that the application of the field is described by the appearance in the Hamiltonian of the body of a perturbing operator having the form
-\[H_h = -\eta h V,\tag{144.1}\]
-which is linear in the field ``strength'' $h$ and in the operator $\eta$ of the quantity $\eta$; $V$ is the volume of the body.\fn{For example, in a ferromagnet near its Curie point (the transition to the paramagnetic phase), the parameter $\eta$ is the macroscopic magnetic moment per unit volume, and the field $h$ is the magnetic field; in a ferroelectric, $\eta$ is the electric dipole moment per unit volume of the body, and $h$ the electric field. In other cases, the field $h$ need not have a direct physical significance, but its formal introduction helps towards a fuller understanding of the properties of the phase transition.} If the thermodynamic potential is defined as a function of $P$, $T$ and $h$, the mean (equilibrium) value of $\eta$ is given by
+\[\hat H_h = -\hat\eta h V,\tag{144.1}\]
+which is linear in the field ``strength'' $h$ and in the operator $\hat\eta$ of the quantity $\eta$; $V$ is the volume of the body.\fn{For example, in a ferromagnet near its Curie point (the transition to the paramagnetic phase), the parameter $\eta$ is the macroscopic magnetic moment per unit volume, and the field $h$ is the magnetic field; in a ferroelectric, $\eta$ is the electric dipole moment per unit volume of the body, and $h$ the electric field. In other cases, the field $h$ need not have a direct physical significance, but its formal introduction helps towards a fuller understanding of the properties of the phase transition.} If the thermodynamic potential is defined as a function of $P$, $T$ and $h$, the mean (equilibrium) value of $\eta$ is given by
 \[V \bar{\eta} = -\partial \Phi(P, T, h) / \partial h,\tag{144.2}\]
 according to the theorem of differentiation with respect to a parameter; cf.~(11.4) and (15.11).
 
 In order to ensure that this relation is satisfied in the Landau theory, we must add to the expansion (143.5) a term $-\eta h V$:
 \[\Phi(P, T, \eta) = \Phi_0(P, T) + a t \eta^2 + B \eta^4 - \eta h V,\tag{144.3}\]
 with the notation $t = T - T_c(P)$.\fn{In the Landau theory, the equilibrium value of $\eta(P, T)$ is determined by minimising this expansion, i.e.~by the condition $\partial \Phi(P, T, \eta) / \partial \eta = 0$. The relation (144.2) is then, of course, satisfied:
-\[\frac{\partial \Phi}{\partial h} = \left( \frac{\partial \Phi}{\partial h} \right)_\eta + \left( \frac{\partial \Phi}{\partial \eta} \right)_\eta \frac{\partial \eta}{\partial h} = \left( \frac{\partial \Phi}{\partial h} \right)_\eta = -V \eta.\]}
+\[\frac{\partial \Phi}{\partial h} = \left( \frac{\partial \Phi}{\partial h} \right)_\eta + \left( \frac{\partial \Phi}{\partial \eta} \right)_h \frac{\partial \eta}{\partial h} = \left( \frac{\partial \Phi}{\partial h} \right)_\eta = -V \eta.\]}
 
 % Source PDF 476
 \origpage{457}%
@@ -200,9 +200,9 @@ The dependence of $\eta$ on the field $h$ is different for temperatures above an
 For $t > 0$, the left-hand side of equation (144.4) increases monotonically with $\eta$ (Fig.~63a). The equation therefore has for any given value of $h$ just one (real) root, which vanishes when $h = 0$. The function $\eta(h)$ is single-valued, and the sign of $\eta$ is the same as that of $h$ (Fig.~64a).
 
 If $t < 0$, however, the left-hand side of (144.4) is not a monotonic function of $\eta$ (Fig.~63b), and so the equation has three different real roots over a certain range of values of $h$, and $\eta(h)$ is no longer single-valued (Fig.~64b). This range evidently has limits given by the condition
-\[\frac{\partial}{\partial \eta} (2at\eta + 4B\eta^2) = 2at + 12B\eta^2 = 0,\]
-and is $-h_r < h < h_r$, where
-\[h_r = \left( \frac{2}{3} \right)^{3/2} \frac{(a|t|)^{3/2}}{VB^{1/2}}.\tag{144.5}\]
+\[\frac{\partial}{\partial \eta} (2at\eta + 4B\eta^3) = 2at + 12B\eta^2 = 0,\]
+and is $-h_t < h < h_t$, where
+\[h_t = \left( \frac{2}{3} \right)^{3/2} \frac{(a|t|)^{3/2}}{VB^{1/2}}.\tag{144.5}\]
 It is easy to see, however, that the whole section of the curve $BB'$ on which $(\partial\eta/\partial h)_T < 0$ corresponds to thermodynamically unstable states: differentiating equation (144.4) with respect to $h$, we find
 \[\left( \frac{\partial\eta}{\partial h} \right)_T \left( \frac{\partial^2 \Phi}{\partial \eta^2} \right)_{T,h} = V;\tag{144.6}\]
 hence we see that $(\partial^2 \Phi / \partial \eta^2)_{T,h} < 0$ when $(\partial\eta/\partial h)_T < 0$, i.e.~$\Phi$ has a maximum here, not a minimum.
@@ -224,7 +224,7 @@ The quantity
 gives the value of the field at which the field-induced parameter $\eta_{\text{ind}} \sim \chi h$ becomes of the same order of magnitude as the characteristic value of the spontaneous (zero-field) $\eta_{\text{sp}} \sim (a|t|/B)^{1/2}$. Fields $h \ll h_1$ are ``weak'' in the sense that they do not affect the thermodynamic quantities of the body in the first approximation. Fields $h \gg h_1$ are ``strong'' fields for which the thermodynamic quantities have values determined by the field in the first approximation; evidently, when $t = 0$, any field is strong in this sense.
 
 In strong fields, the order parameter is
-\[\eta = (hV/4B)^{1/8}.\tag{144.9}\]
+\[\eta = (hV/4B)^{1/3}.\tag{144.9}\]
 It is also easily verified that in this limit the specific heat $C_p$ is independent of the field.
 
 \section{Change in symmetry in a phase transition of the second kind}
@@ -245,7 +245,7 @@ where the functions $\phi_i$ are transformed into combinations of one another by
 $n$ being the number of the irreducible representation and $i$ the number of the function in its basis. In what follows we shall assume the functions $\phi_i^{(n)}$ to be normalised in some definite manner.
 
 The functions $\phi_i^{(n)}$ always include one which is invariant under all the transformations in the group $G_0$ and gives what is called the unit representation of the group. Thus this function (which we denote by $\rho_0$) has the symmetry of $G_0$. Denoting the remaining part of $\rho$ by $\delta\rho$, we can write
-\[\rho = \rho_0 + \delta\rho, \quad \delta\rho = \sum_n' \sum_i' \eta_i^{\prime (n)} \phi_i^{\prime (n)},\tag{145.2}\]
+\[\rho = \rho_0 + \delta\rho, \quad \delta\rho = \sum_n' \sum_i \eta_i^{(n)} \phi_i^{(n)},\tag{145.2}\]
 where now the unit representation is excluded from the summation (as indicated by the prime to the summation sign). The function $\delta\rho$ has a lower symmetry than that of $G_0$, since $\delta\rho$ may also remain invariant under some
 % Source PDF 480
 \origpage{461}%
@@ -290,13 +290,13 @@ is a linear combination of the base functions of any one of the irreducible repr
 We shall use the notation
 \[\eta^2 = \sum_i \eta_i^2, \quad \eta_i = \eta\gamma_i,\tag{145.5}\]
 (so that $\sum \gamma_i^2 = 1$) and write the expansion of $\Phi$ as
-\[\begin{aligned} \Phi = & \Phi_0(P, T) + \eta^2 A(P, T) + \eta^4 \sum_a C_a(P, T) f_a^{(3)}(\gamma_i) \\ & + \eta^4 \sum_a B_a(P, T) f_a^{(4)}(\gamma_i) + \dots, \end{aligned}\tag{145.6}\]
-where $f_a^{(3)}, f_a^{(4)}, \dots$ are invariants of the third, fourth, etc., orders formed from the quantities $\gamma_i$; in the sums over $\alpha$ there are as many terms as there are independent invariants of the appropriate order which can be formed from the $\gamma_i$. In this expansion of the thermodynamic potential, the coefficient $A$ must vanish at the transition point. In order that the transition point itself should be a stable state (i.e.~in order that $\Phi$ should have a minimum at that point when $\eta_i = 0$), the third-order terms must vanish and the fourth-order terms must be positive-definite. As has been mentioned in \S{}143, a line of phase transitions of the second kind (in the PT-plane) can exist only if the third-order terms in the expansion of $\Phi$ vanish identically. This condition may now be formulated as requiring that it should be impossible to construct from the $\eta_i$ third-order invariants which are transformed according to the corresponding irreducible representation of the group $G_0$.\fn{In the language of the theory of representations, this signifies that the symmetric cube $[\Gamma^3]$ of the representation $\Gamma$ in question must not contain the unit representation. For the (literally) irreducible representations of the space groups, there cannot be more than one third-order invariant (the proof is given by M. S. Shur, \emph{Soviet Physics JETP} 24, 845, 1967). When two representations are combined as one physically irreducible representation, two third-order invariants may occur.}
+\[\begin{aligned} \Phi = & \Phi_0(P, T) + \eta^2 A(P, T) + \eta^3 \sum_\alpha C_\alpha(P, T) f_\alpha^{(3)}(\gamma_i) \\ & + \eta^4 \sum_\alpha B_\alpha(P, T) f_\alpha^{(4)}(\gamma_i) + \dots, \end{aligned}\tag{145.6}\]
+where $f_\alpha^{(3)}, f_\alpha^{(4)}, \dots$ are invariants of the third, fourth, etc., orders formed from the quantities $\gamma_i$; in the sums over $\alpha$ there are as many terms as there are independent invariants of the appropriate order which can be formed from the $\gamma_i$. In this expansion of the thermodynamic potential, the coefficient $A$ must vanish at the transition point. In order that the transition point itself should be a stable state (i.e.~in order that $\Phi$ should have a minimum at that point when $\eta_i = 0$), the third-order terms must vanish and the fourth-order terms must be positive-definite. As has been mentioned in \S{}143, a line of phase transitions of the second kind (in the PT-plane) can exist only if the third-order terms in the expansion of $\Phi$ vanish identically. This condition may now be formulated as requiring that it should be impossible to construct from the $\eta_i$ third-order invariants which are transformed according to the corresponding irreducible representation of the group $G_0$.\fn{In the language of the theory of representations, this signifies that the symmetric cube $[\Gamma^3]$ of the representation $\Gamma$ in question must not contain the unit representation. For the (literally) irreducible representations of the space groups, there cannot be more than one third-order invariant (the proof is given by M. S. Shur, \emph{Soviet Physics JETP} 24, 845, 1967). When two representations are combined as one physically irreducible representation, two third-order invariants may occur.}
 
 % Source PDF 483
 \origpage{464}%
 Assuming this condition to be satisfied, we write the expansion as far as the fourth-order terms in the form
-\[\Phi = \Phi_0 + A(P, T)\eta^2 + \eta^4 \sum_{\bullet} B_{\bullet}(P, T) f_{\bullet}^{(4)}(\gamma_i).\tag{145.7}\]
+\[\Phi = \Phi_0 + A(P, T)\eta^2 + \eta^4 \sum_{\alpha} B_{\alpha}(P, T) f_{\alpha}^{(4)}(\gamma_i).\tag{145.7}\]
 Since the second-order term does not involve the $\gamma_i$, the latter are determined simply from the condition for a minimum of the fourth-order terms, i.e.~of the coefficient of $\eta^4$ in (145.7).\fn{It may happen that there is only one fourth-order invariant, $(\sum \eta_i^2)^2 = \eta^4$. In this case, the fourth-order term is independent of the $\gamma_i$, and higher-order terms must be used to determine the $\gamma_i$; these terms depend on the $\gamma_i$. The use of higher-order terms may also be necessary when the minimisation of the fourth-order terms depending on the $\gamma_i$ reduces them to zero.} Denoting the minimum value of this coefficient simply by $B(P, T)$ (which must be positive, as shown above), we return to the expansion of $\Phi$ in the form (143.3), $\eta$ being determined from the condition that $\Phi$ is a minimum regarded as a function of $\eta$ alone, as in \S{}143. The values of the $\gamma_i$ thus found determine the symmetry of the function
 \[\delta\rho = \eta \sum_i \gamma_i \phi_i,\tag{145.8}\]
 i.e.~the symmetry $G$ of the crystal which is formed in the transition of the second kind from a crystal of symmetry $G_0$.\fn{In \S{}143 we have considered a transition with a given change of symmetry. Using the concepts defined here, we can say that the quantities $\gamma_i$ were assumed to have given values (so that the function $\delta\rho$ had a given symmetry). With the problem stated in these terms, the absence of the third-order term (in the expansion (143.3)) could not be a sufficient condition for the existence of a line of transition points of the second kind, since it does not exclude the possibility that there are third-order terms in the general expansion with respect to several $\eta_i$ (if the irreducible representation is not one-dimensional). For example, if there are three $\eta_i$ and the product $\gamma_1 \gamma_2 \gamma_3$ is invariant, the expansion of $\Phi$ contains a third-order term, whereas this term will vanish if the function $\delta\rho$ has a certain symmetry which requires that one or two $\gamma_i$ should be zero.}
@@ -1023,7 +1023,7 @@ where $\alpha = \e^{\ii t_N}$, $\varepsilon = e^{2\pi i/L}$.
 For given $p, q$ a simple calculation shows that
 \[\begin{aligned} \prod_{l=1}^4 (1 - x\lambda_l) &= \det(\delta_{\nu\nu'} - x\Lambda_{\nu\nu'}) \\ &= (1 + x^2)^2 - 2x(1 - x^2) \left( \cos \frac{2\pi p}{L} + \cos \frac{2\pi q}{L} \right). \end{aligned}\]
 Hence, from (151.3) and (151.9), we finally obtain the partition function
-\[\begin{aligned} Z &= 2^N (1 - x^2)^{-N} \prod_{p,q=0}^L \left[ (1 + x^2)^2 \right. \\ &\quad \left. - 2x(1 - x^2) \left( \cos \frac{2\pi p}{L} + \cos \frac{2\pi q}{L} \right) \right]^{1/2}. \quad (151.11) \end{aligned}\]
+\[\begin{aligned} Z &= 2^N (1 - x^2)^{-N} \prod_{p,q=0}^L \left[ (1 + x^2)^2 \right. \\ &\quad \left. - 2x(1 - x^2) \left( \cos \frac{2\pi p}{L} + \cos \frac{2\pi q}{L} \right) \right]^{1/2}. \end{aligned}\tag{151.11}\]
 The thermodynamic potential is\fn{In the model under discussion the temperature affects only the ordering of dipole orientations, not the distances between dipoles (the ``thermal expansion coefficient'' of the lattice is zero). It is then immaterial whether we consider the free energy or the thermodynamic potential.}
 \[\begin{aligned} \Phi &= -T \log Z \\ &= -NT \log 2 + NT \log (1 - x^2) \\ &\quad - \frac{1}{2} T \sum_{p,q=0}^L \log \left[ (1 + x^2)^2 - 2x(1 - x^2) \left( \cos \frac{2\pi p}{L} + \cos \frac{2\pi q}{L} \right) \right] \end{aligned}\]
 % Source PDF 524

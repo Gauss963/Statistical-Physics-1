@@ -8,31 +8,25 @@
 427 crystals | minipage
 429  | center tabular
 430  | tabular center
-431 crystals | center tabular
+431 crystals | center minipage tabular
 432 lyubarskil | lyubarskii
 433 symmetry crystals rcaixa aixa latticey latticed infjv | aligned
 434 jattices pibi pzbz ziai nzpz pipipz majpu mazlpz | 
-math 434 \sum_{\mathbf{b}} e^{\mathbf{b} \cdot \mathbf{r}} = v \sum_{\mathbf{a}} \delta(\mathb
 435 crystals subgroup elet | 
 436 wher latticed ukae amne | affine
 437 crystals | 
 438 kare | 
-math 438 e^{\mathbf{k}\cdot\mathbf{r}}
-math 438 e^{\mathbf{k}\cdot\mathbf{a}}
-math 438 \psi_{\mathbf{k}} = e^{\mathbf{k}\cdot\mathbf{r}}
-math 438 e^{\mathbf{k}\cdot\mathbf{r}}
-math 438 e^{\mathbf{k}\cdot\mathbf{r}}
-439 crystals orthorhombicbravais iffekty ooluprovodnikakh | ffekty boluprovodnikakh orthorhombic bravais aligned
-440 space groups qlaoiciiaoi faoi aoia | aligned center array
-441 crystals aslet nixz avith | aligned center array ccccc
+439 crystals orthorhombicbravais prystallographic iffekty ooluprovodnikakh | crystallographic ffekty poluprovodnikakh orthorhombic bravais aligned
+440 space groups qlaoiciiaoi faoi aoia | aligned center minipage array
+441 crystals aslet nixz avith | aligned center minipage array ccccc
 math 441 e^{2\pi\ii\varkappa z}
 math 441 e^{-2\pi\ii\varkappa z}
 math 441 e^{\pm 2\pi\ii\varkappa z} \cos \pi x, \quad e^{\pm 2\pi\ii\varkappa z} \sin \pi x,
 442 reversal | 
 443 crystals inixz | array cccc
 444 under time reversal complexconjugate | 
-math 444 e^{\pm 2\pi(\kappa x + \lambda y)} \e^{in\pi}
-math 444 e^{2\pi i(\kappa x + \lambda y)} e^{\pm in\pi} \quad \text{and} \quad e^{-2\pi i(\kap
+math 444 e^{\pm 2\pi(\kappa x + \lambda y)} \e^{\ii \pi z}
+math 444 e^{2\pi\ii(\kappa x + \lambda y)} \e^{\pm \ii \pi z} \quad \text{and} \quad e^{-2\pi\
 445 crystals | aligned
 446 havei | have
 447 crystals dyib | 
@@ -51,7 +45,6 @@ math 444 e^{2\pi i(\kappa x + \lambda y)} e^{\pm in\pi} \quad \text{and} \quad e
 460 cholesteric divn drii dftk drik curln dnzldxt nxcurl | 
 461 equiva lent stercoisomer | stereoisomer equivalent
 462 crystals kxjpv firom hazkl | magn from aligned
-math 462 \Delta F_i = \frac{1}{2} \int \{a_1(\nabla\cdot \nu)^2 + a_2(\nabla\times _x \nu)^2 +
 463 symmetry crystals alxa | 
 464 woviio | 
 13 464 56 tags 14 sections 0 problems 0 solutions
